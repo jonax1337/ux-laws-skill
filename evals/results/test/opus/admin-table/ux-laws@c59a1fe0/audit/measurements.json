@@ -1,0 +1,6358 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/admin-table/ux-laws@c59a1fe0/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 956
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.brand \"Harbor & Co Admin\"",
+          "x": 20,
+          "y": 13,
+          "w": 159.28125,
+          "h": 22,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q",
+          "x": 35,
+          "y": 171.984375,
+          "w": 599.140625,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "select#fPay \"All payments Paid Pending Refunded\"",
+          "x": 646.140625,
+          "y": 171.984375,
+          "w": 113,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "select#fFul \"All fulfillment Unfulfilled Shipped Deli\"",
+          "x": 771.140625,
+          "y": 171.984375,
+          "w": 115,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#dFrom",
+          "x": 898.140625,
+          "y": 165.984375,
+          "w": 117,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#dTo",
+          "x": 1023.140625,
+          "y": 165.984375,
+          "w": 117,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button#clear \"Clear filters\"",
+          "x": 1152.140625,
+          "y": 171.984375,
+          "w": 92.859375,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#ckAll \"Select all orders on this page\"",
+          "x": 31,
+          "y": 220.734375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.sort \"Order ↕\"",
+          "x": 71,
+          "y": 220.734375,
+          "w": 49.453125,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.sort \"Customer ↕\"",
+          "x": 149.734375,
+          "y": 220.734375,
+          "w": 70.515625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.sort \"Email ↕\"",
+          "x": 344.171875,
+          "y": 220.734375,
+          "w": 47.375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.sort \"Date ▼\"",
+          "x": 559.0625,
+          "y": 220.734375,
+          "w": 43.515625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button.sort \"Items ↕\"",
+          "x": 654.234375,
+          "y": 220.734375,
+          "w": 47.953125,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.sort \"Total ↕\"",
+          "x": 720.109375,
+          "y": 220.734375,
+          "w": 44.359375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button.sort \"Payment ↕\"",
+          "x": 780.46875,
+          "y": 220.734375,
+          "w": 65.375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button.sort \"Fulfillment ↕\"",
+          "x": 878.203125,
+          "y": 220.734375,
+          "w": 76.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input \"Select order HC-10429\"",
+          "x": 31,
+          "y": 259.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.ord \"HC-10429\"",
+          "x": 71,
+          "y": 259.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 259.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 259.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "input \"Select order HC-10410\"",
+          "x": 31,
+          "y": 301.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button.ord \"HC-10410\"",
+          "x": 71,
+          "y": 301.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 301.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 301.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 301.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "input \"Select order HC-10398\"",
+          "x": 31,
+          "y": 343.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.ord \"HC-10398\"",
+          "x": 71,
+          "y": 343.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 343.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 343.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "input \"Select order HC-10436\"",
+          "x": 31,
+          "y": 385.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.ord \"HC-10436\"",
+          "x": 71,
+          "y": 385.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 385.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 31
+        },
+        {
+          "desc": "button.link \"Mark shipped\"",
+          "x": 1035,
+          "y": 385.984375,
+          "w": 92.984375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 32
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 385.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 33
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 385.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 34
+        },
+        {
+          "desc": "input \"Select order HC-10388\"",
+          "x": 31,
+          "y": 427.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 35
+        },
+        {
+          "desc": "button.ord \"HC-10388\"",
+          "x": 71,
+          "y": 427.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 36
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 427.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 37
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 427.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 38
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 427.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 39
+        },
+        {
+          "desc": "input \"Select order HC-10441\"",
+          "x": 31,
+          "y": 469.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 40
+        },
+        {
+          "desc": "button.ord \"HC-10441\"",
+          "x": 71,
+          "y": 469.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 41
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 469.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 42
+        },
+        {
+          "desc": "button.link \"Mark shipped\"",
+          "x": 1035,
+          "y": 469.984375,
+          "w": 92.984375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 43
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 469.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 44
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 469.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 45
+        },
+        {
+          "desc": "input \"Select order HC-10416\"",
+          "x": 31,
+          "y": 511.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 46
+        },
+        {
+          "desc": "button.ord \"HC-10416\"",
+          "x": 71,
+          "y": 511.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 47
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 511.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 48
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 511.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 49
+        },
+        {
+          "desc": "input \"Select order HC-10404\"",
+          "x": 31,
+          "y": 553.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 50
+        },
+        {
+          "desc": "button.ord \"HC-10404\"",
+          "x": 71,
+          "y": 553.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 51
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 553.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 52
+        },
+        {
+          "desc": "button.link \"Mark shipped\"",
+          "x": 1035,
+          "y": 553.984375,
+          "w": 92.984375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 53
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 553.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 54
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 553.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 55
+        },
+        {
+          "desc": "input \"Select order HC-10434\"",
+          "x": 31,
+          "y": 595.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 56
+        },
+        {
+          "desc": "button.ord \"HC-10434\"",
+          "x": 71,
+          "y": 595.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 57
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 595.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 58
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 595.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 59
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 595.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 60
+        },
+        {
+          "desc": "input \"Select order HC-10384\"",
+          "x": 31,
+          "y": 637.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 61
+        },
+        {
+          "desc": "button.ord \"HC-10384\"",
+          "x": 71,
+          "y": 637.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 62
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 637.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 63
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 637.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 64
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 637.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 65
+        },
+        {
+          "desc": "input \"Select order HC-10393\"",
+          "x": 31,
+          "y": 679.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 66
+        },
+        {
+          "desc": "button.ord \"HC-10393\"",
+          "x": 71,
+          "y": 679.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 67
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 679.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 68
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 679.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 69
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 679.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 70
+        },
+        {
+          "desc": "input \"Select order HC-10412\"",
+          "x": 31,
+          "y": 721.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 71
+        },
+        {
+          "desc": "button.ord \"HC-10412\"",
+          "x": 71,
+          "y": 721.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 72
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 721.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 73
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 721.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 74
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 721.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 75
+        },
+        {
+          "desc": "input \"Select order HC-10407\"",
+          "x": 31,
+          "y": 763.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 76
+        },
+        {
+          "desc": "button.ord \"HC-10407\"",
+          "x": 71,
+          "y": 763.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 77
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 763.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 78
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 763.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 79
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 763.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 80
+        },
+        {
+          "desc": "input \"Select order HC-10409\"",
+          "x": 31,
+          "y": 805.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 81
+        },
+        {
+          "desc": "button.ord \"HC-10409\"",
+          "x": 71,
+          "y": 805.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 82
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 805.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 83
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 805.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 84
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 805.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 85
+        },
+        {
+          "desc": "input \"Select order HC-10397\"",
+          "x": 31,
+          "y": 847.984375,
+          "w": 28,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 86
+        },
+        {
+          "desc": "button.ord \"HC-10397\"",
+          "x": 71,
+          "y": 847.984375,
+          "w": 60.9375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 87
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 987,
+          "y": 847.984375,
+          "w": 40.484375,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 88
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1137,
+          "y": 847.984375,
+          "w": 54.15625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 89
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1197,
+          "y": 847.984375,
+          "w": 50.0625,
+          "h": 28,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 90
+        },
+        {
+          "desc": "select#psize \"10 15 25 50\"",
+          "x": 291.25,
+          "y": 893.484375,
+          "w": 49,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 91
+        },
+        {
+          "desc": "button.btn \"1\"",
+          "x": 1011.0625,
+          "y": 893.484375,
+          "w": 32,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 92
+        },
+        {
+          "desc": "button.btn \"2\"",
+          "x": 1047.0625,
+          "y": 893.484375,
+          "w": 32,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 93
+        },
+        {
+          "desc": "button.btn \"3\"",
+          "x": 1083.0625,
+          "y": 893.484375,
+          "w": 32,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 94
+        },
+        {
+          "desc": "button.btn \"4\"",
+          "x": 1119.0625,
+          "y": 893.484375,
+          "w": 32,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 95
+        },
+        {
+          "desc": "button.btn \"5\"",
+          "x": 1155.0625,
+          "y": 893.484375,
+          "w": 32,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 96
+        },
+        {
+          "desc": "button.btn \"Next ›\"",
+          "x": 1191.0625,
+          "y": 893.484375,
+          "w": 53.9375,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 97
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.brand \"Harbor & Co Admin\"",
+            "ratio": 16.500106625594338,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "small \"Admin\"",
+            "ratio": 9.318496061281413,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Dashboard\"",
+            "ratio": 10.870167382693648,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Orders\"",
+            "ratio": 12.546014210795832,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Products\"",
+            "ratio": 10.870167382693648,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Customers\"",
+            "ratio": 10.870167382693648,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.who \"Signed in as Store Ops\"",
+            "ratio": 10.870167382693648,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Orders\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "p \"Search, filter and act on customer order\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "b \"3\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div \"3 ready to ship\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "b \"6\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div \"6 awaiting payment\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "b \"$3,157.33\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div \"$3,157.33 paid, last 30 days\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Search\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Payment\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Fulfillment\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Ordered from\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Ordered to\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button#clear \"Clear filters\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Order ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Customer ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Email ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Date ▼\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"▼\"",
+            "ratio": 6.497661513560007,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Items ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Total ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Payment ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Fulfillment ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10429\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Liam Thompson\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"liamthompson10@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 27, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$55.00\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Pending\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10410\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Leah Brennan\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"leah.brennan@yahoo.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 27, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$234.88\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Shipped\"",
+            "ratio": 6.623231188194251,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10398\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Diego Ivanova\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"diegoivanova33@proton.me\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 26, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"7\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$425.78\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Pending\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10436\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Caleb Alvarez\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"caleb.alvarez@gmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 24, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$209.14\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Mark shipped\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10388\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Isla Schmidt\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"isla.schmidt@outlook.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 23, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$80.73\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10441\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Leah Mensah\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"leahmensah83@gmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 21, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"3\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$275.63\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Mark shipped\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10416\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Clara Abernathy-Wells\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"claraabernathywells53@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 20, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$29.26\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Refunded\"",
+            "ratio": 6.697825152451899,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Cancelled\"",
+            "ratio": 6.697825152451899,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10404\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Mira Mensah\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"mira.mensah@outlook.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 19, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$38.91\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Mark shipped\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10434\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Ines Abernathy-Wells\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"ines.abernathywells@proton.me\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 18, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$33.55\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10384\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Arjun Schmidt\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"arjunschmidt53@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 17, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$33.55\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10393\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Priya Murphy\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"priyamurphy29@gmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 15, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$89.31\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10412\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Priya Haddad\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"priyahaddad34@hey.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 15, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$438.65\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10407\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Tomás Lindqvist\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"tomas.lindqvist@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 14, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$55.00\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10409\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Leah Bauer\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"leah.bauer@hey.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 11, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$477.26\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10397\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Alexandria Montgomery-Vanderbilt\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"alexandria.montgomery-vanderbilt@fastmai\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 10, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$405.40\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#pinfo \"Showing 1–15 of 62 orders\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Rows per page\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"1\"",
+            "ratio": 5.933876239996667,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"3\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"5\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Next ›\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          16,
+          20
+        ],
+        "families": [
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [
+          "td.email \"claraabernathywells53@fastmail.com\"",
+          "td.cust \"Alexandria Montgomery-Vanderbilt\"",
+          "td.email \"alexandria.montgomery-vanderbilt@fastmai\""
+        ],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q",
+          "tag": "input",
+          "type": "search",
+          "hints": "q search",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "e.g. HC-10432, Maya, @gmail.com",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 35,
+            "y": 171.984375,
+            "w": 599.140625,
+            "h": 32
+          },
+          "labelBox": {
+            "x": 35,
+            "y": 151.1875,
+            "w": 599.140625,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "select#fPay \"All payments Paid Pending Refunded\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "fpay payment",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 646.140625,
+            "y": 171.984375,
+            "w": 113,
+            "h": 32
+          },
+          "labelBox": {
+            "x": 646.140625,
+            "y": 151.1875,
+            "w": 113,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "select#fFul \"All fulfillment Unfulfilled Shipped Deli\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "fful fulfillment",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 771.140625,
+            "y": 171.984375,
+            "w": 115,
+            "h": 32
+          },
+          "labelBox": {
+            "x": 771.140625,
+            "y": 151.1875,
+            "w": 115,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#dFrom",
+          "tag": "input",
+          "type": "date",
+          "hints": "dfrom ordered from",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 898.140625,
+            "y": 165.984375,
+            "w": 117,
+            "h": 32
+          },
+          "labelBox": {
+            "x": 898.140625,
+            "y": 145.1875,
+            "w": 117,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#dTo",
+          "tag": "input",
+          "type": "date",
+          "hints": "dto ordered to",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 1023.140625,
+            "y": 165.984375,
+            "w": 117,
+            "h": 32
+          },
+          "labelBox": {
+            "x": 1023.140625,
+            "y": 145.1875,
+            "w": 117,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#ckAll \"Select all orders on this page\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "ckall select all orders on this page",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 226.734375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10429\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10429",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 265.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10410\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10410",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 307.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10398\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10398",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 349.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10436\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10436",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 391.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10388\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10388",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 433.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10441\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10441",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 475.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10416\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10416",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 517.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10404\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10404",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 559.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10434\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10434",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 601.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10384\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10384",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 643.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10393\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10393",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 685.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10412\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10412",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 727.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10407\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10407",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 769.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10409\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10409",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 811.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10397\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10397",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 853.984375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "select#psize \"10 15 25 50\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "psize rows per page",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 291.25,
+            "y": 893.484375,
+            "w": 49,
+            "h": 32
+          },
+          "labelBox": {
+            "x": 200.53125,
+            "y": 900.390625,
+            "w": 84.71875,
+            "h": 18.1875
+          },
+          "group": -1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav \"Dashboard Orders Products Customers\"",
+          "choices": 0
+        },
+        {
+          "desc": "nav#pages \"‹ Prev 1 2 3 4 5 Next ›\"",
+          "choices": 7
+        }
+      ],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1511
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.brand \"Harbor & Co Admin\"",
+          "x": 20,
+          "y": 2,
+          "w": 159.28125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q",
+          "x": 27,
+          "y": 232.75,
+          "w": 336,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "select#fPay \"All payments Paid Pending Refunded\"",
+          "x": 27,
+          "y": 309.546875,
+          "w": 113,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "select#fFul \"All fulfillment Unfulfilled Shipped Deli\"",
+          "x": 152,
+          "y": 309.546875,
+          "w": 115,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#dFrom",
+          "x": 27,
+          "y": 386.34375,
+          "w": 164,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#dTo",
+          "x": 199,
+          "y": 386.34375,
+          "w": 164,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button#clear \"Clear filters\"",
+          "x": 27,
+          "y": 448.34375,
+          "w": 92.859375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#ckAll \"Select all orders on this page\"",
+          "x": 23,
+          "y": 505.34375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.sort \"Order ↕\"",
+          "x": 79,
+          "y": 505.34375,
+          "w": 65.453125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.sort \"Customer ↕\"",
+          "x": 175.9375,
+          "y": 505.34375,
+          "w": 86.515625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.sort \"Email ↕\"",
+          "x": 365.9375,
+          "y": 505.34375,
+          "w": 63.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.sort \"Date ▼\"",
+          "x": 575.9375,
+          "y": 505.34375,
+          "w": 59.515625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button.sort \"Items ↕\"",
+          "x": 667.5,
+          "y": 505.34375,
+          "w": 63.953125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.sort \"Total ↕\"",
+          "x": 747.453125,
+          "y": 505.34375,
+          "w": 60.359375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button.sort \"Payment ↕\"",
+          "x": 823.8125,
+          "y": 505.34375,
+          "w": 81.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button.sort \"Fulfillment ↕\"",
+          "x": 921.1875,
+          "y": 505.34375,
+          "w": 92.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input \"Select order HC-10429\"",
+          "x": 23,
+          "y": 553.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.ord \"HC-10429\"",
+          "x": 79,
+          "y": 553.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 553.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 553.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "input \"Select order HC-10410\"",
+          "x": 23,
+          "y": 605.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button.ord \"HC-10410\"",
+          "x": 79,
+          "y": 605.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 605.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 605.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 605.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "input \"Select order HC-10398\"",
+          "x": 23,
+          "y": 657.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.ord \"HC-10398\"",
+          "x": 79,
+          "y": 657.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 657.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 657.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "input \"Select order HC-10436\"",
+          "x": 23,
+          "y": 709.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.ord \"HC-10436\"",
+          "x": 79,
+          "y": 709.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 709.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 31
+        },
+        {
+          "desc": "button.link \"Mark shipped\"",
+          "x": 1077.25,
+          "y": 709.84375,
+          "w": 100.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 32
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 709.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 33
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 709.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 34
+        },
+        {
+          "desc": "input \"Select order HC-10388\"",
+          "x": 23,
+          "y": 761.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 35
+        },
+        {
+          "desc": "button.ord \"HC-10388\"",
+          "x": 79,
+          "y": 761.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 36
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 761.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 37
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 761.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 38
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 761.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 39
+        },
+        {
+          "desc": "input \"Select order HC-10441\"",
+          "x": 23,
+          "y": 813.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 40
+        },
+        {
+          "desc": "button.ord \"HC-10441\"",
+          "x": 79,
+          "y": 813.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 41
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 813.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 42
+        },
+        {
+          "desc": "button.link \"Mark shipped\"",
+          "x": 1077.25,
+          "y": 813.84375,
+          "w": 100.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 43
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 813.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 44
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 813.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 45
+        },
+        {
+          "desc": "input \"Select order HC-10416\"",
+          "x": 23,
+          "y": 865.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 46
+        },
+        {
+          "desc": "button.ord \"HC-10416\"",
+          "x": 79,
+          "y": 865.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 47
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 865.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 48
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 865.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 49
+        },
+        {
+          "desc": "input \"Select order HC-10404\"",
+          "x": 23,
+          "y": 917.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 50
+        },
+        {
+          "desc": "button.ord \"HC-10404\"",
+          "x": 79,
+          "y": 917.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 51
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 917.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 52
+        },
+        {
+          "desc": "button.link \"Mark shipped\"",
+          "x": 1077.25,
+          "y": 917.84375,
+          "w": 100.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 53
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 917.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 54
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 917.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 55
+        },
+        {
+          "desc": "input \"Select order HC-10434\"",
+          "x": 23,
+          "y": 969.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 56
+        },
+        {
+          "desc": "button.ord \"HC-10434\"",
+          "x": 79,
+          "y": 969.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 57
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 969.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 58
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 969.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 59
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 969.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 60
+        },
+        {
+          "desc": "input \"Select order HC-10384\"",
+          "x": 23,
+          "y": 1021.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 61
+        },
+        {
+          "desc": "button.ord \"HC-10384\"",
+          "x": 79,
+          "y": 1021.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 62
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 1021.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 63
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 1021.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 64
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 1021.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 65
+        },
+        {
+          "desc": "input \"Select order HC-10393\"",
+          "x": 23,
+          "y": 1073.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 66
+        },
+        {
+          "desc": "button.ord \"HC-10393\"",
+          "x": 79,
+          "y": 1073.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 67
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 1073.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 68
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 1073.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 69
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 1073.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 70
+        },
+        {
+          "desc": "input \"Select order HC-10412\"",
+          "x": 23,
+          "y": 1125.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 71
+        },
+        {
+          "desc": "button.ord \"HC-10412\"",
+          "x": 79,
+          "y": 1125.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 72
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 1125.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 73
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 1125.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 74
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 1125.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 75
+        },
+        {
+          "desc": "input \"Select order HC-10407\"",
+          "x": 23,
+          "y": 1177.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 76
+        },
+        {
+          "desc": "button.ord \"HC-10407\"",
+          "x": 79,
+          "y": 1177.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 77
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 1177.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 78
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 1177.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 79
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 1177.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 80
+        },
+        {
+          "desc": "input \"Select order HC-10409\"",
+          "x": 23,
+          "y": 1229.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 81
+        },
+        {
+          "desc": "button.ord \"HC-10409\"",
+          "x": 79,
+          "y": 1229.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 82
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 1229.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 83
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 1229.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 84
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 1229.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 85
+        },
+        {
+          "desc": "input \"Select order HC-10397\"",
+          "x": 23,
+          "y": 1281.84375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 86
+        },
+        {
+          "desc": "button.ord \"HC-10397\"",
+          "x": 79,
+          "y": 1281.84375,
+          "w": 80.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 87
+        },
+        {
+          "desc": "button.link \"View\"",
+          "x": 1029.25,
+          "y": 1281.84375,
+          "w": 48.484375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 88
+        },
+        {
+          "desc": "button.link \"Refund\"",
+          "x": 1179.25,
+          "y": 1281.84375,
+          "w": 62.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 89
+        },
+        {
+          "desc": "button.link \"Delete\"",
+          "x": 1239.25,
+          "y": 1281.84375,
+          "w": 58.0625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 90
+        },
+        {
+          "desc": "select#psize \"10 15 25 50\"",
+          "x": 283.25,
+          "y": 1340.34375,
+          "w": 49,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 91
+        },
+        {
+          "desc": "button.btn \"1\"",
+          "x": 82.65625,
+          "y": 1396.34375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 92
+        },
+        {
+          "desc": "button.btn \"2\"",
+          "x": 130.65625,
+          "y": 1396.34375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 93
+        },
+        {
+          "desc": "button.btn \"3\"",
+          "x": 178.65625,
+          "y": 1396.34375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 94
+        },
+        {
+          "desc": "button.btn \"4\"",
+          "x": 226.65625,
+          "y": 1396.34375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 95
+        },
+        {
+          "desc": "button.btn \"5\"",
+          "x": 274.65625,
+          "y": 1396.34375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 96
+        },
+        {
+          "desc": "button.btn \"Next ›\"",
+          "x": 27,
+          "y": 1444.34375,
+          "w": 53.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 97
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.brand \"Harbor & Co Admin\"",
+            "ratio": 16.500106625594338,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "small \"Admin\"",
+            "ratio": 9.318496061281413,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Orders\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "p \"Search, filter and act on customer order\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "b \"3\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div \"3 ready to ship\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "b \"6\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div \"6 awaiting payment\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "b \"$3,157.33\"",
+            "ratio": 14.319085619421559,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div \"$3,157.33 paid, last 30 days\"",
+            "ratio": 5.828578812214747,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Search\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Payment\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Fulfillment\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Ordered from\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Ordered to\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button#clear \"Clear filters\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Order ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Customer ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Email ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Date ▼\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"▼\"",
+            "ratio": 6.497661513560007,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Items ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Total ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Payment ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.sort \"Fulfillment ↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.ind \"↕\"",
+            "ratio": 6.035647875197215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10429\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Liam Thompson\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"liamthompson10@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 27, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$55.00\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Pending\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10410\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Leah Brennan\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"leah.brennan@yahoo.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 27, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$234.88\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Shipped\"",
+            "ratio": 6.623231188194251,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10398\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Diego Ivanova\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"diegoivanova33@proton.me\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 26, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"7\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$425.78\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Pending\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10436\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Caleb Alvarez\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"caleb.alvarez@gmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 24, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$209.14\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Mark shipped\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10388\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Isla Schmidt\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"isla.schmidt@outlook.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 23, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$80.73\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10441\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Leah Mensah\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"leahmensah83@gmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 21, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"3\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$275.63\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Mark shipped\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10416\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Clara Abernathy-Wells\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"claraabernathywells53@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 20, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$29.26\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Refunded\"",
+            "ratio": 6.697825152451899,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Cancelled\"",
+            "ratio": 6.697825152451899,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10404\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Mira Mensah\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"mira.mensah@outlook.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 19, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$38.91\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Unfulfilled\"",
+            "ratio": 5.337341270813215,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Mark shipped\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10434\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Ines Abernathy-Wells\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"ines.abernathywells@proton.me\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 18, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$33.55\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10384\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Arjun Schmidt\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"arjunschmidt53@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 17, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$33.55\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10393\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Priya Murphy\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"priyamurphy29@gmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 15, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$89.31\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10412\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Priya Haddad\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"priyahaddad34@hey.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 15, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$438.65\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10407\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Tomás Lindqvist\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"tomas.lindqvist@fastmail.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 14, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"1\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$55.00\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10409\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Leah Bauer\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"leah.bauer@hey.com\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 11, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$477.26\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.ord \"HC-10397\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.cust \"Alexandria Montgomery-Vanderbilt\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.email \"alexandria.montgomery-vanderbilt@fastmai\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "time \"Nov 10, 2026\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.num \"$405.40\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Paid\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Delivered\"",
+            "ratio": 5.701977488946518,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"View\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Refund\"",
+            "ratio": 6.844937336005184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Delete\"",
+            "ratio": 6.5328859500799705,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#pinfo \"Showing 1–15 of 62 orders\"",
+            "ratio": 6.358230788369034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Rows per page\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"1\"",
+            "ratio": 5.933876239996667,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"2\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"3\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"4\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"5\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Next ›\"",
+            "ratio": 15.620283087860223,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          16,
+          20
+        ],
+        "families": [
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [
+          "td.email \"claraabernathywells53@fastmail.com\"",
+          "td.cust \"Alexandria Montgomery-Vanderbilt\"",
+          "td.email \"alexandria.montgomery-vanderbilt@fastmai\""
+        ],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q",
+          "tag": "input",
+          "type": "search",
+          "hints": "q search",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "e.g. HC-10432, Maya, @gmail.com",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 27,
+            "y": 232.75,
+            "w": 336,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 27,
+            "y": 211.953125,
+            "w": 336,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "select#fPay \"All payments Paid Pending Refunded\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "fpay payment",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 27,
+            "y": 309.546875,
+            "w": 113,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 27,
+            "y": 288.75,
+            "w": 113,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "select#fFul \"All fulfillment Unfulfilled Shipped Deli\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "fful fulfillment",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 152,
+            "y": 309.546875,
+            "w": 115,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 152,
+            "y": 288.75,
+            "w": 115,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#dFrom",
+          "tag": "input",
+          "type": "date",
+          "hints": "dfrom ordered from",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 27,
+            "y": 386.34375,
+            "w": 164,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 27,
+            "y": 365.546875,
+            "w": 164,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#dTo",
+          "tag": "input",
+          "type": "date",
+          "hints": "dto ordered to",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 199,
+            "y": 386.34375,
+            "w": 164,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 199,
+            "y": 365.546875,
+            "w": 164,
+            "h": 16.796875
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#ckAll \"Select all orders on this page\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "ckall select all orders on this page",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 519.34375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10429\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10429",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 567.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10410\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10410",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 619.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10398\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10398",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 671.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10436\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10436",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 723.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10388\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10388",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 775.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10441\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10441",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 827.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10416\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10416",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 879.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10404\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10404",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 931.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10434\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10434",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 983.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10384\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10384",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 1035.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10393\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10393",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 1087.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10412\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10412",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 1139.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10407\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10407",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 1191.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10409\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10409",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 1243.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "input \"Select order HC-10397\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "select order hc-10397",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 1295.84375,
+            "w": 16,
+            "h": 16
+          },
+          "labelBox": null,
+          "group": -1
+        },
+        {
+          "desc": "select#psize \"10 15 25 50\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "psize rows per page",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 283.25,
+            "y": 1340.34375,
+            "w": 49,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 192.53125,
+            "y": 1353.25,
+            "w": 84.71875,
+            "h": 18.1875
+          },
+          "group": -1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav#pages \"‹ Prev 1 2 3 4 5 Next ›\"",
+          "choices": 7
+        }
+      ],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": [
+      "table#tbl \"Order ↕ Customer ↕ Email ↕ Date ▼ Items \"",
+      "thead \"Order ↕ Customer ↕ Email ↕ Date ▼ Items \"",
+      "tr \"Order ↕ Customer ↕ Email ↕ Date ▼ Items \"",
+      "th \"Customer ↕\"",
+      "th \"Email ↕\""
+    ]
+  },
+  "focus": [
+    {
+      "desc": "a.brand \"Harbor & Co Admin\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q",
+      "changed": true
+    },
+    {
+      "desc": "select#fPay \"All payments Paid Pending Refunded\"",
+      "changed": true
+    },
+    {
+      "desc": "select#fFul \"All fulfillment Unfulfilled Shipped Deli\"",
+      "changed": true
+    },
+    {
+      "desc": "input#dFrom",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#clear \"Clear filters\"",
+      "reacted": true,
+      "ms": 4,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.sort \"Order ↕\"",
+      "reacted": true,
+      "ms": 1.6999999284744263,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Customer ↕\"",
+      "reacted": true,
+      "ms": 1.5,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Email ↕\"",
+      "reacted": true,
+      "ms": 1.600000023841858,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Date ▼\"",
+      "reacted": true,
+      "ms": 1.2000000476837158,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Items ↕\"",
+      "reacted": true,
+      "ms": 1.1999999284744263,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Total ↕\"",
+      "reacted": true,
+      "ms": 1.1999999284744263,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Payment ↕\"",
+      "reacted": true,
+      "ms": 1.5,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.sort \"Fulfillment ↕\"",
+      "reacted": true,
+      "ms": 1.7000000476837158,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.ord \"HC-10429\"",
+      "reacted": true,
+      "ms": 10,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.link \"View\"",
+      "reacted": true,
+      "ms": 7.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.link \"Delete\"",
+      "reacted": true,
+      "ms": 1.5,
+      "kind": "dom"
+    }
+  ],
+  "forms": [],
+  "destructive": [
+    {
+      "desc": "button.link \"Delete\"",
+      "guarded": true
+    }
+  ],
+  "reducedMotion": []
+}

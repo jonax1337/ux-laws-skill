@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has a single filled .btn (the bar's Continue / Choose a service, 'Confirm booking', or 'Add to calendar'), and the secondary actions use the quieter .ghost or .outline styles ('← Back to times', 'Book another appointment')."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The stylist starts on 'Any available stylist' and the date on the first open day, while service and time start empty because they are personal choices, and the bottom bar shows what is still missing ('No service chosen yet', 'Pick a time') before Continue is pressed."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Service cards show price and duration, date buttons show 'Closed', 'Full', 'Not in' or 'N times', taken slots are dashed and struck through with a 'Taken' label, and stylist cards list their days off."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Step 2 has headed sections (Stylist, Date, Time) with 32px between them, slots are split into Morning/Afternoon/Evening groups with 8px gaps, and the details form sits beside a separate 'Your appointment' card."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "Step 2's lead line repeats the service, price and a 'Change service' link, the fixed bar shows the chosen service and time, and step 3 shows a 'Your appointment' summaryCard with a Change link."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, the fields use autocomplete attributes, and 'Book another appointment' keeps the name, phone and email so they don't have to be typed again."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The phone validator strips non-digits (v.replace(/[^\\d]/g,\"\")) and checks only the digit count, the email is trimmed and lowercased, and the name is trimmed and its spaces collapsed."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Phone and email show placeholders '(555) 123-4567' and 'name@example.com', and the note shows its 300-character limit with a live counter before the user types."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "showErr writes field-specific messages into each field's #e-* element, such as 'That number looks too short. Include the area code…' or 'It should look like name@example.com', without clearing the input."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "submit() sets the button to 'Booking…' with aria-busy and returns early while state.submitting is true, and picking a slot updates the bar and the 'Your appointment runs…' line."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When no dates are free, the Time section shows a designed .empty box explaining that it is fully booked, with a 'Show any available stylist' button or the salon's phone number."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "ol.steps names Service, Date & time and Your details, bolds the current step with aria-current, and marks finished steps with an accent bar and a ✓."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "renderDone shows 'You're booked in', the SM-XXX-XXX reference, a full appointment summary, and 'Add to calendar' (a working .ics file) and 'Book another appointment'."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "There is no delete or cancel action; the flow only creates a booking."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Step 2 has '← Back to services' and 'Change service', step 3 has '← Back to times' and 'Change', and there are no overlays that would need Escape."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Services and stylists are native radios, dates and slots are buttons with aria-pressed and the disabled attribute, and 'Add to calendar' is an anchor whose href is set to a Blob .ics file."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The flow follows the usual salon-booking pattern (service, then stylist and a date strip with time grid, then details, then a reference), in plain wording like 'Any available stylist' and 'pay at the salon'."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing comes from the --s1 to --s7 tokens, radii are 14px for cards and 10px for inputs and slots, all buttons are 48px tall, and colors come from a small variable palette."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the salon (stylist roles, opening hours, 24-hour cancellation notice), and the decoration is limited to a scissors logo and avatar initials, with no badges, statistics or filler."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All five services with the requested prices and durations, the stylist choice or any available, 21 days with Sundays closed, seeded taken slots, name, phone, email and an optional note, and a confirmation with a reference all work in memory."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots show a clean, aligned layout; the only overlap is the footer under the fixed bottom bar, which is a capture artifact."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, mobile-first booking flow with readable availability, a clear step indicator, a summary of earlier choices on later steps, tolerant validation and a complete confirmation with a reference and a calendar file. The weak points are small: service and time start unselected (handled by the bar's 'what's missing' message), and the phone format is shown only as a placeholder.",
+  "costUsd": 0.3023648,
+  "replCalls": 3
+}

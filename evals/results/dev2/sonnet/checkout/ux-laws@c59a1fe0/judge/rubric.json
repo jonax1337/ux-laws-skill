@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has one filled .btn: 'Continue to shipping' in the summary, 'Continue to payment' or 'Pay €…' on the forms, and 'Continue shopping' at the end. Back and Print are .btn.ghost, and Remove and Undo are underlined .linkbtn."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Country starts on Germany (sel.value='DE'), and delivery starts on Standard (S.delivery='standard') with a 'Most popular' tag."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each delivery card (.opt-card) shows its name, arrival dates and price ('Free' or €9.90) before it is chosen."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Cart rows are split by rules, form fields use .f with 8px gaps inside 24px form gaps, delivery options sit in a fieldset with a legend, and each step and the summary have headings."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "On the shipping and payment steps, the summary aside lists the items, quantities, delivery option and totals, and the final screen repeats the address, delivery and card."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "On shipping submit, 'Name on card' is filled from Full name (if(!c.value.trim()) c.value=$('#name').value.trim()), and country and delivery have defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "Email is trimmed and lowercased, postal codes are trimmed and uppercased with optional spaces for NL and GB, the card number and quantity drop non-digits, and expiry accepts '/', '-' or '.' and 4-digit years."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The postal hint changes with the country ('5 digits, e.g. 50667'), expiry shows 'Month and year, e.g. 08/28', CVC shows '3 digits on the back', the card field has a grouped placeholder, and each quantity shows 'Max N per order'."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Errors appear in each field's own .err element with fixes such as 'Add the house number, e.g. Lindenallee 14.' or 'That's 12 digits. Card numbers have 13 to 19…', and typed values are kept."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Quantity changes update the line total with a .bump flash and the totals, Remove leaves an inline 'removed from your cart' row, and Pay shows a spinner with 'Processing payment…' while a paying flag blocks a second submit."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a leaf illustration, 'Your cart is empty' and a reload button, and if every item is removed the page says 'Undo a removal above to bring one back'."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The ol.steps bar names Cart, Shipping, Payment and Done, marks the current step in clay with aria-current, and gives finished steps a green check and a clickable link."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "renderDone shows 'Your order is placed', the FW-###### order number, the items, totals, address, delivery dates and last four card digits, plus Print summary and Continue shopping."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove swaps the row for '<name> removed from your cart.' with an Undo button that restores the item."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Shipping has 'Back to cart', Payment has 'Back to shipping', finished steps in the progress bar can be clicked, and the page has no overlays."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Every action is a native button, delivery uses native radios inside labels, country is a native select, and each button has a handler in the delegated click listener."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is the usual cart list with a sticky order summary on the right and a single-column form per step, in plain wording like 'Where should we send it?'."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing, type and radius come from the --s1–s6, --t1–t6 and --r tokens, all text inputs are 48px high, and the City/Postal and Expiry/CVC pairs line up in .pair grids."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about this shop (pot sizes, 'ventilated box', 'Unpack your plants within 48 hours…'), and the product thumbnails are custom SVGs rather than emoji or empty decoration."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All four steps work: four sample items with editable quantities and Remove, live subtotal, shipping, tax and total, every requested shipping field with Standard €4.90 and Express €9.90, card fields with test numbers, and a final screen with order number and summary."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots show a finished, aligned layout with no clipping, and the mobile view stacks cart rows and the summary cleanly."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, warm checkout with strong validation, per-country format hints, undo on remove, a live summary and a complete confirmation screen. Minor gaps: the shipping address isn't repeated on the payment step, and the header Cart button does nothing while you're already on the cart.",
+  "costUsd": 0.3329934,
+  "replCalls": 4
+}

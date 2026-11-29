@@ -1,0 +1,64 @@
+{
+  "briefId": "admin-table",
+  "model": "opus",
+  "modelIds": [
+    "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "condition": "ux-laws",
+  "skillFingerprint": "c59a1fe0",
+  "startedAt": "2026-11-28T16:51:56.206Z",
+  "wallMs": 389191,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 1.0057909999999999,
+  "durationMs": 388034,
+  "numTurns": 10,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 52042,
+    "cache_read_input_tokens": 343215,
+    "output_tokens": 26037,
+    "output_tokens_details": {
+      "thinking_tokens": 2688
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 52042,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1087,
+        "cache_read_input_tokens": 59116,
+        "cache_creation_input_tokens": 642,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 642
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [
+    "ux-laws"
+  ],
+  "auditRuns": 13,
+  "codeMode": true,
+  "replCalls": 8,
+  "toolCallCount": 36,
+  "outputFiles": [
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

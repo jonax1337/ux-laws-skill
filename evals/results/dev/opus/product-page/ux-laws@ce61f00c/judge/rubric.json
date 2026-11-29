@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only #addBtn (and #checkout inside the drawer) has the filled accent style; the related-product 'Add to cart' buttons and 'Keep shopping' are outlined .btn and visibly quieter."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Colour starts on the first one in stock (Fjord Blue). Back length starts empty, which is fine for a fit choice because the legend reads '– not chosen' and the main button says 'Choose a back length' before anyone presses it."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each colour option shows which sizes it comes in ('Only M, L', 'Only L'). Each size option shows its back-length range, and 'Only 3 left' or 'Sold out in this colour' with a strikethrough and hatched background."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and back length are separate fieldsets with legends and 8px gaps inside, 24px between them. Description, Specifications, Size guide, Shipping & returns, reviews and related products each have an h2 and a bordered section."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends repeat the current choice ('– Fjord Blue'), the add button shows the total ('Add to cart · €189.00'), and cart lines name the variant ('Fjord Blue · Size M · €189.00 each')."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1 and colour to an in-stock option, and nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "setQty and setLineQty strip non-digits with replace(/\\D/g,'') and fix out-of-range values instead of rejecting them."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "#qtyHint shows 'Max. 5 per order.' (or the remaining stock) under the quantity field, and #sizeHint explains how to measure back length before anything is chosen."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "#sizeError appears inside the size fieldset and says exactly what to do ('Choose a back length… See the measuring hint'). Quantity errors appear at the field and say what was corrected ('Only 3 in stock, so we set the quantity to 3')."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart switches to 'Adding…' with aria-busy, then opens the cart with an 'Added 1 × Ridge 38 (…)' note and an inline #addedMsg. Related products show 'Added. View cart', and checkout shows 'Placing order…' and ignores a second click."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows an icon, 'Your cart is empty', guidance and a 'Back to the Ridge 38' button. An empty rating filter says 'No 2-star reviews yet.' and offers 'Show all'."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with a mini cart and no multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The checkout confirmation shows 'Order placed', an order number (FJ-xxxxxx), the list of items, the total with shipping, and a 'Continue shopping' button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Removing a cart line shows 'Removed Ridge 38 (Moss · Size M).' with an Undo button that puts it back in the same position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native <dialog> opened with showModal(), so Escape closes it. It also has a labelled Close (X), closes on a backdrop click, and has 'Keep shopping' or 'Continue shopping'."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Options are native radios with aria-disabled for sold-out sizes, actions are buttons, section navigation uses anchor links, and the breadcrumb items are plain text, not dead links."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is the standard shop pattern (gallery left, buy box right, specs, reviews with a star distribution, cross-sells, slide-in cart), and the copy uses customer language ('Back length', 'Only 3 left', 'Keep shopping')."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Font sizes, the 6px radius and colours come from CSS variables, and the colour and size option tiles share the same 48px minimum height and border style."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to this pack (Kungsleden testing, 420D recycled ripstop, a size guide with cm ranges, reviews about real routes), and the perks list repeats real shipping, returns and warranty facts with no filler badges or emoji."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Four colours, three sizes with sold-out combinations in STOCK, €189, quantity, a mini cart with change, remove and subtotal, description, specs, shipping and returns, eight reviews and four related products are all present and working."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures show a finished layout with no overlap or clipping: on mobile the grids collapse to one column, the size options wrap cleanly and the buy button goes full width."
+    }
+  },
+  "overall": 9,
+  "summary": "A carefully built, rugged product page where every variant shows its stock on the option itself, size is required with a clear prompt, and the cart drawer supports quantity changes, removal with undo and a full order confirmation. Few real issues stand out; the extra checkout confirmation goes beyond what was asked but is well done.",
+  "costUsd": 0.32946000000000003
+}

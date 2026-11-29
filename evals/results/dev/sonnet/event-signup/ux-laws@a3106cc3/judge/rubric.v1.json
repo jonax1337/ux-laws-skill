@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The form view has one filled button, 'Register and get my ticket'. On the ticket view only 'Print or save ticket' is filled; 'Apply', 'Copy code' and 'Register another person' use the outlined .btn style."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The ticket starts on Standard ('Most popular') and diet starts on 'No preference', but the required T-shirt size select starts on the empty 'Choose a size' option with no recommended size."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket card shows its name and price, and each workshop card shows €79, its time slot and a 'Same time as …: pick one of the two' clash note before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Numbered section headings (01–03) separate the parts, with a 40px gap between sections and a 20px gap between fields; promo and total sit in a bordered 'Your order' box."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The sticky 'Your order' sidebar lists the chosen ticket, each workshop, the discount and the total; on mobile a fixed bar shows the running total, and the ticket view repeats every choice."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each value is asked for once, fields have autocomplete attributes (name, email, organization, organization-title), and ticket and diet are defaulted."
+    },
+    "tolerant-input": {
+      "answer": "no",
+      "evidence": "applyPromo only trims and uppercases, so 'DEVDAYS 20' or 'DEVDAYS-20' is rejected as 'isn't a valid code'."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Hints show before typing, such as 'As it should appear on your badge.' and 'Students: your university.', and the promo field has the placeholder 'e.g. DEVDAYS20'; no field needs a stricter format."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "after-submit.png shows a field-specific message under each invalid field (e.g. 'Choose a T-shirt size, you can't change it after the event.'), the email rule names the format name@example.com, and validateField never clears what was typed."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Promo apply and remove show a status message, a workshop clash swap writes a note to #ws-note, copy shows 'Copied … to your clipboard', and submit sets a busy flag and shows a spinner with 'Registering…'."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The order list always holds at least the ticket line, and the ticket view shows 'None added' when no workshops were chosen."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-page form with numbered sections, not a flow of several steps."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The ticket view says 'You're in', shows the booking code, a check-in graphic, every choice and the amount paid, lists what happens next, and offers 'Print or save ticket', 'Copy code' and 'Register another person'."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "'Register another person' calls reset(), which permanently wipes the only in-memory ticket and booking code without asking for confirmation and with no way to bring it back."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no dialogs or drawers; the single form can be edited freely, and the ticket view has 'Register another person' as a way onward."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets are native radios, workshops are native checkboxes, size and diet are native selects, actions are <button> elements, and the 'Review order' link is a real anchor link to the summary."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It uses the usual checkout layout of ticket cards, attendee form, add-ons and a sticky order summary with a promo field, and the wording is plain and friendly ('You're in', 'Your order')."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the four attendee fields, T-shirt and diet selects, three €79 workshops with the clash rule, DEVDAYS20 at 20% off, a live total and a ticket with a booking code are all implemented."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png the fixed 'Total €249 / Review order' bar sits over the Team of five card and hides its radio and €999 price."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, well-structured registration page: the running order summary, the clear workshop clash handling, specific inline errors and a thorough ticket confirmation all work as asked. Its weak spots are a T-shirt size with no default, a promo check that rejects spaces or dashes, a reset that throws away the ticket without asking, and a mobile total bar that covers the Team of five card.",
+  "costUsd": 0.2772922
+}

@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team members · Loomly</title>
+<style>
+  :root {
+    --bg: #f6f7f5;
+    --surface: #ffffff;
+    --border: #e3e6e1;
+    --border-strong: #cfd4cc;
+    --text: #1f2a24;
+    --muted: #5a6660;       /* 5.9:1 on white */
+    --accent: #2f6f5e;      /* calm green, 5.9:1 on white */
+    --accent-hover: #245a4c;
+    --accent-soft: #e6f0ec;
+    --danger: #b3261e;
+    --danger-soft: #fbeceb;
+    --focus: #2f6f5e;
+    --radius: 10px;
+    --shadow: 0 1px 2px rgba(20, 30, 25, .05);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+  /* ---------- App shell ---------- */
+  .topbar {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1040px; margin: 0 auto; padding: 12px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 17px; letter-spacing: -.01em; }
+  .brand-mark {
+    width: 28px; height: 28px; border-radius: 8px; background: var(--accent);
+    display: grid; place-items: center;
+  }
+  .brand-team { color: var(--muted); font-weight: 400; font-size: 14px; }
+  .me { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--muted); }
+
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 24px 80px; }
+  .page-head { margin-bottom: 28px; }
+  .crumb { font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+  h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; letter-spacing: -.015em; font-weight: 650; }
+  .lede { margin: 0; color: var(--muted); max-width: 60ch; }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius); box-shadow: var(--shadow);
+  }
+  section + section { margin-top: 40px; }
+  h2 { font-size: 17px; margin: 0; font-weight: 620; }
+  .section-head {
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
+    flex-wrap: wrap; margin-bottom: 12px;
+  }
+  .section-sub { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+
+  /* ---------- Top grid: seats + invite ---------- */
+  .top-grid { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: start; }
+  .seats { padding: 20px; }
+  .seats-label { font-size: 13px; color: var(--muted); margin: 0 0 6px; font-weight: 500; }
+  .seats-num { font-size: 28px; font-weight: 650; letter-spacing: -.02em; line-height: 1.1; }
+  .seats-num small { font-size: 15px; font-weight: 400; color: var(--muted); letter-spacing: 0; }
+  .meter {
+    margin: 14px 0 10px; height: 8px; border-radius: 99px; background: #e9ece8;
+    display: flex; overflow: hidden;
+  }
+  .meter span { display: block; height: 100%; transition: width .3s ease; }
+  .meter .m-used { background: var(--accent); }
+  .meter .m-pending { background: repeating-linear-gradient(135deg, #8fb8aa 0 4px, #b6d2c8 4px 8px); }
+  .legend { list-style: none; margin: 0; padding: 0; font-size: 13px; color: var(--muted); display: grid; gap: 4px; }
+  .legend li { display: flex; align-items: center; gap: 8px; }
+  .swatch { width: 10px; height: 10px; border-radius: 3px; flex: none; }
+  .seats-note { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+  .seats-note.full { color: var(--danger); }
+
+  .invite { padding: 20px; }
+  .invite h2 { margin-bottom: 2px; }
+  .invite-row { display: grid; grid-template-columns: 1fr 160px auto; gap: 12px; align-items: start; margin-top: 16px; }
+  .field label { display: block; font-size: 13px; font-weight: 550; margin-bottom: 6px; }
+  .hint { font-size: 13px; color: var(--muted); margin: 6px 0 0; }
+  .error { font-size: 13px; color: var(--danger); margin: 6px 0 0; display: flex; gap: 6px; align-items: flex-start; }
+  .error::before { content: "!"; flex: none; width: 16px; height: 16px; border-radius: 50%; background: var(--danger); color: #fff; font-size: 11px; font-weight: 700; display: grid; place-items: center; margin-top: 2px; }
+  .error[hidden] { display: none; }
+
+  input[type="email"], input[type="search"], input[type="text"], select {
+    width: 100%; min-height: 40px; padding: 8px 12px;
+    border: 1px solid var(--border-strong); border-radius: 8px; background: var(--surface);
+  }
+  select { padding-right: 32px; appearance: none; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 4.5 6 8l3.5-3.5' fill='none' stroke='%235a6660' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 11px center; }
+  input:hover, select:hover { border-color: #aab2a6; }
+  input[aria-invalid="true"] { border-color: var(--danger); box-shadow: 0 0 0 1px var(--danger); }
+  .invite-row .btn { margin-top: 25px; }
+
+  .role-help { margin: 14px 0 0; font-size: 13px; color: var(--muted); }
+  .role-help summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 32px; color: var(--accent); font-weight: 550; }
+  .role-help dl { margin: 8px 0 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; }
+  .role-help dt { font-weight: 600; color: var(--text); }
+  .role-help dd { margin: 0; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 40px; padding: 8px 16px; border-radius: 8px; border: 1px solid transparent;
+    font-weight: 550; cursor: pointer; white-space: nowrap; background: none;
+    transition: background-color .15s, border-color .15s, color .15s;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-outline { border-color: var(--border-strong); background: var(--surface); }
+  .btn-outline:hover { background: #f1f3f0; }
+  .btn-ghost { color: var(--muted); padding: 6px 12px; min-height: 36px; }
+  .btn-ghost:hover { background: #eef1ed; color: var(--text); }
+  .btn-ghost.danger:hover { background: var(--danger-soft); color: var(--danger); }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-danger:hover { background: #962019; }
+  .btn[aria-busy="true"] { cursor: progress; opacity: .8; }
+  .btn:active { transform: translateY(1px); }
+  .spinner { width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .7s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ---------- Members table ---------- */
+  .toolbar { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+  .search { position: relative; width: 260px; }
+  .search input { padding-left: 34px; }
+  .search svg { position: absolute; left: 11px; bottom: 12px; pointer-events: none; }
+  .tool-label { display: block; font-size: 13px; font-weight: 550; margin-bottom: 4px; }
+  @media (max-width: 640px) { .search svg { bottom: 14px; } }
+  .role-filter { width: 150px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    text-align: left; font-size: 12px; font-weight: 600; color: var(--muted);
+    text-transform: uppercase; letter-spacing: .05em; padding: 12px 16px;
+    border-bottom: 1px solid var(--border); background: #fafbfa;
+  }
+  thead th:first-child { border-top-left-radius: var(--radius); }
+  thead th:last-child { border-top-right-radius: var(--radius); }
+  tbody td { padding: 12px 16px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody tr { transition: background-color .4s; }
+  tbody tr.flash { background: var(--accent-soft); }
+  .col-role { width: 170px; }
+  .col-active { width: 160px; }
+  .col-actions { width: 110px; text-align: right; }
+  td.col-actions { text-align: right; }
+
+  .person { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .avatar {
+    width: 36px; height: 36px; border-radius: 50%; flex: none;
+    display: grid; place-items: center; font-size: 13px; font-weight: 600; color: #1f2a24;
+  }
+  .person-text { min-width: 0; }
+  .person-name { font-weight: 560; overflow-wrap: anywhere; }
+  .person-email { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 550; padding: 1px 8px; border-radius: 99px; background: #eef1ed; color: var(--muted); margin-left: 6px; vertical-align: 1px; }
+
+  .role-select { min-height: 36px; padding-top: 6px; padding-bottom: 6px; max-width: 150px; }
+  .role-static { display: inline-flex; align-items: center; gap: 6px; font-weight: 550; min-height: 36px; }
+  .role-static small { font-weight: 400; color: var(--muted); font-size: 13px; }
+
+  .active { font-size: 14px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px; }
+  .active.now { color: var(--accent); font-weight: 550; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+
+  .empty { padding: 36px 20px; text-align: center; color: var(--muted); }
+  .empty p { margin: 0 0 12px; }
+  .empty p:last-child { margin-bottom: 0; }
+  .empty strong { color: var(--text); }
+
+  .table-foot { padding: 10px 16px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); }
+
+  /* ---------- Pending invites ---------- */
+  .invite-list { list-style: none; margin: 0; padding: 0; }
+  .invite-item {
+    display: grid; grid-template-columns: 1fr 120px 200px auto; gap: 16px; align-items: center;
+    padding: 12px 16px; border-bottom: 1px solid var(--border);
+  }
+  .invite-item:last-child { border-bottom: 0; }
+  .invite-item.flash { background: var(--accent-soft); }
+  .env-icon { width: 36px; height: 36px; border-radius: 50%; border: 1px dashed var(--border-strong); display: grid; place-items: center; flex: none; color: var(--muted); }
+  .invite-meta { font-size: 14px; color: var(--muted); }
+  .invite-role { font-size: 14px; font-weight: 550; }
+  .invite-actions { display: flex; gap: 8px; justify-content: flex-end; }
+  .expiring { color: #8a4b00; }
+
+  /* ---------- Dialog ---------- */
+  dialog {
+    border: 0; border-radius: 14px; padding: 0; width: min(440px, calc(100vw - 32px));
+    box-shadow: 0 20px 50px rgba(20, 30, 25, .25); color: var(--text);
+  }
+  dialog::backdrop { background: rgba(25, 35, 30, .4); }
+  .dialog-body { padding: 24px 24px 8px; }
+  .dialog-body h2 { font-size: 18px; margin-bottom: 8px; }
+  .dialog-body p { margin: 0 0 10px; color: var(--muted); }
+  .dialog-body p strong { color: var(--text); }
+  .dialog-actions { display: flex; justify-content: flex-end; gap: 12px; padding: 16px 24px 24px; }
+
+  /* ---------- Toast ---------- */
+  .toasts { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); display: grid; gap: 8px; z-index: 50; width: max-content; max-width: calc(100vw - 32px); }
+  .toast {
+    background: #1f2a24; color: #fff; border-radius: 10px; padding: 8px 8px 8px 16px;
+    display: flex; align-items: center; gap: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.2);
+    font-size: 14px; animation: rise .2s ease-out;
+  }
+  .toast .btn { color: #bfe3d6; min-height: 36px; padding: 6px 12px; }
+  .toast .btn:hover { background: rgba(255,255,255,.1); }
+  .toast .btn:focus-visible { outline-color: #bfe3d6; }
+  .toast.solo { padding: 12px 16px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .top-grid { grid-template-columns: 1fr; }
+    .invite-item { grid-template-columns: 1fr auto; }
+    .invite-item .invite-role, .invite-item .invite-meta { grid-column: 1; }
+    .invite-actions { grid-column: 2; grid-row: 1 / span 3; flex-direction: column; align-items: stretch; }
+  }
+  @media (max-width: 640px) {
+    main { padding: 24px 16px 96px; }
+    .topbar-inner { padding: 10px 16px; }
+    .me-name { display: none; }
+    h1 { font-size: 22px; }
+    .invite-row { grid-template-columns: 1fr; }
+    .invite-row .btn { margin-top: 4px; width: 100%; }
+    .btn, input[type="email"], input[type="search"], input[type="text"], select, .role-select, .btn-ghost, .toast .btn { min-height: 44px; }
+    .role-help summary { min-height: 44px; }
+    .toolbar, .search, .role-filter { width: 100%; }
+    .toolbar { flex-direction: column; align-items: stretch; }
+
+    /* table -> cards */
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tbody tr { padding: 14px 16px; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr auto; gap: 10px 12px; }
+    tbody tr:last-child { border-bottom: 0; }
+    tbody td { padding: 0; border: 0; }
+    td.col-person { grid-column: 1 / -1; }
+    td.col-role { grid-column: 1; width: auto; }
+    td.col-active { grid-column: 1; width: auto; }
+    td.col-actions { grid-column: 2; grid-row: 2 / span 2; align-self: center; width: auto; }
+    .role-select { max-width: none; }
+    .invite-item { grid-template-columns: 1fr; }
+    .invite-actions { grid-column: 1; grid-row: auto; flex-direction: row; }
+    .invite-actions .btn { flex: 1; }
+    .dialog-actions { flex-direction: column-reverse; }
+    .dialog-actions .btn { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 3v10h10" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 3v6h6" stroke="#cfe6dd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      Loomly <span class="brand-team">/ Fernwood Studio</span>
+    </div>
+    <div class="me">
+      <span class="me-name">Signed in as Priya Raman (Admin)</span>
+      <span class="avatar" style="background:#d9e8f5" aria-hidden="true">PR</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <p class="crumb">Settings · Team</p>
+    <h1>Team members</h1>
+    <p class="lede">Invite people to Fernwood Studio, choose what they can do, and keep track of who still has to accept.</p>
+  </div>
+
+  <div class="top-grid">
+    <div class="card seats" aria-labelledby="seats-title">
+      <p class="seats-label" id="seats-title">Seats on Team plan</p>
+      <div class="seats-num" id="seats-num"></div>
+      <div class="meter" id="seats-meter" role="img"></div>
+      <ul class="legend">
+        <li><span class="swatch" style="background:var(--accent)"></span><span id="lg-members"></span></li>
+        <li><span class="swatch" style="background:#9fc3b6"></span><span id="lg-pending"></span></li>
+        <li><span class="swatch" style="background:#e9ece8;border:1px solid var(--border-strong)"></span><span id="lg-free"></span></li>
+      </ul>
+      <p class="seats-note" id="seats-note"></p>
+    </div>
+
+    <form class="card invite" id="invite-form" novalidate aria-labelledby="invite-title">
+      <h2 id="invite-title">Invite people</h2>
+      <p class="section-sub">They'll get an email with a link to join. The invitation holds a seat until it's accepted or revoked.</p>
+      <div class="invite-row">
+        <div class="field">
+          <label for="invite-email">Email addresses</label>
+          <input id="invite-email" name="email" type="email" multiple required inputmode="email" autocomplete="off" spellcheck="false"
+                 placeholder="e.g. sam@fernwood.studio" aria-describedby="invite-email-hint invite-email-error">
+          <p class="hint" id="invite-email-hint">Separate several addresses with commas or spaces.</p>
+          <p class="error" id="invite-email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="invite-role">Role</label>
+          <select id="invite-role" name="role">
+            <option value="Admin">Admin</option>
+            <option value="Member" selected>Member</option>
+            <option value="Guest">Guest</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" type="submit" id="invite-submit">Send invite</button>
+      </div>
+      <details class="role-help">
+        <summary>What can each role do?</summary>
+        <dl>
+          <dt>Owner</dt><dd>Everything, plus billing and deleting the team. One per team.</dd>
+          <dt>Admin</dt><dd>Manages members, invitations and all projects.</dd>
+          <dt>Member</dt><dd>Creates and works on projects they belong to.</dd>
+          <dt>Guest</dt><dd>Views and comments on projects they're invited to.</dd>
+        </dl>
+      </details>
+    </form>
+  </div>
+
+  <section aria-labelledby="members-title" style="margin-top:40px">
+    <div class="section-head">
+      <div>
+        <h2 id="members-title">Members <span class="tag" id="members-count"></span></h2>
+        <p class="section-sub">Role changes take effect immediately.</p>
+      </div>
+      <div class="toolbar">
+        <div class="search">
+          <label for="member-search" class="tool-label">Search</label>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="#5a6660" stroke-width="1.5"/><path d="m10.5 10.5 3 3" stroke="#5a6660" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <input id="member-search" type="search" placeholder="Search by name or email" autocomplete="off">
+        </div>
+        <div class="role-filter">
+          <label for="role-filter" class="tool-label">Role</label>
+          <select id="role-filter">
+            <option value="">All roles</option>
+            <option>Owner</option><option>Admin</option><option>Member</option><option>Guest</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Name</th>
+            <th scope="col" class="col-role">Role</th>
+            <th scope="col" class="col-active">Last active</th>
+            <th scope="col" class="col-actions"><span class="sr-only">Actions</span></th>
+          </tr>
+        </thead>
+        <tbody id="members-body"></tbody>
+      </table>
+      <div id="members-empty" hidden></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="pending-title">
+    <div class="section-head">
+      <div>
+        <h2 id="pending-title">Pending invitations <span class="tag" id="pending-count"></span></h2>
+        <p class="section-sub">Invitations expire 14 days after they were last sent.</p>
+      </div>
+    </div>
+    <div class="card">
+      <ul class="invite-list" id="pending-list"></ul>
+      <div class="empty" id="pending-empty" hidden>
+        <p><strong>No pending invitations.</strong></p>
+        <p>Everyone you invited has joined. New invitations will wait here until they're accepted.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="remove-dialog" aria-labelledby="remove-title" aria-describedby="remove-desc">
+  <form method="dialog">
+    <div class="dialog-body">
+      <h2 id="remove-title"></h2>
+      <div id="remove-desc"></div>
+    </div>
+    <div class="dialog-actions">
+      <button class="btn btn-outline" value="cancel" id="remove-cancel" autofocus>Keep member</button>
+      <button class="btn btn-danger" value="confirm" id="remove-confirm">Remove from team</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  /* ---------------- Fake data ---------------- */
+  const SEATS = 15;
+  const NOW = Date.now();
+  const MIN = 60e3, HOUR = 60 * MIN, DAY = 24 * HOUR;
+  const ME = "m2";
+  const PROJECTS = { m1: 14, m2: 11, m3: 9, m4: 7, m5: 6, m6: 8, m7: 5, m8: 4, m9: 6, m10: 2, m11: 1, m12: 3 };
+
+  let members = [
+    { id: "m1",  name: "Elena Vogt",        email: "elena.vogt@fernwood.studio",      role: "Owner",  last: NOW - 2 * HOUR },
+    { id: "m2",  name: "Priya Raman",       email: "priya.raman@fernwood.studio",     role: "Admin",  last: NOW },
+    { id: "m3",  name: "Marcus Oyelaran",   email: "marcus.oyelaran@fernwood.studio", role: "Admin",  last: NOW - 25 * MIN },
+    { id: "m4",  name: "Sofia Lindqvist",   email: "sofia.lindqvist@fernwood.studio", role: "Member", last: NOW - 3 * MIN },
+    { id: "m5",  name: "Daniel Okafor",     email: "daniel.okafor@fernwood.studio",   role: "Member", last: NOW - 5 * HOUR },
+    { id: "m6",  name: "Hana Takahashi",    email: "hana.takahashi@fernwood.studio",  role: "Member", last: NOW - 1 * DAY - 3 * HOUR },
+    { id: "m7",  name: "Lucas Moreau",      email: "lucas.moreau@fernwood.studio",    role: "Member", last: NOW - 2 * DAY },
+    { id: "m8",  name: "Amira Haddad",      email: "amira.haddad@fernwood.studio",    role: "Member", last: NOW - 4 * DAY },
+    { id: "m9",  name: "Tomás Ferreira",    email: "tomas.ferreira@fernwood.studio",  role: "Member", last: NOW - 9 * DAY },
+    { id: "m10", name: "Grace Whitfield",   email: "grace@whitfield-copy.com",        role: "Guest",  last: NOW - 3 * DAY },
+    { id: "m11", name: "Jonah Kessler",     email: "jonah.kessler@northpine.io",      role: "Guest",  last: NOW - 23 * DAY },
+    { id: "m12", name: "Mei-Ling Chen",     email: "meiling.chen@fernwood.studio",    role: "Member", last: null }
+  ];
+
+  let invites = [
+    { id: "i1", email: "rafael.santos@fernwood.studio", role: "Member", by: "Priya Raman",     sent: NOW - 2 * DAY },
+    { id: "i2", email: "ines@studio-kalt.de",            role: "Guest",  by: "Marcus Oyelaran", sent: NOW - 12 * DAY }
+  ];
+
+  const AVATAR_COLORS = ["#d9e8f5", "#e6f0ec", "#f5e6d9", "#ece4f4", "#f6e9c9", "#dcefe9", "#f3dede", "#e2e8d4"];
+  let seq = 100;
+
+  /* ---------------- Helpers ---------------- */
+  const $ = (s) => document.querySelector(s);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const initials = (n) => n.split(/[\s-]+/).filter(Boolean).slice(0, 2).map((p) => p[0].toUpperCase()).join("");
+  const colorFor = (s) => AVATAR_COLORS[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % AVATAR_COLORS.length];
+  const fakeRequest = (ms = 450) => new Promise((r) => setTimeout(r, ms + Math.random() * 250));
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+  const dateFmt = new Intl.DateTimeFormat("en", { month: "short", day: "numeric", year: "numeric" });
+
+  function relTime(t) {
+    if (t == null) return { text: "Never signed in", now: false };
+    const d = Date.now() - t;
+    if (d < 5 * MIN) return { text: "Active now", now: true };
+    if (d < HOUR) return { text: `${Math.round(d / MIN)} min ago`, now: false };
+    if (d < DAY) return { text: plural(Math.round(d / HOUR), "hour") + " ago", now: false };
+    if (d < 2 * DAY) return { text: "Yesterday", now: false };
+    if (d < 14 * DAY) return { text: `${Math.floor(d / DAY)} days ago`, now: false };
+    return { text: dateFmt.format(t), now: false };
+  }
+  function sentText(t) {
+    const d = Date.now() - t;
+    if (d < MIN) return "just now";
+    if (d < DAY) return "today";
+    if (d < 2 * DAY) return "yesterday";
+    return `${Math.floor(d / DAY)} days ago`;
+  }
+  function busy(btn, label) {
+    btn.dataset.label = btn.innerHTML;
+    btn.setAttribute("aria-busy", "true");
+    btn.disabled = true;
+    btn.innerHTML = `<span class="spinner" aria-hidden="true"></span>${esc(label)}`;
+  }
+  function unbusy(btn) {
+    btn.removeAttribute("aria-busy");
+    btn.disabled = false;
+    if (btn.dataset.label) btn.innerHTML = btn.dataset.label;
+  }
+  function flash(el) {
+    if (!el) return;
+    el.classList.add("flash");
+    setTimeout(() => el.classList.remove("flash"), 1400);
+  }
+
+  /* ---------------- Toasts ---------------- */
+  function toast(msg, undo) {
+    const box = $("#toasts");
+    box.innerHTML = "";
+    const t = document.createElement("div");
+    t.className = "toast" + (undo ? "" : " solo");
+    t.innerHTML = `<span>${esc(msg)}</span>`;
+    let timer;
+    if (undo) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "btn"; b.textContent = "Undo";
+      b.addEventListener("click", () => { clearTimeout(timer); t.remove(); undo(); });
+      t.appendChild(b);
+    }
+    box.appendChild(t);
+    timer = setTimeout(() => t.remove(), undo ? 7000 : 4000);
+  }
+
+  /* ---------------- Seats ---------------- */
+  const seatsTaken = () => members.length + invites.length;
+  function renderSeats() {
+    const used = members.length, pend = invites.length, free = Math.max(0, SEATS - used - pend);
+    $("#seats-num").innerHTML = `${used + pend} <small>of ${SEATS} seats taken</small>`;
+    const m = $("#seats-meter");
+    m.innerHTML = `<span class="m-used" style="width:${(used / SEATS) * 100}%"></span><span class="m-pending" style="width:${(pend / SEATS) * 100}%"></span>`;
+    m.setAttribute("aria-label", `${used} members and ${pend} pending invitations use ${used + pend} of ${SEATS} seats`);
+    $("#lg-members").textContent = `${plural(used, "member")}`;
+    $("#lg-pending").textContent = `${plural(pend, "pending invitation")}`;
+    $("#lg-free").textContent = `${plural(free, "seat")} available`;
+    const note = $("#seats-note");
+    note.classList.toggle("full", free === 0);
+    note.textContent = free === 0
+      ? "All seats are taken. Remove a member or revoke an invitation to invite someone new."
+      : free <= 2 ? `Only ${plural(free, "seat")} left on your plan.` : "Guests use a seat, too.";
+  }
+
+  /* ---------------- Members ---------------- */
+  const roleRank = { Owner: 0, Admin: 1, Member: 2, Guest: 3 };
+  function renderMembers() {
+    const q = $("#member-search").value.trim().toLowerCase();
+    const rf = $("#role-filter").value;
+    const list = members
+      .filter((m) => (!rf || m.role === rf) && (!q || m.name.toLowerCase().includes(q) || m.email.toLowerCase().includes(q)))
+      .sort((a, b) => roleRank[a.role] - roleRank[b.role] || a.name.localeCompare(b.name));
+
+    $("#members-count").textContent = members.length;
+    const body = $("#members-body");
+    body.innerHTML = list.map((m) => {
+      const a = relTime(m.last);
+      const isMe = m.id === ME;
+      let roleCell;
+      if (m.role === "Owner") {
+        roleCell = `<span class="role-static">Owner</span>`;
+      } else if (isMe) {
+        roleCell = `<span class="role-static">${m.role} <small>(you)</small></span>`;
+      } else {
+        roleCell = `<label class="sr-only" for="role-${m.id}">Role for ${esc(m.name)}</label>
+          <select class="role-select" id="role-${m.id}" data-role-for="${m.id}">
+            ${["Admin", "Member", "Guest"].map((r) => `<option${r === m.role ? " selected" : ""}>${r}</option>`).join("")}
+          </select>`;
+      }
+      const action = (m.role === "Owner" || isMe)
+        ? ""
+        : `<button type="button" class="btn btn-ghost danger" data-remove="${m.id}" aria-label="Remove ${esc(m.name)}">Remove</button>`;
+      return `<tr data-row="${m.id}">
+        <td class="col-person"><div class="person">
+          <span class="avatar" style="background:${colorFor(m.name)}" aria-hidden="true">${esc(initials(m.name))}</span>
+          <div class="person-text">
+            <div class="person-name">${esc(m.name)}${isMe ? '<span class="tag">You</span>' : ""}</div>
+            <div class="person-email">${esc(m.email)}</div>
+          </div></div></td>
+        <td class="col-role">${roleCell}</td>
+        <td class="col-active"><span class="active${a.now ? " now" : ""}">${a.now ? '<span class="dot" aria-hidden="true"></span>' : ""}${a.text}</span></td>
+        <td class="col-actions">${action}</td>
+      </tr>`;
+    }).join("");
+
+    const empty = $("#members-empty");
+    if (!list.length) {
+      empty.hidden = false;
+      empty.className = "empty";
+      const what = q ? `“${esc($("#member-search").value.trim())}”` : "";
+      empty.innerHTML = `<p><strong>No members match ${what || "this filter"}${q && rf ? ` with role ${rf}` : ""}.</strong></p>
+        <p>Check the spelling, or invite them above if they're not on the team yet.</p>
+        <p><button type="button" class="btn btn-outline" id="clear-filters">Clear search and filter</button></p>`;
+    } else {
+      empty.hidden = true;
+      empty.innerHTML = "";
+    }
+  }
+
+  async function changeRole(id, newRole, sel) {
+    const m = members.find((x) => x.id === id);
+    if (!m || m.role === newRole) return;
+    const old = m.role;
+    sel.disabled = true;
+    await fakeRequest(300);
+    m.role = newRole;
+    renderAll();
+    flash(document.querySelector(`[data-row="${id}"]`));
+    const back = document.getElementById(`role-${id}`);
+    if (back) back.focus();
+    toast(`${m.name} is now ${article(newRole)} ${newRole}.`, () => {
+      m.role = old;
+      renderAll();
+      flash(document.querySelector(`[data-row="${id}"]`));
+      toast(`${m.name} is ${article(old)} ${old} again.`);
+    });
+  }
+  const article = (r) => (/^[AEIOU]/.test(r) ? "an" : "a");
+
+  /* Remove dialog */
+  const dlg = $("#remove-dialog");
+  let removeTarget = null, removeTrigger = null;
+  function openRemove(id, trigger) {
+    const m = members.find((x) => x.id === id);
+    if (!m) return;
+    removeTarget = m; removeTrigger = trigger;
+    $("#remove-title").textContent = `Remove ${m.name} from Fernwood Studio?`;
+    const n = PROJECTS[m.id] || 0;
+    $("#remove-desc").innerHTML = `<p>${esc(m.name)} (${esc(m.email)}) will lose access to ${n ? `<strong>${plural(n, "project")}</strong>` : "the team"} right away. Their tasks and comments stay where they are.</p>
+      <p>To bring them back later, you'll need to invite them again. This frees up 1 seat.</p>`;
+    const c = $("#remove-confirm");
+    unbusy(c);
+    c.textContent = "Remove from team";
+    dlg.showModal();
+    $("#remove-cancel").focus();
+  }
+  $("#remove-confirm").addEventListener("click", async (e) => {
+    e.preventDefault();
+    const btn = e.currentTarget;
+    const m = removeTarget;
+    if (!m) return;
+    busy(btn, "Removing…");
+    await fakeRequest(500);
+    members = members.filter((x) => x.id !== m.id);
+    dlg.close("done");
+    renderAll();
+    toast(`${m.name} was removed from the team.`);
+    // Move focus to something sensible: the search field above the list
+    $("#member-search").focus();
+    removeTrigger = null;
+  });
+  dlg.addEventListener("close", () => {
+    if (dlg.returnValue !== "done" && removeTrigger && document.body.contains(removeTrigger)) removeTrigger.focus();
+    dlg.returnValue = "";
+  });
+
+  /* ---------------- Pending invitations ---------------- */
+  function renderInvites() {
+    $("#pending-count").textContent = invites.length;
+    const list = $("#pending-list");
+    const sorted = [...invites].sort((a, b) => b.sent - a.sent);
+    list.innerHTML = sorted.map((i) => {
+      const age = Date.now() - i.sent;
+      const left = Math.ceil((14 * DAY - age) / DAY);
+      const exp = left <= 3 ? `<span class="expiring">Expires in ${plural(Math.max(left, 0), "day")}</span>` : `Expires in ${left} days`;
+      return `<li class="invite-item" data-inv="${i.id}">
+        <div class="person">
+          <span class="env-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/><path d="m2.5 4.5 5.5 4 5.5-4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+          <div class="person-text">
+            <div class="person-name">${esc(i.email)}</div>
+            <div class="invite-meta">Invited by ${esc(i.by)}, sent ${sentText(i.sent)}</div>
+          </div>
+        </div>
+        <div class="invite-role">${i.role}</div>
+        <div class="invite-meta">${exp}</div>
+        <div class="invite-actions">
+          <button type="button" class="btn btn-ghost" data-resend="${i.id}" aria-label="Resend invitation to ${esc(i.email)}">Resend</button>
+          <button type="button" class="btn btn-ghost danger" data-revoke="${i.id}" aria-label="Revoke invitation for ${esc(i.email)}">Revoke</button>
+        </div>
+      </li>`;
+    }).join("");
+    $("#pending-empty").hidden = invites.length > 0;
+  }
+
+  async function resend(id, btn) {
+    const i = invites.find((x) => x.id === id);
+    if (!i) return;
+    busy(btn, "Sending…");
+    await fakeRequest(500);
+    i.sent = Date.now();
+    i.by = "Priya Raman";
+    renderAll();
+    const nb = document.querySelector(`[data-resend="${id}"]`);
+    if (nb) {
+      nb.innerHTML = "✓ Sent";
+      nb.focus();
+      setTimeout(() => { if (document.body.contains(nb)) nb.textContent = "Resend"; }, 2500);
+    }
+    flash(document.querySelector(`[data-inv="${id}"]`));
+    toast(`Invitation sent again to ${i.email}.`);
+  }
+
+  async function revoke(id, btn) {
+    const idx = invites.findIndex((x) => x.id === id);
+    if (idx < 0) return;
+    busy(btn, "Revoking…");
+    await fakeRequest(350);
+    const [inv] = invites.splice(idx, 1);
+    renderAll();
+    const next = document.querySelector("[data-revoke]") || $("#invite-email");
+    next.focus();
+    toast(`Invitation for ${inv.email} revoked. The link no longer works.`, () => {
+      invites.push(inv);
+      renderAll();
+      flash(document.querySelector(`[data-inv="${inv.id}"]`));
+      toast(`Invitation for ${inv.email} restored.`);
+    });
+  }
+
+  /* ---------------- Invite form ---------------- */
+  const form = $("#invite-form");
+  const emailIn = $("#invite-email");
+  const errEl = $("#invite-email-error");
+  const EMAIL_RE = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]{2,}$/;
+
+  function parseEmails(raw) {
+    // Accept commas, semicolons, spaces, newlines; "Name <a@b.c>" format; any case.
+    return [...new Set(raw
+      .split(/[\s,;]+/)
+      .map((s) => s.replace(/^<|>$/g, "").replace(/^mailto:/i, "").trim().toLowerCase())
+      .filter(Boolean))];
+  }
+  function showError(msg) {
+    errEl.textContent = msg;
+    errEl.hidden = false;
+    emailIn.setAttribute("aria-invalid", "true");
+  }
+  function clearError() {
+    errEl.hidden = true;
+    errEl.textContent = "";
+    emailIn.removeAttribute("aria-invalid");
+  }
+  function validate() {
+    const list = parseEmails(emailIn.value);
+    if (!list.length) return { error: "Enter at least one email address, for example sam@fernwood.studio." };
+    const bad = list.filter((e) => !EMAIL_RE.test(e));
+    if (bad.length) return { error: `${bad.map((b) => `“${b}”`).join(", ")} ${bad.length === 1 ? "doesn't look like an email address" : "don't look like email addresses"}. Check for typos, like a missing @ or domain.` };
+    const isMember = list.filter((e) => members.some((m) => m.email.toLowerCase() === e));
+    if (isMember.length) return { error: `${isMember.join(", ")} ${isMember.length === 1 ? "is already a member" : "are already members"}. To change access, change the role in the list below.` };
+    const isPending = list.filter((e) => invites.some((i) => i.email.toLowerCase() === e));
+    if (isPending.length) return { error: `${isPending.join(", ")} ${isPending.length === 1 ? "already has" : "already have"} a pending invitation. Use Resend under Pending invitations instead.` };
+    const free = SEATS - seatsTaken();
+    if (list.length > free) {
+      return { error: free === 0
+        ? `All ${SEATS} seats are taken. Remove a member or revoke a pending invitation first.`
+        : `You're inviting ${list.length} people, but only ${plural(free, "seat")} ${free === 1 ? "is" : "are"} left. Remove ${list.length - free} address${list.length - free === 1 ? "" : "es"}, or free up seats.` };
+    }
+    return { list };
+  }
+
+  emailIn.addEventListener("blur", () => {
+    if (!emailIn.value.trim()) return;           // don't scold an untouched field
+    const r = validate();
+    r.error ? showError(r.error) : clearError();
+  });
+  emailIn.addEventListener("input", () => {
+    if (emailIn.getAttribute("aria-invalid") === "true" && !validate().error) clearError();
+  });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = $("#invite-submit");
+    if (btn.getAttribute("aria-busy") === "true") return;
+    const r = validate();
+    if (r.error) { showError(r.error); emailIn.focus(); return; }
+    clearError();
+    const role = $("#invite-role").value;
+    busy(btn, "Sending…");
+    await fakeRequest(600);
+    const added = r.list.map((email) => ({ id: "i" + (++seq), email, role, by: "Priya Raman", sent: Date.now() }));
+    invites.push(...added);
+    unbusy(btn);
+    emailIn.value = "";
+    renderAll();
+    added.forEach((a) => flash(document.querySelector(`[data-inv="${a.id}"]`)));
+    toast(added.length === 1
+      ? `Invitation sent to ${added[0].email} as ${role}.`
+      : `${added.length} invitations sent as ${role}.`);
+    btn.innerHTML = "✓ Invite sent";
+    setTimeout(() => { if (btn.getAttribute("aria-busy") !== "true") btn.textContent = "Send invite"; }, 2200);
+    emailIn.focus();
+  });
+
+  /* ---------------- Events ---------------- */
+  $("#member-search").addEventListener("input", renderMembers);
+  $("#role-filter").addEventListener("change", renderMembers);
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("button");
+    if (!t) return;
+    if (t.dataset.remove) openRemove(t.dataset.remove, t);
+    else if (t.dataset.resend) resend(t.dataset.resend, t);
+    else if (t.dataset.revoke) revoke(t.dataset.revoke, t);
+    else if (t.id === "clear-filters") {
+      $("#member-search").value = ""; $("#role-filter").value = "";
+      renderMembers(); $("#member-search").focus();
+    }
+  });
+  document.addEventListener("change", (e) => {
+    const s = e.target;
+    if (s.matches && s.matches("[data-role-for]")) changeRole(s.dataset.roleFor, s.value, s);
+  });
+
+  function renderAll() { renderSeats(); renderMembers(); renderInvites(); }
+  renderAll();
+  // keep "last active" labels fresh
+  setInterval(() => { if (!$("#members-body").contains(document.activeElement)) renderMembers(); }, 60e3);
+})();
+</script>
+</body>
+</html>

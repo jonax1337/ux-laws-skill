@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "\"Send invite\" (.btn-primary) is the only filled button on the page; the Remove, Resend and Revoke row actions use the quiet .btn-ghost style, and the remove dialog has a single filled \"Remove from team\" next to an outline \"Keep member\"."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The invite Role select has `<option value=\"Member\" selected>`, and each row's role select starts on that member's current role."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The role options are plainly named (Admin, Member, Guest), have no unavailable states, and the \"What can each role do?\" disclosure explains each one before you choose."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Seats and Invite sit in separate cards; the Members and Pending invitations sections each have an h2 heading and subtitle; spacing inside a group is 12–16px, while sections are 40px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The remove dialog title says \"Remove {name} from Fernwood Studio?\" and the body repeats the email and the number of projects affected; toasts name the person or email and the role that was set."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the invite role defaults to Member, the inviter is filled in automatically, and parseEmails removes duplicate addresses."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "parseEmails splits on spaces, commas, semicolons and newlines, strips <> and mailto:, trims each address and lowercases it before validating."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The hint \"Separate several addresses with commas or spaces.\" and the placeholder \"e.g. sam@fernwood.studio\" sit at the email field, and the seats card shows \"1 seat available\" before the user types."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "validate() names the bad addresses, existing members, pending invites or the seat shortfall and says how to fix each one; the message appears under #invite-email (after-submit.png shows the empty-submit error there), and the typed value is left in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Inviting shows a \"Sending…\" spinner and then \"✓ Invite sent\" plus a toast; role change, remove, resend and revoke each disable their control while working, then confirm with a toast and a row flash."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "#pending-empty says \"No pending invitations.\" with an explanation, and #members-empty says \"No members match …\" with a \"Clear search and filter\" button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single management page with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; each action ends with an inline toast and the updated list."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove opens a dialog that names the member, with buttons \"Remove from team\" and \"Keep member\"; Revoke and role changes offer Undo in the toast."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The native <dialog> opened with showModal() closes on Escape and has a \"Keep member\" cancel button, and focus goes back to the button that opened it."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are <button> elements, the choices use native <select>, role help is a <details>/<summary>, and every button is wired up in the click handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows common SaaS team settings (seat meter, invite form, member table with inline role select and Remove, pending invites with Resend/Revoke), and the wording is plain user language."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are twelve realistic members, invite by email with a role, role change, remove, a pending list with resend and revoke, and a 15-seat meter, all working on in-memory arrays."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots are clean and aligned; on mobile the table turns into stacked cards with no clipping or overlap."
+    }
+  },
+  "overall": 9,
+  "summary": "The page is polished, calm and complete. Invite validation is thoughtful, destructive actions have a named confirmation or undo, and every action gives clear feedback. Only minor nitpicks remain: the parser's comment claims it handles the \"Name <email>\" format, but the name part fails validation, and the busy state during a role change is just a disabled select.",
+  "costUsd": 0.291773
+}

@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@3f63f438",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B lets people finish faster with fewer errors: the promo field sits next to a total that updates live, the button shows the price ('Register · 249 EUR'), dietary options are visible radio buttons, picking one parallel workshop automatically swaps out the other with a short note, and the empty-submit screenshot shows clear inline errors plus a summary of what to fix. A is solid and careful (it disables the clashing workshop, makes you choose a T-shirt size and adds a sticky summary), but B looks more polished, with a stronger hero and clearer workshop grouping by time slot, and its ticket view adds a receipt, invoice number and calendar download, so B is the one to ship.",
+      "costUsd": 0.4494116
+    },
+    {
+      "A": "ux-laws@3f63f438",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A puts the promo code next to the running total and register button, preselects a T-shirt size, and automatically swaps the two parallel workshops; its empty-submit screenshot shows clear inline errors, a count of fields to fix, and focus moved to the first one. B is solid too (it disables clashing workshops and tracks seats), but it hides the promo code in a fifth step far from the total, requires a T-shirt choice with no default, has no empty-submit screenshot, and its ticket and receipt are slightly thinner than A's, which add a calendar (.ics) download and a payment summary.",
+      "costUsd": 0.44485720000000006
+    }
+  ]
+}

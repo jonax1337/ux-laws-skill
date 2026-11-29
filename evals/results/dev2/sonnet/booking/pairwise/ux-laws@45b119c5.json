@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@45b119c5",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B adds a dedicated stylist step, a four-week calendar that picks the first open date and marks closed, full and nearly-full days, summary chips you can tap to change earlier choices, inline validation, and a safe recovery when a slot gets taken, so mistakes are less likely. A is a clean, soft flow that covers the request too, but it has fewer of these safeguards, shows no confirmation extras like add-to-calendar or copy reference, and its first screen has a heavy green focus box around the heading that looks broken.",
+      "costUsd": 0.416505,
+      "replCalls": 7
+    },
+    {
+      "A": "ux-laws@45b119c5",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A takes people through clear steps with tappable summary chips, a month calendar that marks closed, full and 'N left' days, crossed-out taken slots and helpful field hints, while in B every stylist tap redraws the page and jumps back to the top, and a green focus box sits on each heading. A covers the request more fully and honestly: holiday closures, a booking reference with copy and add-to-calendar, and a clear note that no message was sent, whereas B claims a confirmation email will be sent even though it is a demo.",
+      "costUsd": 0.34377739999999996,
+      "replCalls": 6
+    }
+  ]
+}

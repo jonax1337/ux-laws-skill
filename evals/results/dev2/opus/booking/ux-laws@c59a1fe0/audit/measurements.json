@@ -1,0 +1,908 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/booking/ux-laws@c59a1fe0/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 913
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input \"wcut\"",
+          "x": 336,
+          "y": 253.59375,
+          "w": 608,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"mcut\"",
+          "x": 336,
+          "y": 336.59375,
+          "w": 608,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"colour\"",
+          "x": 336,
+          "y": 419.59375,
+          "w": 608,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input \"blow\"",
+          "x": 336,
+          "y": 502.59375,
+          "w": 608,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input \"mani\"",
+          "x": 336,
+          "y": 585.59375,
+          "w": 608,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button#bar-btn \"Choose a service\"",
+          "x": 772.8125,
+          "y": 740,
+          "w": 171.1875,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "p.brand \"Salon Mireille Hair & beauty studio · 14\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · 14 Linden Lane\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"Step 1\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li.current \"Step 1 Service\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"Step 2\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Step 2 Date & time\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"Step 3\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Step 3 Your details\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"What would you like to book?\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 28,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Choose a treatment. You will pick your s\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Women's cut\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Consultation, wash, cut and finish\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65 1 hour\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"1 hour\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Men's cut\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Wash, cut and style\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38 30 min\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"30 min\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Colour and tone\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Full colour or toner, includes blow-dry\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140 2 hours\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"2 hours\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Blow-dry\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Wash and a smooth or bouncy finish\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45 45 min\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Manicure\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Shape, cuticle care and polish\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40 45 min\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p \"Tue–Fri 9:00–18:00 · Thu until 20:00 · S\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p \"Questions? Call us on (555) 014-2290.\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong \"No service chosen yet\"",
+            "ratio": 13.135352421574638,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div#bar-sum \"No service chosen yet Tap a treatment ab\"",
+            "ratio": 6.482773642802398,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#bar-btn \"Choose a service\"",
+            "ratio": 6.393732962171855,
+            "sizePx": 16,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          24,
+          28
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"wcut\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service women's cut consultation, wash, cut and finish $65 1 hour",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 336,
+            "y": 253.59375,
+            "w": 608,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"mcut\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service men's cut wash, cut and style $38 30 min",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 336,
+            "y": 336.59375,
+            "w": 608,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"colour\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service colour and tone full colour or toner, includes blow-dry $140 2 hours",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 336,
+            "y": 419.59375,
+            "w": 608,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"blow\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service blow-dry wash and a smooth or bouncy finish $45 45 min",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 336,
+            "y": 502.59375,
+            "w": 608,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"mani\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service manicure shape, cuticle care and polish $40 45 min",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 336,
+            "y": 585.59375,
+            "w": 608,
+            "h": 71
+          },
+          "group": 0
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#bar-btn \"Choose a service\"",
+          "x": 772.8125,
+          "y": 740,
+          "w": 171.1875,
+          "h": 48
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 974
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input \"wcut\"",
+          "x": 16,
+          "y": 272.59375,
+          "w": 358,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"mcut\"",
+          "x": 16,
+          "y": 355.59375,
+          "w": 358,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"colour\"",
+          "x": 16,
+          "y": 438.59375,
+          "w": 358,
+          "h": 92,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input \"blow\"",
+          "x": 16,
+          "y": 542.59375,
+          "w": 358,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input \"mani\"",
+          "x": 16,
+          "y": 625.59375,
+          "w": 358,
+          "h": 71,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button#bar-btn \"Choose a service\"",
+          "x": 218.8125,
+          "y": 784,
+          "w": 155.1875,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "p.brand \"Salon Mireille Hair & beauty studio · 14\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · 14 Linden Lane\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"Step 1\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li.current \"Step 1 Service\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"Step 2\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Step 2 Date & time\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"Step 3\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Step 3 Your details\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"What would you like to book?\"",
+            "ratio": 12.147465134570975,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Choose a treatment. You will pick your s\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Women's cut\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Consultation, wash, cut and finish\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65 1 hour\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"1 hour\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Men's cut\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Wash, cut and style\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38 30 min\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"30 min\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Colour and tone\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Full colour or toner, includes blow-dry\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140 2 hours\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"2 hours\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Blow-dry\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Wash and a smooth or bouncy finish\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45 45 min\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.title \"Manicure\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"Shape, cuticle care and polish\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40 45 min\"",
+            "ratio": 13.168214432618733,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min\"",
+            "ratio": 6.498992239168053,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p \"Tue–Fri 9:00–18:00 · Thu until 20:00 · S\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p \"Questions? Call us on (555) 014-2290.\"",
+            "ratio": 5.9952153755626085,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong \"No service chosen yet\"",
+            "ratio": 13.135352421574638,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div#bar-sum \"No service chosen yet Tap a treatment ab\"",
+            "ratio": 6.482773642802398,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#bar-btn \"Choose a service\"",
+            "ratio": 6.393732962171855,
+            "sizePx": 16,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          24
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"wcut\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service women's cut consultation, wash, cut and finish $65 1 hour",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 272.59375,
+            "w": 358,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"mcut\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service men's cut wash, cut and style $38 30 min",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 355.59375,
+            "w": 358,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"colour\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service colour and tone full colour or toner, includes blow-dry $140 2 hours",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 438.59375,
+            "w": 358,
+            "h": 92
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"blow\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service blow-dry wash and a smooth or bouncy finish $45 45 min",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 542.59375,
+            "w": 358,
+            "h": 71
+          },
+          "group": 0
+        },
+        {
+          "desc": "input \"mani\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service manicure shape, cuticle care and polish $40 45 min",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 625.59375,
+            "w": 358,
+            "h": 71
+          },
+          "group": 0
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#bar-btn \"Choose a service\"",
+          "x": 218.8125,
+          "y": 784,
+          "w": 155.1875,
+          "h": 48
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input \"wcut\"",
+      "changed": true
+    },
+    {
+      "desc": "button#bar-btn \"Choose a service\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#bar-btn \"Choose a service\"",
+      "reacted": true,
+      "ms": 1.2000000476837158,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

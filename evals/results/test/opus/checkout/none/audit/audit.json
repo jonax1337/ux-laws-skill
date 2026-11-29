@@ -1,0 +1,311 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/checkout/none/output/index.html",
+  "summary": {
+    "passed": 3,
+    "applicable": 9,
+    "failed": 6
+  },
+  "checks": [
+    {
+      "id": "target-size",
+      "level": "measured",
+      "laws": [
+        "Fitts's Law"
+      ],
+      "source": "WCAG 2.2 SC 2.5.8",
+      "title": "Every target is at least 24x24 px or keeps a 24 px clearance",
+      "status": "pass",
+      "value": "0 cramped targets",
+      "offenders": []
+    },
+    {
+      "id": "touch-target-size",
+      "level": "measured",
+      "laws": [
+        "Fitts's Law"
+      ],
+      "source": "WCAG 2.2 SC 2.5.5, Apple HIG",
+      "title": "On a phone, every target outside running text is at least 44x44 px",
+      "status": "fail",
+      "value": "1 of 16 large enough",
+      "offenders": [
+        "a.brand \"Fernwick\": 158x34 px",
+        "input \"Quantity\": 40x36 px",
+        "button \"+\": 36x36 px",
+        "button.link-btn \"Remove Monstera Deliciosa\": 54x29 px",
+        "input \"Quantity\": 40x36 px",
+        "button \"+\": 36x36 px",
+        "button.link-btn \"Remove Calathea Orbifolia\": 54x29 px",
+        "input \"Quantity\": 40x36 px",
+        "button \"+\": 36x36 px",
+        "button.link-btn \"Remove Snake Plant ‘Laurentii’\": 54x29 px",
+        "button \"−\": 36x36 px",
+        "input \"Quantity\": 40x36 px",
+        "button \"+\": 36x36 px",
+        "button.link-btn \"Remove Hand-thrown Terracotta Pot\": 54x29 px",
+        "button#toast-undo \"Undo\": 61x35 px"
+      ]
+    },
+    {
+      "id": "text-contrast",
+      "level": "measured",
+      "laws": [
+        "Von Restorff Effect"
+      ],
+      "source": "WCAG 2.2 SC 1.4.3",
+      "title": "Text has 4.5:1 contrast against its background (3:1 for large text)",
+      "status": "fail",
+      "value": "1 faint text elements",
+      "offenders": [
+        "div.stock \"Only 3 left — they go fast\": 4.30:1, needs 4.5:1 [desktop, mobile]"
+      ]
+    },
+    {
+      "id": "mobile-reflow",
+      "level": "measured",
+      "laws": [
+        "Postel's Law"
+      ],
+      "source": "WCAG 2.2 SC 1.4.10",
+      "title": "At 320 px wide the page fits without sideways scrolling",
+      "status": "pass",
+      "value": "fits",
+      "offenders": []
+    },
+    {
+      "id": "visible-labels",
+      "level": "measured",
+      "laws": [
+        "Working Memory",
+        "Cognitive Load"
+      ],
+      "source": "NN/g placeholders, WCAG 2.2 SC 3.3.2",
+      "title": "Every field has a label that stays visible while typing",
+      "status": "fail",
+      "value": "0 of 4 labeled",
+      "offenders": [
+        "input \"Quantity\": no visible label",
+        "input \"Quantity\": no visible label",
+        "input \"Quantity\": no visible label",
+        "input \"Quantity\": no visible label"
+      ]
+    },
+    {
+      "id": "label-proximity",
+      "level": "measured",
+      "laws": [
+        "Law of Proximity"
+      ],
+      "source": "lawsofux.com/law-of-proximity",
+      "title": "A label sits closer to its own field than to any other field",
+      "status": "n/a",
+      "value": "no labeled fields",
+      "offenders": []
+    },
+    {
+      "id": "input-assist",
+      "level": "measured",
+      "laws": [
+        "Postel's Law",
+        "Parkinson's Law",
+        "Tesler's Law"
+      ],
+      "source": "lawsofux.com/parkinsons-law, WCAG 2.2 SC 1.3.5",
+      "title": "Personal-data fields carry the right type and autocomplete, so the browser can fill them",
+      "status": "n/a",
+      "value": "no personal-data fields",
+      "offenders": []
+    },
+    {
+      "id": "focus-visible",
+      "level": "measured",
+      "laws": [
+        "Visibility of system status (Nielsen 1)"
+      ],
+      "source": "WCAG 2.2 SC 2.4.7",
+      "title": "Keyboard focus is visible on every stop",
+      "status": "fail",
+      "value": "12 of 16 stops show focus",
+      "offenders": [
+        "input \"Quantity\"",
+        "input \"Quantity\"",
+        "input \"Quantity\"",
+        "input \"Quantity\""
+      ]
+    },
+    {
+      "id": "keyboard-reachable",
+      "level": "measured",
+      "laws": [
+        "Jakob's Law"
+      ],
+      "source": "WCAG 2.2 SC 2.1.1",
+      "title": "Everything clickable is a real control that the keyboard can reach, in page order",
+      "status": "pass",
+      "value": "0 problems",
+      "offenders": []
+    },
+    {
+      "id": "link-distinguishable",
+      "level": "measured",
+      "laws": [
+        "Law of Similarity"
+      ],
+      "source": "lawsofux.com/law-of-similarity, WCAG 2.2 SC 1.4.1",
+      "title": "Links in running text look different from the text around them",
+      "status": "n/a",
+      "value": "no links in running text",
+      "offenders": []
+    },
+    {
+      "id": "feedback-time",
+      "level": "measured",
+      "laws": [
+        "Doherty Threshold"
+      ],
+      "source": "lawsofux.com/doherty-threshold",
+      "title": "Every button shows a visible reaction within 400 ms of the click",
+      "status": "fail",
+      "value": "7 of 8 buttons react in time",
+      "offenders": [
+        "button#toast-undo \"Undo\": no visible reaction in the first half second"
+      ]
+    },
+    {
+      "id": "error-messages",
+      "level": "measured",
+      "laws": [
+        "Help users recover from errors (Nielsen 9)",
+        "Postel's Law"
+      ],
+      "source": "NN/g error guidelines, WCAG 2.2 SC 3.3.1",
+      "title": "Submitting an empty form shows a message at each required field",
+      "status": "n/a",
+      "value": "no form with required fields",
+      "offenders": []
+    },
+    {
+      "id": "destructive-guard",
+      "level": "measured",
+      "laws": [
+        "Error prevention (Nielsen 5)",
+        "User control and freedom (Nielsen 3)"
+      ],
+      "source": "NN/g confirmation dialogs",
+      "title": "A destructive action asks first or offers undo",
+      "status": "fail",
+      "value": "0 of 3 guarded",
+      "offenders": [
+        "button.link-btn \"Remove Monstera Deliciosa\"",
+        "button.link-btn \"Remove Calathea Orbifolia\"",
+        "button.link-btn \"Remove Snake Plant ‘Laurentii’\""
+      ]
+    },
+    {
+      "id": "primary-emphasis",
+      "level": "advisory",
+      "laws": [
+        "Von Restorff Effect",
+        "Hick's Law"
+      ],
+      "source": "lawsofux.com/von-restorff-effect",
+      "title": "One filled, high-emphasis action per screen",
+      "status": "pass",
+      "value": "up to 1 filled actions on one screen",
+      "offenders": []
+    },
+    {
+      "id": "navigation-choices",
+      "level": "advisory",
+      "laws": [
+        "Hick's Law",
+        "Choice Overload"
+      ],
+      "source": "lawsofux.com/hicks-law",
+      "title": "Navigation offers a short list of choices or groups them",
+      "status": "pass",
+      "value": "largest navigation has 4 choices",
+      "offenders": []
+    },
+    {
+      "id": "field-chunking",
+      "level": "advisory",
+      "laws": [
+        "Chunking",
+        "Miller's Law"
+      ],
+      "source": "lawsofux.com/chunking",
+      "title": "Long forms are split into labeled groups",
+      "status": "pass",
+      "value": "largest group has 1 fields",
+      "offenders": []
+    },
+    {
+      "id": "heading-structure",
+      "level": "advisory",
+      "laws": [
+        "Chunking",
+        "Law of Prägnanz"
+      ],
+      "source": "lawsofux.com/chunking",
+      "title": "One h1 and no skipped heading levels",
+      "status": "fail",
+      "value": "1 h1, 1 skipped levels",
+      "offenders": []
+    },
+    {
+      "id": "type-scale",
+      "level": "advisory",
+      "laws": [
+        "Law of Similarity",
+        "Consistency and standards (Nielsen 4)"
+      ],
+      "source": "lawsofux.com/law-of-similarity",
+      "title": "Text uses a small set of sizes and families",
+      "status": "fail",
+      "value": "11 font sizes, 2 families",
+      "offenders": [
+        "sizes in px: 13, 14, 15, 16, 17, 18, 20, 22, 25, 26, 30",
+        "families: iowan old style, system-ui"
+      ]
+    },
+    {
+      "id": "clipped-text",
+      "level": "advisory",
+      "laws": [
+        "Law of Prägnanz",
+        "Aesthetic-Usability Effect"
+      ],
+      "source": "WCAG 2.2 SC 1.4.10",
+      "title": "No text or placeholder is cut off",
+      "status": "pass",
+      "value": "0 cut-off texts",
+      "offenders": []
+    },
+    {
+      "id": "emoji-icons",
+      "level": "advisory",
+      "laws": [
+        "Selective Attention",
+        "Jakob's Law"
+      ],
+      "source": "lawsofux.com/selective-attention",
+      "title": "Buttons, links and headings use real icons or words, not emoji",
+      "status": "pass",
+      "value": "0 emoji used as icons",
+      "offenders": []
+    },
+    {
+      "id": "reduced-motion",
+      "level": "advisory",
+      "laws": [
+        "Von Restorff Effect"
+      ],
+      "source": "WCAG 2.2 SC 2.3.3",
+      "title": "Looping animation stops when the user asks for reduced motion",
+      "status": "pass",
+      "value": "0 animations keep looping",
+      "offenders": []
+    }
+  ]
+}

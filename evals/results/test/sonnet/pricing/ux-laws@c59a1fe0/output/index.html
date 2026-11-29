@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallybase pricing — invoicing and expenses for freelancers and small agencies</title>
+<style>
+:root{
+  --bg:#f7f6f2; --surface:#fff; --ink:#14201b; --muted:#56605b; --line:#d9d8d0;
+  --accent:#0b5d46; --accent-ink:#fff; --accent-soft:#e3f0ea; --danger:#b3261e;
+  --r:10px;
+  --t-sm:.875rem; --t-md:1rem; --t-lg:1.125rem; --t-xl:1.5rem; --t-2xl:2.75rem;
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:48px; --s6:80px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--t-md)/1.5 var(--font)}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1080px;margin:0 auto;padding:0 var(--s3)}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:var(--s3)}
+.logo{display:inline-flex;align-items:center;gap:var(--s2);min-height:44px;font-weight:700;font-size:var(--t-lg);color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo svg{width:28px;height:28px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s2);color:var(--ink);font-size:var(--t-md)}
+.hero{padding:var(--s5) 0 var(--s4)}
+.hero h1{font-size:clamp(2rem,5vw,var(--t-2xl));line-height:1.1;letter-spacing:-.025em;max-width:16ch}
+.hero p{margin-top:var(--s3);max-width:52ch;font-size:var(--t-lg);color:var(--muted)}
+.billing{border:0;padding:0;margin:var(--s4) 0 var(--s4)}
+.seg{display:inline-flex;background:#e9e8e1;border-radius:var(--r);padding:var(--s1);gap:var(--s1)}
+.seg label{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s3);border-radius:8px;cursor:pointer;font-weight:600;white-space:nowrap}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg label:has(input:checked){background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.seg label:has(input:focus-visible){outline:3px solid #1a73e8;outline-offset:2px}
+.seg small{margin-left:var(--s2);color:var(--accent);font-weight:600;font-size:var(--t-sm)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+.plan.popular{border:2px solid var(--accent);padding:calc(var(--s4) - 1px)}
+.flag{position:absolute;top:calc(-1 * var(--s3) + 2px);left:var(--s4);background:var(--accent);color:var(--accent-ink);font-size:var(--t-sm);font-weight:600;padding:var(--s1) 12px;border-radius:6px}
+.plan h2{font-size:var(--t-xl);letter-spacing:-.01em}
+.tag{color:var(--muted);margin-top:var(--s1);min-height:3em}
+.price{margin-top:var(--s3);display:flex;align-items:baseline;gap:var(--s2)}
+.price .n{font-size:var(--t-2xl);font-weight:700;letter-spacing:-.03em;line-height:1}
+.price .u{color:var(--muted)}
+.bill{color:var(--muted);font-size:var(--t-sm);margin-top:var(--s2);min-height:1.5em}
+.bill b{color:var(--accent)}
+.feat{margin:var(--s4) 0;display:grid;gap:12px;flex:1;align-content:start;border-top:1px solid var(--line);padding-top:var(--s4)}
+.feat li{display:flex;gap:12px;align-items:flex-start}
+.feat svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 var(--s4);border-radius:var(--r);font:inherit;font-weight:600;cursor:pointer;border:2px solid var(--accent);background:transparent;color:var(--accent);width:100%}
+.btn:hover{background:var(--accent-soft)}
+.btn.fill{background:var(--accent);color:var(--accent-ink)}
+.btn.fill:hover{background:#094c39}
+.btn[aria-busy=true]{opacity:.75;cursor:progress}
+.btn.quiet{border-color:transparent;width:auto;color:var(--ink);text-decoration:underline}
+.note{margin-top:var(--s3);color:var(--muted);font-size:var(--t-sm)}
+section.compare{padding:var(--s6) 0 var(--s5)}
+section.compare h2{font-size:var(--t-xl);letter-spacing:-.01em}
+section.compare>.wrap>p{color:var(--muted);margin-top:var(--s2)}
+.tbl{margin-top:var(--s4);overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+table{border-collapse:collapse;width:100%}
+th,td{padding:14px var(--s3);text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:var(--t-md);background:#f1f0ea}
+tbody th{font-weight:500}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+td svg{width:20px;height:20px;color:var(--accent);vertical-align:middle}
+.no{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:var(--s4) 0;color:var(--muted);font-size:var(--t-sm)}
+
+dialog{border:0;border-radius:14px;padding:0;width:min(460px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--surface);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(20,32,27,.55)}
+.dlg{padding:var(--s4)}
+.dlg-head{display:flex;justify-content:space-between;gap:var(--s3);align-items:flex-start}
+.dlg h2{font-size:var(--t-xl);letter-spacing:-.01em;line-height:1.2}
+.x{flex:none;width:44px;height:44px;margin:-8px -8px 0 0;border:0;background:transparent;border-radius:8px;cursor:pointer;color:var(--ink);display:grid;place-items:center}
+.x:hover{background:#eee}
+.x svg{width:20px;height:20px}
+.sum{margin-top:var(--s3);background:var(--accent-soft);border-radius:8px;padding:12px var(--s3);display:flex;justify-content:space-between;gap:var(--s3);flex-wrap:wrap}
+.sum span:last-child{color:var(--muted)}
+form .f{margin-top:var(--s3)}
+form label.l{display:block;font-weight:600;margin-bottom:6px}
+.hint{color:var(--muted);font-size:var(--t-sm);margin-top:6px}
+input.t{width:100%;min-height:48px;padding:0 12px;font:inherit;border:1px solid #8a918d;border-radius:8px;background:#fff;color:var(--ink)}
+input.t[aria-invalid=true]{border:2px solid var(--danger)}
+.pw{display:flex;gap:var(--s2)}
+.pw .btn{width:auto;min-width:76px;padding:0 12px;border-color:#8a918d;color:var(--ink)}
+.err{color:var(--danger);font-size:var(--t-sm);margin-top:6px;font-weight:500}
+.err:empty{display:none}
+.actions{margin-top:var(--s4);display:grid;gap:var(--s2)}
+.fine{margin-top:var(--s3);font-size:var(--t-sm);color:var(--muted)}
+.ok{width:48px;height:48px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;margin-bottom:var(--s3)}
+.ok svg{width:26px;height:26px}
+.recap{margin:var(--s3) 0;border:1px solid var(--line);border-radius:8px}
+.recap div{display:flex;justify-content:space-between;gap:var(--s3);padding:12px var(--s3);border-bottom:1px solid var(--line)}
+.recap div:last-child{border-bottom:0}
+.recap dt{color:var(--muted)}
+.recap dd{margin:0;font-weight:600;text-align:right;overflow-wrap:anywhere}
+.steps{margin:var(--s3) 0 0;padding-left:20px;display:grid;gap:var(--s2)}
+@media (max-width:600px){th,td{padding:10px 6px;font-size:var(--t-sm);overflow-wrap:anywhere}}
+@media (max-width:860px){
+  .plans{grid-template-columns:1fr;max-width:480px}
+  .popular{order:-1}
+  .tag{min-height:0}
+  .hero{padding-top:var(--s4)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="chk" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Tallybase home">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#0b5d46"/><path d="M8 9v10M12 9v10M16 9v10M20 9v10M6.5 18.5L21.5 9.5" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      Tallybase
+    </a>
+    <nav aria-label="Page sections"><a href="#plans">Plans</a><a href="#compare">Compare</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <h1>Send the invoice. Know what you're owed.</h1>
+    <p>Tallybase handles invoices, expenses and payment reminders for freelancers and small agencies. Pick a plan, change it whenever your client list changes.</p>
+  </div>
+
+  <fieldset class="billing" id="plans">
+    <legend class="sr-only">Billing period</legend>
+    <div class="seg">
+      <label><input type="radio" name="period" value="monthly">Monthly</label>
+      <label><input type="radio" name="period" value="yearly" checked>Yearly <small>2 months free</small></label>
+    </div>
+  </fieldset>
+  <p class="sr-only" role="status" id="period-status"></p>
+
+  <div class="plans" id="plan-grid"></div>
+  <p class="note">Prices in USD. Yearly billing is twelve months for the price of ten. Cancel any time from account settings.</p>
+</div>
+
+<section class="compare" id="compare">
+  <div class="wrap">
+    <h2>Compare plans</h2>
+    <p>The limits that matter most when you're choosing.</p>
+    <div class="tbl" tabindex="0" role="region" aria-label="Plan comparison table">
+      <table id="cmp"></table>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Tallybase. Demo page: no real accounts are created and nothing leaves your browser.</div></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg" id="dlg-body"></div>
+</dialog>
+
+<script>
+(function(){
+  var CHK='<svg aria-hidden="true"><use href="#chk"/></svg>';
+  var PLANS=[
+    {id:'starter',name:'Starter',monthly:12,tag:'For solo freelancers sending their first invoices.',
+      feats:['Up to 25 clients','1 team seat','Unlimited one-off invoices','Expense tracking with receipt photos','Email support, 2 business days','Invoice payments via card and bank transfer']},
+    {id:'team',name:'Team',monthly:39,popular:true,tag:'For small agencies that bill the same clients every month.',
+      feats:['Up to 150 clients','5 team seats','Recurring invoices and auto-reminders','Multi-currency invoicing','Priority email support, same day','Your logo and colors on every invoice']},
+    {id:'business',name:'Business',monthly:99,tag:'For growing studios with several people handling the books.',
+      feats:['Unlimited clients','20 team seats','Recurring invoices and auto-reminders','Approval flow for expenses','Phone support and a named account manager','API access and accounting export']}
+  ];
+  var ROWS=[
+    ['Clients','25','150','Unlimited'],
+    ['Team seats','1','5','20'],
+    ['Recurring invoices',0,1,1],
+    ['Multi-currency invoices',0,1,1],
+    ['Custom invoice branding',0,1,1],
+    ['Expense approvals',0,0,1],
+    ['API access',0,0,1],
+    ['Support','Email, 2 business days','Priority email, same day','Phone and account manager']
+  ];
+  var period='yearly', chosen=null, taken=['demo@tallybase.com','hello@example.com'];
+  function money(n){return '$'+(Number.isInteger(n)?n:n.toFixed(2));}
+  function yearly(p){return p.monthly*10;}
+  var grid=document.getElementById('plan-grid');
+
+  function renderPlans(){
+    grid.innerHTML=PLANS.map(function(p){
+      var y=period==='yearly';
+      var price=y?yearly(p)/12:p.monthly;
+      var bill=y?'Billed '+money(yearly(p))+' yearly · <b>saves '+money(p.monthly*2)+'</b>':'Billed monthly';
+      return '<article class="plan'+(p.popular?' popular':'')+'" aria-labelledby="h-'+p.id+'">'+
+        (p.popular?'<span class="flag">Most popular</span>':'')+
+        '<h2 id="h-'+p.id+'">'+p.name+'</h2><p class="tag">'+p.tag+'</p>'+
+        '<p class="price"><span class="n">'+money(price)+'</span><span class="u">/ month</span></p>'+
+        '<p class="bill">'+bill+'</p>'+
+        '<ul class="feat">'+p.feats.map(function(f){return '<li>'+CHK+'<span>'+f+'</span></li>';}).join('')+'</ul>'+
+        '<button class="btn'+(p.popular?' fill':'')+'" type="button" data-plan="'+p.id+'">Choose '+p.name+'<span class="sr-only">, '+(y?'billed yearly':'billed monthly')+'</span></button>'+
+      '</article>';
+    }).join('');
+  }
+  function renderTable(){
+    var h='<caption class="sr-only">Feature comparison of Starter, Team and Business</caption><thead><tr><th scope="col">Feature</th>'+
+      PLANS.map(function(p){return '<th scope="col">'+p.name+'</th>';}).join('')+'</tr></thead><tbody>';
+    ROWS.forEach(function(r){
+      h+='<tr><th scope="row">'+r[0]+'</th>';
+      for(var i=1;i<4;i++){
+        var v=r[i];
+        h+='<td>'+(v===1?CHK+'<span class="sr-only">Included</span>':v===0?'<span class="no" aria-hidden="true">—</span><span class="sr-only">Not included</span>':v)+'</td>';
+      }
+      h+='</tr>';
+    });
+    document.getElementById('cmp').innerHTML=h+'</tbody>';
+  }
+  renderPlans();renderTable();
+
+  document.querySelectorAll('input[name=period]').forEach(function(r){
+    r.addEventListener('change',function(){
+      period=r.value;renderPlans();
+      document.getElementById('period-status').textContent='Showing '+period+' prices';
+    });
+  });
+
+  var dlg=document.getElementById('dlg'), body=document.getElementById('dlg-body');
+  grid.addEventListener('click',function(e){
+    var b=e.target.closest('[data-plan]'); if(!b) return;
+    chosen=PLANS.filter(function(p){return p.id===b.dataset.plan;})[0];
+    renderForm({name:'',email:''});
+    dlg.showModal();
+    document.getElementById('f-name').focus();
+  });
+  dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
+
+  function summary(){
+    var y=period==='yearly';
+    return '<div class="sum"><span><b>'+chosen.name+'</b> · '+(y?'Yearly':'Monthly')+'</span><span>'+
+      (y?money(yearly(chosen))+' per year':money(chosen.monthly)+' per month')+'</span></div>';
+  }
+  function esc(s){return s.replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  var X='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+
+  function renderForm(v){
+    body.innerHTML='<div class="dlg-head"><h2 id="dlg-title">Create your Tallybase account</h2>'+
+      '<button class="x" type="button" data-close aria-label="Close">'+X+'</button></div>'+summary()+
+      '<form id="su" novalidate>'+
+      '<div class="f"><label class="l" for="f-name">Full name</label>'+
+        '<input class="t" id="f-name" name="name" type="text" autocomplete="name" value="'+esc(v.name)+'" aria-describedby="e-name"><p class="err" id="e-name"></p></div>'+
+      '<div class="f"><label class="l" for="f-email">Work email</label>'+
+        '<input class="t" id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" value="'+esc(v.email)+'" aria-describedby="h-email e-email"><p class="hint" id="h-email">Invoices and receipts will be sent from this address.</p><p class="err" id="e-email"></p></div>'+
+      '<div class="f"><label class="l" for="f-pw">Password</label>'+
+        '<div class="pw"><input class="t" id="f-pw" name="pw" type="password" autocomplete="new-password" aria-describedby="h-pw e-pw"><button class="btn" type="button" id="pw-toggle" aria-controls="f-pw">Show</button></div>'+
+        '<p class="hint" id="h-pw">At least 8 characters.</p><p class="err" id="e-pw"></p></div>'+
+      '<div class="actions"><button class="btn fill" type="submit" id="go">Create account</button>'+
+      '<button class="btn quiet" type="button" data-close>Cancel</button></div>'+
+      '<p class="fine">You won\'t be charged today. Plan and billing period can be changed later in settings.</p>'+
+      '</form>';
+    var f=document.getElementById('su'), pw=document.getElementById('f-pw');
+    document.getElementById('pw-toggle').addEventListener('click',function(){
+      var show=pw.type==='password'; pw.type=show?'text':'password'; this.textContent=show?'Hide':'Show';
+    });
+    ['name','email','pw'].forEach(function(k){
+      var el=document.getElementById('f-'+k);
+      el.addEventListener('input',function(){ if(el.getAttribute('aria-invalid')) setErr(k,''); });
+    });
+    f.addEventListener('submit',function(e){e.preventDefault();submit();});
+  }
+  function setErr(k,msg){
+    var el=document.getElementById('f-'+k);
+    document.getElementById('e-'+k).textContent=msg;
+    if(msg) el.setAttribute('aria-invalid','true'); else el.removeAttribute('aria-invalid');
+  }
+  function submit(){
+    var name=document.getElementById('f-name').value.trim().replace(/\s+/g,' ');
+    var email=document.getElementById('f-email').value.trim().toLowerCase();
+    var pw=document.getElementById('f-pw').value;
+    var errs={};
+    if(!name) errs.name='Enter your name so we can address your invoices correctly.';
+    if(!email) errs.email='Enter your work email, for example sam@studio.com.';
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) errs.email='That email looks incomplete. Use the format name@company.com.';
+    else if(taken.indexOf(email)>-1) errs.email='An account with this email already exists. Use a different address.';
+    if(!pw) errs.pw='Choose a password with at least 8 characters.';
+    else if(pw.length<8) errs.pw='Your password has '+pw.length+' characters. Add '+(8-pw.length)+' more to reach 8.';
+    var first=null;
+    ['name','email','pw'].forEach(function(k){ setErr(k,errs[k]||''); if(errs[k]&&!first) first=k; });
+    if(first){ document.getElementById('f-'+first).focus(); return; }
+    var btn=document.getElementById('go');
+    btn.setAttribute('aria-busy','true'); btn.textContent='Creating account…'; btn.disabled=false;
+    setTimeout(function(){ taken.push(email); renderWelcome(name,email); },900);
+  }
+  function renderWelcome(name,email){
+    var y=period==='yearly', first=name.split(' ')[0];
+    body.innerHTML='<div class="dlg-head"><div><div class="ok"><svg viewBox="0 0 20 20" aria-hidden="true"><use href="#chk"/></svg></div>'+
+      '<h2 id="dlg-title" tabindex="-1">Welcome to Tallybase, '+esc(first)+'</h2></div>'+
+      '<button class="x" type="button" data-close aria-label="Close">'+X+'</button></div>'+
+      '<p style="margin-top:8px;color:var(--muted)">Your account is ready. You\'re on the <b style="color:var(--ink)">'+chosen.name+'</b> plan, billed '+(y?'yearly':'monthly')+'.</p>'+
+      '<dl class="recap" style="margin-bottom:0">'+
+        '<div><dt>Plan</dt><dd>'+chosen.name+'</dd></div>'+
+        '<div><dt>Billing period</dt><dd>'+(y?'Yearly':'Monthly')+'</dd></div>'+
+        '<div><dt>'+(y?'Yearly total':'Monthly total')+'</dt><dd>'+(y?money(yearly(chosen))+' (2 months free)':money(chosen.monthly))+'</dd></div>'+
+        '<div><dt>Signed in as</dt><dd>'+esc(email)+'</dd></div></dl>'+
+      '<ol class="steps"><li>Add your first client</li><li>Send an invoice in under a minute</li><li>Forward a receipt to log an expense</li></ol>'+
+      '<div class="actions"><button class="btn fill" type="button" data-close>Back to pricing</button></div>';
+    document.getElementById('dlg-title').focus();
+  }
+  dlg.addEventListener('click',function(e){ if(e.target.closest('[data-close]')) dlg.close(); });
+})();
+</script>
+</body>
+</html>

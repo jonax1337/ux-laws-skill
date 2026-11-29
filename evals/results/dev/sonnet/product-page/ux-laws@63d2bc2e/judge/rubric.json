@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only `#add` uses the filled ember `.btn.primary` style on the page. The related-product \"Add to cart\" buttons are outlined `.btn`, and the drawer has a single primary button: \"Check out\" in the cart view, or \"Continue shopping\" in the order-placed view."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Colour starts on Moss; size, a personal fit choice, starts empty, and before Add to cart is pressed the `#stock` line already says \"Moss is available in S, M. Pick a size to see stock.\""
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Size tiles show their torso range and \"Sold out\" or \"n left\" on the tile, with a striped, struck-through disabled style; colour tiles show \"Sold out\", \"L sold out\" or \"n left in S\" under their name based on the chosen size."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size are separate fieldsets with legends and 10px gaps inside but 22px between them, and each content section has an uppercase h2 with a rule and a 4px border between sections."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The add status reads \"1 × Ridge 38 (Moss, M) added.\", each cart line shows its variant (\"Moss, size M · €189.00 each\"), and the undo bar names the removed item and variant."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1, colour is preselected, and nothing is asked twice; the cart reuses the chosen variant."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`readQty()` trims the value before checking it, the cart line input calls `t.value.trim()`, and the only typed fields are integer quantities, so there are no codes or emails to normalise."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "\"Max. 10 per order\" sits under the quantity stepper, and the size fieldset has a measuring hint saying most people 170–182 cm tall take M."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Errors appear at the field and leave the typed value in place: `#qtyMsg` says \"Enter a whole number from 1 to 10.\" or \"You can add 2 more (only 2 in stock…)\", and the size error reads \"Choose a size first. Torso length decides how the pack fits…\"."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "`doAdd` sets `aria-busy` and \"Adding…\", then shows a ✓ status with a View cart link and bumps the badge; related buttons switch to \"Added ✓\", and checkout empties the cart so it can't be submitted twice."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a mountain illustration, \"Your cart is empty\", guidance to pick a colour and size or add an extra, and a Keep browsing button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; the cart goes straight to an order confirmation."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The done view shows \"Order placed\", an order number such as FJ-48xxx, a line-item table with subtotal, shipping and total, a delivery estimate and a Continue shopping button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove puts an undo bar in the drawer (\"Removed Ridge 38 Backpack (Moss, size M).\") with an Undo button that restores the item at its original position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart dialog has a Close button in its header, closes on a backdrop click, and is opened with `showModal()`, so Escape closes it natively."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Options are native radio inputs inside labelled fieldsets, the thumbnails are buttons with `aria-pressed`, in-page navigation uses anchor links, and every visible button has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "no",
+      "evidence": "The drawer's \"Check out\" button places the order right away (`cartView=\"done\"`, \"Order placed\") with no address, payment or review step, which is not what shoppers expect from a button with that label."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Buttons, steppers and selects share a 44px minimum height, a 4–5px radius and 2px ink borders, all from one set of CSS variables, and the option tiles line up in even grids."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the product (210D ripstop, C7 torso measurement, Besseggen review, Bergen warehouse); the contour-line background supports the outdoor feel, and the coloured placeholders are pack-shaped SVGs."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Four colours, three sizes with sold-out combinations, €189, quantity, a mini cart with editable quantities, remove and subtotal, plus description, specs, shipping/returns, eight rated reviews and four related products are all built and working."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures both show clean, aligned layouts with no overlap or clipping; on mobile the columns stack into one."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, rugged product page with readable stock states on the options, at-field errors, an undoable cart and a real order confirmation. Its main flaw is that \"Check out\" places the order immediately with no checkout step or confirmation.",
+  "costUsd": 0.307536
+}

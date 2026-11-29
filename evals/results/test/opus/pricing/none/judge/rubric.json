@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the Team card's `.cta.primary` button is filled blue, while the Starter and Business buttons are outlined; the dialog has one filled \"Start free trial\" submit, and the welcome step buttons are quiet outlined buttons."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The billing radiogroup starts with Monthly set to `aria-checked=\"true\"`, and Team carries the \"Most popular\" badge as the recommended plan."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each plan card shows its name, price and billing note, and the toggle's \"Yearly: 2 months free\" pill shows the saving before it is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Plans sit in separate cards with a rule between the price block and the feature list; the comparison table has group rows (Usage, Invoicing, Expenses & reporting, Support); the pricing, comparison and FAQ sections each have a heading."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The dialog's `.summary` shows the chosen plan and price with a switch link, and the welcome `.plan-box` repeats the plan, billing period and first charge, plus the account email."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The billing period chosen on the page carries into the dialog and welcome screen through `state.period`, and the form asks only for name, email and password once each."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`validate()` trims the name and email and lowercases the email before checking the format and duplicates."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The password field shows the hint \"At least 8 characters, including a number.\" before typing, and the email field has an example placeholder."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each field's `.err` element shows a field-specific message (\"Include at least one number.\", \"An account with this email already exists. Try logging in instead.\") under that input, and typed values are kept."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "On submit the button is disabled and reads \"Creating your account…\", and the billing toggle re-renders the prices straight away."
+    },
+    "empty-states": {
+      "answer": "n/a",
+      "evidence": "There is no list or container on the page that can become empty."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Signup is a single dialog form followed by a confirmation, not a named multi-step wizard."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`#welcome` names the plan, billing period, first charge date and amount, and the account email, and lists next setup steps with action buttons."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The page has no destructive action."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The dialog has a Close button, a backdrop click and an Escape handler, and the welcome screen has \"← Back to pricing\"."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The header links (Product, Customers, Changelog, Log in) and the footer \"Talk to our team\" are dead `href=\"#\"` links, and the Terms of Service and Privacy Policy in the dialog are plain text, not links."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The page follows the standard SaaS pricing pattern: hero, billing toggle, three cards with a highlighted middle plan, a comparison table and an FAQ, with plain user-facing wording."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The type scale includes one-off sizes like 14.5px (`.feat`, `table`) and 12.5px (`.legal`) next to 12, 13, 14 and 15px, plus inline `style` font sizes on the welcome h2 and FAQ heading."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to invoicing (active clients, receipt capture, QuickBooks/Xero sync, trial-end behaviour), with no made-up statistics or testimonials, and icons are SVG."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has the three plans at $12, $39 and $99 with six features each, Team marked most popular, a monthly/yearly toggle priced at 10× monthly, a comparison table, a name/email/password signup and a welcome screen naming the plan and period."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png the comparison table is cut off after the Starter column, with Team and Business hidden in a horizontal scroll that nothing on screen points to."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, coherent pricing page: the billing toggle works, the dialog carries the plan forward with inline validation and a busy state, and the welcome screen names the plan, period and first charge. Weaker points are dead nav and footer links, a comparison table on mobile that hides two of the three plans in an unmarked horizontal scroll, and a few one-off type sizes.",
+  "costUsd": 0.27853479999999997,
+  "replCalls": 4
+}

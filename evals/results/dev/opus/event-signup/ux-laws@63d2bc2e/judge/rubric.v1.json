@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The form has a single filled \"Complete registration\" button, while Apply, the mobile \"Go to checkout\" button and the confirmation's Copy and \"Register another person\" buttons are outlined, so only \"Print or save as PDF\" is filled on that view."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The T-shirt size and dietary preference radio chips start with nothing selected and no recommended option, so an empty submit fails on both (after-submit.png)."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Ticket cards show their price and description, and each workshop card shows its +€79.00 price, seats left and a \"Same time as …\" clash note before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each part is a numbered fieldset with a heading (01 Ticket to 05 Promo code), and sections are separated by 40px plus a top border, while fields inside a section are 20px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The \"Your order\" aside and the \"Total to pay\" line next to the submit button list the ticket, workshops and discount as they change, and the confirmation ticket repeats every choice."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Every field is asked once, Standard is preselected, and \"Register another person\" keeps the ticket, workshops and promo code while clearing only the personal fields."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "normCode strips whitespace and uppercases the promo code, and the email is trimmed and lowercased before validation and the duplicate check."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field has the placeholder \"e.g. ada@example.com\" plus a hint, the size guide sits next to the T-shirt sizes, and the workshop section explains the time clash up front."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Errors appear under each field with specific fixes (for example \"Choose a T-shirt size, or 'No T-shirt'…\", and the duplicate-email error names the existing booking), and typed values are left in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Submitting sets aria-busy, shows a spinner with \"Registering…\" and ignores repeat clicks, and applying a promo, swapping a workshop and copying the code each show a status message."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The order summary shows \"No workshops added\", the ticket shows \"None booked\" or \"4 teammates to add by 30 April 2027\", and the session history stays hidden until it has entries."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Registration is one form page followed by a confirmation, not a multi-step flow, and the numbered section labels are only headings."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The done view says \"You're registered!\", shows the ticket with its booking code, QR code and full summary, and offers Print, Copy booking code, \"Register another person\" and a \"What happens next\" list."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "The only removal happens when a clashing workshop is swapped out, and the notice says which workshop was removed and \"Tick it again to switch back\"."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no overlays, the size guide is a native details element that closes again, and the confirmation view offers \"Register another person\" and \"Show ticket\" links to earlier bookings."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Ticket, size and diet choices are native radios, workshops are native checkboxes, actions are real buttons, and the error-summary links move focus to the field."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It uses the usual event-checkout layout of a form with a sticky order summary, and the wording is plain (\"Your order\", \"Total to pay\", \"Tell us what to avoid\")."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the attendee fields, T-shirt and diet choices, three €79 workshops with clash handling, DEVDAYS20 at 20%, a live total and a ticket with booking code all work on in-memory data."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In sections 02–05 the fieldset legend leaves a large gap above the section hint, with a divider running beside the heading, unlike section 01; in mobile.png the fixed total bar covers and cuts off the \"Team of five\" card text."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, complete registration flow with a live order summary, clear workshop clash handling, specific inline errors and a strong ticket confirmation. Its weak points are that T-shirt size and diet have no default, the section header spacing is uneven, and on mobile the fixed bar covers content.",
+  "costUsd": 0.3049406
+}

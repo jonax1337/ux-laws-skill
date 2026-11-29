@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "no",
+      "evidence": "The same page has two filled accent buttons: the Profile card's \"Save changes\" (shown faded while disabled) and the Security card's \"Update password\"."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "All ten notification switches and the 2FA switch start in a set on/off state from the SAMPLE data, and every profile field is prefilled."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each notification row shows its name, a one-line description and the switch state under Email and Push column headings, and 2FA has an On/Off badge."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Profile, Notifications, Security and Delete account are separate cards with h2 headings, and Security is split into Change password, Two-factor authentication and Active sessions by h3 headings and .sep dividers."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The delete dialog fills #delUser with the username and #delPhotos with the photo count, and the deleted screen's #byeMsg names @username and the email address."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Profile data is prefilled; the only repeats are the standard confirm-password field and typing the username to confirm deletion, which are there on purpose."
+    },
+    "tolerant-input": {
+      "answer": "no",
+      "evidence": "validateProfile trims the username but rejects capitals (\"Mara.Lindqvist\" fails /^[a-z0-9._]{3,20}$/) instead of lowercasing it, although the 2FA code and the delete confirmation are normalized."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The username field shows no hint about its 3–20 lowercase letters, numbers, dots or underscores rule; that rule only appears in the error message."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setErr puts specific messages at the field (\"@u is already taken.\", \"That isn't your current password.\", \"Passwords don't match.\") and leaves the typed values in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Every change shows a toast (\"Profile saved.\", \"Signed out of iPad Air · Safari.\", \"Likes email notifications off.\"), and Save is disabled again after saving, which blocks a second submission."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When only the current session is left, renderSessions adds \"No other sessions. You're only signed in on this device.\" and disables \"Sign out all other sessions\"."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single settings page with no multi-step flow; the 2FA dialog is one step."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "After deletion the #bye screen says which account was removed and where the confirmation email went, and offers a #restart action."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "The avatar \"Remove\" button and each session's \"Sign out\" act at once, with no confirmation and no undo."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The dialogs are native showModal dialogs, so Escape closes them; they also close on a backdrop click and have Cancel buttons (#tfaCancel, #delCancel)."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "The switches are buttons with role=\"switch\" and aria-checked, section navigation uses anchor links, and every visible button has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard settings page: side navigation, section cards, a channel-by-activity notification table, a session list and a red danger zone, all in plain user wording."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Buttons, inputs and radii come from shared .btn, .btn.sm and input styles with 8px and 14px radii, and the side-by-side name and username fields line up."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to Lumio (\"Chasing blue hour light\", \"best-performing photos\"), there are no stats or badges nobody asked for, and the session device icons are SVGs, not emoji."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Every requested piece works with in-memory state: the profile fields, avatar change and remove, the 10 notification switches, password change, 2FA, single and all-others session sign-out, and account deletion leading to a deleted screen."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In renderSessions, li.querySelector(\".info span\") picks up the \"This device\" badge, so the current MacBook session shows its location in a green pill and the real location line is empty; on mobile the nav also cuts \"Delete acc…\" off at the edge."
+    }
+  },
+  "overall": 7,
+  "summary": "This is a polished and complete settings page: specific field errors, toasts after every change, a type-your-username delete confirmation and a real deleted screen. It is let down by a rendering bug that replaces the \"This device\" badge, two filled primary buttons on one page, no hint for the username rules, and avatar removal and single-session sign-out that act with no confirmation or undo.",
+  "costUsd": 0.335152,
+  "replCalls": 6
+}

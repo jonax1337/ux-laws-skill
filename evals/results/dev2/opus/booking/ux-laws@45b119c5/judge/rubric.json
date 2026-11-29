@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has a single filled `.btn-primary` (\"Continue\", \"Book appointment · $65\", \"Add to calendar\"), while Back, \"Book another appointment\", the summary's Change links and Copy reference use the outlined `.btn` or quieter `.btn-ghost` style."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Women's cut carries a \"Most booked\" tag, the stylist starts on \"Any available\" and `pickDefaultDate()` preselects the next free day; the time is left for the user to pick, but the primary button reads \"Choose a time\" until one is chosen."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Service cards show duration and price, stylist cards show \"Next free: …\" and the days each person is out, calendar days show dot, struck-through or hatched states with a legend, and taken slots are dashed, struck through and labelled \"Taken\"."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Services sit under HAIR and NAILS group titles with 12px gaps between cards and 24px between groups, and time slots are split into Morning, Afternoon and Evening groups below a calendar card with its own heading."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The \"Your appointment\" summary lists service, stylist, date and time with Change buttons (beside the steps on desktop, above them on mobile), and the Details heading repeats the service, date and time."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "`startOver()` keeps `state.contact` so a second booking doesn't ask for the details again, the inputs have autocomplete attributes, and the date is defaulted to the first free day."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`fieldError` trims values, strips non-digits from the phone so spaces, dashes, brackets, +1 and international numbers are accepted, and the email regex is case-insensitive and is checked on the trimmed value."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The phone hint shows \"E.g. (503) 555-0123\", the email hint shows \"E.g. name@example.com\", and the note field has maxlength 300 with a visible \"0 / 300\" counter."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "`updateFieldError` puts a message under each field, such as \"That number looks incomplete. Enter 10 digits…\", sets aria-invalid and leaves the typed value in place, and the step errors explain the problem, e.g. \"We're closed on Sundays — please pick another day.\""
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Choices update the selected styling and the summary right away, submitting sets aria-busy with a spinner and \"Booking…\" and ignores repeat submits, and Copy reference changes to \"Copied ✓\"."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The summary says \"Choose a service to begin…\", and the time area shows \"This day is fully booked.\" with a \"Show … — next free day\" button, or a \"No free times in the next 5 weeks\" message that suggests calling."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The stepper names Service, Stylist, Time and Details, marks the current step with an accent bar and aria-current, and shows finished steps with a sage bar and ✓."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`renderConfirm` shows \"You're booked, {name}\", an SM-XXXXXX reference with a copy button, the full details, the cancellation policy, and \"Add to calendar\" and \"Book another appointment\" actions."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The flow has no delete or cancel action; changes and cancellations are handled by phone."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Steps 2–4 have a Back button using history.back(), finished steps and the summary's Change buttons link back to earlier steps, and the page has no overlays."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Every option, day and slot is a `<button>` with role=radio, aria-pressed or aria-disabled; disabled days and taken slots still explain themselves when tapped; the phone number is a tel: link; and the .ics download is a real link."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The flow follows the usual salon-booking pattern (service, then stylist, then calendar and time slots, then details, then confirmation) and uses plain wording like \"Who would you like to see?\" and \"Pay at the salon\"."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "CSS variables define one palette and a 14px/10px radius pair, type follows a 13/15/17/20/26 scale, and inputs, buttons and slots share a 48–52px height."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about this salon (patch-test note, hot-towel finish, stylist specialties, the Linden Street address), the icons are purpose-drawn SVGs, and there are no stats, testimonials or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All five services with the requested durations and prices are there, plus stylists or any available, a 5-week calendar with Sundays closed, seeded taken slots, name/phone/email/optional note, and a confirmation with a reference, all running in memory."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both captures look finished and aligned; the \"Choose a service\" bar over the Colour card on mobile is the sticky `.actions` bar placed there by the full-page capture, not a layout bug."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, mobile-friendly booking flow: every option shows its availability, the running summary stays visible, input is forgiving with clear errors at each field, and the confirmation is strong with a reference, copy button and calendar export. The weak points are minor: no time slot is suggested on the Time step, and the radio-style cards don't support arrow-key navigation.",
+  "costUsd": 0.3897054,
+  "replCalls": 5
+}

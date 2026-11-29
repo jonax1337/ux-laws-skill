@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · Lumio</title>
+<style>
+:root{
+  --bg:#f6f5f3;--card:#fff;--text:#1d1b1a;--muted:#6b6560;--line:#e6e2dd;--accent:#5b3df5;--accent-t:#fff;--accent-soft:#eeebff;
+  --danger:#c62828;--danger-soft:#fdecec;--ok:#1b7f4b;--ok-soft:#e6f5ec;--shadow:0 1px 2px rgba(0,0,0,.05);
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#141312;--card:#1e1c1b;--text:#f0ece8;--muted:#a39c95;--line:#33302d;--accent:#8c78ff;--accent-t:#14101f;--accent-soft:#2a2545;
+  --danger:#ff7b72;--danger-soft:#3a1f1e;--ok:#5fd08e;--ok-soft:#18301f;--shadow:none}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--font)}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.top{background:var(--card);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;align-items:center;gap:10px}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.logo i{width:22px;height:22px;border-radius:50%;background:conic-gradient(from 200deg,#5b3df5,#ff6b9a,#ffb84d,#5b3df5);display:inline-block}
+.top .who{margin-left:auto;color:var(--muted);font-size:14px}
+.wrap{max-width:960px;margin:0 auto;padding:28px 20px 80px;display:grid;grid-template-columns:200px 1fr;gap:32px}
+h1{font-size:26px;letter-spacing:-.02em;margin:0 0 4px}
+.head{grid-column:1/-1}
+.head p{margin:0;color:var(--muted)}
+nav{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:2px}
+nav a{padding:8px 12px;border-radius:8px;color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{background:var(--accent-soft);color:var(--text)}
+nav a.danger{color:var(--danger)}
+main{display:flex;flex-direction:column;gap:24px;min-width:0}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+section.card>header{padding:20px 24px 0}
+h2{margin:0;font-size:18px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:2px 0 0;font-size:14px}
+.body{padding:20px 24px 24px}
+.sep{border:0;border-top:1px solid var(--line);margin:24px 0}
+h3{margin:0 0 4px;font-size:15px}
+.field{margin-bottom:16px}
+label.l{display:block;font-weight:600;font-size:14px;margin-bottom:5px}
+input[type=text],input[type=email],input[type=password],textarea{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);}
+input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+textarea{resize:vertical;min-height:84px}
+.invalid{border-color:var(--danger)!important}
+.err{color:var(--danger);font-size:13px;margin-top:4px;min-height:0}
+.hint{color:var(--muted);font-size:13px;margin-top:4px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.prefix{display:flex;align-items:stretch}
+.prefix span{display:flex;align-items:center;padding:0 10px;border:1px solid var(--line);border-right:0;border-radius:8px 0 0 8px;color:var(--muted);background:var(--card)}
+.prefix input{border-radius:0 8px 8px 0}
+.count{float:right;font-weight:400;color:var(--muted)}
+.btn{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+.btn:hover:not(:disabled){background:var(--accent-soft)}
+.btn.primary{background:var(--accent);color:var(--accent-t);border-color:var(--accent)}
+.btn.primary:hover:not(:disabled){filter:brightness(1.08);background:var(--accent)}
+.btn.danger{background:var(--danger);color:#fff;border-color:var(--danger)}
+.btn.danger:hover:not(:disabled){background:var(--danger);filter:brightness(1.1)}
+.btn.ghost-danger{color:var(--danger);border-color:var(--danger);background:transparent}
+.btn.sm{padding:5px 10px;font-size:13px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.avatar-row{display:flex;gap:18px;align-items:center;margin-bottom:22px;flex-wrap:wrap}
+.avatar{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#5b3df5,#ff6b9a);color:#fff;display:grid;place-items:center;font-size:30px;font-weight:700;overflow:hidden;flex:none}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* notifications */
+table{width:100%;border-collapse:collapse}
+th{font-size:13px;color:var(--muted);font-weight:600;text-align:center;width:80px;padding-bottom:8px}
+th:first-child{text-align:left;width:auto}
+td{padding:12px 0;border-top:1px solid var(--line);text-align:center}
+td:first-child{text-align:left}
+td small{display:block;color:var(--muted);font-size:13px}
+.sw{position:relative;width:42px;height:24px;border-radius:99px;border:0;background:#b9b3ad;cursor:pointer;padding:0;transition:background .15s;vertical-align:middle}
+@media (prefers-color-scheme:dark){.sw{background:#57524d}}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .15s}
+.sw[aria-checked=true]{background:var(--accent)}
+.sw[aria-checked=true]::after{transform:translateX(18px)}
+.sw:disabled{opacity:.5}
+/* security */
+.line{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.badge{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);margin-left:6px;vertical-align:1px}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}
+.meter{height:5px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.meter b{display:block;height:100%;width:0;transition:width .2s,background .2s}
+.pw{position:relative}
+.pw button{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--muted);cursor:pointer;font-size:13px;padding:4px 6px}
+.sessions{list-style:none;margin:0;padding:0}
+.sessions li{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.sessions li:first-child{border-top:0}
+.dev{width:40px;height:40px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
+.dev svg{width:22px;height:22px}
+.sessions .info{flex:1;min-width:0}
+.sessions .info strong{display:block}
+.sessions .info span{color:var(--muted);font-size:13px}
+.empty{color:var(--muted);padding:12px 0}
+.danger-card{border-color:var(--danger)}
+.danger-card h2{color:var(--danger)}
+/* dialogs */
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);padding:0;width:min(440px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog form{padding:22px 24px}
+dialog h2{margin-bottom:8px}
+dialog p{margin:0 0 14px;color:var(--muted)}
+dialog .actions{justify-content:flex-end;margin-top:18px}
+.qr{display:block;margin:10px auto;width:150px;height:150px;background:#fff;padding:8px;border-radius:8px;border:1px solid var(--line)}
+code.key{display:block;text-align:center;letter-spacing:.12em;font-size:14px;background:var(--bg);padding:6px;border-radius:6px;margin-bottom:12px;user-select:all}
+ul.loss{margin:0 0 14px;padding-left:20px;color:var(--muted)}
+#toasts{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:8px;z-index:50;width:max-content;max-width:calc(100vw - 32px)}
+.toast{background:var(--text);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:500;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.toast.bad{background:var(--danger);color:#fff}
+/* goodbye */
+#bye{display:none;min-height:100vh;place-items:center;padding:24px;text-align:center}
+#bye .box{max-width:440px}
+#bye h1{margin-bottom:10px}
+#bye p{color:var(--muted)}
+.deleted #app{display:none}.deleted #bye{display:grid}
+@media (max-width:720px){
+  .wrap{grid-template-columns:1fr;gap:16px}
+  nav{position:static;flex-direction:row;overflow-x:auto}
+  nav a{white-space:nowrap}
+  .row{grid-template-columns:1fr}
+  .top .who{display:none}
+  section.card>header,.body{padding-left:16px;padding-right:16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="app">
+<div class="top"><div class="logo"><i></i>Lumio</div><div class="who" id="who"></div></div>
+<div class="wrap">
+  <div class="head"><h1>Settings</h1><p>Manage your profile, notifications and account security.</p></div>
+  <nav aria-label="Settings sections">
+    <a href="#profile">Profile</a><a href="#notifications">Notifications</a><a href="#security">Security</a><a href="#delete" class="danger">Delete account</a>
+  </nav>
+  <main>
+    <!-- PROFILE -->
+    <section class="card" id="profile" aria-labelledby="h-profile">
+      <header><h2 id="h-profile">Profile</h2><p class="sub">This is how you appear to other people on Lumio.</p></header>
+      <div class="body">
+        <div class="avatar-row">
+          <div class="avatar" id="avatar" aria-hidden="true"></div>
+          <div>
+            <div class="actions">
+              <button type="button" class="btn" id="avatarBtn">Change photo</button>
+              <button type="button" class="btn" id="avatarRemove">Remove</button>
+            </div>
+            <div class="hint" id="avatarHint">JPG, PNG, GIF or WebP, up to 5 MB.</div>
+            <div class="err" id="avatarErr" role="alert"></div>
+            <input type="file" id="avatarFile" accept="image/*" class="sr" tabindex="-1" aria-label="Upload avatar image">
+          </div>
+        </div>
+        <form id="profileForm" novalidate>
+          <div class="row">
+            <div class="field"><label class="l" for="name">Display name</label><input type="text" id="name" maxlength="50" autocomplete="name"><div class="err" id="nameErr"></div></div>
+            <div class="field"><label class="l" for="username">Username</label><div class="prefix"><span aria-hidden="true">@</span><input type="text" id="username" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false"></div><div class="err" id="usernameErr"></div></div>
+          </div>
+          <div class="field"><label class="l" for="email">Email</label><input type="email" id="email" autocomplete="email"><div class="err" id="emailErr"></div></div>
+          <div class="field"><label class="l" for="bio">Bio <span class="count" id="bioCount"></span></label><textarea id="bio" maxlength="160"></textarea><div class="hint">Shown on your profile page. Max 160 characters.</div></div>
+          <div class="actions"><button class="btn primary" id="saveProfile" type="submit">Save changes</button><button class="btn" id="discardProfile" type="button">Discard</button><span class="hint" id="dirtyNote" aria-live="polite"></span></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- NOTIFICATIONS -->
+    <section class="card" id="notifications" aria-labelledby="h-notif">
+      <header><h2 id="h-notif">Notifications</h2><p class="sub">Choose what we tell you about and where. Changes save automatically.</p></header>
+      <div class="body"><table><thead><tr><th scope="col">Activity</th><th scope="col">Email</th><th scope="col">Push</th></tr></thead><tbody id="notifBody"></tbody></table></div>
+    </section>
+
+    <!-- SECURITY -->
+    <section class="card" id="security" aria-labelledby="h-sec">
+      <header><h2 id="h-sec">Security</h2><p class="sub">Keep your account and your photos safe.</p></header>
+      <div class="body">
+        <h3>Change password</h3>
+        <form id="pwForm" novalidate style="max-width:420px;margin-top:10px">
+          <div class="field"><label class="l" for="curPw">Current password</label><div class="pw"><input type="password" id="curPw" autocomplete="current-password"><button type="button" data-toggle="curPw" aria-label="Show current password">Show</button></div><div class="hint">Demo account password: <code>lumio-demo-2024</code></div><div class="err" id="curPwErr"></div></div>
+          <div class="field"><label class="l" for="newPw">New password</label><div class="pw"><input type="password" id="newPw" autocomplete="new-password"><button type="button" data-toggle="newPw" aria-label="Show new password">Show</button></div><div class="meter" aria-hidden="true"><b id="meter"></b></div><div class="hint" id="meterTxt">At least 10 characters.</div><div class="err" id="newPwErr"></div></div>
+          <div class="field"><label class="l" for="conPw">Confirm new password</label><input type="password" id="conPw" autocomplete="new-password"><div class="err" id="conPwErr"></div></div>
+          <button class="btn primary" type="submit">Update password</button>
+        </form>
+        <hr class="sep">
+        <div class="line">
+          <div><h3>Two-factor authentication <span class="badge" id="tfaBadge"></span></h3><div class="sub" style="max-width:520px">Require a 6-digit code from an authenticator app when you sign in on a new device.</div></div>
+          <button type="button" class="sw" id="tfaSwitch" role="switch" aria-label="Two-factor authentication"></button>
+        </div>
+        <hr class="sep">
+        <div class="line" style="margin-bottom:6px">
+          <div><h3>Active sessions</h3><div class="sub">Devices currently signed in to your account.</div></div>
+          <button type="button" class="btn sm" id="signOutOthers">Sign out all other sessions</button>
+        </div>
+        <ul class="sessions" id="sessions" tabindex="-1" aria-live="polite"></ul>
+      </div>
+    </section>
+
+    <!-- DELETE -->
+    <section class="card danger-card" id="delete" aria-labelledby="h-del">
+      <header><h2 id="h-del">Delete account</h2><p class="sub">Permanently remove your account and everything in it. This can't be undone.</p></header>
+      <div class="body"><button type="button" class="btn ghost-danger" id="deleteBtn">Delete my account…</button></div>
+    </section>
+  </main>
+</div>
+</div>
+
+<div id="bye" role="status">
+  <div class="box">
+    <div class="logo" style="justify-content:center;margin-bottom:18px"><i></i>Lumio</div>
+    <h1>Your account has been deleted</h1>
+    <p id="byeMsg"></p>
+    <p>You've been signed out of all devices. We're sorry to see you go.</p>
+    <div class="actions" style="justify-content:center;margin-top:20px"><button class="btn primary" id="restart" type="button">Create a new account</button></div>
+    <p class="hint" style="margin-top:16px">Demo only: this resets the page to the sample user. Nothing was ever stored.</p>
+  </div>
+</div>
+
+<!-- generic confirm -->
+<dialog id="dlgConfirm" aria-labelledby="cfTitle"><form method="dialog"><h2 id="cfTitle"></h2><p id="cfText"></p><div class="actions"><button class="btn" value="cancel">Cancel</button><button class="btn primary" id="cfOk" value="ok"></button></div></form></dialog>
+
+<!-- 2FA -->
+<dialog id="dlgTfa" aria-labelledby="tfaTitle"><form id="tfaForm" method="dialog" novalidate><h2 id="tfaTitle">Set up two-factor authentication</h2>
+<p>Scan this code with an authenticator app, or enter the key manually. Then type the 6-digit code it shows.</p>
+<svg class="qr" id="qr" role="img" aria-label="Sample QR code (demo)" viewBox="0 0 29 29" shape-rendering="crispEdges"></svg>
+<code class="key">LUMI O7QK 2XJD 4WNA</code>
+<div class="field" style="margin:0"><label class="l" for="tfaCode">6-digit code</label><input type="text" id="tfaCode" inputmode="numeric" maxlength="6" autocomplete="one-time-code"><div class="hint">Demo: use code <code>123456</code>.</div><div class="err" id="tfaErr"></div></div>
+<div class="actions"><button type="button" class="btn" id="tfaCancel">Cancel</button><button class="btn primary" type="submit">Verify and enable</button></div></form></dialog>
+
+<!-- delete -->
+<dialog id="dlgDel" aria-labelledby="delTitle"><form id="delForm" method="dialog" novalidate><h2 id="delTitle">Delete your account?</h2>
+<p>This permanently deletes:</p>
+<ul class="loss"><li>Your profile and <strong id="delPhotos"></strong> photos</li><li>All comments, likes and followers</li><li>Your username, which becomes available to others</li></ul>
+<div class="field" style="margin:0"><label class="l" for="delConfirm">Type your username <strong id="delUser"></strong> to confirm</label><input type="text" id="delConfirm" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+<div class="actions"><button type="button" class="btn" id="delCancel">Keep my account</button><button class="btn danger" id="delOk" type="submit" disabled>Delete forever</button></div></form></dialog>
+
+<div id="toasts" aria-live="polite" role="status"></div>
+
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s);
+const SAMPLE=()=>({
+  profile:{name:"Mara Lindqvist",username:"mara.lindqvist",email:"mara.lindqvist@example.com",bio:"Street and landscape photographer based in Berlin. Chasing blue hour light, one roll at a time.",avatar:null},
+  notif:{followers:{email:true,push:true},comments:{email:true,push:true},likes:{email:false,push:true},digest:{email:true,push:false},news:{email:false,push:false}},
+  password:"lumio-demo-2024",tfa:false,photos:482,
+  sessions:[
+    {id:1,device:"MacBook Pro · Chrome 131",type:"laptop",loc:"Berlin, Germany",mins:0,current:true},
+    {id:2,device:"iPhone 15 · Lumio app",type:"phone",loc:"Berlin, Germany",mins:12},
+    {id:3,device:"iPad Air · Safari",type:"phone",loc:"Hamburg, Germany",mins:60*26},
+    {id:4,device:"Windows PC · Firefox 133",type:"laptop",loc:"Lisbon, Portugal",mins:60*24*9}
+  ]
+});
+const TAKEN=["admin","lumio","support","anna","jonas","photo"];
+let S=SAMPLE();
+
+/* helpers */
+function toast(msg,bad){const t=document.createElement("div");t.className="toast"+(bad?" bad":"");t.textContent=msg;$("#toasts").appendChild(t);setTimeout(()=>t.remove(),3600)}
+function ago(m){if(m<1)return"Active now";if(m<60)return m+" min ago";if(m<1440){const h=Math.round(m/60);return h+(h===1?" hour":" hours")+" ago"}const d=Math.round(m/1440);return d+(d===1?" day":" days")+" ago"}
+function initials(n){const p=n.trim().split(/\s+/).filter(Boolean);return((p[0]||"?")[0]+(p.length>1?p[p.length-1][0]:"")).toUpperCase()}
+function setErr(id,msg){const e=$("#"+id+"Err"),i=$("#"+id);e.textContent=msg||"";if(i){i.classList.toggle("invalid",!!msg);i.setAttribute("aria-invalid",msg?"true":"false");if(msg)i.setAttribute("aria-describedby",id+"Err");else i.removeAttribute("aria-describedby")}}
+function confirmDlg(title,text,okLabel,danger){return new Promise(res=>{const d=$("#dlgConfirm");$("#cfTitle").textContent=title;$("#cfText").textContent=text;const ok=$("#cfOk");ok.textContent=okLabel;ok.className="btn "+(danger?"danger":"primary");d.returnValue="cancel";d.addEventListener("close",()=>res(d.returnValue==="ok"),{once:true});d.showModal()})}
+
+/* ---------- profile ---------- */
+const f={name:$("#name"),username:$("#username"),email:$("#email"),bio:$("#bio")};
+function renderAvatar(){const a=$("#avatar");a.textContent="";if(S.profile.avatar){const i=new Image();i.alt="";i.src=S.profile.avatar;a.appendChild(i)}else a.textContent=initials(S.profile.name);$("#avatarRemove").disabled=!S.profile.avatar;$("#who").textContent="@"+S.profile.username}
+function loadForm(){for(const k in f)f[k].value=S.profile[k];for(const k of["name","username","email"])setErr(k,"");updateDirty()}
+function dirty(){return Object.keys(f).some(k=>f[k].value!==S.profile[k])}
+function updateDirty(){const d=dirty();$("#saveProfile").disabled=!d;$("#discardProfile").disabled=!d;$("#dirtyNote").textContent=d?"You have unsaved changes.":"";$("#bioCount").textContent=f.bio.value.length+"/160"}
+function validateProfile(){
+  let ok=true,first=null;const bad=(k,m)=>{setErr(k,m);ok=false;first=first||f[k]};
+  const n=f.name.value.trim(),u=f.username.value.trim(),e=f.email.value.trim();
+  n?setErr("name"):bad("name","Enter a display name.");
+  if(!u)bad("username","Choose a username.");
+  else if(!/^[a-z0-9._]{3,20}$/.test(u))bad("username","Use 3–20 lowercase letters, numbers, dots or underscores.");
+  else if(u!==S.profile.username&&TAKEN.includes(u))bad("username","@"+u+" is already taken.");
+  else setErr("username");
+  if(!e)bad("email","Enter your email address.");
+  else if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e))bad("email","Enter a valid email address.");
+  else setErr("email");
+  if(first)first.focus();return ok}
+for(const k in f)f[k].addEventListener("input",()=>{updateDirty();if(k!=="bio")setErr(k,"")});
+$("#profileForm").addEventListener("submit",e=>{e.preventDefault();if(!dirty())return;if(!validateProfile())return;
+  const emailChanged=f.email.value.trim()!==S.profile.email;
+  S.profile.name=f.name.value.trim();S.profile.username=f.username.value.trim();S.profile.email=f.email.value.trim();S.profile.bio=f.bio.value.trim();
+  loadForm();renderAvatar();toast(emailChanged?"Profile saved. We sent a confirmation link to "+S.profile.email+".":"Profile saved.")});
+$("#discardProfile").addEventListener("click",()=>{loadForm();toast("Changes discarded.")});
+$("#avatarBtn").addEventListener("click",()=>$("#avatarFile").click());
+$("#avatarFile").addEventListener("change",e=>{const file=e.target.files[0];e.target.value="";$("#avatarErr").textContent="";if(!file)return;
+  if(!file.type.startsWith("image/")){$("#avatarErr").textContent="That file isn't an image.";return}
+  if(file.size>5*1024*1024){$("#avatarErr").textContent="That image is over 5 MB. Choose a smaller one.";return}
+  const r=new FileReader();r.onload=()=>{S.profile.avatar=r.result;renderAvatar();toast("Profile photo updated.")};r.onerror=()=>{$("#avatarErr").textContent="Couldn't read that file."};r.readAsDataURL(file)});
+$("#avatarRemove").addEventListener("click",()=>{S.profile.avatar=null;renderAvatar();toast("Profile photo removed.");$("#avatarBtn").focus()});
+f.name.addEventListener("input",()=>{if(!S.profile.avatar)$("#avatar").textContent=initials(f.name.value)});
+
+/* ---------- notifications ---------- */
+const NROWS=[["followers","New followers","When someone starts following you"],["comments","Comments","Replies and comments on your photos"],["likes","Likes","When people like your photos"],["digest","Weekly digest","A summary of your best-performing photos"],["news","Product news","New features and Lumio announcements"]];
+function renderNotif(){const b=$("#notifBody");b.textContent="";
+  for(const[k,t,d]of NROWS){const tr=document.createElement("tr");const td=document.createElement("td");td.innerHTML="<strong></strong><small></small>";td.firstChild.textContent=t;td.lastChild.textContent=d;tr.appendChild(td);
+    for(const ch of["email","push"]){const c=document.createElement("td");const s=document.createElement("button");s.type="button";s.className="sw";s.setAttribute("role","switch");s.setAttribute("aria-checked",S.notif[k][ch]);s.setAttribute("aria-label",t+" by "+ch);
+      s.addEventListener("click",()=>{S.notif[k][ch]=!S.notif[k][ch];s.setAttribute("aria-checked",S.notif[k][ch]);toast(t+" "+ch+" notifications "+(S.notif[k][ch]?"on":"off")+".")});c.appendChild(s);tr.appendChild(c)}
+    b.appendChild(tr)}}
+
+/* ---------- password ---------- */
+document.querySelectorAll("[data-toggle]").forEach(b=>b.addEventListener("click",()=>{const i=$("#"+b.dataset.toggle);const show=i.type==="password";i.type=show?"text":"password";b.textContent=show?"Hide":"Show";b.setAttribute("aria-label",(show?"Hide ":"Show ")+(i.id==="curPw"?"current":"new")+" password")}));
+function strength(p){let s=0;if(p.length>=10)s++;if(p.length>=14)s++;if(/[a-z]/.test(p)&&/[A-Z]/.test(p))s++;if(/\d/.test(p))s++;if(/[^A-Za-z0-9]/.test(p))s++;return Math.min(s,4)}
+$("#newPw").addEventListener("input",e=>{const p=e.target.value,s=p?strength(p):0;const m=$("#meter");m.style.width=(s*25)+"%";m.style.background=["#c62828","#c62828","#e08a00","#7aa60a","#1b7f4b"][s];
+  $("#meterTxt").textContent=p?["Too weak","Weak","Fair","Good","Strong"][s]+(p.length<10?" · at least 10 characters":""):"At least 10 characters.";setErr("newPw")});
+$("#curPw").addEventListener("input",()=>setErr("curPw"));$("#conPw").addEventListener("input",()=>setErr("conPw"));
+$("#pwForm").addEventListener("submit",e=>{e.preventDefault();let first=null;const bad=(id,m)=>{setErr(id,m);first=first||$("#"+id)};
+  const c=$("#curPw").value,n=$("#newPw").value,v=$("#conPw").value;
+  if(!c)bad("curPw","Enter your current password.");else if(c!==S.password)bad("curPw","That isn't your current password.");else setErr("curPw");
+  if(n.length<10)bad("newPw","Use at least 10 characters.");else if(n===S.password)bad("newPw","Choose a password you haven't used before.");else if(strength(n)<2)bad("newPw","Too easy to guess. Add numbers, capitals or symbols.");else setErr("newPw");
+  if(v!==n)bad("conPw","Passwords don't match.");else setErr("conPw");
+  if(first){first.focus();return}
+  S.password=n;e.target.reset();$("#meter").style.width="0";$("#meterTxt").textContent="At least 10 characters.";
+  document.querySelectorAll("[data-toggle]").forEach(b=>{$("#"+b.dataset.toggle).type="password";b.textContent="Show"});
+  toast("Password updated. Demo password is now what you just entered.")});
+
+/* ---------- 2FA ---------- */
+function renderTfa(){const s=$("#tfaSwitch");s.setAttribute("aria-checked",S.tfa);$("#tfaBadge").textContent=S.tfa?"On":"Off";$("#tfaBadge").className="badge"+(S.tfa?" ok":"")}
+(function qr(){const N=29,svg=$("#qr");let seed=7,r=()=>(seed=(seed*1103515245+12345)&0x7fffffff)/0x7fffffff,out='<rect width="29" height="29" fill="#fff"/>';
+  const finder=(x,y)=>'<path fill="#000" fill-rule="evenodd" d="M'+x+' '+y+'h7v7h-7z M'+(x+1)+' '+(y+1)+'v5h5v-5z"/><rect fill="#000" x="'+(x+2)+'" y="'+(y+2)+'" width="3" height="3"/>';
+  const inF=(x,y)=>(x<8&&y<8)||(x>N-9&&y<8)||(x<8&&y>N-9);
+  for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!inF(x,y)&&r()>.5)out+='<rect x="'+x+'" y="'+y+'" width="1" height="1" fill="#000"/>';
+  svg.innerHTML=out+finder(0,0)+finder(N-7,0)+finder(0,N-7)})();
+$("#tfaSwitch").addEventListener("click",async()=>{
+  if(!S.tfa){$("#tfaCode").value="";setErr("tfaCode");$("#dlgTfa").showModal();$("#tfaCode").focus()}
+  else if(await confirmDlg("Turn off two-factor authentication?","Your account will be protected by your password alone, which is less secure.","Turn off",true)){S.tfa=false;renderTfa();toast("Two-factor authentication turned off.")}});
+$("#tfaCancel").addEventListener("click",()=>$("#dlgTfa").close());
+$("#tfaCode").addEventListener("input",e=>{e.target.value=e.target.value.replace(/\D/g,"");setErr("tfaCode")});
+$("#tfaForm").addEventListener("submit",e=>{e.preventDefault();const v=$("#tfaCode").value;
+  if(v.length!==6){setErr("tfaCode","Enter the 6-digit code.");return}
+  if(v!=="123456"){setErr("tfaCode","That code didn't work. Check the app and try again.");return}
+  $("#dlgTfa").close();S.tfa=true;renderTfa();toast("Two-factor authentication is on.")});
+
+/* ---------- sessions ---------- */
+const ICON={laptop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>',phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>'};
+function renderSessions(){const ul=$("#sessions");ul.textContent="";
+  const sorted=[...S.sessions].sort((a,b)=>(b.current?1:0)-(a.current?1:0)||a.mins-b.mins);
+  for(const s of sorted){const li=document.createElement("li");
+    li.innerHTML='<div class="dev">'+ICON[s.type]+'</div><div class="info"><strong></strong><span></span></div>';
+    const strong=li.querySelector("strong");strong.textContent=s.device;
+    if(s.current){const b=document.createElement("span");b.className="badge ok";b.textContent="This device";strong.appendChild(b)}
+    li.querySelector(".info span").textContent=s.loc+" · "+ago(s.mins);
+    if(!s.current){const b=document.createElement("button");b.type="button";b.className="btn sm";b.textContent="Sign out";b.setAttribute("aria-label","Sign out "+s.device);
+      b.addEventListener("click",()=>{S.sessions=S.sessions.filter(x=>x.id!==s.id);renderSessions();toast("Signed out of "+s.device+".");$("#signOutOthers").disabled?$("#sessions").focus():ul.querySelector("button").focus()});li.appendChild(b)}
+    ul.appendChild(li)}
+  if(S.sessions.length<=1){const p=document.createElement("li");p.className="empty";p.textContent="No other sessions. You're only signed in on this device."; ul.appendChild(p)}
+  $("#signOutOthers").disabled=S.sessions.length<=1}
+$("#signOutOthers").addEventListener("click",async()=>{const n=S.sessions.length-1;
+  if(await confirmDlg("Sign out all other sessions?",n+(n===1?" device":" devices")+" will be signed out immediately. You'll stay signed in here.","Sign out "+n+(n===1?" session":" sessions"),false)){S.sessions=S.sessions.filter(s=>s.current);renderSessions();toast("Signed out of "+n+(n===1?" other session.":" other sessions."))}});
+
+/* ---------- delete ---------- */
+$("#deleteBtn").addEventListener("click",()=>{$("#delUser").textContent=S.profile.username;$("#delPhotos").textContent=S.photos;$("#delConfirm").value="";$("#delOk").disabled=true;$("#dlgDel").showModal()});
+$("#delCancel").addEventListener("click",()=>$("#dlgDel").close());
+$("#delConfirm").addEventListener("input",e=>{$("#delOk").disabled=e.target.value.trim().toLowerCase().replace(/^@/,"")!==S.profile.username});
+$("#delForm").addEventListener("submit",e=>{e.preventDefault();if($("#delOk").disabled)return;
+  $("#dlgDel").close();$("#byeMsg").textContent="@"+S.profile.username+" and all its photos, comments and followers have been removed. A confirmation was sent to "+S.profile.email+".";
+  document.body.classList.add("deleted");document.title="Account deleted · Lumio";window.scrollTo(0,0);$("#restart").focus()});
+$("#restart").addEventListener("click",()=>{S=SAMPLE();document.body.classList.remove("deleted");document.title="Settings · Lumio";init();window.scrollTo(0,0);toast("Welcome back! Demo data restored.")});
+
+/* dialogs: close on backdrop click */
+document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{if(e.target===d)d.close()}));
+
+function init(){loadForm();renderAvatar();renderNotif();renderTfa();renderSessions();$("#pwForm").reset();$("#meter").style.width="0"}
+init();
+})();
+</script>
+</body>
+</html>

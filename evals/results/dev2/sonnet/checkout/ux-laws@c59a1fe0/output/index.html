@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · Fernwick</title>
+<style>
+:root{
+  --bg:#f7f1e3; --paper:#fffdf7; --ink:#26331f; --muted:#5a604b; --line:#ddd3bb;
+  --leaf:#2f5d3a; --leaf-dark:#234a2d; --leaf-soft:#e3ebd3; --clay:#b4552f; --err:#a3301a; --err-bg:#fbebe4;
+  --r:12px;
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px;
+  --t1:14px; --t2:16px; --t3:18px; --t4:22px; --t5:30px; --t6:38px;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--t2)/1.5 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.2;margin:0;color:var(--leaf-dark)}
+h1{font-size:var(--t5)} h2{font-size:var(--t4)} h3{font-size:var(--t3)}
+p{margin:0}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:2px;border-radius:6px}
+[tabindex="-1"]:focus{outline:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+header.top{background:var(--leaf-dark);color:#f7f1e3}
+.top-in{max-width:1080px;margin:0 auto;padding:var(--s3) var(--s4);display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
+.brand{display:flex;align-items:center;gap:var(--s2);font:700 var(--t4)/1 var(--serif);letter-spacing:.02em}
+.brand svg{width:30px;height:30px}
+.secure{font-size:var(--t1);color:#dfe8cf}
+.cart-btn{min-height:44px;padding:0 var(--s3);background:transparent;color:#f7f1e3;border:1.5px solid #9db38d;border-radius:var(--r);font:600 var(--t1)/1 var(--sans);cursor:pointer}
+.cart-btn:hover{background:#2f5d3a}
+.cart-btn:focus-visible{outline-color:#f7f1e3}
+
+main{max-width:1080px;margin:0 auto;padding:var(--s5) var(--s4) var(--s6)}
+ol.steps{list-style:none;margin:0 0 var(--s5);padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
+.steps li{position:relative;border-top:4px solid var(--line);padding-top:var(--s2);font-size:var(--t1);color:var(--muted)}
+.steps li.done{border-color:var(--leaf)}
+.steps li.cur{border-color:var(--clay);color:var(--ink);font-weight:700}
+.steps .st{display:flex;align-items:center;gap:var(--s2);min-height:44px;padding:0;background:none;border:0;font:inherit;color:inherit;text-align:left}
+.steps button.st{cursor:pointer;color:var(--leaf-dark);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.steps .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;border:1.5px solid currentColor}
+.steps .done .n{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.steps .cur .n{background:var(--clay);border-color:var(--clay);color:#fff}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:var(--s5);align-items:start}
+.layout.single{grid-template-columns:minmax(0,720px);justify-content:center}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+.lead{color:var(--muted);margin-top:var(--s2)}
+.step-head{margin-bottom:var(--s4)}
+section[hidden]{display:none}
+
+/* cart */
+.items{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:88px minmax(0,1fr) auto auto;gap:var(--s1) var(--s3);align-items:center;padding:var(--s3) 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:0;padding-top:0}
+.thumb{grid-row:span 2;width:88px;height:88px;border-radius:10px;overflow:hidden}
+.thumb svg{display:block;width:100%;height:100%}
+.iname{font:700 var(--t3)/1.25 var(--serif)}
+.imeta{color:var(--muted);font-size:var(--t1)}
+.qty{display:flex;align-items:center;border:1.5px solid #9a9a80;border-radius:var(--r);background:#fff;width:max-content}
+.qty button{flex:none;width:44px;height:44px;border:0;background:transparent;font-size:var(--t4);line-height:1;color:var(--leaf-dark);cursor:pointer;border-radius:10px}
+.qty button:hover{background:var(--leaf-soft)}
+.qty input[type=text]{flex:none;width:44px;min-height:44px;padding:0;border:0;border-radius:0;height:44px;border:0;text-align:center;font:600 var(--t2) var(--sans);background:transparent;color:var(--ink);-moz-appearance:textfield;padding:0}
+.qty input:focus-visible{outline-offset:-3px}
+.qwrap{display:flex;flex-direction:column;gap:var(--s1)}
+.qhint{font-size:var(--t1);color:var(--muted)}
+.qhint.warn{color:var(--err);font-weight:600}
+.line{font-weight:700;min-width:72px;text-align:right}
+.linkbtn{min-height:44px;padding:0 var(--s2);background:none;border:0;color:var(--leaf-dark);font:600 var(--t1) var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer;border-radius:8px}
+.linkbtn:hover{color:var(--clay)}
+.item .rm{justify-self:end}
+.removed{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s2);padding:var(--s2) var(--s3);margin:var(--s3) 0;border:1.5px dashed #9a9a80;border-radius:var(--r);background:var(--bg)}
+.empty{text-align:center;padding:var(--s5) var(--s3)}
+.empty svg{width:96px;height:96px;margin-bottom:var(--s3)}
+.empty p{color:var(--muted);margin:var(--s2) 0 var(--s4)}
+
+/* summary */
+aside.summary{position:sticky;top:var(--s3)}
+.summary h2{font-size:var(--t4);margin-bottom:var(--s3)}
+.mini{list-style:none;margin:0 0 var(--s3);padding:0 0 var(--s3);border-bottom:1px solid var(--line);display:grid;gap:var(--s3)}
+.mini li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:var(--s3);align-items:center;font-size:var(--t1)}
+.mini .thumb{width:48px;height:48px;grid-row:auto;border-radius:8px}
+.mini b{display:block;font-weight:600;font-size:var(--t2)}
+.mini span{color:var(--muted)}
+dl.tot{margin:0;display:grid;grid-template-columns:1fr auto;gap:var(--s2) 0}
+dl.tot dt{color:var(--muted)} dl.tot dd{margin:0;padding-left:var(--s3);text-align:right;font-variant-numeric:tabular-nums}
+dl.tot .grand,dl.tot dd.grand{border-top:1px solid var(--line);padding-top:var(--s3);margin-top:var(--s1);color:var(--ink);font:700 var(--t3)/1.2 var(--serif)}
+dl.tot dd.grand{font-size:var(--t4)}
+.freeship{margin-top:var(--s3);padding:var(--s2) var(--s3);background:var(--leaf-soft);border-radius:10px;font-size:var(--t1);color:var(--leaf-dark)}
+.summary .btn{margin-top:var(--s4)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:52px;padding:0 var(--s4);border-radius:var(--r);border:2px solid var(--leaf);background:var(--leaf);color:#fff;font:700 var(--t2)/1 var(--sans);cursor:pointer;width:100%}
+.btn:hover{background:var(--leaf-dark);border-color:var(--leaf-dark)}
+.btn.ghost{background:transparent;color:var(--leaf-dark);width:auto}
+.btn.ghost:hover{background:var(--leaf-soft)}
+.btn[aria-busy="true"]{cursor:progress;opacity:.9}
+.spin{width:18px;height:18px;border:3px solid #ffffff66;border-top-color:#fff;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.actions{display:flex;flex-direction:column-reverse;gap:var(--s3);margin-top:var(--s4)}
+@media(min-width:560px){.actions{flex-direction:row;justify-content:space-between;align-items:center}.actions .btn:not(.ghost){width:auto;min-width:240px}}
+
+/* forms */
+form{display:grid;gap:var(--s4)}
+.f{display:grid;gap:var(--s2)}
+label,legend{font-weight:600;font-size:var(--t1)}
+legend{padding:0;margin-bottom:var(--s2)}
+.opt{font-weight:400;color:var(--muted)}
+.hint{font-size:var(--t1);color:var(--muted)}
+input[type=text],input[type=email],input[type=tel],select{width:100%;min-height:48px;padding:0 var(--s3);font:var(--t2) var(--sans);color:var(--ink);background:#fff;border:1.5px solid #8c8c74;border-radius:var(--r)}
+select{appearance:auto}
+input::placeholder{color:#6d715f}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--err);border-width:2px;background:var(--err-bg)}
+.err{display:none;font-size:var(--t1);font-weight:600;color:var(--err)}
+.err.on{display:flex;gap:var(--s2);align-items:flex-start}
+.err.on::before{content:"!";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--err);color:#fff;font-size:12px;line-height:18px;text-align:center}
+.pair{align-items:start;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:var(--s3)}
+.pair.p3{grid-template-columns:1fr 1fr}
+@media(max-width:480px){.pair{grid-template-columns:1fr}}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.cards{display:grid;gap:var(--s3)}
+.opt-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s3);align-items:center;padding:var(--s3);min-height:64px;background:#fff;border:1.5px solid #8c8c74;border-radius:var(--r);cursor:pointer;font-weight:400}
+.opt-card:has(input:checked){border-color:var(--leaf);background:var(--leaf-soft);box-shadow:0 0 0 1px var(--leaf)}
+.opt-card:has(input:focus-visible){outline:3px solid var(--leaf);outline-offset:2px}
+.opt-card input{width:22px;height:22px;accent-color:var(--leaf);margin:0}
+.opt-card b{display:block;font-size:var(--t2)}
+.opt-card small{color:var(--muted);font-size:var(--t1)}
+.opt-card .pr{font-weight:700}
+.tag{display:inline-block;margin-left:var(--s2);padding:1px var(--s2);border-radius:20px;background:var(--leaf);color:#fff;font-size:13px;font-weight:700}
+.banner{display:none;padding:var(--s3);border:1.5px solid var(--err);background:var(--err-bg);border-radius:var(--r);color:#5e1c0d}
+.banner.on{display:block}
+.banner b{display:block;color:var(--err);margin-bottom:var(--s1)}
+.demo{font-size:var(--t1);color:var(--muted);padding:var(--s2) var(--s3);border-left:4px solid var(--clay);background:var(--bg);border-radius:0 8px 8px 0}
+.demo code{font:600 var(--t1) ui-monospace,Consolas,monospace;color:var(--ink)}
+.cardbox{display:grid;gap:var(--s4)}
+input.mono{font-family:ui-monospace,Consolas,monospace;letter-spacing:.04em}
+
+/* done */
+.done-hero{text-align:center;padding:var(--s3) 0 var(--s4)}
+.done-hero svg{width:88px;height:88px;margin-bottom:var(--s3)}
+.ordno{display:inline-block;margin-top:var(--s3);padding:var(--s2) var(--s4);border:2px dashed var(--leaf);border-radius:var(--r);background:var(--leaf-soft);font:700 var(--t4)/1.3 ui-monospace,Consolas,monospace;color:var(--leaf-dark);letter-spacing:.05em;overflow-wrap:anywhere}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin:var(--s4) 0;padding:var(--s4) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.meta h2{font:700 var(--t1) var(--sans);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:var(--s2)}
+.meta p{overflow-wrap:anywhere}
+@media(max-width:560px){.meta{grid-template-columns:1fr}}
+.done-actions{display:flex;flex-direction:column-reverse;gap:var(--s3);margin-top:var(--s4)}
+@media(min-width:560px){.done-actions{flex-direction:row;justify-content:space-between;align-items:center}.done-actions .btn:not(.ghost){width:auto;min-width:220px}}
+
+@media(max-width:900px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  aside.summary{position:static}
+  h1{font-size:var(--t4)}
+}
+@media(max-width:640px){
+  main{padding:var(--s4) var(--s3) var(--s5)}
+  .top-in{padding:var(--s3)}
+  .secure{display:none}
+  .panel{padding:var(--s3)}
+  .item{grid-template-columns:72px minmax(0,1fr)}
+  .thumb{width:72px;height:72px;grid-row:span 1}
+  .item .qwrap{grid-column:1/-1}
+  .item .line{grid-column:1;text-align:left}
+  .item .rm{grid-column:2;grid-row:auto}
+  .item .row3{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:var(--s3)}
+}
+@media(max-width:480px){.steps .st{flex-direction:column;align-items:flex-start;gap:var(--s1);justify-content:flex-start;padding-top:var(--s1)}.steps li{min-width:0}.steps .st{font-size:13px;width:100%}}
+.bump{animation:bump .35s ease}@keyframes bump{from{background:var(--leaf-soft);color:var(--leaf-dark)}to{background:transparent}}
+.qlabel{font-size:var(--t1);font-weight:600}
+@media(prefers-reduced-motion:reduce){.spin{animation-duration:2s}}
+@media print{header.top,ol.steps,.done-actions{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V13" stroke="#cfe0b8" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M16 15C16 8 11 5 4 5c0 7 4 10 12 10Z" fill="#9db38d"/><path d="M16 19c0-6 4-9 12-9 0 6-4 9-12 9Z" fill="#cfe0b8"/></svg>
+      Fernwick
+    </div>
+    <span class="secure">Secure checkout</span>
+    <button type="button" class="cart-btn" id="cartBtn">Cart</button>
+  </div>
+</header>
+
+<main>
+  <ol class="steps" id="steps" aria-label="Checkout progress"></ol>
+  <div class="sr" role="status" aria-live="polite" id="live"></div>
+
+  <div class="layout" id="layout">
+    <div>
+      <!-- 1 CART -->
+      <section id="s1" aria-labelledby="h1">
+        <div class="panel">
+          <div class="step-head">
+            <h1 id="h1" tabindex="-1">Your cart</h1>
+            <p class="lead" id="cartLead"></p>
+          </div>
+          <div id="cartBody"></div>
+        </div>
+      </section>
+
+      <!-- 2 SHIPPING -->
+      <section id="s2" aria-labelledby="h2" hidden>
+        <div class="panel">
+          <div class="step-head">
+            <h1 id="h2" tabindex="-1">Where should we send it?</h1>
+            <p class="lead">We pack every plant by hand and ship it in a ventilated box.</p>
+          </div>
+          <form id="shipForm" novalidate>
+            <div class="f">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Maren Lindqvist">
+              <div class="err" id="name-err"></div>
+            </div>
+            <div class="f">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="you@example.com">
+              <span class="hint" id="email-h">We send your order confirmation and tracking link here.</span>
+              <div class="err" id="email-err"></div>
+            </div>
+            <div class="f">
+              <label for="street">Street address</label>
+              <input type="text" id="street" name="street" autocomplete="street-address" placeholder="e.g. Lindenallee 14">
+              <div class="err" id="street-err"></div>
+            </div>
+            <div class="pair">
+              <div class="f">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" autocomplete="address-level2">
+                <div class="err" id="city-err"></div>
+              </div>
+              <div class="f">
+                <label for="postal">Postal code</label>
+                <input type="text" id="postal" name="postal" autocomplete="postal-code" inputmode="text">
+                <span class="hint" id="postal-h"></span>
+                <div class="err" id="postal-err"></div>
+              </div>
+            </div>
+            <div class="f">
+              <label for="country">Country</label>
+              <select id="country" name="country" autocomplete="country"></select>
+            </div>
+            <fieldset>
+              <legend>Delivery option</legend>
+              <div class="cards" id="delivery"></div>
+            </fieldset>
+            <div class="actions">
+              <button type="button" class="btn ghost" data-back="1">Back to cart</button>
+              <button type="submit" class="btn">Continue to payment</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 3 PAYMENT -->
+      <section id="s3" aria-labelledby="h3" hidden>
+        <div class="panel">
+          <div class="step-head">
+            <h1 id="h3" tabindex="-1">Payment</h1>
+            <p class="lead">Your card is charged once, when you press the pay button.</p>
+          </div>
+          <form id="payForm" novalidate>
+            <div class="banner" id="payBanner" role="alert" tabindex="-1"></div>
+            <div class="f">
+              <label for="cc">Card number</label>
+              <input type="text" class="mono" id="cc" name="cc" autocomplete="cc-number" inputmode="numeric" placeholder="1234 5678 9012 3456">
+              <div class="err" id="cc-err"></div>
+            </div>
+            <div class="pair p3">
+              <div class="f">
+                <label for="exp">Expiry</label>
+                <input type="text" class="mono" id="exp" name="exp" autocomplete="cc-exp" inputmode="numeric" placeholder="MM/YY">
+                <span class="hint">Month and year, e.g. 08/28</span>
+                <div class="err" id="exp-err"></div>
+              </div>
+              <div class="f">
+                <label for="cvc">CVC</label>
+                <input type="text" class="mono" id="cvc" name="cvc" autocomplete="cc-csc" inputmode="numeric" placeholder="123">
+                <span class="hint">3 digits on the back</span>
+                <div class="err" id="cvc-err"></div>
+              </div>
+            </div>
+            <div class="f">
+              <label for="cname">Name on card</label>
+              <input type="text" id="cname" name="cname" autocomplete="cc-name" placeholder="As printed on the card">
+              <div class="err" id="cname-err"></div>
+            </div>
+            <p class="demo">Demo shop: no real payment is made. Use <code>4242 4242 4242 4242</code> with any future expiry. <code>4000 0000 0000 0002</code> simulates a declined card.</p>
+            <div class="actions">
+              <button type="button" class="btn ghost" data-back="2">Back to shipping</button>
+              <button type="submit" class="btn" id="payBtn"></button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- 4 DONE -->
+      <section id="s4" aria-labelledby="h4" hidden>
+        <div class="panel" id="doneBody"></div>
+      </section>
+    </div>
+
+    <aside class="summary panel" id="summary" aria-label="Order summary"></aside>
+  </div>
+</main>
+
+<script>
+(function(){
+'use strict';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=c=>new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'}).format(c/100);
+
+const TAX=0.08, FREE_FROM=7500, STD=490, EXP=990;
+const SAMPLE=()=>[
+  {id:'monstera',name:'Monstera deliciosa',size:'Medium · 60 cm in a 17 cm nursery pot',price:3400,qty:1,max:6,kind:'monstera',bg:'#e3ebd3'},
+  {id:'snake',name:'Snake plant ‘Laurentii’',size:'Small · 35 cm in a 12 cm pot',price:1850,qty:1,max:10,kind:'snake',bg:'#f1e4c8'},
+  {id:'pilea',name:'Chinese money plant',size:'Small · 20 cm in a 10 cm pot',price:1450,qty:2,max:10,kind:'pilea',bg:'#dfe9e4'},
+  {id:'pot',name:'Terracotta pot with saucer',size:'18 cm diameter · unglazed',price:1290,qty:1,max:10,kind:'pot',bg:'#f2dccb'}
+];
+const COUNTRIES={
+  DE:{n:'Germany',re:/^\d{5}$/,h:'5 digits, e.g. 50667'},
+  AT:{n:'Austria',re:/^\d{4}$/,h:'4 digits, e.g. 1010'},
+  NL:{n:'Netherlands',re:/^\d{4}\s?[A-Z]{2}$/,h:'4 digits and 2 letters, e.g. 1011 AB'},
+  FR:{n:'France',re:/^\d{5}$/,h:'5 digits, e.g. 75004'},
+  GB:{n:'United Kingdom',re:/^[A-Z]{1,2}\d[A-Z\d]?\s?\d[A-Z]{2}$/,h:'e.g. SW1A 1AA'},
+  US:{n:'United States',re:/^\d{5}(-\d{4})?$/,h:'5 digits, e.g. 94103'}
+};
+const DELIV={
+  standard:{n:'Standard',days:[3,5],price:STD,note:'Most popular'},
+  express:{n:'Express',days:[1,2],price:EXP}
+};
+
+const S={step:1,items:SAMPLE(),removed:{},notes:{},delivery:'standard',order:null,paid:false};
+
+/* ---------- illustrations (inline SVG) ---------- */
+function art(kind,bg){
+  const pot=(c,r)=>'<path d="M26 54h28l-3 18H29Z" fill="'+c+'"/><rect x="24" y="50" width="32" height="6" rx="2" fill="'+r+'"/>';
+  let g='';
+  if(kind==='monstera') g=pot('#b4552f','#9a4423')+'<path d="M40 52V30" stroke="#2f5d3a" stroke-width="2.4"/><path d="M40 30c-14 0-20-8-18-18 12-2 20 4 18 18Z" fill="#2f5d3a"/><path d="M40 36c12-2 18-10 16-18-10-1-18 5-16 18Z" fill="#437a4f"/><path d="M40 46c-9 0-14-5-14-12 8-1 14 4 14 12Z" fill="#234a2d"/><path d="M30 20l6 6M52 24l-6 6" stroke="#e3ebd3" stroke-width="1.6"/>';
+  if(kind==='snake') g=pot('#d9c49a','#c2ab7a')+'<path d="M32 52 28 14l7 36Z" fill="#2f5d3a"/><path d="M38 52 38 8l5 44Z" fill="#437a4f"/><path d="M45 52l8-36 1 36Z" fill="#234a2d"/><path d="M34 50l-6-30M44 50l6-26" stroke="#d8c870" stroke-width="1.6" fill="none"/>';
+  if(kind==='pilea') g=pot('#8a9a86','#6f806b')+'<path d="M40 52V36M40 46l-12-12M40 44l13-10" stroke="#437a4f" stroke-width="2" fill="none"/><circle cx="40" cy="30" r="10" fill="#4d8a58"/><circle cx="26" cy="31" r="8" fill="#2f5d3a"/><circle cx="55" cy="30" r="8.5" fill="#5f9c69"/>';
+  if(kind==='pot') g='<ellipse cx="40" cy="70" rx="22" ry="4" fill="#a8613f"/><path d="M22 34h36l-5 34H27Z" fill="#c4683f"/><rect x="19" y="26" width="42" height="10" rx="3" fill="#d27a4f"/><ellipse cx="40" cy="27" rx="19" ry="3" fill="#6b3a22"/>';
+  return '<svg viewBox="0 0 80 80" role="img" aria-hidden="true"><rect width="80" height="80" fill="'+bg+'"/>'+g+'</svg>';
+}
+const leafArt='<svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e3ebd3"/><path d="M48 78V44" stroke="#2f5d3a" stroke-width="4" stroke-linecap="round"/><path d="M48 50C48 30 36 22 18 22c0 20 10 28 30 28Z" fill="#437a4f"/><path d="M48 60c0-16 10-24 30-24 0 16-10 24-30 24Z" fill="#2f5d3a"/></svg>';
+const checkArt='<svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#2f5d3a"/><path d="M28 50l14 14 26-30" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+/* ---------- money ---------- */
+function active(){return S.items.filter(i=>!S.removed[i.id])}
+function calc(items,delivery){
+  const sub=items.reduce((a,i)=>a+i.price*i.qty,0);
+  let ship=0;
+  if(sub>0) ship=delivery==='express'?EXP:(sub>=FREE_FROM?0:STD);
+  const tax=Math.round(sub*TAX);
+  return {sub,ship,tax,total:sub+ship+tax};
+}
+function count(){return active().reduce((a,i)=>a+i.qty,0)}
+function say(t){const l=$('#live');l.textContent='';setTimeout(()=>l.textContent=t,30)}
+
+/* ---------- stepper ---------- */
+const NAMES=['Cart','Shipping','Payment','Done'];
+function renderSteps(){
+  $('#steps').innerHTML=NAMES.map((n,i)=>{
+    const k=i+1, done=k<S.step, cur=k===S.step;
+    const num=done?'&#10003;':k;
+    const inner='<span class="n" aria-hidden="true">'+num+'</span>'+n+(done?'<span class="sr"> (completed)</span>':'');
+    const body=(done&&S.step<4)?'<button type="button" class="st" data-goto="'+k+'">'+inner+'</button>':'<span class="st">'+inner+'</span>';
+    return '<li class="'+(done?'done':cur?'cur':'')+'"'+(cur?' aria-current="step"':'')+'>'+body+'</li>';
+  }).join('');
+  const cb=$('#cartBtn'); const n=count();
+  cb.textContent='Cart ('+n+')'; cb.hidden=S.step===4;
+}
+
+/* ---------- cart ---------- */
+function renderCart(focusKey){
+  const body=$('#cartBody'), act=active(), n=count();
+  $('#cartLead').textContent=act.length?n+(n===1?' item':' items')+' · change quantities or remove what you don’t need.':'';
+  if(!S.items.length||(!act.length&&!Object.keys(S.removed).length)){
+    body.innerHTML='<div class="empty">'+leafArt+'<h2>Your cart is empty</h2><p>Nothing here yet. This is a demo, so you can load the sample plants again.</p><button type="button" class="btn" style="max-width:320px" data-act="refill">Reload sample cart</button></div>';
+    return;
+  }
+  let h='<ul class="items">';
+  S.items.forEach(i=>{
+    if(S.removed[i.id]){
+      h+='<li class="removed"><span><b>'+esc(i.name)+'</b> removed from your cart.</span><button type="button" class="linkbtn" data-act="undo" data-id="'+i.id+'">Undo<span class="sr"> removing '+esc(i.name)+'</span></button></li>';
+      return;
+    }
+    const note=S.notes[i.id];
+    h+='<li class="item"><div class="thumb">'+art(i.kind,i.bg)+'</div>'
+     +'<div><div class="iname">'+esc(i.name)+'</div><div class="imeta">'+esc(i.size)+'</div><div class="imeta">'+eur(i.price)+' each</div></div>'
+     +'<div class="qwrap"><label class="qlabel" for="q-'+i.id+'">Quantity</label><div class="qty" role="group" aria-label="Quantity of '+esc(i.name)+'">'
+       +'<button type="button" data-act="dec" data-id="'+i.id+'" aria-label="Decrease quantity of '+esc(i.name)+'">&minus;</button>'
+       +'<input type="text" inputmode="numeric" autocomplete="off" id="q-'+i.id+'" data-qty="'+i.id+'" value="'+i.qty+'" aria-label="Quantity of '+esc(i.name)+'">'
+       +'<button type="button" data-act="inc" data-id="'+i.id+'" aria-label="Increase quantity of '+esc(i.name)+'">+</button></div>'
+       +'<span class="qhint'+(note?' warn':'')+'" id="qh-'+i.id+'">'+(note?esc(note):'Max '+i.max+' per order')+'</span></div>'
+     +'<div class="line" aria-label="Line total">'+eur(i.price*i.qty)+'</div>'
+     +'<button type="button" class="linkbtn rm" data-act="rm" data-id="'+i.id+'">Remove<span class="sr"> '+esc(i.name)+'</span></button>'
+     +'</li>';
+  });
+  h+='</ul>';
+  if(!act.length) h+='<p class="lead" style="margin-top:var(--s3)">Your cart has no items right now. Undo a removal above to bring one back.</p>';
+  body.innerHTML=h;
+  if(focusKey){
+    const [a,id]=focusKey.split(':');
+    const el=a==='qty'?body.querySelector('[data-qty="'+id+'"]'):body.querySelector('[data-act="'+a+'"][data-id="'+id+'"]');
+    if(el) el.focus(); else{const f=body.querySelector('[data-act="undo"],[data-qty],button');if(f&&focusKey.indexOf('rm')===0)f.focus()}
+  }
+}
+function setQty(id,raw,focusKey){
+  const it=S.items.find(i=>i.id===id); if(!it) return;
+  let q=parseInt(String(raw).replace(/\D/g,''),10); let note='';
+  if(isNaN(q)||q<1){ q=1; note='Minimum is 1. Use Remove to take it out.'; }
+  if(q>it.max){ q=it.max; note='Only '+it.max+' available, so we set it to '+it.max+'.'; }
+  it.qty=q; S.notes[id]=note;
+  const inp=document.querySelector('[data-qty="'+id+'"]');
+  if(inp){const li=inp.closest('.item');inp.value=q;li.querySelector('.line').textContent=eur(it.price*q);
+    const h=document.getElementById('qh-'+id);h.textContent=note||('Max '+it.max+' per order');h.classList.toggle('warn',!!note);
+    li.querySelector('.line').classList.remove('bump');void li.offsetWidth;li.querySelector('.line').classList.add('bump');}
+  else renderCart(focusKey);
+  renderSummary(); renderSteps();
+  say(it.name+' quantity '+q+(note?'. '+note:''));
+}
+
+/* ---------- summary ---------- */
+function renderSummary(){
+  const el=$('#summary'), act=active(), t=calc(act,S.delivery);
+  if(S.step===4){el.hidden=true;return}
+  el.hidden=false;
+  let h='<h2>Order summary</h2>';
+  if(S.step>1&&act.length){
+    h+='<ul class="mini">'+act.map(i=>'<li><div class="thumb">'+art(i.kind,i.bg)+'</div><div><b>'+esc(i.name)+'</b><span>Qty '+i.qty+'</span></div><span>'+eur(i.price*i.qty)+'</span></li>').join('')+'</ul>';
+  }
+  const dl=DELIV[S.delivery];
+  h+='<dl class="tot"><dt>Subtotal</dt><dd>'+eur(t.sub)+'</dd>'
+    +'<dt>Shipping ('+dl.n.toLowerCase()+')</dt><dd>'+(t.sub&&!t.ship?'Free':eur(t.ship))+'</dd>'
+    +'<dt>Tax (8%)</dt><dd>'+eur(t.tax)+'</dd>'
+    +'<dt class="grand">Total</dt><dd class="grand">'+eur(t.total)+'</dd></dl>';
+  if(S.delivery==='standard'&&t.sub>0){
+    h+=t.sub>=FREE_FROM?'<p class="freeship">Standard shipping is free on orders over '+eur(FREE_FROM)+'.</p>'
+      :'<p class="freeship">Add '+eur(FREE_FROM-t.sub)+' more for free standard shipping.</p>';
+  }
+  if(S.step===1&&act.length) h+='<button type="button" class="btn" data-act="tosship">Continue to shipping</button>';
+  el.innerHTML=h;
+}
+
+/* ---------- navigation ---------- */
+function go(n,silent){
+  S.step=n;
+  for(let k=1;k<=4;k++) $('#s'+k).hidden=k!==n;
+  $('#layout').classList.toggle('single',n===4);
+  renderSteps(); renderSummary();
+  if(n===1) renderCart();
+  if(n===3) $('#payBtn').textContent='Pay '+eur(calc(active(),S.delivery).total);
+  if(!silent){
+    window.scrollTo(0,0);
+    const h=$('#h'+n); if(h) h.focus();
+    say('Step '+n+' of 4: '+NAMES[n-1]);
+  }
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  if(b.dataset.goto) return go(+b.dataset.goto);
+  if(b.dataset.back) return go(+b.dataset.back);
+  if(b.id==='cartBtn') return go(1);
+  const a=b.dataset.act, id=b.dataset.id;
+  if(a==='tosship') return go(2);
+  if(a==='refill'){S.items=SAMPLE();S.removed={};S.notes={};renderCart();renderSummary();renderSteps();$('#cartBody').querySelector('button')?.focus();return}
+  if(a==='inc'){const it=S.items.find(i=>i.id===id);return setQty(id,it.qty+1,'inc:'+id)}
+  if(a==='dec'){const it=S.items.find(i=>i.id===id);
+    if(it.qty<=1){S.notes[id]='Minimum is 1. Use Remove to take it out.';renderCart('dec:'+id);say(S.notes[id]);return}
+    return setQty(id,it.qty-1,'dec:'+id)}
+  if(a==='rm'){S.removed[id]=true;delete S.notes[id];renderCart('rm:'+id);renderSummary();renderSteps();
+    const it=S.items.find(i=>i.id===id);say(it.name+' removed. Undo is available.');
+    const u=$('#cartBody').querySelector('[data-act="undo"][data-id="'+id+'"]'); if(u) u.focus(); return}
+  if(a==='undo'){delete S.removed[id];renderCart('rm:'+id);renderSummary();renderSteps();
+    const r=$('#cartBody').querySelector('[data-act="rm"][data-id="'+id+'"]'); if(r) r.focus(); say('Item restored.');return}
+});
+$('#cartBody').addEventListener('change',e=>{
+  const id=e.target.dataset&&e.target.dataset.qty; if(id) setQty(id,e.target.value,'qty:'+id);
+});
+$('#cartBody').addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.dataset&&e.target.dataset.qty){e.preventDefault();setQty(e.target.dataset.qty,e.target.value,'qty:'+e.target.dataset.qty)}
+});
+
+/* ---------- shipping form ---------- */
+const sel=$('#country');
+sel.innerHTML=Object.keys(COUNTRIES).map(k=>'<option value="'+k+'">'+COUNTRIES[k].n+'</option>').join('');
+sel.value='DE';
+function pcHint(){$('#postal-h').textContent=COUNTRIES[sel.value].h}
+pcHint();
+function dayStr(add){
+  const d=new Date(); let n=0; while(n<add){d.setDate(d.getDate()+1);const w=d.getDay();if(w!==0&&w!==6)n++}
+  return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+}
+function eta(k){const d=DELIV[k].days;return dayStr(d[0])+' – '+dayStr(d[1])}
+function renderDelivery(){
+  const sub=calc(active(),'standard').sub;
+  $('#delivery').innerHTML=Object.keys(DELIV).map(k=>{
+    const d=DELIV[k]; const price=k==='standard'&&sub>=FREE_FROM?'Free':eur(d.price);
+    return '<label class="opt-card"><input type="radio" name="delivery" value="'+k+'"'+(S.delivery===k?' checked':'')+'>'
+      +'<span><b>'+d.n+(d.note?'<span class="tag">'+d.note+'</span>':'')+'</b><small>Arrives '+eta(k)+'</small></span><span class="pr">'+price+'</span></label>';
+  }).join('');
+}
+renderDelivery();
+$('#delivery').addEventListener('change',e=>{if(e.target.name==='delivery'){S.delivery=e.target.value;renderSummary()}});
+sel.addEventListener('change',()=>{pcHint();if($('#postal').value)checkField('postal')});
+
+function setErr(id,msg){
+  const f=document.getElementById(id), e=document.getElementById(id+'-err'); if(!e) return !msg;
+  const hintId=id==='email'?'email-h':id==='postal'?'postal-h':'';
+  e.textContent=msg; e.classList.toggle('on',!!msg);
+  if(msg){f.setAttribute('aria-invalid','true');f.setAttribute('aria-describedby',(hintId?hintId+' ':'')+id+'-err')}
+  else{f.removeAttribute('aria-invalid');if(hintId)f.setAttribute('aria-describedby',hintId);else f.removeAttribute('aria-describedby')}
+  return !msg;
+}
+const V={
+  name:v=>v.trim().length<2?'Enter your full name, e.g. Maren Lindqvist.':(/\s/.test(v.trim())?'':'Add your last name too, so the courier can find you.'),
+  email:v=>!v.trim()?'Enter your email address so we can send the confirmation.':(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())?'':'This email looks incomplete. It should look like name@example.com.'),
+  street:v=>v.trim().length<4?'Enter your street and house number, e.g. Lindenallee 14.':(/\d/.test(v)?'':'Add the house number, e.g. Lindenallee 14.'),
+  city:v=>v.trim().length<2?'Enter your city.':'',
+  postal:v=>{const c=COUNTRIES[sel.value];const p=v.trim().toUpperCase();return !p?'Enter your postal code.':(c.re.test(p)?'':'This doesn’t match a '+c.n+' postal code. Format: '+c.h.replace(/^.*?, e\.g\. /,'e.g. ').replace(/^e\.g\. /,'e.g. ')+'.')},
+  cname:v=>v.trim().length<2?'Enter the name exactly as printed on the card.':''
+};
+function checkField(id){return setErr(id,V[id]($('#'+id).value))}
+['name','email','street','city','postal'].forEach(id=>{
+  const el=$('#'+id);
+  el.addEventListener('blur',()=>{if(el.value.trim()||el.hasAttribute('aria-invalid'))checkField(id)});
+  el.addEventListener('input',()=>{if(el.hasAttribute('aria-invalid'))checkField(id)});
+});
+$('#shipForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  $('#email').value=$('#email').value.trim().toLowerCase();
+  let first=null;
+  ['name','email','street','city','postal'].forEach(id=>{if(!checkField(id)&&!first)first=$('#'+id)});
+  if(first){first.focus();say('Please fix the highlighted fields.');return}
+  const c=$('#cname'); if(!c.value.trim()) c.value=$('#name').value.trim();
+  go(3);
+});
+
+/* ---------- payment ---------- */
+const cc=$('#cc'), exp=$('#exp'), cvc=$('#cvc');
+function keepCaret(el,fmt){
+  const pos=el.selectionStart, before=el.value.slice(0,pos).replace(/\D/g,'').length;
+  el.value=fmt(el.value);
+  let seen=0,np=0; while(np<el.value.length&&seen<before){if(/\d/.test(el.value[np]))seen++;np++}
+  try{el.setSelectionRange(np,np)}catch(_){}
+}
+const fmtCc=v=>v.replace(/\D/g,'').slice(0,19).replace(/(.{4})/g,'$1 ').trim();
+const fmtExp=v=>{let d=v.replace(/\D/g,'').slice(0,4);if(d.length>=2&&d[0]>'1')d='0'+d;if(d.length>=3)return d.slice(0,2)+'/'+d.slice(2);return d};
+cc.addEventListener('input',()=>{keepCaret(cc,fmtCc);if(cc.hasAttribute('aria-invalid'))checkPay('cc')});
+exp.addEventListener('input',()=>{keepCaret(exp,fmtExp);if(exp.hasAttribute('aria-invalid'))checkPay('exp')});
+cvc.addEventListener('input',()=>{cvc.value=cvc.value.replace(/\D/g,'').slice(0,4);if(cvc.hasAttribute('aria-invalid'))checkPay('cvc')});
+function luhn(n){let s=0,alt=false;for(let i=n.length-1;i>=0;i--){let d=+n[i];if(alt){d*=2;if(d>9)d-=9}s+=d;alt=!alt}return s%10===0}
+const P={
+  cc:v=>{const n=v.replace(/\D/g,'');return !n?'Enter the number on the front of your card.':(n.length<13?'That’s '+n.length+' digits. Card numbers have 13 to 19, so check for a missing digit.':(luhn(n)?'':'This number doesn’t look right. Check each digit against your card.'))},
+  exp:v=>{
+    const m=v.trim().match(/^(\d{1,2})\s*[\/\-.]?\s*(\d{2}|\d{4})$/);
+    if(!v.trim())return 'Enter the expiry date shown on your card.';
+    if(!m)return 'Use month and year, like 08/28.';
+    const mm=+m[1]; let yy=+m[2]; if(yy<100)yy+=2000;
+    if(mm<1||mm>12)return 'The month must be between 01 and 12.';
+    const now=new Date(); if(yy<now.getFullYear()||(yy===now.getFullYear()&&mm<now.getMonth()+1))return 'This card has expired. Try another card.';
+    return '';
+  },
+  cvc:v=>!v?'Enter the 3 digits on the back of your card.':(v.length<3?'The CVC has 3 digits (4 on some cards). You entered '+v.length+'.':''),
+  cname:V.cname
+};
+function checkPay(id){return setErr(id,P[id]($('#'+id).value))}
+['cc','exp','cvc','cname'].forEach(id=>{
+  const el=$('#'+id);
+  el.addEventListener('blur',()=>{
+    if(id==='exp'){const m=el.value.match(/^(\d)\/?(\d{2})$/);if(m)el.value='0'+m[1]+'/'+m[2]}
+    if(el.value.trim()||el.hasAttribute('aria-invalid'))checkPay(id);
+  });
+  if(id==='cname')el.addEventListener('input',()=>{if(el.hasAttribute('aria-invalid'))checkPay(id)});
+});
+let paying=false;
+$('#payForm').addEventListener('submit',e=>{
+  e.preventDefault(); if(paying) return;
+  const ban=$('#payBanner'); ban.classList.remove('on');
+  let first=null;
+  ['cc','exp','cvc','cname'].forEach(id=>{if(!checkPay(id)&&!first)first=$('#'+id)});
+  if(first){first.focus();say('Please fix the highlighted fields.');return}
+  const btn=$('#payBtn'), label=btn.textContent;
+  paying=true; btn.setAttribute('aria-busy','true'); btn.innerHTML='<span class="spin" aria-hidden="true"></span>Processing payment…';
+  say('Processing payment');
+  const digits=cc.value.replace(/\D/g,'');
+  setTimeout(()=>{
+    paying=false; btn.removeAttribute('aria-busy'); btn.textContent=label;
+    if(digits==='4000000000000002'){
+      ban.innerHTML='<b>Your card was declined.</b>Nothing has been charged and your cart is safe. Check the details or try a different card.';
+      ban.classList.add('on'); ban.focus(); return;
+    }
+    finish(digits);
+  },1400);
+});
+function finish(digits){
+  const items=active().map(i=>({...i}));
+  const t=calc(items,S.delivery);
+  const rnd=Array.from({length:6},()=>Math.floor(Math.random()*10)).join('');
+  S.order={no:'FW-'+rnd,items,t,delivery:S.delivery,
+    name:$('#name').value.trim(),email:$('#email').value,street:$('#street').value.trim(),city:$('#city').value.trim(),
+    postal:$('#postal').value.trim().toUpperCase(),country:COUNTRIES[sel.value].n,last4:digits.slice(-4)};
+  renderDone(); go(4);
+}
+function renderDone(){
+  const o=S.order, d=DELIV[o.delivery];
+  $('#doneBody').innerHTML=
+   '<div class="done-hero">'+checkArt+'<h1 id="h4" tabindex="-1">Thank you, '+esc(o.name.split(/\s+/)[0])+'. Your order is placed.</h1>'
+   +'<p class="lead">A confirmation is on its way to '+esc(o.email)+'.</p><div class="ordno" aria-label="Order number">'+o.no+'</div></div>'
+   +'<ul class="mini" style="border-top:1px solid var(--line);padding-top:var(--s4)">'+o.items.map(i=>'<li><div class="thumb">'+art(i.kind,i.bg)+'</div><div><b>'+esc(i.name)+'</b><span>'+esc(i.size)+' · Qty '+i.qty+'</span></div><span>'+eur(i.price*i.qty)+'</span></li>').join('')+'</ul>'
+   +'<dl class="tot"><dt>Subtotal</dt><dd>'+eur(o.t.sub)+'</dd><dt>Shipping ('+d.n.toLowerCase()+')</dt><dd>'+(o.t.ship?eur(o.t.ship):'Free')+'</dd><dt>Tax (8%)</dt><dd>'+eur(o.t.tax)+'</dd><dt class="grand">Total paid</dt><dd class="grand">'+eur(o.t.total)+'</dd></dl>'
+   +'<div class="meta"><div><h2>Delivering to</h2><p>'+esc(o.name)+'<br>'+esc(o.street)+'<br>'+esc(o.postal)+' '+esc(o.city)+'<br>'+esc(o.country)+'</p></div>'
+   +'<div><h2>Delivery</h2><p>'+d.n+'<br>Arrives '+eta(o.delivery)+'</p><h2 style="margin-top:var(--s3)">Paid with</h2><p>Card ending in '+o.last4+'</p></div></div>'
+   +'<p class="lead">Unpack your plants within 48 hours and give them bright, indirect light. Keep this order number for any questions.</p>'
+   +'<div class="done-actions"><button type="button" class="btn ghost" id="printBtn">Print summary</button><button type="button" class="btn" id="newBtn">Continue shopping</button></div>';
+  $('#printBtn').onclick=e=>{const b=e.currentTarget;b.textContent='Opening print dialog…';setTimeout(()=>{window.print();b.textContent='Print summary'},60)};
+  $('#newBtn').onclick=()=>{
+    S.items=SAMPLE();S.removed={};S.notes={};S.delivery='standard';S.order=null;
+    ['name','email','street','city','postal','cc','exp','cvc','cname'].forEach(id=>{const f=$('#'+id);f.value='';setErr(id,'')});
+    $('#payBanner').classList.remove('on');
+    renderDelivery(); go(1);
+  };
+}
+
+go(1,true);
+})();
+</script>
+</body>
+</html>

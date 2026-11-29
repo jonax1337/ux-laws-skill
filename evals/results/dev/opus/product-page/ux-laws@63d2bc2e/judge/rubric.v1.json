@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The rust-filled `.btn-primary` is used only for \"Add to cart · €189.00\" on the page and for \"Checkout\" in the drawer; the related-product \"Add to cart\" buttons and \"Continue shopping\" use the quieter outlined `.btn`."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "Size starts as \"· not selected\" (`state.size` is null) and no size option is marked as recommended; the \"most people take M/L\" advice is hidden inside the collapsed size guide."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each colour option shows its name plus \"All sizes\", \"Only S/M\" or \"Sold out\", and each size option shows torso range plus \"In stock\", \"Only 3 left\" or \"Sold out in Ember\" with a dashed, struck-through disabled style, before any click."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size sit in fieldsets with legends and 26px between groups versus 10px gaps between options, and every content section (Description, Specifications, Shipping & returns, Customer reviews, Goes well with) has an h2 and a top border."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends echo the choice (\"Colour · Moss\"), the added message and cart lines name the variant (\"Moss · M/L · €189.00 each\"), and the undo strip names the removed item."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1, colour defaults to the first one in stock, and nothing is asked twice anywhere in the flow."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The quantity change handler strips non-digits with `replace(/\\D/g,\"\")` and clamps to the allowed range instead of rejecting the input."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The quantity field shows \"Max. 10 per order\" (or \"You can add up to N\") under the stepper before anyone types, and the size fieldset explains that sizes follow back length."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Submitting without a size shows \"Please choose a size. Not sure? Open the size guide below.\" inside the size fieldset, outlines the options in red and keeps the other choices in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart turns the button into \"✓ Added to cart\", shows an \"Added: 1 × Ridge 38, Moss, M/L\" status, bumps the badge and opens the drawer, and Checkout disables itself with \"Placing order…\"."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows \"Your cart is empty\" with \"Pick a colour and size… then press Add to cart\", and an empty review filter shows \"No reviews with this rating yet\" with a \"Show all reviews\" button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Checkout is a single click from the cart drawer to a confirmation, with no multi-step flow that would need a step indicator."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "After checkout the drawer shows \"Thanks — order placed\" with an FJ- order number, the lines, the total and an estimated delivery date, plus a \"Continue shopping\" button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove in the cart shows a \"Removed 1 × Ridge 38 (Moss · M/L).\" status with an Undo button that puts the line back in its original position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native `<dialog>` opened with showModal, so Escape closes it, and it also has a × \"Close cart\" button, backdrop-click close and \"Continue shopping\"."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Options are native radios inside labels, quantity uses buttons and an input, reviews use native selects, the cart is a real dialog, and all header and jump links point to existing anchors."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows a standard shop product page (gallery left, buy box right, details, reviews with a rating histogram, cross-sells, slide-in mini cart) with shopper wording like \"Only 3 left\" and \"Wrong size? We swap it for free\"."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has four colours, three sizes with sold-out combinations in `STOCK`, €189, quantity, a working mini cart with change/remove and a subtotal, description, specs, shipping/returns, eight rated reviews and four related products, all using in-memory data."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both the desktop and mobile screenshots show a finished, aligned layout with no overlap or clipping; on desktop the Glacier swatch simply wraps to a second row."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, rugged product page with clear option states, a fully working mini cart with undo, and complete sample content. The main gap is that no size is preselected or marked as recommended, and the demo confirmation's \"Total paid\" and \"sent to your email\" lines contradict its note that this is a demo where no payment was taken.",
+  "costUsd": 0.343998
+}

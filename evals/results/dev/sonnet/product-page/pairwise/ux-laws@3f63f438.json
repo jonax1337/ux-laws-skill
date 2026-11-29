@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@3f63f438",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B is quicker to use and harder to get wrong: the cart opens on its own after you add something, the quantity control is labelled and shows a running line total, the colour buttons list which sizes are left, there's a torso-size guide and jump links to each section, and the touch targets are larger. A looks a bit more rugged with its slab headings and bold colour gallery, but B covers the request more fully with a working demo checkout, an undo inside the cart and rated related products, so B is the one to ship.",
+      "costUsd": 0.4456882
+    },
+    {
+      "A": "ux-laws@3f63f438",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A opens the mini cart as soon as something is added, so shoppers see their items and subtotal right away; it also lists which sizes are left under each colour, has inline undo, keeps the header with the cart in view while scrolling, and ends checkout with an order confirmation. B looks more polished, with its slab headings, bolder colour placeholders and a sold-out marker on the colour swatches, but it only shows a short pop-up message when you add an item and its checkout is a dead end, so A covers the request better and is the safer one to ship.",
+      "costUsd": 0.4448118
+    }
+  ]
+}

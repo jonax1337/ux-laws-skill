@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@63d2bc2e",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B keeps the promo code next to the live total, puts a short hint under each field, shows seat counts and the workshop overlap up front, and adds a sticky mobile total bar plus useful extras after booking (copy code, calendar export, earlier tickets); A works correctly and handles workshop conflicts well, but its step headings sit awkwardly on the panel borders. B's polished terminal-style hero, its ticket with a tear-off stub and its friendlier error messages feel more finished, though its fixed mobile bar can briefly cover a section heading.",
+      "costUsd": 0.3794672
+    },
+    {
+      "A": "ux-laws@63d2bc2e",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A keeps the promo code, the running total, form errors and the Register button together in one sticky summary, and on mobile it adds a sticky total bar; B leaves the total and button at the very bottom of the phone layout and puts the promo code in a separate step. A also looks more finished, with clear helper text, seat counts and a richer ticket screen (copy booking code, add to calendar, earlier tickets), while B's 'STEP' legends break out of their panel borders and its ticket calls the amount 'Total paid' even though nothing is charged.",
+      "costUsd": 0.3818296
+    }
+  ]
+}

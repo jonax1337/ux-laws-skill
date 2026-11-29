@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "\"Save profile\" is the only filled button on the settings page; \"Change photo\", \"Change password\", \"Sign out all other sessions\" and \"Delete account…\" use outline styles, the per-row \"Sign out\" buttons are ghost buttons, and the goodbye screen has a single filled \"Restart the demo\" button."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "All ten notification switches and the 2FA switch start in a set state from the sample data (for example Comments email and push on, Likes off), so the user never faces an empty choice."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each notification row shows its name, a description and labeled Email/Push columns with visible on/off switches, and 2FA carries an \"Off\"/\"On\" pill next to its switch."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Profile, Notifications, Security and Delete account each have an h2 and their own card; Security is split into Password, Two-factor and Active sessions cards; fields are 20px apart inside a card and sections are 48px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The delete dialog title reads \"Delete @lena.frames permanently?\" and its body lists the photo, album and follower counts; \"Sign out all\" names the devices it will sign out; the goodbye page repeats the account name and what was deleted."
+    },
+    "no-redundant-entry": {
+      "answer": "no",
+      "evidence": "The change-password form asks for the new password twice (pwVal.conf: \"Type the new password again\") even though it already has a \"show passwords\" toggle (#pw-show), so the second entry is redundant."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "normalized() trims and lowercases the email, strips a leading @ and lowercases the username, collapses spaces in the display name; the 2FA code drops spaces and dashes (replace(/[\\s-]/g,'')); the delete confirmation is trimmed, case-insensitive and ignores a leading @."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Hints sit under the fields before anyone types: the username rule (\"3–30 letters, numbers, periods or underscores\"), the bio limit with a live 77 / 160 counter, the photo types and 5 MB limit, and email usage."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setError() puts the message under its own field and marks it aria-invalid without clearing it, and the messages are specific, for example \"@x is already taken. Try … @x.photo\", \"Use at least 10 characters. You have 7.\" or \"Your bio is N characters too long\"."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "busy() disables the button and shows a spinner (\"Saving…\", \"Updating…\", \"Verifying…\", \"Deleting account…\"); after that, profile-status shows \"Profile saved\", notif-status names the switch that changed, and toasts confirm session sign-outs and 2FA changes."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "renderSessions() shows #sess-empty when no other sessions remain; the bio is optional and has a counter and hint."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The only multi-step flow, 2FA setup, labels its steps with .steps text and moves from #tfa-step1 (scan or enter the key, verify the code) to #tfa-step2 (backup codes)."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "showGoodbye() says \"Your account has been deleted\" and lists the account, what was deleted, the date, a DEL- reference number to keep and where the receipt was sent, then offers a next action."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Signing out one session and discarding profile changes both offer Undo in a toast; \"Sign out all\" opens a dialog that names the devices with a \"Sign out 3 sessions\" button; deletion needs the username typed into a dialog titled \"Delete @lena.frames permanently?\"; turning off 2FA has \"Turn off\"/\"Keep it on\" buttons."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Every overlay is a native <dialog> opened with showModal(), so Escape closes it, and each has a cancel button (#confirm-cancel, #tfa-cancel, #delete-keep); the inline password form has #pw-cancel."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Section navigation uses anchor links, actions use <button>, the toggles are checkboxes with role=switch labeled by row and column, and every button has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "A left section nav with stacked setting cards, a notification matrix with Email and Push columns, a session list marked \"This device\" and a red danger zone at the bottom follow common account-settings layouts, and the copy is plain user language."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Type comes from --fs-sm to --fs-2xl tokens, buttons share a 44px min-height and 8px radius, inputs are all 44px, cards share --r with 24px padding, and the switches line up under the Email and Push columns."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to Lumio (\"Street and film photographer in Leipzig\", \"Your best-performing photos… every Monday\"), and the photo, album and follower counts appear only to show what deletion removes."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All requested parts are present and work on in-memory state S: the profile fields with avatar swap via FileReader, the 5×2 notification switches, password change, 2FA, the session list with single and bulk sign-out, and account deletion leading to a goodbye screen."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png the horizontal section nav cuts off the last tab as \"Delete ac\" at the right edge, with no hint that the strip scrolls."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a thorough, well-built settings screen: errors are specific, input is accepted tolerantly, risky actions have undo or named confirmations, and account deletion ends on a real goodbye page with a reference number. The weak points are the clipped mobile tab strip and a confirm-password field that is redundant next to the show-password toggle. Part of the markup (the fields and dialogs) was missing from index.html, so I judged those parts from the screenshots and the script.",
+  "costUsd": 0.43533120000000003,
+  "replCalls": 7
+}

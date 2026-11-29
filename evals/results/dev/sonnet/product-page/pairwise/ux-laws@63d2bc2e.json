@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@63d2bc2e",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A preselects an in-stock size, shows the running price on the add button, moves you to an available size with a note when a colour/size combination is sold out, and lets you undo a removal from the cart, so buyers get through faster and make fewer mistakes; B makes you pick a size first, which only shows an error after you try to add. Both cover the full request, but A has a stronger slab-type outdoor look with scenic placeholders and a distinct icon for each related product, while B uses the same generic icon on all four related products and its controls stack more loosely on mobile.",
+      "costUsd": 0.4432802
+    },
+    {
+      "A": "ux-laws@63d2bc2e",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A makes shoppers pick a torso size on purpose, which matters for a pack where fit decides everything, and gives a clear message if they skip it. It also checks stock limits, has an undo for removed items and goes all the way to an order confirmation, while B picks size M for you, quietly removes an item when its quantity field is cleared, and only shows a 'not connected' toast at checkout. B looks better, with a richer illustration, a promo bar and breadcrumbs, but it mixes price formats (€189 next to 189,00 €), so A is the safer and more complete page to ship.",
+      "costUsd": 0.4472438
+    }
+  ]
+}

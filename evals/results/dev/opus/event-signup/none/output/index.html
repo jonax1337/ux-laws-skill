@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register · Northwind Dev Days 2027</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --panel: #ffffff;
+    --ink: #172033;
+    --muted: #5b6577;
+    --line: #dde1e8;
+    --brand: #2556d9;
+    --brand-ink: #ffffff;
+    --brand-soft: #e8eefc;
+    --accent: #12a37f;
+    --danger: #c22f3a;
+    --danger-soft: #fdecee;
+    --dark: #0f1729;
+    --radius: 12px;
+    --mono: ui-monospace, "SFMono-Regular", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.5; font-size: 16px; }
+  a { color: var(--brand); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header.site { background: var(--dark); color: #e6ebf5; padding: 28px 0 36px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 14px; color: #9fb3d9; }
+  .logo { width: 28px; height: 28px; border-radius: 7px; background: linear-gradient(135deg, #3b6cf0, #12a37f); display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 13px; }
+  header.site h1 { margin: 18px 0 6px; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.02em; color: #fff; }
+  header.site h1 .prompt { color: #12c99b; font-family: var(--mono); font-weight: 600; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 15px; color: #c3cde0; margin: 0; padding: 0; list-style: none; }
+  .meta li { display: flex; gap: 6px; align-items: center; }
+  .meta code { font-family: var(--mono); color: #8fe3c9; font-size: 13px; }
+
+  main { padding: 28px 0 60px; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
+  @media (max-width: 880px) { .layout { grid-template-columns: 1fr; } }
+
+  section.card, .summary { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  section.card + section.card { margin-top: 16px; }
+  .card h2 { margin: 0 0 4px; font-size: 19px; display: flex; align-items: baseline; gap: 10px; }
+  .step { font-family: var(--mono); font-size: 13px; color: var(--brand); font-weight: 600; }
+  .card .hint { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+
+  /* Tickets */
+  .tickets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; border: 0; padding: 0; margin: 0; }
+  @media (max-width: 620px) { .tickets { grid-template-columns: 1fr; } }
+  .option { position: relative; }
+  .option input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .option label { display: block; height: 100%; border: 1.5px solid var(--line); border-radius: 10px; padding: 14px; cursor: pointer; background: #fff; transition: border-color .15s, box-shadow .15s; }
+  .option label:hover { border-color: #aab6cc; }
+  .option input:checked + label { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+  .option input:focus-visible + label { outline: 3px solid var(--brand); outline-offset: 2px; }
+  .t-name { font-weight: 650; display: flex; justify-content: space-between; gap: 8px; }
+  .t-price { font-family: var(--mono); font-size: 20px; font-weight: 700; margin: 6px 0 4px; }
+  .t-desc { color: var(--muted); font-size: 14px; }
+  .check { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid #b7c0d0; flex: none; display: grid; place-items: center; }
+  .option input:checked + label .check { background: var(--brand); border-color: var(--brand); }
+  .option input:checked + label .check::after { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #fff; }
+  .note { margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: var(--brand-soft); font-size: 14px; color: #1d3a8a; }
+
+  /* Fields */
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
+  @media (max-width: 620px) { .grid2 { grid-template-columns: 1fr; } }
+  .field label, .field .label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 5px; }
+  .opt { font-weight: 400; color: var(--muted); }
+  input[type=text], input[type=email], select {
+    width: 100%; font: inherit; padding: 10px 12px; border: 1.5px solid #c9d0dc; border-radius: 8px; background: #fff; color: var(--ink);
+  }
+  input:focus, select:focus { outline: none; border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+  .field.invalid input, .field.invalid select { border-color: var(--danger); }
+  .field.invalid input:focus { box-shadow: 0 0 0 3px var(--danger-soft); }
+  .err { color: var(--danger); font-size: 13.5px; margin-top: 4px; min-height: 0; }
+  .err:empty { display: none; }
+
+  .sizes { display: flex; flex-wrap: wrap; gap: 8px; border: 0; padding: 0; margin: 0; }
+  .chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .chip { position: relative; }
+  .chip label { display: inline-block; min-width: 48px; text-align: center; padding: 8px 12px; border: 1.5px solid #c9d0dc; border-radius: 8px; cursor: pointer; font-family: var(--mono); font-size: 14px; background: #fff; }
+  .chip input:checked + label { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .chip input:focus-visible + label { outline: 3px solid var(--brand); outline-offset: 2px; }
+  fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+  legend { font-weight: 600; font-size: 14px; margin-bottom: 6px; padding: 0; }
+
+  /* Teammates */
+  #teamBox { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); }
+  #teamBox h3 { margin: 0 0 2px; font-size: 15px; }
+
+  /* Workshops */
+  .ws { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 14px; align-items: start; border: 1.5px solid var(--line); border-radius: 10px; padding: 14px; cursor: pointer; background: #fff; }
+  .ws + .ws { margin-top: 10px; }
+  .ws:hover { border-color: #aab6cc; }
+  .ws.on { border-color: var(--brand); box-shadow: 0 0 0 3px var(--brand-soft); }
+  .ws.blocked { background: #f7f8fa; cursor: not-allowed; }
+  .ws.blocked .ws-title, .ws.blocked .ws-desc { color: #8a93a3; }
+  .ws input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--brand); }
+  .ws-title { font-weight: 650; }
+  .ws-when { font-family: var(--mono); font-size: 13px; color: var(--brand); }
+  .ws-desc { color: var(--muted); font-size: 14px; }
+  .ws-price { font-family: var(--mono); font-weight: 700; white-space: nowrap; }
+  .ws-foot { grid-column: 2 / 4; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+  .clash { color: #9a5b00; font-weight: 600; }
+  .clash:empty { display: none; }
+  .tag { font-family: var(--mono); font-size: 12px; padding: 1px 7px; border-radius: 99px; background: #eef1f5; color: #3e4757; }
+  .tag.slot { background: #fff4e0; color: #8a5200; }
+
+  /* Promo */
+  .promo-row { display: flex; gap: 8px; }
+  .promo-row input { font-family: var(--mono); text-transform: uppercase; }
+  .ok { color: #0b7a5e; font-size: 14px; margin-top: 6px; font-weight: 600; display: flex; gap: 10px; align-items: center; }
+  .ok:empty { display: none; }
+
+  button { font: inherit; cursor: pointer; border-radius: 8px; }
+  .btn { padding: 10px 16px; border: 1.5px solid #c9d0dc; background: #fff; color: var(--ink); font-weight: 600; }
+  .btn:hover { border-color: #8f9bb0; }
+  .btn-primary { width: 100%; padding: 14px 16px; border: 0; background: var(--brand); color: var(--brand-ink); font-weight: 700; font-size: 16px; }
+  .btn-primary:hover { background: #1c47bd; }
+  .btn-primary[disabled] { opacity: .7; cursor: progress; }
+  .link { background: none; border: 0; padding: 0; color: var(--brand); text-decoration: underline; font-size: 14px; font-weight: 500; }
+  button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+
+  /* Summary */
+  .summary { position: sticky; top: 16px; }
+  .summary h2 { margin: 0 0 12px; font-size: 17px; }
+  .lines { list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+  .lines li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-bottom: 1px solid #eef0f4; }
+  .lines li span:last-child { font-family: var(--mono); white-space: nowrap; }
+  .lines .disc span:last-child { color: #0b7a5e; }
+  .lines .empty { color: var(--muted); }
+  .total { display: flex; justify-content: space-between; align-items: baseline; margin: 14px 0 4px; }
+  .total strong { font-size: 15px; }
+  .total output { font-family: var(--mono); font-size: 26px; font-weight: 700; }
+  .vat { color: var(--muted); font-size: 13px; margin: 0 0 16px; }
+  .fine { color: var(--muted); font-size: 12.5px; margin: 12px 0 0; }
+  .form-err { background: var(--danger-soft); color: var(--danger); border-radius: 8px; padding: 10px 12px; font-size: 14px; margin-bottom: 12px; }
+  .form-err:empty { display: none; }
+
+  /* Ticket view */
+  #confirmation { max-width: 760px; margin: 0 auto; }
+  #confirmation h2 { font-size: 26px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  #confirmation h2:focus { outline: none; }
+  .sub { color: var(--muted); margin: 0 0 22px; }
+  .ticket { display: grid; grid-template-columns: 1fr 210px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 23, 41, .08); }
+  @media (max-width: 620px) { .ticket { grid-template-columns: 1fr; } }
+  .t-main { padding: 24px; }
+  .t-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 16px; }
+  .t-badge { font-family: var(--mono); font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 99px; background: var(--brand-soft); color: var(--brand); text-transform: uppercase; letter-spacing: .05em; }
+  .t-attendee { font-size: 24px; font-weight: 700; margin: 0; }
+  .t-role { color: var(--muted); margin: 0 0 18px; }
+  .t-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 18px; margin: 0; }
+  .t-facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .t-facts dd { margin: 2px 0 0; font-weight: 600; font-size: 14.5px; }
+  .t-facts .full { grid-column: 1 / -1; }
+  .t-stub { background: var(--dark); color: #dfe6f3; padding: 24px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; border-left: 2px dashed #3a4762; text-align: center; }
+  @media (max-width: 620px) { .t-stub { border-left: 0; border-top: 2px dashed #3a4762; } }
+  .qr { background: #fff; padding: 8px; border-radius: 8px; width: 140px; height: 140px; }
+  .code-label { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #9fb3d9; }
+  .code { font-family: var(--mono); font-size: 19px; font-weight: 700; color: #fff; letter-spacing: .04em; }
+  .stub-btn { background: transparent; border: 1px solid #4a5878; color: #dfe6f3; padding: 6px 12px; font-size: 13px; }
+  .stub-btn:hover { border-color: #8fa3c8; }
+  .after { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .paid { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; font-size: 14.5px; }
+  .paid span:last-child { font-family: var(--mono); font-weight: 700; }
+  .next { margin-top: 22px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; font-size: 14.5px; }
+  .next h3 { margin: 0 0 6px; font-size: 16px; }
+  .next ul { margin: 0; padding-left: 20px; }
+  .next li + li { margin-top: 4px; }
+
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  [hidden] { display: none !important; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 20px 30px; font-family: var(--mono); }
+
+  @media print {
+    header.site, footer, .after, .next, .stub-btn, .sub { display: none !important; }
+    body { background: #fff; }
+    .ticket { box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand"><span class="logo" aria-hidden="true">N</span> northwind-dev-days <span aria-hidden="true">/</span> 2027</div>
+    <h1><span class="prompt" aria-hidden="true">&gt;_</span> Register for Northwind Dev Days</h1>
+    <ul class="meta">
+      <li>📅 <span>18–19 March 2027 &middot; workshops 17 March</span></li>
+      <li>📍 <span>Speicherhalle 7, Hamburg</span></li>
+      <li><code>~40 talks · 3 tracks · 600 devs</code></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- Registration form -->
+  <form id="regForm" novalidate>
+    <div class="layout">
+      <div>
+        <section class="card" aria-labelledby="h-ticket">
+          <h2 id="h-ticket"><span class="step">01</span> Choose your ticket</h2>
+          <p class="hint">All tickets include both conference days, lunch, coffee and the evening meetup on 18 March.</p>
+          <fieldset>
+            <legend class="sr-only">Ticket type</legend>
+            <div class="tickets" id="ticketOptions"></div>
+          </fieldset>
+          <div class="note" id="ticketNote" aria-live="polite"></div>
+
+          <div id="teamBox" hidden>
+            <h3>Your teammates <span class="opt">(optional)</span></h3>
+            <p class="hint">You are attendee 1. Add the other four email addresses now, or send them to us later — we'll email each person their own ticket.</p>
+            <div class="grid2" id="teamFields"></div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="h-you">
+          <h2 id="h-you"><span class="step">02</span> About you</h2>
+          <p class="hint">This is what goes on your badge. We'll send your ticket to this email address.</p>
+          <div class="grid2">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="e.g. Mira Hoffmann" aria-describedby="name-err">
+              <div class="err" id="name-err"></div>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="mira@example.com" aria-describedby="email-err">
+              <div class="err" id="email-err"></div>
+            </div>
+            <div class="field">
+              <label for="company">Company <span class="opt" id="companyOpt"></span></label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder="e.g. Hafenlogik GmbH" aria-describedby="company-err">
+              <div class="err" id="company-err"></div>
+            </div>
+            <div class="field">
+              <label for="job">Job title</label>
+              <input type="text" id="job" name="job" autocomplete="organization-title" placeholder="e.g. Backend Engineer" aria-describedby="job-err">
+              <div class="err" id="job-err"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="h-extras">
+          <h2 id="h-extras"><span class="step">03</span> T-shirt &amp; food</h2>
+          <p class="hint">Shirts are unisex, 100% organic cotton. Lunch is catered on both days.</p>
+          <div class="field" id="sizeField">
+            <fieldset aria-describedby="size-err">
+              <legend>T-shirt size</legend>
+              <div class="sizes" id="sizes"></div>
+            </fieldset>
+            <div class="err" id="size-err"></div>
+          </div>
+          <div class="grid2" style="margin-top:16px">
+            <div class="field">
+              <label for="diet">Dietary preference</label>
+              <select id="diet" name="diet">
+                <option value="none">No restrictions</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="glutenfree">Gluten-free</option>
+                <option value="lactosefree">Lactose-free</option>
+                <option value="halal">Halal</option>
+                <option value="other">Other / allergy</option>
+              </select>
+            </div>
+            <div class="field" id="dietOtherField" hidden>
+              <label for="dietOther">Tell us what you need</label>
+              <input type="text" id="dietOther" placeholder="e.g. nut allergy" aria-describedby="dietOther-err">
+              <div class="err" id="dietOther-err"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="h-ws">
+          <h2 id="h-ws"><span class="step">04</span> Add workshops <span class="opt" style="font-size:14px;font-weight:400">(optional)</span></h2>
+          <p class="hint">Hands-on sessions on 17 March, the day before the conference. Small groups, bring your laptop. The two afternoon workshops run at the same time, so you can pick one of them.</p>
+          <div id="workshops"></div>
+          <p class="hint" id="wsTeamHint" style="margin:12px 0 0" hidden>Workshop seats are per person and are booked for you (attendee 1). Teammates can add workshops later from their own ticket.</p>
+        </section>
+
+        <section class="card" aria-labelledby="h-promo">
+          <h2 id="h-promo"><span class="step">05</span> Promo code</h2>
+          <div class="field" id="promoField">
+            <label for="promo">Have a code? <span class="opt">(optional)</span></label>
+            <div class="promo-row">
+              <input type="text" id="promo" autocomplete="off" spellcheck="false" placeholder="e.g. DEVDAYS20" aria-describedby="promo-err promo-ok">
+              <button type="button" class="btn" id="applyPromo">Apply</button>
+            </div>
+            <div class="err" id="promo-err" role="alert"></div>
+            <div class="ok" id="promo-ok" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="summary" aria-labelledby="h-sum">
+        <h2 id="h-sum">Order summary</h2>
+        <ul class="lines" id="lines"></ul>
+        <div class="total"><strong>Total</strong><output id="total" aria-live="polite">€0.00</output></div>
+        <p class="vat">Incl. 19% VAT · invoice sent by email</p>
+        <div class="form-err" id="formErr" role="alert"></div>
+        <button type="submit" class="btn-primary" id="submitBtn">Register &amp; get ticket</button>
+        <p class="fine">Demo only — no payment is taken. Free cancellation until 18 February 2027; tickets can be transferred to a colleague any time.</p>
+      </aside>
+    </div>
+  </form>
+
+  <!-- Confirmation / ticket -->
+  <section id="confirmation" hidden aria-labelledby="confTitle">
+    <h2 id="confTitle" tabindex="-1">You're in! 🎉</h2>
+    <p class="sub" id="confSub"></p>
+    <article class="ticket" aria-label="Your ticket">
+      <div class="t-main">
+        <div class="t-top">
+          <div class="brand" style="color:var(--muted)"><span class="logo" aria-hidden="true">N</span> Northwind Dev Days 2027</div>
+          <span class="t-badge" id="tkType"></span>
+        </div>
+        <p class="t-attendee" id="tkName"></p>
+        <p class="t-role" id="tkRole"></p>
+        <dl class="t-facts">
+          <div><dt>Dates</dt><dd id="tkDates"></dd></div>
+          <div><dt>Venue</dt><dd>Speicherhalle 7, Hamburg</dd></div>
+          <div><dt>T-shirt</dt><dd id="tkShirt"></dd></div>
+          <div><dt>Food</dt><dd id="tkDiet"></dd></div>
+          <div class="full"><dt>Workshops · 17 March</dt><dd id="tkWs"></dd></div>
+          <div class="full" id="tkTeamRow" hidden><dt>Team</dt><dd id="tkTeam"></dd></div>
+        </dl>
+        <div class="paid"><span id="tkPaidLabel">Total paid</span><span id="tkPaid"></span></div>
+      </div>
+      <div class="t-stub">
+        <svg class="qr" id="qr" viewBox="0 0 25 25" aria-hidden="true" shape-rendering="crispEdges"></svg>
+        <div>
+          <div class="code-label">Booking code</div>
+          <div class="code" id="tkCode"></div>
+        </div>
+        <button type="button" class="stub-btn" id="copyCode">Copy code</button>
+        <span class="sr-only" id="copyStatus" aria-live="polite"></span>
+      </div>
+    </article>
+    <div class="after">
+      <button type="button" class="btn" id="printBtn">Print ticket</button>
+      <button type="button" class="btn" id="againBtn">Register someone else</button>
+    </div>
+    <div class="next">
+      <h3>What happens next</h3>
+      <ul>
+        <li>A confirmation and invoice would go to <strong id="tkEmail"></strong> (this is a demo, so nothing is sent).</li>
+        <li>Show your booking code or ticket at the registration desk to pick up your badge and shirt.</li>
+        <li id="tkStudentNote" hidden>Please bring a valid student ID — we check it at the desk.</li>
+        <li>Doors open at 08:30. Workshops on 17 March start on the 2nd floor.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>northwind-dev-days · made with ☕ in Hamburg · demo data only</footer>
+
+<script>
+(() => {
+  // ---------- In-memory "backend" ----------
+  const TICKETS = [
+    { id: 'standard', name: 'Standard', price: 24900, desc: 'One person, full access to both days.',
+      note: 'Standard ticket: one attendee, all talks, lunch and the evening meetup.' },
+    { id: 'student', name: 'Student', price: 9900, desc: 'For students in full-time education.',
+      note: 'Student ticket: please bring a valid student ID to the registration desk.' },
+    { id: 'team', name: 'Team of five', price: 99900, desc: 'Five people — saves €246 vs. Standard.',
+      note: 'Team ticket: five attendees from the same company. You can add your teammates below.' }
+  ];
+  const WORKSHOPS = [
+    { id: 'otel', title: 'Practical Observability with OpenTelemetry', lead: 'Lena Brandt · Platform Lead, Kontor Cloud',
+      when: '09:30–12:30', slot: 'am', seats: 14, desc: 'Instrument a small Go and Node service, wire up traces and metrics, and find a planted latency bug.' },
+    { id: 'ts', title: 'Type-safe APIs with TypeScript and Zod', lead: 'Jonah Okafor · Staff Engineer, Fleetmark',
+      when: '14:00–17:00', slot: 'pm', seats: 6, desc: 'Design an API contract once and share it between server, client and tests without drift.' },
+    { id: 'k8s', title: 'Kubernetes for the Rest of Us', lead: 'Sanna Virtanen · SRE, Nordlicht Energy',
+      when: '14:00–17:00', slot: 'pm', seats: 11, desc: 'Deploy, scale and debug a real app on a local cluster. No prior Kubernetes experience needed.' }
+  ];
+  const WS_PRICE = 7900;
+  const PROMOS = { DEVDAYS20: { pct: 20, label: '20% off' } };
+  const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL', 'No shirt'];
+  const DIETS = { none: 'No restrictions', vegetarian: 'Vegetarian', vegan: 'Vegan', glutenfree: 'Gluten-free',
+                  lactosefree: 'Lactose-free', halal: 'Halal', other: 'Other' };
+  const registrations = []; // fake database for this session
+
+  // ---------- State ----------
+  const state = { ticket: 'standard', workshops: new Set(), promo: null };
+  const $ = id => document.getElementById(id);
+  const fmt = new Intl.NumberFormat('en-IE', { style: 'currency', currency: 'EUR' });
+  const money = c => fmt.format(c / 100);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  // ---------- Render static options ----------
+  $('ticketOptions').innerHTML = TICKETS.map(t => `
+    <div class="option">
+      <input type="radio" name="ticket" id="t-${t.id}" value="${t.id}" ${t.id === state.ticket ? 'checked' : ''}>
+      <label for="t-${t.id}">
+        <span class="t-name">${t.name}<span class="check" aria-hidden="true"></span></span>
+        <div class="t-price">${money(t.price)}</div>
+        <div class="t-desc">${t.desc}</div>
+      </label>
+    </div>`).join('');
+
+  $('sizes').innerHTML = SIZES.map(s => {
+    const id = 'size-' + s.replace(/\s/g, '');
+    return `<div class="chip"><input type="radio" name="size" id="${id}" value="${s}"><label for="${id}">${s}</label></div>`;
+  }).join('');
+
+  $('teamFields').innerHTML = [2, 3, 4, 5].map(n => `
+    <div class="field">
+      <label for="mate${n}">Attendee ${n} email</label>
+      <input type="email" id="mate${n}" class="mate" placeholder="colleague${n - 1}@example.com" aria-describedby="mate${n}-err">
+      <div class="err" id="mate${n}-err"></div>
+    </div>`).join('');
+
+  function renderWorkshops() {
+    $('workshops').innerHTML = WORKSHOPS.map(w => `
+      <label class="ws" id="ws-${w.id}" for="cb-${w.id}">
+        <input type="checkbox" id="cb-${w.id}" value="${w.id}" aria-describedby="clash-${w.id} seats-${w.id}">
+        <div>
+          <div class="ws-title">${w.title}</div>
+          <div class="ws-when">17 Mar · ${w.when}</div>
+        </div>
+        <div class="ws-price">+${money(WS_PRICE)}</div>
+        <div class="ws-foot">
+          <span class="ws-desc" style="flex-basis:100%">${w.desc}</span>
+          <span>${w.lead}</span>
+          ${w.slot === 'pm' ? '<span class="tag slot">afternoon slot · pick one</span>' : ''}
+          <span class="tag" id="seats-${w.id}"></span>
+          <span class="clash" id="clash-${w.id}"></span>
+        </div>
+      </label>`).join('');
+    WORKSHOPS.forEach(w => $('cb-' + w.id).addEventListener('change', e => {
+      e.target.checked ? state.workshops.add(w.id) : state.workshops.delete(w.id);
+      update();
+    }));
+  }
+  renderWorkshops();
+
+  // ---------- Pricing ----------
+  function calc() {
+    const t = TICKETS.find(x => x.id === state.ticket);
+    const ws = WORKSHOPS.filter(w => state.workshops.has(w.id));
+    const subtotal = t.price + ws.length * WS_PRICE;
+    const discount = state.promo ? Math.round(subtotal * PROMOS[state.promo].pct / 100) : 0;
+    return { t, ws, subtotal, discount, total: subtotal - discount };
+  }
+
+  function update() {
+    const { t, ws, discount, total } = calc();
+
+    // ticket note + team-specific bits
+    $('ticketNote').textContent = t.note;
+    $('teamBox').hidden = t.id !== 'team';
+    $('wsTeamHint').hidden = t.id !== 'team';
+    $('companyOpt').textContent = t.id === 'team' ? '' : t.id === 'student' ? '(or university, optional)' : '(optional)';
+    $('company').placeholder = t.id === 'student' ? 'e.g. TU Hamburg' : 'e.g. Hafenlogik GmbH';
+
+    // workshops: seats + time-slot clashes
+    WORKSHOPS.forEach(w => {
+      const cb = $('cb-' + w.id), row = $('ws-' + w.id);
+      const clashWith = WORKSHOPS.find(o => o.id !== w.id && o.slot === w.slot && state.workshops.has(o.id));
+      const soldOut = w.seats <= 0;
+      const blocked = !cb.checked && (clashWith || soldOut);
+      cb.disabled = !!blocked;
+      row.classList.toggle('on', cb.checked);
+      row.classList.toggle('blocked', !!blocked);
+      $('clash-' + w.id).textContent = !cb.checked && clashWith
+        ? `Runs at the same time as “${clashWith.title}”. Untick that one to choose this instead.` : '';
+      $('seats-' + w.id).textContent = soldOut ? 'sold out' : `${w.seats} seat${w.seats === 1 ? '' : 's'} left`;
+    });
+
+    // summary
+    const items = [`<li><span>${t.name} ticket${t.id === 'team' ? ' (5 people)' : ''}</span><span>${money(t.price)}</span></li>`];
+    ws.forEach(w => items.push(`<li><span>Workshop: ${w.title}</span><span>${money(WS_PRICE)}</span></li>`));
+    if (state.promo) items.push(`<li class="disc"><span>Promo ${state.promo} (${PROMOS[state.promo].label})</span><span>−${money(discount)}</span></li>`);
+    $('lines').innerHTML = items.join('');
+    $('total').textContent = money(total);
+  }
+
+  // ---------- Promo ----------
+  function applyPromo({ silentIfEmpty = false } = {}) {
+    const raw = $('promo').value.trim().toUpperCase().replace(/\s+/g, '');
+    $('promo-err').textContent = '';
+    $('promoField').classList.remove('invalid');
+    if (!raw) {
+      if (!silentIfEmpty) setErr('promo', 'Enter a code first.');
+      return !silentIfEmpty ? false : true;
+    }
+    if (PROMOS[raw]) {
+      state.promo = raw;
+      $('promo').value = '';
+      $('promo-ok').innerHTML = `✓ ${raw} applied — ${PROMOS[raw].label} your order. <button type="button" class="link" id="removePromo">Remove</button>`;
+      $('removePromo').addEventListener('click', () => {
+        state.promo = null; $('promo-ok').innerHTML = ''; update(); $('promo').focus();
+      });
+      update();
+      return true;
+    }
+    setErr('promo', `“${raw}” isn't a valid code. Check for typos — codes look like DEVDAYS20.`);
+    return false;
+  }
+  $('applyPromo').addEventListener('click', () => applyPromo());
+  $('promo').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); applyPromo(); } });
+  $('promo').addEventListener('input', () => { $('promo-err').textContent = ''; $('promoField').classList.remove('invalid'); });
+
+  // ---------- Validation ----------
+  const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  function setErr(id, msg) {
+    const errEl = $(id + '-err');
+    errEl.textContent = msg || '';
+    const field = errEl.closest('.field');
+    field && field.classList.toggle('invalid', !!msg);
+    const input = $(id);
+    if (input && input.tagName !== 'DIV') input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    return !msg;
+  }
+  const rules = {
+    name: v => v.length < 2 ? 'Please enter your full name as it should appear on your badge.' : '',
+    email: v => {
+      if (!v) return 'We need an email address to send your ticket.';
+      if (!EMAIL_RE.test(v)) return 'That doesn\'t look like a full email address — e.g. mira@example.com.';
+      if (registrations.some(r => r.email.toLowerCase() === v.toLowerCase()))
+        return 'This email already has a ticket. Use a different address, or check your inbox for the existing booking.';
+      return '';
+    },
+    company: v => state.ticket === 'team' && !v ? 'Team tickets need a company name for the invoice.' : '',
+    job: v => !v ? 'Add your job title — it helps us match you with the right sessions. "Developer" is fine!' : '',
+    dietOther: v => $('diet').value === 'other' && !v ? 'Please tell us your dietary need or allergy.' : ''
+  };
+  const validateField = id => setErr(id, rules[id]($(id).value.trim()));
+  const touched = new Set();
+  Object.keys(rules).forEach(id => {
+    $(id).addEventListener('blur', () => { touched.add(id); validateField(id); });
+    $(id).addEventListener('input', () => { if (touched.has(id)) validateField(id); });
+  });
+
+  function validateMates() {
+    let ok = true;
+    const own = $('email').value.trim().toLowerCase();
+    const seen = new Set();
+    document.querySelectorAll('.mate').forEach(m => {
+      const v = m.value.trim().toLowerCase();
+      let msg = '';
+      if (v && !EMAIL_RE.test(v)) msg = 'Check this email address.';
+      else if (v && (v === own || seen.has(v))) msg = 'Each teammate needs a different email.';
+      if (v) seen.add(v);
+      if (!setErr(m.id, msg)) ok = false;
+    });
+    return ok;
+  }
+  document.querySelectorAll('.mate').forEach(m => m.addEventListener('blur', validateMates));
+
+  function validateSize() {
+    const ok = !!document.querySelector('input[name=size]:checked');
+    $('size-err').textContent = ok ? '' : 'Pick a T-shirt size, or “No shirt” if you\'d rather skip it.';
+    return ok;
+  }
+
+  // ---------- Events ----------
+  document.querySelectorAll('input[name=ticket]').forEach(r => r.addEventListener('change', e => {
+    state.ticket = e.target.value;
+    if (touched.has('company')) validateField('company');
+    update();
+  }));
+  document.querySelectorAll('input[name=size]').forEach(r => r.addEventListener('change', validateSize));
+  $('diet').addEventListener('change', () => {
+    const other = $('diet').value === 'other';
+    $('dietOtherField').hidden = !other;
+    if (other) $('dietOther').focus(); else setErr('dietOther', '');
+  });
+
+  // ---------- Booking code ----------
+  function makeCode() {
+    const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // no 0/O/1/I
+    const part = () => Array.from({ length: 4 }, () => A[Math.floor(Math.random() * A.length)]).join('');
+    let c;
+    do { c = `NWD27-${part()}-${part()}`; } while (registrations.some(r => r.code === c));
+    return c;
+  }
+
+  function drawQr(code) {
+    // Decorative pseudo-QR seeded from the booking code
+    let h = 2166136261;
+    for (const ch of code) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
+    const rnd = () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 1000) / 1000; };
+    const N = 25; let s = '';
+    const finder = (x, y) => `<rect x="${x}" y="${y}" width="7" height="7" fill="#0f1729"/><rect x="${x + 1}" y="${y + 1}" width="5" height="5" fill="#fff"/><rect x="${x + 2}" y="${y + 2}" width="3" height="3" fill="#0f1729"/>`;
+    const inFinder = (x, y) => (x < 8 && y < 8) || (x > N - 9 && y < 8) || (x < 8 && y > N - 9);
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++)
+      if (!inFinder(x, y) && rnd() > 0.52) s += `<rect x="${x}" y="${y}" width="1" height="1" fill="#0f1729"/>`;
+    $('qr').innerHTML = s + finder(0, 0) + finder(N - 7, 0) + finder(0, N - 7);
+  }
+
+  // ---------- Submit ----------
+  $('regForm').addEventListener('submit', e => {
+    e.preventDefault();
+    $('formErr').textContent = '';
+    Object.keys(rules).forEach(id => touched.add(id));
+
+    const results = [
+      ['name', validateField('name')],
+      ['email', validateField('email')],
+      ['company', validateField('company')],
+      ['job', validateField('job')],
+      ['size-XS', validateSize()],
+      ['dietOther', validateField('dietOther')],
+      ['mate2', state.ticket === 'team' ? validateMates() : true],
+      ['promo', applyPromo({ silentIfEmpty: true })]
+    ];
+    const firstBad = results.find(([, ok]) => !ok);
+    if (firstBad) {
+      let target = $(firstBad[0]);
+      if (firstBad[0] === 'mate2') target = document.querySelector('#teamBox [aria-invalid=true]') || target;
+      const n = results.filter(([, ok]) => !ok).length;
+      $('formErr').textContent = n === 1 ? 'One thing needs fixing before we can register you.' : `${n} things need fixing before we can register you.`;
+      target.focus();
+      target.scrollIntoView({ block: 'center' });
+      return;
+    }
+
+    // Final seat check against the in-memory store
+    const { t, ws, total, discount } = calc();
+    const full = ws.find(w => w.seats <= 0);
+    if (full) { $('formErr').textContent = `Sorry — “${full.title}” just sold out. Untick it to continue.`; update(); return; }
+
+    const btn = $('submitBtn');
+    btn.disabled = true; btn.textContent = 'Registering…';
+
+    setTimeout(() => { // simulate network latency
+      ws.forEach(w => w.seats--);
+      const size = document.querySelector('input[name=size]:checked').value;
+      const dietKey = $('diet').value;
+      const reg = {
+        code: makeCode(),
+        ticket: t, workshops: ws, total, discount, promo: state.promo,
+        name: $('name').value.trim(), email: $('email').value.trim(),
+        company: $('company').value.trim(), job: $('job').value.trim(),
+        size, diet: dietKey === 'other' ? $('dietOther').value.trim() : DIETS[dietKey],
+        mates: state.ticket === 'team' ? [...document.querySelectorAll('.mate')].map(m => m.value.trim()).filter(Boolean) : [],
+        createdAt: new Date().toISOString()
+      };
+      registrations.push(reg);
+      console.info('[demo db] registrations:', registrations);
+      showTicket(reg);
+      btn.disabled = false; btn.textContent = 'Register & get ticket';
+    }, 700);
+  });
+
+  function showTicket(r) {
+    $('regForm').hidden = true;
+    $('confirmation').hidden = false;
+    $('confSub').textContent = `Booking ${r.code} is confirmed. See you in Hamburg, ${r.name.split(' ')[0]}!`;
+    $('tkType').textContent = r.ticket.name;
+    $('tkName').textContent = r.name;
+    $('tkRole').textContent = [r.job, r.company].filter(Boolean).join(' · ');
+    $('tkDates').textContent = r.workshops.length ? '17–19 March 2027' : '18–19 March 2027';
+    $('tkShirt').textContent = r.size === 'No shirt' ? 'No shirt' : `Unisex ${r.size}`;
+    $('tkDiet').textContent = r.diet;
+    $('tkWs').innerHTML = r.workshops.length
+      ? r.workshops.map(w => `${esc(w.when)} — ${esc(w.title)}`).join('<br>') : 'None — you can add one later if seats are left.';
+    $('tkTeamRow').hidden = r.ticket.id !== 'team';
+    $('tkTeam').textContent = r.mates.length
+      ? `You + ${r.mates.join(', ')}${r.mates.length < 4 ? ` (${4 - r.mates.length} still to add)` : ''}`
+      : 'You + 4 teammates (send us their emails any time)';
+    $('tkPaidLabel').textContent = r.promo ? `Total paid (incl. ${r.promo}, −${money(r.discount)})` : 'Total paid';
+    $('tkPaid').textContent = money(r.total);
+    $('tkCode').textContent = r.code;
+    $('tkEmail').textContent = r.email;
+    $('tkStudentNote').hidden = r.ticket.id !== 'student';
+    drawQr(r.code);
+    window.scrollTo(0, 0);
+    $('confTitle').focus();
+  }
+
+  $('copyCode').addEventListener('click', async () => {
+    const code = $('tkCode').textContent;
+    try { await navigator.clipboard.writeText(code); $('copyCode').textContent = 'Copied ✓'; }
+    catch { $('copyCode').textContent = 'Select & copy above'; }
+    $('copyStatus').textContent = 'Booking code copied';
+    setTimeout(() => { $('copyCode').textContent = 'Copy code'; $('copyStatus').textContent = ''; }, 2000);
+  });
+  $('printBtn').addEventListener('click', () => window.print());
+
+  $('againBtn').addEventListener('click', () => {
+    // Fresh form, keeps the in-memory registrations & seat counts
+    $('regForm').reset();
+    state.ticket = 'standard'; state.workshops.clear(); state.promo = null;
+    $('promo-ok').innerHTML = '';
+    document.querySelectorAll('.err').forEach(el => el.textContent = '');
+    document.querySelectorAll('.invalid').forEach(el => el.classList.remove('invalid'));
+    document.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+    $('formErr').textContent = '';
+    $('dietOtherField').hidden = true;
+    touched.clear();
+    renderWorkshops();
+    update();
+    $('confirmation').hidden = true;
+    $('regForm').hidden = false;
+    window.scrollTo(0, 0);
+    $('t-standard').focus();
+  });
+
+  update();
+})();
+</script>
+</body>
+</html>

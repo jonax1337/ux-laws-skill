@@ -1,0 +1,2945 @@
+{
+  "url": "file:///<repo>/evals/results/dev/opus/event-signup/ux-laws@3f63f438/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 2070
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input \"standard\"",
+          "x": 121,
+          "y": 320.890625,
+          "w": 216.65625,
+          "h": 153,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"student\"",
+          "x": 349.65625,
+          "y": 320.890625,
+          "w": 216.671875,
+          "h": 153,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"team\"",
+          "x": 578.328125,
+          "y": 320.890625,
+          "w": 216.671875,
+          "h": 153,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#name",
+          "x": 121,
+          "y": 671.890625,
+          "w": 674,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#email",
+          "x": 121,
+          "y": 769.890625,
+          "w": 674,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#company",
+          "x": 121,
+          "y": 894.890625,
+          "w": 329,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#job",
+          "x": 466,
+          "y": 894.890625,
+          "w": 329,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input \"XS\"",
+          "x": 121,
+          "y": 1131.390625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input \"S\"",
+          "x": 185,
+          "y": 1131.390625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "input \"M\"",
+          "x": 249,
+          "y": 1131.390625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input \"L\"",
+          "x": 313,
+          "y": 1131.390625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"XL\"",
+          "x": 377,
+          "y": 1131.390625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input \"XXL\"",
+          "x": 441,
+          "y": 1131.390625,
+          "w": 57.640625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input \"No shirt\"",
+          "x": 506.640625,
+          "y": 1131.390625,
+          "w": 88.78125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input \"none\"",
+          "x": 121,
+          "y": 1254.390625,
+          "w": 331,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input \"vegetarian\"",
+          "x": 464,
+          "y": 1254.390625,
+          "w": 331,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input \"vegan\"",
+          "x": 121,
+          "y": 1314.390625,
+          "w": 331,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "input \"glutenfree\"",
+          "x": 464,
+          "y": 1314.390625,
+          "w": 331,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "input \"other\"",
+          "x": 121,
+          "y": 1374.390625,
+          "w": 331,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "input \"ws-perf\"",
+          "x": 121,
+          "y": 1595.390625,
+          "w": 674,
+          "h": 106,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "input \"ws-k8s\"",
+          "x": 121,
+          "y": 1749.390625,
+          "w": 674,
+          "h": 106,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "input \"ws-ai\"",
+          "x": 121,
+          "y": 1867.390625,
+          "w": 674,
+          "h": 106,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "input#promo",
+          "x": 869,
+          "y": 421.484375,
+          "w": 199.75,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button#applyPromo \"Apply\"",
+          "x": 1076.75,
+          "y": 421.484375,
+          "w": 82.25,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button#submitBtn \"Register · 249 EUR\"",
+          "x": 869,
+          "y": 607.484375,
+          "w": 290,
+          "h": 54,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"</> Northwind Dev Days\"",
+            "ratio": 17.504574448069945,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.prompt \"$\"",
+            "ratio": 11.758285425420505,
+            "sizePx": 42,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"$ register --2027\"",
+            "ratio": 17.504574448069945,
+            "sizePx": 42,
+            "bold": true
+          },
+          {
+            "desc": "p \"Two days of talks and hands-on workshops\"",
+            "ratio": 12.625002513869395,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"18–19 March 2027\"",
+            "ratio": 14.230586958051536,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Speicherhalle 7, Hamburg\"",
+            "ratio": 14.230586958051536,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"32 talks · 3 workshops\"",
+            "ratio": 14.230586958051536,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"01\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ticket \"Choose your ticket\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-title \"Standard MOST POPULAR\"",
+            "ratio": 14.703851587559278,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"MOST POPULAR\"",
+            "ratio": 7.3111881646184695,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-price \"249 EUR\"",
+            "ratio": 14.703851587559278,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-desc \"Full access to both conference days.\"",
+            "ratio": 6.406080136410096,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Student\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-price \"99 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-desc \"For students with a valid ID, checked at\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Team of five\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-price \"999 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-desc \"Five tickets, saves 246 EUR against Stan\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"02\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-you \"About you\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "p.section-note \"This goes on your badge. All fields are \"",
+            "ratio": 7.518072633496567,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#email-hint \"Your ticket and invoice go here.\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label#company-label \"Company\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Job title\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"03\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-prefs \"T-shirt and food\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "legend.legend \"T-shirt size\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Unisex fit, organic cotton. M runs like \"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"XS\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"S\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"M\"",
+            "ratio": 8.19168437802199,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"L\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"XL\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"XXL\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"No shirt\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "legend.legend \"Dietary preference\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Lunch and snacks are served both days.\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"No restrictions\"",
+            "ratio": 14.703851587559278,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Vegetarian\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Vegan\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Gluten-free\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Something else\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"04\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ws \"Add workshops (optional)\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-label \"(optional)\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "p.section-note \"Hands-on, laptop required, max. 24 peopl\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#slot-am \"Thu 09:30–12:30\"",
+            "ratio": 5.039474348263239,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-title \"Web performance in practice\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Profile a real app, fix the Core Web Vit\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Lena Petersen, Calibre Labs\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"11 seats left\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.ws-price \"+ 79 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span#slot-pm \"Thu 14:00–17:00\"",
+            "ratio": 5.039474348263239,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.slot-rule \"These two run at the same time, so you c\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Kubernetes without the pain\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"From a bare cluster to a GitOps-driven d\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Mateo Ruiz, Tidal Cloud\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.seats-low \"4 seats left\"",
+            "ratio": 6.8025326493810985,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.ws-price \"+ 79 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-title \"Shipping LLM features safely\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Evals, guardrails and cost control for A\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Priya Natarajan, Fjord AI\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"15 seats left\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.ws-price \"+ 79 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-sum \"Your order\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span \"Standard ticket\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"249 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"No workshops added\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Promo code (optional)\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-label \"(optional)\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#applyPromo \"Apply\"",
+            "ratio": 8.19168437802199,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Total\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "output#total \"249 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 26,
+            "bold": true
+          },
+          {
+            "desc": "p.vat \"Including 19% VAT. Invoice by email, pay\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#submitLabel \"Register · 249 EUR\"",
+            "ratio": 8.19168437802199,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "p.fine \"Free cancellation until 18 February 2027\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Every ticket includes\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "li \"All talks on both days, recordings after\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Lunch, coffee and the Thursday evening m\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Conference T-shirt\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 1
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          26,
+          42
+        ],
+        "families": [
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"standard\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket standard most popular 249 eur full access to both conference days.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 302.65625,
+            "y": 335.890625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 320.890625,
+            "w": 216.65625,
+            "h": 153
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"student\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket student 99 eur for students with a valid id, checked at entry.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 531.328125,
+            "y": 335.890625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 349.65625,
+            "y": 320.890625,
+            "w": 216.671875,
+            "h": 153
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"team\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket team of five 999 eur five tickets, saves 246 eur against standard.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 760,
+            "y": 335.890625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 578.328125,
+            "y": 320.890625,
+            "w": 216.671875,
+            "h": 153
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "e.g. Ada Lovelace",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 121,
+            "y": 671.890625,
+            "w": 674,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 641.890625,
+            "w": 674,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "ada@company.dev",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 121,
+            "y": 769.890625,
+            "w": 674,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 739.890625,
+            "w": 674,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#company",
+          "tag": "input",
+          "type": "text",
+          "hints": "company company company",
+          "autocomplete": "organization",
+          "inputmode": "",
+          "placeholder": "e.g. Hafenwerk GmbH",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 121,
+            "y": 894.890625,
+            "w": 329,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 864.890625,
+            "w": 329,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#job",
+          "tag": "input",
+          "type": "text",
+          "hints": "job job job title",
+          "autocomplete": "organization-title",
+          "inputmode": "",
+          "placeholder": "e.g. Backend developer",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 466,
+            "y": 894.890625,
+            "w": 329,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 466,
+            "y": 864.890625,
+            "w": 329,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input \"XS\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size xs",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 121,
+            "y": 1131.390625,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 185,
+            "y": 1131.390625,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size m",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 249,
+            "y": 1131.390625,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"L\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size l",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 313,
+            "y": 1131.390625,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"XL\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size xl",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 377,
+            "y": 1131.390625,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"XXL\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size xxl",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 441,
+            "y": 1131.390625,
+            "w": 57.640625,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"No shirt\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size no shirt",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 506.640625,
+            "y": 1131.390625,
+            "w": 88.78125,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"none\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet no restrictions",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 136,
+            "y": 1269.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 1254.390625,
+            "w": 331,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"vegetarian\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet vegetarian",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 479,
+            "y": 1269.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 464,
+            "y": 1254.390625,
+            "w": 331,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"vegan\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet vegan",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 136,
+            "y": 1329.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 1314.390625,
+            "w": 331,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"glutenfree\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet gluten-free",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 479,
+            "y": 1329.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 464,
+            "y": 1314.390625,
+            "w": 331,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"other\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet something else",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 136,
+            "y": 1389.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 1374.390625,
+            "w": 331,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"ws-perf\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop web performance in practice profile a real app, fix the core web vitals and set a perf budget in ci. lena petersen, calibre labs 11 seats left + 79 eur",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 136,
+            "y": 1613.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 1595.390625,
+            "w": 674,
+            "h": 106
+          },
+          "group": 8
+        },
+        {
+          "desc": "input \"ws-k8s\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop kubernetes without the pain from a bare cluster to a gitops-driven deploy with argo cd and sane defaults. mateo ruiz, tidal cloud 4 seats left + 79 eur",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 136,
+            "y": 1767.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 1749.390625,
+            "w": 674,
+            "h": 106
+          },
+          "group": 9
+        },
+        {
+          "desc": "input \"ws-ai\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop shipping llm features safely evals, guardrails and cost control for ai features in production code. priya natarajan, fjord ai 15 seats left + 79 eur",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 136,
+            "y": 1885.390625,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 121,
+            "y": 1867.390625,
+            "w": 674,
+            "h": 106
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#promo",
+          "tag": "input",
+          "type": "text",
+          "hints": "promo promo promo code (optional)",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "DEVDAYS20",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 869,
+            "y": 421.484375,
+            "w": 199.75,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 869,
+            "y": 391.484375,
+            "w": 290,
+            "h": 24
+          },
+          "group": 0
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#submitBtn \"Register · 249 EUR\"",
+          "x": 869,
+          "y": 607.484375,
+          "w": 290,
+          "h": 54
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 3382
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input \"standard\"",
+          "x": 33,
+          "y": 403.09375,
+          "w": 324,
+          "h": 108,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"student\"",
+          "x": 33,
+          "y": 523.09375,
+          "w": 324,
+          "h": 108,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"team\"",
+          "x": 33,
+          "y": 643.09375,
+          "w": 324,
+          "h": 108,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#name",
+          "x": 33,
+          "y": 937.09375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#email",
+          "x": 33,
+          "y": 1035.09375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#company",
+          "x": 33,
+          "y": 1160.09375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#job",
+          "x": 33,
+          "y": 1258.09375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input \"XS\"",
+          "x": 33,
+          "y": 1483.59375,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input \"S\"",
+          "x": 97,
+          "y": 1483.59375,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "input \"M\"",
+          "x": 161,
+          "y": 1483.59375,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input \"L\"",
+          "x": 225,
+          "y": 1483.59375,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"XL\"",
+          "x": 289,
+          "y": 1483.59375,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input \"XXL\"",
+          "x": 33,
+          "y": 1535.59375,
+          "w": 57.640625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input \"No shirt\"",
+          "x": 98.640625,
+          "y": 1535.59375,
+          "w": 88.78125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input \"none\"",
+          "x": 33,
+          "y": 1658.59375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input \"vegetarian\"",
+          "x": 33,
+          "y": 1718.59375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input \"vegan\"",
+          "x": 33,
+          "y": 1778.59375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "input \"glutenfree\"",
+          "x": 33,
+          "y": 1838.59375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "input \"other\"",
+          "x": 33,
+          "y": 1898.59375,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "input \"ws-perf\"",
+          "x": 33,
+          "y": 2130.09375,
+          "w": 324,
+          "h": 152,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "input \"ws-k8s\"",
+          "x": 33,
+          "y": 2375.09375,
+          "w": 324,
+          "h": 152,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "input \"ws-ai\"",
+          "x": 33,
+          "y": 2539.09375,
+          "w": 324,
+          "h": 152,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "input#promo",
+          "x": 33,
+          "y": 2905.1875,
+          "w": 233.75,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button#applyPromo \"Apply\"",
+          "x": 274.75,
+          "y": 2905.1875,
+          "w": 82.25,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button#submitBtn \"Register · 249 EUR\"",
+          "x": 33,
+          "y": 3091.1875,
+          "w": 324,
+          "h": 54,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"</> Northwind Dev Days\"",
+            "ratio": 17.504574448069945,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.prompt \"$\"",
+            "ratio": 11.758285425420505,
+            "sizePx": 28,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"$ register --2027\"",
+            "ratio": 17.504574448069945,
+            "sizePx": 28,
+            "bold": true
+          },
+          {
+            "desc": "p \"Two days of talks and hands-on workshops\"",
+            "ratio": 12.625002513869395,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"18–19 March 2027\"",
+            "ratio": 14.230586958051536,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Speicherhalle 7, Hamburg\"",
+            "ratio": 14.230586958051536,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"32 talks · 3 workshops\"",
+            "ratio": 14.230586958051536,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"01\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ticket \"Choose your ticket\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-title \"Standard MOST POPULAR\"",
+            "ratio": 14.703851587559278,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"MOST POPULAR\"",
+            "ratio": 7.3111881646184695,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-price \"249 EUR\"",
+            "ratio": 14.703851587559278,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-desc \"Full access to both conference days.\"",
+            "ratio": 6.406080136410096,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Student\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-price \"99 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-desc \"For students with a valid ID, checked at\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Team of five\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-price \"999 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-desc \"Five tickets, saves 246 EUR against Stan\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"02\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-you \"About you\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "p.section-note \"This goes on your badge. All fields are \"",
+            "ratio": 7.518072633496567,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#email-hint \"Your ticket and invoice go here.\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label#company-label \"Company\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Job title\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"03\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-prefs \"T-shirt and food\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "legend.legend \"T-shirt size\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Unisex fit, organic cotton. M runs like \"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"XS\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"S\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"M\"",
+            "ratio": 8.19168437802199,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"L\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"XL\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"XXL\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.chip \"No shirt\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "legend.legend \"Dietary preference\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Lunch and snacks are served both days.\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"No restrictions\"",
+            "ratio": 14.703851587559278,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Vegetarian\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Vegan\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Gluten-free\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Something else\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.step-no \"04\"",
+            "ratio": 6.980058471898709,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ws \"Add workshops (optional)\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-label \"(optional)\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "p.section-note \"Hands-on, laptop required, max. 24 peopl\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#slot-am \"Thu 09:30–12:30\"",
+            "ratio": 5.039474348263239,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-title \"Web performance in practice\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Profile a real app, fix the Core Web Vit\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Lena Petersen, Calibre Labs\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"11 seats left\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.ws-price \"+ 79 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span#slot-pm \"Thu 14:00–17:00\"",
+            "ratio": 5.039474348263239,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.slot-rule \"These two run at the same time, so you c\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Kubernetes without the pain\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"From a bare cluster to a GitOps-driven d\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Mateo Ruiz, Tidal Cloud\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.seats-low \"4 seats left\"",
+            "ratio": 6.8025326493810985,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.ws-price \"+ 79 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.opt-title \"Shipping LLM features safely\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Evals, guardrails and cost control for A\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Priya Natarajan, Fjord AI\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"15 seats left\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.ws-price \"+ 79 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-sum \"Your order\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span \"Standard ticket\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"249 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"No workshops added\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Promo code (optional)\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-label \"(optional)\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#applyPromo \"Apply\"",
+            "ratio": 8.19168437802199,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Total\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "output#total \"249 EUR\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 26,
+            "bold": true
+          },
+          {
+            "desc": "p.vat \"Including 19% VAT. Invoice by email, pay\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#submitLabel \"Register · 249 EUR\"",
+            "ratio": 8.19168437802199,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "p.fine \"Free cancellation until 18 February 2027\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Every ticket includes\"",
+            "ratio": 17.25620377414957,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "li \"All talks on both days, recordings after\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Lunch, coffee and the Thursday evening m\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "li \"Conference T-shirt\"",
+            "ratio": 7.518072633496567,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 1
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          26,
+          28
+        ],
+        "families": [
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"standard\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket standard most popular 249 eur full access to both conference days.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 322,
+            "y": 418.09375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 403.09375,
+            "w": 324,
+            "h": 108
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"student\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket student 99 eur for students with a valid id, checked at entry.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 322,
+            "y": 538.09375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 523.09375,
+            "w": 324,
+            "h": 108
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"team\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket team of five 999 eur five tickets, saves 246 eur against standard.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 322,
+            "y": 658.09375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 643.09375,
+            "w": 324,
+            "h": 108
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "e.g. Ada Lovelace",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 937.09375,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 907.09375,
+            "w": 324,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "ada@company.dev",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 1035.09375,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1005.09375,
+            "w": 324,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#company",
+          "tag": "input",
+          "type": "text",
+          "hints": "company company company",
+          "autocomplete": "organization",
+          "inputmode": "",
+          "placeholder": "e.g. Hafenwerk GmbH",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 1160.09375,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1130.09375,
+            "w": 324,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#job",
+          "tag": "input",
+          "type": "text",
+          "hints": "job job job title",
+          "autocomplete": "organization-title",
+          "inputmode": "",
+          "placeholder": "e.g. Backend developer",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 1258.09375,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1228.09375,
+            "w": 324,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input \"XS\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size xs",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 1483.59375,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 97,
+            "y": 1483.59375,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size m",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 161,
+            "y": 1483.59375,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"L\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size l",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 225,
+            "y": 1483.59375,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"XL\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size xl",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 289,
+            "y": 1483.59375,
+            "w": 56,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"XXL\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size xxl",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 1535.59375,
+            "w": 57.640625,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"No shirt\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size no shirt",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 98.640625,
+            "y": 1535.59375,
+            "w": 88.78125,
+            "h": 44
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"none\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet no restrictions",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 1673.59375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1658.59375,
+            "w": 324,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"vegetarian\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet vegetarian",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 1733.59375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1718.59375,
+            "w": 324,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"vegan\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet vegan",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 1793.59375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1778.59375,
+            "w": 324,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"glutenfree\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet gluten-free",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 1853.59375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1838.59375,
+            "w": 324,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"other\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "diet something else",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 1913.59375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1898.59375,
+            "w": 324,
+            "h": 48
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"ws-perf\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop web performance in practice profile a real app, fix the core web vitals and set a perf budget in ci. lena petersen, calibre labs 11 seats left + 79 eur",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 2148.09375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 2130.09375,
+            "w": 324,
+            "h": 152
+          },
+          "group": 8
+        },
+        {
+          "desc": "input \"ws-k8s\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop kubernetes without the pain from a bare cluster to a gitops-driven deploy with argo cd and sane defaults. mateo ruiz, tidal cloud 4 seats left + 79 eur",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 2393.09375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 2375.09375,
+            "w": 324,
+            "h": 152
+          },
+          "group": 9
+        },
+        {
+          "desc": "input \"ws-ai\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop shipping llm features safely evals, guardrails and cost control for ai features in production code. priya natarajan, fjord ai 15 seats left + 79 eur",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 48,
+            "y": 2557.09375,
+            "w": 20,
+            "h": 20
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 2539.09375,
+            "w": 324,
+            "h": 152
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#promo",
+          "tag": "input",
+          "type": "text",
+          "hints": "promo promo promo code (optional)",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "DEVDAYS20",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 2905.1875,
+            "w": 233.75,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 2875.1875,
+            "w": 324,
+            "h": 24
+          },
+          "group": 0
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#submitBtn \"Register · 249 EUR\"",
+          "x": 33,
+          "y": 3091.1875,
+          "w": 324,
+          "h": 54
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input \"standard\"",
+      "changed": true
+    },
+    {
+      "desc": "input#name",
+      "changed": true
+    },
+    {
+      "desc": "input#email",
+      "changed": true
+    },
+    {
+      "desc": "input#company",
+      "changed": true
+    },
+    {
+      "desc": "input#job",
+      "changed": true
+    },
+    {
+      "desc": "input \"M\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"none\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"ws-perf\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"ws-k8s\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"ws-ai\"",
+      "changed": true
+    },
+    {
+      "desc": "input#promo",
+      "changed": true
+    },
+    {
+      "desc": "button#applyPromo \"Apply\"",
+      "changed": true
+    },
+    {
+      "desc": "button#submitBtn \"Register · 249 EUR\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#applyPromo \"Apply\"",
+      "reacted": true,
+      "ms": 0.20000004768371582,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#submitBtn \"Register · 249 EUR\"",
+      "reacted": true,
+      "ms": 2.799999952316284,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [
+    {
+      "desc": "form#regForm \"01 Choose your ticket Ticket type Standa\"",
+      "trigger": "button#submitBtn \"Register · 249 EUR\"",
+      "required": 4,
+      "withMessage": 4,
+      "withoutMessage": [],
+      "markedInvalid": 4,
+      "focusOnInvalid": true,
+      "newTexts": 5,
+      "nativeOnly": false
+    }
+  ],
+  "destructive": [],
+  "reducedMotion": []
+}

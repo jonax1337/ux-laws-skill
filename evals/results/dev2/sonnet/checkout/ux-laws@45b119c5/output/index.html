@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · Fernwick</title>
+<style>
+:root{
+  --bg:#f6f0e4; --surface:#fffdf8; --ink:#25301f; --muted:#55604d; --line:#dacfb6; --field:#7a7d63;
+  --green:#2f5233; --green-d:#223d26; --leaf:#e4ecd6; --leaf-d:#c9d8b4; --err:#9c2f1b; --err-bg:#fbebe4;
+  --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px;
+  --t1:.875rem; --t2:1rem; --t3:1.125rem; --t4:1.375rem; --t5:1.75rem; --t6:2.25rem;
+  --r:12px;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--t2)/1.5 var(--sans);min-height:100vh;display:flex;flex-direction:column}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background:
+   radial-gradient(circle at 100% 0,var(--leaf) 0,transparent 38%),
+   radial-gradient(circle at 0 100%,#efe3c9 0,transparent 35%)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.2;margin:0;color:var(--green-d)}
+h1{font-size:var(--t5)} h2{font-size:var(--t4)} h3{font-size:var(--t3)}
+p{margin:0}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 var(--s4)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px;border-radius:6px}
+button{font:inherit;color:inherit;cursor:pointer}
+
+/* header */
+.top{background:var(--green);color:#fffdf8}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:var(--s4)}
+.brand{display:flex;align-items:center;gap:var(--s3);font-family:var(--serif);font-size:var(--t4);font-weight:700;letter-spacing:.01em}
+.brand small{font:var(--t1) var(--sans);opacity:.9;display:none;border-left:1px solid #7f9c80;padding-left:var(--s3)}
+@media(min-width:640px){.brand small{display:inline}}
+.cartbtn{display:inline-flex;align-items:center;gap:var(--s2);min-height:44px;padding:0 var(--s4);background:transparent;border:2px solid #a9c1a8;color:#fffdf8;border-radius:var(--r)}
+.cartbtn:hover{background:#3b6340}
+.cartbtn .n{background:#fffdf8;color:var(--green-d);border-radius:99px;min-width:24px;padding:0 var(--s2);font-size:var(--t1);font-weight:700;text-align:center}
+.top :focus-visible{outline-color:#fffdf8}
+
+/* stepper */
+#steps{margin:var(--s5) auto var(--s5)}
+#steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2);counter-reset:s}
+#steps li{position:relative}
+#steps li::after{content:"";position:absolute;top:21px;left:calc(50% + 24px);right:calc(-50% + 24px);height:2px;background:var(--line)}
+#steps li:last-child::after{display:none}
+#steps li.done::after{background:var(--green)}
+.stp{display:flex;flex-direction:column;align-items:center;gap:var(--s1);width:100%;background:none;border:0;padding:0 0 var(--s1);min-height:44px;font-size:var(--t1);color:var(--muted);text-align:center}
+.dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line);background:var(--surface);font-weight:700;color:var(--muted);position:relative;z-index:1}
+li.done .dot{background:var(--green);border-color:var(--green);color:#fff}
+li.cur .dot{border-color:var(--green);color:var(--green-d);box-shadow:0 0 0 4px var(--leaf-d)}
+li.cur .stp{color:var(--green-d);font-weight:700}
+li.done .stp{color:var(--green-d)}
+button.stp:hover .lbl{text-decoration:underline}
+div.stp{cursor:default}
+@media(min-width:640px){
+  #steps li::after{top:21px}
+  .stp{flex-direction:row;justify-content:center;gap:var(--s3);font-size:var(--t2)}
+  #steps li::after{display:none}
+  #steps ol{gap:var(--s3)}
+  #steps li{border-bottom:3px solid var(--line);padding-bottom:var(--s2)}
+  #steps li.done,#steps li.cur{border-color:var(--green)}
+  .dot{width:36px;height:36px;flex:none}
+}
+
+/* layout */
+.layout{display:grid;gap:var(--s6);grid-template-columns:minmax(0,1fr);align-items:start;padding-bottom:var(--s7);flex:1;width:100%}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1fr) 360px;gap:var(--s7)} .layout.single{grid-template-columns:minmax(0,1fr)} aside{position:sticky;top:var(--s4)}}
+.layout.single aside{display:none}
+.sub{color:var(--muted);margin-top:var(--s2)}
+.group{margin-top:var(--s6);border:0;padding:0;min-width:0}
+.group>h2,.group>legend{padding:0;margin-bottom:var(--s4);font-family:var(--serif);font-size:var(--t4);font-weight:700;color:var(--green-d);line-height:1.2}
+h1+.group{margin-top:var(--s5)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:48px;padding:0 var(--s5);border-radius:var(--r);border:2px solid var(--green);font-weight:700;font-size:var(--t2);text-decoration:none}
+.btn.fill{background:var(--green);color:#fff}
+.btn.fill:hover{background:var(--green-d)}
+.btn.line{background:transparent;color:var(--green-d)}
+.btn.line:hover{background:var(--leaf)}
+.btn.block{width:100%}
+.link{background:none;border:0;padding:0 var(--s2);min-height:44px;color:var(--green-d);text-decoration:underline;text-underline-offset:3px;font-size:var(--t1);font-weight:600}
+.link:hover{color:var(--green)}
+.actions{display:flex;flex-direction:column-reverse;gap:var(--s3);margin-top:var(--s6)}
+@media(min-width:640px){.actions{flex-direction:row;justify-content:space-between;align-items:center}}
+.spin{width:18px;height:18px;border:3px solid #ffffff66;border-top-color:#fff;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* cart */
+.meter{margin-top:var(--s5);background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+.meter .bar2{height:10px;background:var(--leaf);border-radius:99px;margin-top:var(--s3);overflow:hidden}
+.meter .bar2 i{display:block;height:100%;background:var(--green);border-radius:99px;transition:width .3s}
+ul.items{list-style:none;margin:var(--s4) 0 0;padding:0}
+.item{display:grid;gap:var(--s2) var(--s4);grid-template-columns:88px minmax(0,1fr) auto auto;grid-template-areas:"thumb info qty line";align-items:start;padding:var(--s5) 0;border-top:1px solid var(--line)}
+.item:last-child{border-bottom:1px solid var(--line)}
+.thumb{grid-area:thumb;width:88px;height:88px;border-radius:var(--r);overflow:hidden}
+.thumb svg{display:block;width:100%;height:100%}
+.info{grid-area:info;min-width:0}
+.info .name{overflow-wrap:anywhere;font-size:var(--t3)}
+.info .size{color:var(--muted);font-size:var(--t1);margin-top:var(--s1)}
+.info .unit{font-size:var(--t1);margin-top:var(--s1)}
+.qty{grid-area:qty}
+.qty .ql{display:block;font-size:var(--t1);color:var(--muted);margin-bottom:var(--s1)}
+.stepper{display:inline-flex;border:2px solid var(--field);border-radius:var(--r);background:var(--surface);overflow:hidden}
+.stepper button{width:44px;height:44px;border:0;background:transparent;font-size:var(--t4);line-height:1;color:var(--green-d)}
+.stepper button:hover:not(:disabled){background:var(--leaf)}
+.stepper button:disabled{color:#8b8f7b;cursor:not-allowed}
+.stepper input{width:48px;height:44px;border:0;border-inline:1px solid var(--line);text-align:center;font:inherit;font-weight:700;background:transparent;color:var(--ink);border-radius:0;-moz-appearance:textfield;appearance:textfield}
+.stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.stepper :focus-visible{outline-offset:-3px}
+.qmsg{font-size:var(--t1);color:var(--muted);margin-top:var(--s1);max-width:170px}
+.qmsg.warn{color:var(--err);font-weight:600}
+.rowend{grid-area:line;text-align:right;display:flex;flex-direction:column;align-items:flex-end}
+.rowend .lt{font-weight:700;font-size:var(--t3);min-height:24px;margin-top:var(--s5)}
+.item.gone{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);flex-wrap:wrap;background:var(--leaf);padding:var(--s2) var(--s4);color:var(--green-d)}
+.item.gone p{padding:var(--s2) 0}
+.item.gone .btn{min-height:44px}
+@media(max-width:639px){
+  .item{grid-template-columns:72px minmax(0,1fr) auto;grid-template-areas:"thumb info info" "qty qty line"}
+  .thumb{width:72px;height:72px}
+  .rowend .lt{margin-top:0}
+  .rowend{align-items:flex-end;justify-content:space-between;align-self:stretch}
+}
+.empty{text-align:center;padding:var(--s7) var(--s4);border:2px dashed var(--leaf-d);border-radius:var(--r);margin-top:var(--s4)}
+.empty svg{width:96px;height:96px}
+.empty h2{margin-top:var(--s3)}
+.empty p{color:var(--muted);margin:var(--s2) auto var(--s5);max-width:38ch}
+
+/* summary aside */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s5)}
+.card h2{font-size:var(--t3);margin-bottom:var(--s4)}
+.mini{list-style:none;margin:0 0 var(--s4);padding:0;display:grid;gap:var(--s3)}
+.mini li{display:grid;grid-template-columns:48px 1fr auto;gap:var(--s3);align-items:center;font-size:var(--t1)}
+.mini .thumb{grid-area:auto;width:48px;height:48px;border-radius:8px}
+.mini b{display:block;font-weight:600;font-size:var(--t2);overflow-wrap:anywhere}
+.mini span{color:var(--muted)}
+dl.tot{margin:0;display:grid;grid-template-columns:1fr auto;gap:var(--s2) 0}
+dl.tot dt{color:var(--muted)} dl.tot dd{margin:0;text-align:right;padding-left:var(--s4)}
+dl.tot .grand{border-top:1px solid var(--line);padding-top:var(--s3);margin-top:var(--s1);color:var(--ink);font-weight:700;font-size:var(--t3)}
+dl.tot dd.grand{font-size:var(--t4);font-family:var(--serif)}
+.free{color:var(--green-d);font-weight:700}
+.note{font-size:var(--t1);color:var(--muted);margin-top:var(--s3)}
+
+/* forms */
+.field{margin-bottom:var(--s4)}
+.field label,.lab{display:block;font-weight:600;margin-bottom:var(--s1)}
+.opt{font-weight:400;color:var(--muted)}
+.hint{font-size:var(--t1);color:var(--muted);margin-top:var(--s1)}
+input.in,select.in{display:block;width:100%;min-height:48px;padding:var(--s2) var(--s3);font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--field);border-radius:var(--r)}
+input.in:hover,select.in:hover{border-color:var(--green)}
+input.in:focus-visible,select.in:focus-visible{outline:3px solid var(--green);outline-offset:1px}
+input.in[aria-invalid=true]{border-color:var(--err);background:var(--err-bg)}
+.err{display:flex;gap:var(--s2);align-items:flex-start;color:var(--err);font-size:var(--t1);font-weight:600;margin-top:var(--s2)}
+.err[hidden]{display:none}
+.err svg{flex:none;margin-top:2px}
+.pair{display:grid;gap:0 var(--s4);grid-template-columns:minmax(0,1fr)}
+@media(min-width:520px){.pair{grid-template-columns:minmax(0,2fr) minmax(0,3fr)} .pair.p3{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
+.cardwrap{position:relative}
+.cardwrap.has .in{padding-right:124px}
+.brandchip{position:absolute;right:var(--s3);top:50%;transform:translateY(-50%);font-size:var(--t1);font-weight:700;color:var(--green-d);background:var(--leaf);border-radius:8px;padding:2px var(--s2)}
+.brandchip:empty{display:none}
+.opts{display:grid;gap:var(--s3);border:0;padding:0;margin:0}
+.oc{display:grid;grid-template-columns:24px 1fr auto;gap:var(--s3);align-items:center;padding:var(--s4);border:2px solid var(--line);border-radius:var(--r);background:var(--surface);cursor:pointer;min-height:64px}
+.oc:hover{border-color:var(--green)}
+.oc:has(input:checked){border-color:var(--green);background:var(--leaf)}
+.oc:has(:focus-visible){outline:3px solid var(--green);outline-offset:2px}
+.oc input{width:24px;height:24px;accent-color:var(--green);margin:0}
+.oc b{display:block}
+.oc small{display:block;color:var(--muted);font-size:var(--t1)}
+.oc .pr{font-weight:700;white-space:nowrap}
+.recap{display:flex;justify-content:space-between;gap:var(--s4);align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4);margin-top:var(--s5)}
+.recap p{font-size:var(--t1);overflow-wrap:anywhere}
+.recap b{font-size:var(--t2)}
+.demo{margin-top:var(--s4);background:var(--leaf);border-radius:var(--r);padding:var(--s3) var(--s4);font-size:var(--t1)}
+.demo .link{padding:0;min-height:44px}
+.alert{margin-top:var(--s5);padding:var(--s4);border:2px solid var(--err);background:var(--err-bg);border-radius:var(--r);color:#5e1a0d}
+.alert[hidden]{display:none}
+.alert h2{font-size:var(--t3);color:var(--err);margin-bottom:var(--s1)}
+.alert p{font-size:var(--t1);color:#5e1a0d}
+
+/* done */
+.hero{display:flex;gap:var(--s5);align-items:center;flex-wrap:wrap}
+.hero svg{width:96px;height:96px;flex:none}
+.ordno{display:inline-block;margin-top:var(--s4);font-family:var(--mono);font-size:var(--t4);font-weight:700;background:var(--surface);border:2px dashed var(--green);border-radius:var(--r);padding:var(--s2) var(--s4);letter-spacing:.04em}
+.sumgrid{display:grid;gap:var(--s5);margin-top:var(--s6);grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.sumgrid{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
+.sumgrid h2{font-size:var(--t3);margin-bottom:var(--s3)}
+.sumgrid .card+.card{margin-top:var(--s4)}
+.sumgrid address{font-style:normal;overflow-wrap:anywhere}
+.confirm{margin-top:var(--s4);padding:var(--s4);border:2px solid var(--err);border-radius:var(--r);background:var(--err-bg)}
+.confirm p{margin-bottom:var(--s3)}
+.confirm .row{display:flex;gap:var(--s3);flex-wrap:wrap}
+.btn.danger{background:transparent;border-color:var(--err);color:var(--err)}
+.btn.danger:hover{background:#f6d9cd}
+footer{border-top:1px solid var(--line);padding:var(--s5) 0;color:var(--muted);font-size:var(--t1)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:1.6s!important;transition:none!important}.spin{animation:none;border-top-color:#ffffff66}}
+@media print{.top,#steps,footer,.actions,.noprint{display:none!important}body{background:#fff}body::before{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar">
+  <span class="brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C4 14 12 5 27 4c1 14-6 22-18 22" fill="#a9c97f"/><path d="M5 27C12 19 17 14 24 8" stroke="#2f5233" stroke-width="2" fill="none" stroke-linecap="round"/></svg>Fernwick<small>Houseplants &amp; pots</small></span>
+  <button class="cartbtn" id="cartbtn" type="button"></button>
+</div></header>
+<nav id="steps" class="wrap" aria-label="Checkout progress"></nav>
+<div class="wrap layout" id="layout">
+  <section id="main" aria-label="Checkout step"></section>
+  <aside id="aside" aria-label="Order summary"><div id="a-items"></div><div id="totals" aria-live="polite" aria-atomic="true"></div><div id="a-cta"></div></aside>
+</div>
+<footer><div class="wrap">Fernwick demo checkout. Everything runs in your browser with sample data: no payment is taken and nothing is shipped.</div></footer>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const EUR = new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'});
+const money = c => EUR.format(c/100);
+const FREE_AT = 10000;
+
+/* ---------- plant art (inline SVG) ---------- */
+const pot = (c,d) => '<path d="M30 64h40l-5 28H35z" fill="'+c+'"/><rect x="26" y="58" width="48" height="10" rx="3" fill="'+d+'"/>';
+const ART = {
+  monstera: tint => '<svg viewBox="0 0 100 100" role="img" aria-label="Monstera in a pot"><rect width="100" height="100" fill="'+tint+'"/>'+
+    '<g stroke="#4f8a4a" stroke-width="2" stroke-linecap="round"><path d="M50 60V40M50 60L30 44M50 60L70 42"/></g>'+
+    '<g fill="#2f6b3a"><ellipse cx="50" cy="26" rx="13" ry="17"/><ellipse cx="26" cy="40" rx="13" ry="15" transform="rotate(-35 26 40)"/><ellipse cx="74" cy="38" rx="13" ry="15" transform="rotate(35 74 38)"/></g>'+
+    '<g stroke="'+tint+'" stroke-width="2.6" stroke-linecap="round"><path d="M37 26h8M55 22h8M56 31h7M16 38l8 2M18 46l8-1M84 36l-8 3M82 45l-8-2"/></g>'+
+    pot('#c9693f','#a9522f')+'</svg>',
+  snake: tint => '<svg viewBox="0 0 100 100" role="img" aria-label="Snake plant in a pot"><rect width="100" height="100" fill="'+tint+'"/>'+
+    '<g stroke="#d6c35c" stroke-width="2"><path d="M40 62C34 44 36 26 42 14 48 28 49 46 48 62Z" fill="#3d7a46"/><path d="M48 62C47 40 50 20 56 8 62 24 61 46 56 62Z" fill="#2f6b3a"/><path d="M56 62C58 46 64 32 72 24 74 40 68 52 62 62Z" fill="#4a8a4f"/><path d="M36 62C30 54 26 46 22 40 30 42 38 50 42 62Z" fill="#4a8a4f"/></g>'+
+    pot('#e0c9a0','#c7ac7d')+'</svg>',
+  pot: tint => '<svg viewBox="0 0 100 100" role="img" aria-label="Terracotta pot with saucer"><rect width="100" height="100" fill="'+tint+'"/>'+
+    '<ellipse cx="50" cy="88" rx="30" ry="5" fill="#a9522f"/><path d="M24 40h52l-6 46H30z" fill="#c9693f"/><rect x="20" y="30" width="60" height="14" rx="4" fill="#d9794f"/><path d="M28 58h44" stroke="#e8a27d" stroke-width="3" stroke-linecap="round"/><ellipse cx="50" cy="33" rx="26" ry="3" fill="#7a3a20"/></svg>',
+  pothos: tint => '<svg viewBox="0 0 100 100" role="img" aria-label="Hanging golden pothos"><rect width="100" height="100" fill="'+tint+'"/>'+
+    '<g fill="none" stroke="#4f8a4a" stroke-width="2" stroke-linecap="round"><path d="M38 52C20 56 18 74 22 92"/><path d="M62 52C80 58 82 72 78 90"/><path d="M50 50C46 62 52 76 48 92"/></g>'+
+    '<g fill="#5c9a4e"><ellipse cx="50" cy="42" rx="8" ry="10"/><ellipse cx="38" cy="46" rx="8" ry="6"/><ellipse cx="63" cy="46" rx="8" ry="6"/><ellipse cx="21" cy="66" rx="6" ry="5"/><ellipse cx="22" cy="84" rx="6" ry="5"/><ellipse cx="80" cy="68" rx="6" ry="5"/><ellipse cx="49" cy="70" rx="6" ry="5"/></g>'+
+    '<g fill="#d6c35c"><ellipse cx="79" cy="84" rx="5" ry="4"/><ellipse cx="48" cy="86" rx="5" ry="4"/><ellipse cx="30" cy="56" rx="5" ry="4"/></g>'+
+    pot('#d9794f','#b5532e').replace('M30 64h40l-5 28H35z','M32 52h36l-4 22H36z').replace('y="58"','y="46"')+'</svg>'
+};
+const SPROUT = '<svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e4ecd6"/><path d="M22 70C20 44 38 26 70 24c2 30-12 46-38 44" fill="#a9c97f"/><path d="M22 70C36 54 48 42 62 30" stroke="#2f5233" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="68" cy="68" r="16" fill="#2f5233"/><path d="M60 68l6 6 11-12" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const CHECK = '<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9.5l3.2 3.2L14 5.5" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const ERRICON = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7.5" fill="#9c2f1b"/><path d="M8 4v5M8 11v1.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>';
+
+/* ---------- data ---------- */
+const CATALOG = [
+  {id:'monstera', name:'Monstera deliciosa', size:'Medium · 21 cm pot, about 60 cm tall', price:3400, max:3, low:true, art:'monstera', tint:'#e4ecd6', qty:1},
+  {id:'snake', name:'Snake plant ‘Laurentii’', size:'Small · 12 cm pot, about 35 cm tall', price:1850, max:10, art:'snake', tint:'#efe3c9', qty:1},
+  {id:'pot', name:'Terracotta pot with saucer', size:'18 cm · glazed inside, drainage hole', price:1400, max:10, art:'pot', tint:'#f1dccb', qty:2},
+  {id:'pothos', name:'Golden pothos', size:'Hanging · 14 cm pot, trails to 40 cm', price:1200, max:8, art:'pothos', tint:'#dfe9dd', qty:1}
+];
+const COUNTRIES = {
+  DE:{name:'Germany',vat:19,re:/^\d{5}$/,ex:'10115'}, AT:{name:'Austria',vat:20,re:/^\d{4}$/,ex:'1010'},
+  NL:{name:'Netherlands',vat:21,re:/^\d{4}\s?[A-Za-z]{2}$/,ex:'1015 CJ'}, FR:{name:'France',vat:20,re:/^\d{5}$/,ex:'75001'},
+  BE:{name:'Belgium',vat:21,re:/^\d{4}$/,ex:'1000'}, GB:{name:'United Kingdom',vat:20,re:/^[A-Za-z]{1,2}\d[A-Za-z\d]?\s?\d[A-Za-z]{2}$/,ex:'SW1A 1AA'}
+};
+const CITY_BY_POSTAL = {DE10115:'Berlin',DE80331:'München',DE20095:'Hamburg',DE50667:'Köln',DE60311:'Frankfurt am Main',AT1010:'Wien',FR75001:'Paris',BE1000:'Brussels',NL1015CJ:'Amsterdam'};
+const DELIVERY = {
+  standard:{name:'Standard',price:490,note:'Packed in recycled paper, 3–5 working days',bd:[3,5]},
+  express:{name:'Express',price:1290,note:'Next working day, ordered by 2 pm',bd:[1,1]}
+};
+function bizDay(n){const d=new Date();while(n>0){d.setDate(d.getDate()+1);if(d.getDay()%6)n--}return d}
+const fmtDay = d => d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
+const arrives = k => { const [a,b]=DELIVERY[k].bd; return a===b ? fmtDay(bizDay(a)) : fmtDay(bizDay(a))+' – '+fmtDay(bizDay(b)); };
+function guessCountry(){const r=((navigator.language||'').split('-')[1]||'').toUpperCase();return COUNTRIES[r]?r:'DE'}
+
+const STEPS = ['Cart','Shipping','Payment','Done'];
+const state = fresh();
+function fresh(){return {step:0,maxStep:0,placed:null,busy:false,confirmNew:false,
+  cart:CATALOG.map(p=>({...p,removed:false,msg:'',warn:false})),
+  ship:{name:'',email:'',street:'',postal:'',city:'',country:guessCountry(),delivery:'standard'},
+  pay:{number:'',exp:'',cvc:'',name:''}}}
+const active = () => state.cart.filter(i=>!i.removed);
+
+function totals(src){
+  const items = src || active();
+  const sub = items.reduce((s,i)=>s+i.price*i.qty,0);
+  const d = DELIVERY[state.ship.delivery];
+  const ship = !sub ? 0 : (state.ship.delivery==='standard' && sub>=FREE_AT) ? 0 : d.price;
+  const c = COUNTRIES[state.ship.country];
+  const tax = Math.round((sub+ship)*c.vat/100);
+  return {sub,ship,tax,total:sub+ship+tax,rate:c.vat,country:c.name,method:d.name};
+}
+
+/* ---------- chrome: header, stepper, aside ---------- */
+function renderChrome(){
+  const n = active().reduce((s,i)=>s+i.qty,0);
+  const cb = $('#cartbtn');
+  cb.hidden = state.step===3;
+  cb.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 3h2.5l2 9h8l2-6.5H5.5" stroke="#fffdf8" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle cx="8" cy="16" r="1.4" fill="#fffdf8"/><circle cx="14" cy="16" r="1.4" fill="#fffdf8"/></svg><span>Cart</span><span class="n" aria-hidden="true">'+n+'</span><span class="sr">, '+n+(n===1?' item':' items')+'</span>';
+  $('#steps').innerHTML = '<ol>'+STEPS.map((s,i)=>{
+    const done = i<state.maxStep || state.step===3;
+    const cur = i===state.step;
+    const clickable = state.step!==3 && i<=state.maxStep && !cur;
+    const dot = '<span class="dot">'+(done?CHECK:(i+1))+'</span><span class="lbl">'+s+'</span>';
+    const inner = clickable ? '<button type="button" class="stp" data-step="'+i+'">'+dot+'</button>' : '<div class="stp"'+(cur?' aria-current="step"':'')+'>'+dot+'</div>';
+    return '<li class="'+(done?'done ':'')+(cur?'cur':'')+'">'+inner+'</li>';
+  }).join('')+'</ol>';
+}
+
+function miniItems(){
+  return '<div class="card" style="margin-bottom:var(--s4)"><h2>In your cart</h2><ul class="mini">'+active().map(i=>
+    '<li><div class="thumb">'+ART[i.art](i.tint)+'</div><div><b>'+i.name+'</b><span>Qty '+i.qty+' · '+money(i.price)+' each</span></div><span style="color:var(--ink)">'+money(i.price*i.qty)+'</span></li>').join('')+
+    '</ul><button type="button" class="link" data-step="0" style="padding:0">Edit cart</button></div>';
+}
+function totalsHtml(){
+  const t = totals(); const shipTxt = t.ship===0 && t.sub ? '<span class="free">Free</span>' : money(t.ship);
+  return '<div class="card"><h2>Order summary</h2><dl class="tot">'+
+    '<dt>Subtotal</dt><dd>'+money(t.sub)+'</dd>'+
+    '<dt>Shipping · '+t.method+'</dt><dd>'+shipTxt+'</dd>'+
+    '<dt>VAT '+t.rate+'% · '+t.country+'</dt><dd>'+money(t.tax)+'</dd>'+
+    '<dt class="grand">Total</dt><dd class="grand">'+money(t.total)+'</dd></dl>'+
+    (state.step===0?'<p class="note">Shipping and VAT follow your delivery choice and country, which you set in the next step.</p>':'')+'</div>';
+}
+function renderAside(){
+  $('#layout').classList.toggle('single', state.step===3);
+  $('#a-items').innerHTML = (state.step===1||state.step===2) && active().length ? miniItems() : '';
+  $('#totals').innerHTML = state.step===3 ? '' : totalsHtml();
+  $('#a-cta').innerHTML = state.step===0 && active().length ? '<button type="button" class="btn fill block" data-act="to-ship" style="margin-top:var(--s4)">Continue to shipping</button>' : '';
+}
+
+/* ---------- navigation ---------- */
+const HASH = ['cart','shipping','payment','done'];
+function goTo(step,opts){
+  opts = opts||{};
+  if(state.placed) step = 3;
+  if(step>0 && !active().length) step = 0;
+  step = Math.min(step, state.maxStep);
+  if(state.step===0 && step!==0) state.cart = state.cart.filter(i=>!i.removed);
+  state.step = step;
+  if(opts.push!==false) history.pushState({step}, '', '#'+HASH[step]);
+  renderAll(true);
+}
+function advance(to){ state.maxStep = Math.max(state.maxStep,to); goTo(to); }
+addEventListener('popstate', e=>{ const s = e.state && typeof e.state.step==='number' ? e.state.step : 0; if(state.placed && s!==3) history.pushState({step:3},'','#done'); goTo(s,{push:false}); });
+
+function renderAll(focus){
+  renderChrome(); renderAside();
+  const m = $('#main');
+  if(state.step===0) m.innerHTML = cartView();
+  if(state.step===1) m.innerHTML = shipView();
+  if(state.step===2) m.innerHTML = payView();
+  if(state.step===3) m.innerHTML = doneView();
+  document.title = ['Your cart','Shipping details','Payment','Order confirmed'][state.step]+' · Fernwick';
+  if(focus){ const h=$('#title'); if(h){h.focus({preventScroll:true})} window.scrollTo(0,0); }
+}
+
+/* ---------- step 1: cart ---------- */
+function cartView(){
+  return '<h1 id="title" tabindex="-1">Your cart</h1><div id="cartzone">'+cartZone()+'</div>';
+}
+function cartZone(){
+  const a = active(), n = a.reduce((s,i)=>s+i.qty,0), t = totals();
+  const left = Math.max(0, FREE_AT - t.sub), pct = Math.min(100, Math.round(t.sub/FREE_AT*100));
+  let h = '<p class="sub">'+(a.length? n+(n===1?' item':' items')+' ready to go to a new home.' : 'Nothing in here yet.')+'</p>';
+  if(a.length) h += '<div class="meter"><p>'+(left>0 ? 'You’re <b>'+money(left)+'</b> away from free standard shipping.' : '<b>Standard shipping is free</b> on this order.')+'</p><div class="bar2" aria-hidden="true"><i style="width:'+pct+'%"></i></div></div>';
+  h += '<ul class="items">'+state.cart.map(itemRow).join('')+'</ul>';
+  if(!a.length) h += '<div class="empty">'+ART.pot('#f1dccb').replace('<svg','<svg style="border-radius:50%"')+'<h2>Your cart is empty</h2><p>Add a plant or pot and it will show up here. This demo has no shop window, so bring the sample order back to try the checkout.</p><button type="button" class="btn fill" data-act="restore">Put the sample plants back</button></div>';
+  return h;
+}
+function itemRow(i){
+  if(i.removed) return '<li class="item gone"><p><b>'+i.name+'</b> was removed from your cart.</p><button type="button" class="btn line" data-act="undo" data-id="'+i.id+'" data-key="undo-'+i.id+'">Undo</button></li>';
+  const hint = i.msg || (i.low ? 'Only '+i.max+' in stock' : 'Max '+i.max+' per order');
+  return '<li class="item"><div class="thumb">'+ART[i.art](i.tint)+'</div>'+
+   '<div class="info"><h2 class="name">'+i.name+'</h2><p class="size">'+i.size+'</p><p class="unit">'+money(i.price)+' each</p></div>'+
+   '<div class="qty"><label class="ql" for="q-'+i.id+'">Quantity</label><div class="stepper">'+
+     '<button type="button" data-act="dec" data-id="'+i.id+'" data-key="dec-'+i.id+'" aria-label="Decrease quantity of '+i.name+'"'+(i.qty<=1?' disabled':'')+'>−</button>'+
+     '<input id="q-'+i.id+'" data-id="'+i.id+'" data-key="q-'+i.id+'" inputmode="numeric" autocomplete="off" value="'+i.qty+'">'+
+     '<button type="button" data-act="inc" data-id="'+i.id+'" data-key="inc-'+i.id+'" aria-label="Increase quantity of '+i.name+'">+</button></div>'+
+     '<p class="qmsg'+(i.warn?' warn':'')+'" role="status">'+hint+'</p></div>'+
+   '<div class="rowend"><span class="lt">'+money(i.price*i.qty)+'</span><button type="button" class="link" data-act="remove" data-id="'+i.id+'" data-key="rm-'+i.id+'">Remove<span class="sr"> '+i.name+'</span></button></div></li>';
+}
+function refreshCart(key){
+  $('#cartzone').innerHTML = cartZone(); renderChrome(); renderAside();
+  if(key){ let el = document.querySelector('[data-key="'+key+'"]'); if(el && el.disabled) el = document.querySelector('[data-key="'+key.replace('dec','inc')+'"]'); if(el) el.focus(); }
+}
+function setQty(i,raw){
+  const q = parseInt(String(raw).replace(/\D/g,''),10);
+  i.warn = false; i.msg = '';
+  if(!q){ i.warn = true; i.msg = 'Enter 1 or more. Use Remove to take it out of your cart.'; }
+  else if(q>i.max){ i.qty = i.max; i.warn = true; i.msg = (i.low?'Only '+i.max+' in stock':'Limit is '+i.max+' per order')+', so quantity was set to '+i.max+'.'; }
+  else i.qty = q;
+}
+
+/* ---------- form helpers ---------- */
+function field(o){
+  const id=o.group+'-'+o.key, v=state[o.group][o.key]||'';
+  return '<div class="field"><label for="'+id+'">'+o.label+(o.optional?' <span class="opt">(optional)</span>':'')+'</label>'+
+    (o.wrap?'<div class="cardwrap">':'')+
+    '<input class="in" id="'+id+'" name="'+(o.name||o.key)+'" data-g="'+o.group+'" data-k="'+o.key+'" type="'+(o.type||'text')+'"'+
+    (o.im?' inputmode="'+o.im+'"':'')+' autocomplete="'+o.ac+'"'+(o.ph?' placeholder="'+o.ph+'"':'')+(o.max?' maxlength="'+o.max+'"':'')+
+    ' value="'+esc(v)+'" aria-describedby="'+(o.hint?id+'-hint ':'')+id+'-err" spellcheck="false">'+
+    (o.wrap?'<span class="brandchip" id="brand"></span></div>':'')+
+    (o.hint?'<p class="hint" id="'+id+'-hint">'+o.hint+'</p>':'')+
+    '<p class="err" id="'+id+'-err" hidden></p></div>';
+}
+function showErr(el,msg){
+  const e = $('#'+el.id+'-err');
+  if(msg){ e.innerHTML = ERRICON+'<span>'+msg+'</span>'; e.hidden=false; el.setAttribute('aria-invalid','true'); }
+  else { e.hidden=true; e.innerHTML=''; el.removeAttribute('aria-invalid'); }
+}
+const digits = s => String(s).replace(/\D/g,'');
+function brand(num){
+  const d = digits(num);
+  if(/^4/.test(d)) return {n:'Visa',len:16,cvc:3};
+  if(/^(5[1-5]|2(2[2-9]\d|[3-6]\d\d|7[01]\d|720))/.test(d)) return {n:'Mastercard',len:16,cvc:3};
+  if(/^3[47]/.test(d)) return {n:'Amex',len:15,cvc:4};
+  return {n:'',len:16,cvc:3};
+}
+function luhn(d){let s=0,alt=false;for(let i=d.length-1;i>=0;i--){let n=+d[i];if(alt){n*=2;if(n>9)n-=9}s+=n;alt=!alt}return s%10===0}
+function fmtCard(d){ if(/^3[47]/.test(d)) return [d.slice(0,4),d.slice(4,10),d.slice(10,15)].filter(Boolean).join(' '); return d.replace(/(.{4})(?=.)/g,'$1 ') }
+
+const VALID = {
+  'ship.name': v => v.trim().length<2 ? 'Enter your full name, as it should appear on the parcel.' : '',
+  'ship.email': v => !v.trim() ? 'Enter your email address, e.g. name@example.com.' : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? 'This email address looks incomplete. It needs an @ and a domain such as example.com.' : '',
+  'ship.street': v => !v.trim() ? 'Enter the street and house number.' : !/\d/.test(v) ? 'Add the house number as well, e.g. Lindenstraße 14.' : v.trim().length<4 ? 'That address is too short. Enter street and house number.' : '',
+  'ship.postal': v => { const c=COUNTRIES[state.ship.country]; return !v.trim() ? 'Enter the postal code.' : !c.re.test(v.trim()) ? 'That doesn’t look like a postal code for '+c.name+'. Example: '+c.ex+'.' : '' },
+  'ship.city': v => !v.trim() ? 'Enter the city.' : '',
+  'pay.number': v => { const d=digits(v),b=brand(d); return !d ? 'Enter the card number from the front of your card.' : d.length<b.len ? 'That’s '+d.length+' digits, but '+(b.n||'this kind of card')+' numbers have '+b.len+'. Check for a missing digit.' : !luhn(d) ? 'That card number doesn’t look right. Check each digit for a typo.' : '' },
+  'pay.exp': v => { const d=digits(v); if(d.length<4) return 'Enter the expiry as MM/YY, e.g. 08/28.'; const m=+d.slice(0,2), y=2000+(+d.slice(2)), now=new Date(), cy=now.getFullYear(), cm=now.getMonth()+1;
+    if(m<1||m>12) return 'The month must be between 01 and 12.'; if(y<cy||y===cy&&m<cm) return 'This card has expired. Check the date or use another card.'; if(y>cy+20) return 'That year is too far ahead. Check the expiry date on your card.'; return '' },
+  'pay.cvc': v => { const d=digits(v), b=brand(state.pay.number); return !d ? 'Enter the security code. '+(b.cvc===4?'It’s the 4 digits on the front of the card.':'It’s the 3 digits on the back of the card.') : d.length!==b.cvc && (b.n||d.length<3) ? 'The security code has '+b.cvc+' digits. You entered '+d.length+'.' : '' },
+  'pay.name': v => v.trim().length<2 ? 'Enter the name as printed on the card.' : ''
+};
+function checkField(el){ const m = VALID[el.dataset.g+'.'+el.dataset.k](el.value); showErr(el,m); return !m }
+function checkAll(form){ let first=null; form.querySelectorAll('input.in').forEach(el=>{ if(!checkField(el) && !first) first=el }); if(first) first.focus(); return !first }
+
+/* ---------- step 2: shipping ---------- */
+function shipView(){
+  const s=state.ship, c=COUNTRIES[s.country];
+  const opts = Object.keys(DELIVERY).map(k=>{ const d=DELIVERY[k], t=totals(), free=k==='standard'&&t.sub>=FREE_AT;
+    return '<label class="oc"><input type="radio" name="delivery" value="'+k+'"'+(s.delivery===k?' checked':'')+'><span><b>'+d.name+(k==='standard'?' <span class="opt">· most chosen</span>':'')+'</b><small>Arrives '+arrives(k)+'</small><small>'+d.note+'</small></span><span class="pr">'+(free?'<span class="free">Free</span>':money(d.price))+'</span></label>' }).join('');
+  return '<h1 id="title" tabindex="-1">Shipping details</h1><p class="sub">Where should we send your plants?</p>'+
+  '<form id="ship-form" novalidate>'+
+  '<section class="group"><h2>Contact</h2>'+
+    field({group:'ship',key:'name',label:'Full name',ac:'name',ph:'Mara Lindqvist'})+
+    field({group:'ship',key:'email',label:'Email',type:'email',ac:'email',im:'email',ph:'mara@example.com',hint:'For your order receipt.'})+'</section>'+
+  '<section class="group"><h2>Delivery address</h2>'+
+    '<div class="field"><label for="ship-country">Country</label><select class="in" id="ship-country" name="country" autocomplete="country" data-g="ship" data-k="country">'+Object.keys(COUNTRIES).map(k=>'<option value="'+k+'"'+(s.country===k?' selected':'')+'>'+COUNTRIES[k].name+'</option>').join('')+'</select></div>'+
+    field({group:'ship',key:'street',label:'Street and house number',name:'street-address',ac:'street-address',ph:'Lindenstraße 14'})+
+    '<div class="pair">'+field({group:'ship',key:'postal',label:'Postal code',name:'postal-code',ac:'postal-code',ph:c.ex,hint:'e.g. '+c.ex})+field({group:'ship',key:'city',label:'City',ac:'address-level2',ph:'Berlin',})+'</div></section>'+
+  '<fieldset class="group"><legend>Delivery method</legend><div class="opts" id="opts">'+opts+'</div></fieldset>'+
+  '<div class="actions"><button type="button" class="btn line" data-step="0">Back to cart</button><button type="submit" class="btn fill">Continue to payment</button></div></form>';
+}
+
+/* ---------- step 3: payment ---------- */
+function payView(){
+  const s=state.ship, p=state.pay; if(!p.name) p.name = s.name;
+  const t=totals();
+  return '<h1 id="title" tabindex="-1">Payment</h1>'+
+  '<div class="recap"><div><p><b>Delivering to</b></p><p>'+esc(s.name)+', '+esc(s.street)+', '+esc(s.postal)+' '+esc(s.city)+', '+COUNTRIES[s.country].name+'</p><p>'+DELIVERY[s.delivery].name+' · arrives '+arrives(s.delivery)+'</p></div><button type="button" class="link" data-step="1">Change<span class="sr"> delivery details</span></button></div>'+
+  '<p class="demo"><b>Demo checkout:</b> no real payment is taken. <button type="button" class="link" data-act="demo-card">Fill in a test card</button> Test number 4242 4242 4242 4242; a card ending 0002 is declined.</p>'+
+  '<div class="alert" id="pay-alert" role="alert" tabindex="-1" hidden><h2>The payment didn’t go through</h2><p>Your bank declined this card. Nothing was charged and your cart and details are unchanged. Try another card, or check the number and expiry.</p></div>'+
+  '<form id="pay-form" novalidate><section class="group"><h2>Card details</h2>'+
+    field({group:'pay',key:'number',label:'Card number',name:'cardnumber',ac:'cc-number',im:'numeric',ph:'1234 5678 9012 3456',hint:'Spaces and dashes are fine.',wrap:true})+
+    '<div class="pair p3">'+field({group:'pay',key:'exp',label:'Expiry',name:'cc-exp',ac:'cc-exp',im:'numeric',ph:'MM/YY',hint:'Month and year',max:5})+field({group:'pay',key:'cvc',label:'CVC',name:'cc-csc',ac:'cc-csc',im:'numeric',ph:'123',hint:'<span id="cvc-hint">3 digits on the back</span>',max:4})+'</div>'+
+    field({group:'pay',key:'name',label:'Name on card',name:'ccname',ac:'cc-name',ph:'Mara Lindqvist'})+'</section>'+
+  '<div class="actions"><button type="button" class="btn line" data-step="1">Back to shipping</button><button type="submit" class="btn fill" id="pay-btn">Pay '+money(t.total)+'</button></div></form>';
+}
+function setBusy(b){ state.busy=b; const btn=$('#pay-btn'); if(!btn) return; btn.disabled=b; btn.setAttribute('aria-busy',b); btn.innerHTML = b ? '<span class="spin" aria-hidden="true"></span>Processing…' : 'Pay '+money(totals().total); }
+
+function placeOrder(){
+  const items = active().map(i=>({...i})), t = totals(), d = digits(state.pay.number), b = brand(d);
+  const n = 'FW-'+String(100000+Math.floor(Math.random()*900000));
+  state.placed = {no:n, items, t, ship:{...state.ship}, brand:b.n||'Card', last4:d.slice(-4), at:new Date()};
+  state.pay = {number:'',exp:'',cvc:'',name:''};
+  state.maxStep = 3; state.step = 3; setBusy(false);
+  history.pushState({step:3},'','#done'); renderAll(true);
+}
+
+/* ---------- step 4: done ---------- */
+function doneView(){
+  const o = state.placed, s = o.ship, t = o.t, first = esc(s.name.trim().split(/\s+/)[0]);
+  return '<div class="hero">'+SPROUT+'<div><h1 id="title" tabindex="-1">Thank you, '+first+'. Your order is placed.</h1><p class="sub">Placed '+o.at.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+'. Quote this order number if you need to reach us.</p><p class="ordno" aria-label="Order number">'+o.no+'</p></div></div>'+
+  '<div class="sumgrid"><div class="card"><h2>Order summary</h2><ul class="mini">'+o.items.map(i=>'<li><div class="thumb">'+ART[i.art](i.tint)+'</div><div><b>'+i.name+'</b><span>Qty '+i.qty+' · '+money(i.price)+' each</span></div><span style="color:var(--ink)">'+money(i.price*i.qty)+'</span></li>').join('')+'</ul>'+
+    '<dl class="tot"><dt>Subtotal</dt><dd>'+money(t.sub)+'</dd><dt>Shipping · '+t.method+'</dt><dd>'+(t.ship?money(t.ship):'<span class="free">Free</span>')+'</dd><dt>VAT '+t.rate+'% · '+t.country+'</dt><dd>'+money(t.tax)+'</dd><dt class="grand">Total</dt><dd class="grand">'+money(t.total)+'</dd></dl></div>'+
+    '<div><div class="card"><h2>Delivery</h2><address>'+esc(s.name)+'<br>'+esc(s.street)+'<br>'+esc(s.postal)+' '+esc(s.city)+'<br>'+COUNTRIES[s.country].name+'</address><p class="note">'+t.method+' · arrives '+arrives(s.delivery)+'</p></div>'+
+    '<div class="card"><h2>Payment</h2><p>'+o.brand+' ending '+o.last4+'</p><p class="note">Receipt address: '+esc(s.email.trim().toLowerCase())+'</p><p class="note">Demo shop: no real payment was taken.</p></div></div></div>'+
+  '<div class="actions noprint" style="justify-content:flex-start;flex-direction:row;flex-wrap:wrap"><button type="button" class="btn fill" data-act="print">Print receipt</button><button type="button" class="btn line" data-act="new-ask">Start a new order</button></div>'+
+  (state.confirmNew ? '<div class="confirm noprint" role="alertdialog" aria-labelledby="cn-t"><p id="cn-t"><b>Start a new order?</b> Order '+o.no+' and this receipt will no longer be shown here.</p><div class="row"><button type="button" class="btn danger" data-act="new-go">Start new order</button><button type="button" class="btn line" data-act="new-keep" id="cn-keep">Keep this receipt</button></div></div>' : '');
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click', e=>{
+  const b = e.target.closest('button'); if(!b) return;
+  if(b.id==='cartbtn'){ goTo(0); return }
+  if(b.dataset.step!==undefined && b.type==='button'){ if(state.busy) return; goTo(+b.dataset.step); return }
+  const act = b.dataset.act, it = b.dataset.id && state.cart.find(i=>i.id===b.dataset.id);
+  if(act==='inc'){ it.warn=false; it.msg=''; if(it.qty>=it.max){ it.warn=true; it.msg=(it.low?'That’s all we have: '+it.max+' in stock.':'Limit reached: '+it.max+' per order.') } else it.qty++; refreshCart('inc-'+it.id) }
+  else if(act==='dec'){ it.warn=false; it.msg=''; if(it.qty>1) it.qty--; refreshCart('dec-'+it.id) }
+  else if(act==='remove'){ it.removed=true; it.msg=''; it.warn=false; refreshCart('undo-'+it.id) }
+  else if(act==='undo'){ it.removed=false; refreshCart('rm-'+it.id) }
+  else if(act==='restore'){ state.cart = CATALOG.map(p=>({...p,removed:false,msg:'',warn:false})); refreshCart('rm-monstera') }
+  else if(act==='to-ship'){ advance(1) }
+  else if(act==='demo-card'){ const d=new Date(); const y=String((d.getFullYear()+2)%100).padStart(2,'0');
+    Object.assign(state.pay,{number:'4242 4242 4242 4242',exp:'08/'+y,cvc:'123'}); if(!state.pay.name) state.pay.name=state.ship.name;
+    ['number','exp','cvc','name'].forEach(k=>{ const el=$('#pay-'+k); el.value=state.pay[k]; showErr(el,'') }); updateBrand(); $('#pay-alert').hidden=true; $('#pay-btn').focus() }
+  else if(act==='print'){ b.innerHTML='<span class="spin" aria-hidden="true"></span>Opening print dialog…'; setTimeout(()=>{ window.print(); b.textContent='Print receipt' },250) }
+  else if(act==='new-ask'){ state.confirmNew=true; $('#main').innerHTML=doneView(); $('#cn-keep').focus() }
+  else if(act==='new-keep'){ state.confirmNew=false; $('#main').innerHTML=doneView(); document.querySelector('[data-act="new-ask"]').focus() }
+  else if(act==='new-go'){ Object.assign(state, fresh()); history.pushState({step:0},'','#cart'); renderAll(true) }
+});
+document.addEventListener('keydown', e=>{ if(e.key==='Escape' && state.confirmNew){ state.confirmNew=false; $('#main').innerHTML=doneView(); document.querySelector('[data-act="new-ask"]').focus() } });
+
+document.addEventListener('change', e=>{
+  const t = e.target;
+  if(t.matches('.stepper input')){ const it=state.cart.find(i=>i.id===t.dataset.id); setQty(it,t.value); refreshCart(t.dataset.key) }
+  else if(t.name==='delivery'){ state.ship.delivery=t.value; renderAside() }
+  else if(t.id==='ship-country'){ state.ship.country=t.value; const c=COUNTRIES[t.value], p=$('#ship-postal'); p.placeholder=c.ex; $('#ship-postal-hint').textContent='e.g. '+c.ex; if(p.value) checkField(p); renderAside() }
+});
+function updateBrand(){ const b=brand(state.pay.number); $('#brand').textContent=b.n; $('#brand').parentNode.classList.toggle('has',!!b.n); const h=$('#cvc-hint'); h.textContent = b.cvc===4?'4 digits on the front':'3 digits on the back'; $('#pay-cvc').maxLength = b.cvc; $('#pay-cvc').placeholder = b.cvc===4?'1234':'123' }
+document.addEventListener('input', e=>{
+  const el = e.target; if(!el.dataset || !el.dataset.g) return;
+  const g=el.dataset.g, k=el.dataset.k;
+  if(g==='pay' && k==='number'){
+    const caret=el.selectionStart, before=digits(el.value.slice(0,caret)).length, b=brand(el.value), d=digits(el.value).slice(0,b.len), f=fmtCard(d);
+    el.value=f; let pos=0,seen=0; while(pos<f.length && seen<before){ if(/\d/.test(f[pos])) seen++; pos++ } el.setSelectionRange(pos,pos);
+    state.pay.number=f; updateBrand();
+  } else if(g==='pay' && k==='exp'){
+    let d=digits(el.value).slice(0,4); if(d.length===1 && +d>1) d='0'+d;
+    const del = e.inputType && e.inputType.startsWith('delete');
+    el.value = d.length>2 || (d.length===2 && !del) ? d.slice(0,2)+'/'+d.slice(2) : d; state.pay.exp=el.value;
+  } else if(g==='pay' && k==='cvc'){ el.value=digits(el.value); state.pay.cvc=el.value }
+  else state[g][k]=el.value;
+  if(!$('#'+el.id+'-err').hidden) checkField(el);
+});
+document.addEventListener('focusout', e=>{
+  const el=e.target; if(!el.matches || !el.matches('input.in') || state.busy) return;
+  if(el.dataset.g==='ship'){
+    if(el.dataset.k==='email') el.value=state.ship.email=el.value.trim().toLowerCase();
+    else if(el.dataset.k==='postal'){ let v=el.value.trim(); const c=state.ship.country; if(c==='NL'||c==='GB'){ v=v.replace(/\s+/g,'').toUpperCase(); if(COUNTRIES[c].re.test(v)) v=v.replace(/(.{3})$/,' $1').replace(/^(\d{4})(\w{2})$/,'$1 $2'); if(c==='NL') v=v.replace(/^(\d{4})\s?(\w{2})$/,'$1 $2') } el.value=state.ship.postal=v;
+      if(!VALID['ship.postal'](v)){ const city=CITY_BY_POSTAL[c+v.replace(/\s/g,'')], ce=$('#ship-city'); if(city && !ce.value){ ce.value=state.ship.city=city; showErr(ce,'') } } }
+    else el.value=state.ship[el.dataset.k]=el.value.trim();
+  }
+  checkField(el);
+});
+document.addEventListener('submit', e=>{
+  e.preventDefault(); const f=e.target;
+  if(f.id==='ship-form'){ if(checkAll(f)) advance(2) }
+  else if(f.id==='pay-form'){
+    if(state.busy) return; $('#pay-alert').hidden=true;
+    if(!checkAll(f)) return;
+    setBusy(true);
+    setTimeout(()=>{
+      if(digits(state.pay.number).endsWith('0002')){ setBusy(false); const a=$('#pay-alert'); a.hidden=false; a.focus(); a.scrollIntoView({block:'center'}) }
+      else placeOrder();
+    },1400);
+  }
+});
+
+history.replaceState({step:0},'','#cart');
+renderAll(false);
+</script>
+</body>
+</html>

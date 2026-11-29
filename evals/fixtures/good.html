@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good fixture</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; color: #1b1f24; background: #fff; margin: 0; padding: 16px; max-width: 640px; }
+  nav a { display: inline-block; padding: 12px 14px; color: #0b3d91; }
+  :focus-visible { outline: 3px solid #1a4fd6; outline-offset: 2px; }
+  p a { color: #0b3d91; text-decoration: underline; }
+  .field { margin-bottom: 24px; }
+  .field label { display: block; margin-bottom: 6px; font-weight: 600; }
+  .field input { width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 12px; font: inherit; border: 1px solid #5c6670; border-radius: 6px; }
+  .error { color: #a4161a; margin: 6px 0 0; }
+  .choice { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-bottom: 24px; }
+  .choice input { width: 24px; height: 24px; }
+  button { min-height: 44px; min-width: 44px; padding: 8px 18px; font: inherit; border-radius: 6px; cursor: pointer; }
+  .primary { background: #0b3d91; color: #fff; border: 1px solid #0b3d91; }
+  .secondary { background: #fff; color: #0b3d91; border: 1px solid #0b3d91; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  dialog { border: 1px solid #5c6670; border-radius: 8px; max-width: 90vw; }
+  fieldset { border: 1px solid #5c6670; border-radius: 6px; margin: 0 0 24px; padding: 8px 16px; }
+  .choice.in-group { margin-bottom: 0; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 24px; }
+  th, td { text-align: left; padding: 8px 12px 8px 0; }
+  select { min-height: 44px; min-width: 120px; font: inherit; }
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#account">Account</a><a href="#drafts">Drafts</a><a href="#help">Help</a></nav>
+<h1 id="account">Create your account</h1>
+<p>We only use your address to send receipts. Read the <a href="#privacy">privacy notice</a> for the details.</p>
+<form id="signup" novalidate>
+  <div class="field">
+    <label for="name">Full name</label>
+    <input id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+    <p class="error" id="name-error" hidden></p>
+  </div>
+  <div class="field">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+    <p class="error" id="email-error" hidden></p>
+  </div>
+  <fieldset>
+    <legend>Plan</legend>
+    <label class="choice in-group"><input type="radio" name="plan" value="free" required checked> Free</label>
+    <label class="choice in-group"><input type="radio" name="plan" value="pro" required> Pro</label>
+  </fieldset>
+  <label class="choice"><input type="checkbox" name="news"> Send me product news</label>
+  <div class="actions">
+    <button class="primary" type="submit">Create account</button>
+    <button class="secondary" type="button" id="cancel">Cancel</button>
+  </div>
+  <p id="status" role="status"></p>
+</form>
+<h2 id="drafts">Drafts</h2>
+<p>Spring newsletter, edited yesterday.</p>
+<button class="secondary" type="button" id="delete">Delete draft</button>
+<div class="actions" role="group" aria-label="Density">
+  <button class="secondary" type="button" aria-pressed="true" id="cozy">Cozy</button>
+  <button class="secondary" type="button" aria-pressed="false" id="compact">Compact</button>
+</div>
+<h2 id="team">Team</h2>
+<div class="field">
+  <label for="find">Search members</label>
+  <input id="find" type="search" placeholder="Name or email">
+</div>
+<div class="field">
+  <label for="invite-email">Invite a colleague by email</label>
+  <input id="invite-email" type="email" autocomplete="off">
+</div>
+<table>
+  <thead><tr><th>Name</th><th>Role</th></tr></thead>
+  <tbody>
+    <tr><td>Ada Okafor</td><td><select aria-label="Role for Ada Okafor"><option>Admin</option><option>Member</option></select></td></tr>
+    <tr><td>Jun Sato</td><td><select aria-label="Role for Jun Sato"><option>Admin</option><option selected>Member</option></select></td></tr>
+  </tbody>
+</table>
+<dialog id="confirm">
+  <p>Delete "Spring newsletter"? This cannot be undone.</p>
+  <div class="actions">
+    <button class="secondary" type="button" id="keep">Keep draft</button>
+    <button class="primary" type="button" id="really-delete">Delete draft</button>
+  </div>
+</dialog>
+<script>
+  const form = document.getElementById('signup');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const invalid = [...form.querySelectorAll('input[required]')].filter(input => !input.value.trim());
+    for (const input of form.querySelectorAll('input[required]')) {
+      const message = document.getElementById(input.id + '-error');
+      const missing = invalid.includes(input);
+      input.setAttribute('aria-invalid', String(missing));
+      message.hidden = !missing;
+      message.textContent = missing ? 'Enter your ' + input.labels[0].textContent.toLowerCase() + '.' : '';
+    }
+    if (invalid.length) invalid[0].focus();
+    else document.getElementById('status').textContent = 'Account created.';
+  });
+  document.getElementById('cancel').addEventListener('click', () => {
+    document.getElementById('status').textContent = 'Nothing was saved.';
+  });
+  const confirmDialog = document.getElementById('confirm');
+  document.getElementById('delete').addEventListener('click', () => confirmDialog.showModal());
+  document.getElementById('compact').addEventListener('click', event => {
+    document.getElementById('cozy').setAttribute('aria-pressed', 'false');
+    event.currentTarget.setAttribute('aria-pressed', 'true');
+  });
+  document.getElementById('keep').addEventListener('click', () => confirmDialog.close());
+  document.getElementById('really-delete').addEventListener('click', () => confirmDialog.close());
+</script>
+</body>
+</html>

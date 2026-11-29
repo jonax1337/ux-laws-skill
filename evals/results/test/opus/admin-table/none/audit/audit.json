@@ -1,0 +1,414 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/admin-table/none/output/index.html",
+  "summary": {
+    "passed": 4,
+    "applicable": 9,
+    "failed": 5
+  },
+  "checks": [
+    {
+      "id": "target-size",
+      "level": "measured",
+      "laws": [
+        "Fitts's Law"
+      ],
+      "source": "WCAG 2.2 SC 2.5.8",
+      "title": "Every target is at least 24x24 px or keeps a 24 px clearance",
+      "status": "pass",
+      "value": "0 cramped targets",
+      "offenders": []
+    },
+    {
+      "id": "touch-target-size",
+      "level": "measured",
+      "laws": [
+        "Fitts's Law"
+      ],
+      "source": "WCAG 2.2 SC 2.5.5, Apple HIG",
+      "title": "On a phone, every target outside running text is at least 44x44 px",
+      "status": "fail",
+      "value": "4 of 68 large enough",
+      "offenders": [
+        "input#q \"Search orders\": 324x30 px",
+        "select#fPay \"All Paid Pending Refunded\": 94x30 px",
+        "select#fFul \"All Unfulfilled Shipped Delivered Cancel\": 97x30 px",
+        "input#fFrom: 132x30 px",
+        "input#fTo: 132x30 px",
+        "select#fPreset \"Quick range… Last 7 days Last 30 days La\": 117x30 px",
+        "input#chkAll \"Select all orders on this page\": 15x15 px",
+        "input \"Select order HC-10562\": 15x15 px",
+        "button.ordno \"#HC-10562\": 67x18 px",
+        "button.iconbtn \"View details for HC-10562\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10562\": 28x26 px",
+        "button.iconbtn \"View details for HC-10558\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10558\": 28x26 px",
+        "button.iconbtn \"View details for HC-10556\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10556\": 28x26 px",
+        "button.iconbtn \"View details for HC-10552\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10552\": 28x26 px",
+        "button.iconbtn \"View details for HC-10550\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10550\": 28x26 px",
+        "button.iconbtn \"View details for HC-10548\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10548\": 28x26 px",
+        "button.iconbtn \"View details for HC-10544\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10544\": 28x26 px",
+        "button.iconbtn \"View details for HC-10541\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10541\": 28x26 px",
+        "button.iconbtn \"View details for HC-10538\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10538\": 28x26 px",
+        "button.iconbtn \"View details for HC-10537\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10537\": 28x26 px",
+        "button.iconbtn \"View details for HC-10536\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10536\": 28x26 px",
+        "button.iconbtn \"View details for HC-10532\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10532\": 28x26 px",
+        "button.iconbtn \"View details for HC-10528\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10528\": 28x26 px",
+        "button.iconbtn \"View details for HC-10527\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10527\": 28x26 px",
+        "button.iconbtn \"View details for HC-10523\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10523\": 28x26 px",
+        "button.iconbtn \"View details for HC-10519\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10519\": 28x26 px",
+        "button.iconbtn \"View details for HC-10518\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10518\": 28x26 px",
+        "button.iconbtn \"View details for HC-10515\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10515\": 28x26 px",
+        "button.iconbtn \"View details for HC-10511\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10511\": 28x26 px",
+        "button.iconbtn \"View details for HC-10508\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10508\": 28x26 px",
+        "button.iconbtn \"View details for HC-10507\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10507\": 28x26 px",
+        "button.iconbtn \"View details for HC-10503\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10503\": 28x26 px",
+        "button.iconbtn \"View details for HC-10500\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10500\": 28x26 px",
+        "button.iconbtn \"View details for HC-10499\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10499\": 28x26 px",
+        "button.iconbtn \"View details for HC-10495\": 28x26 px",
+        "button.iconbtn \"More actions for HC-10495\": 28x26 px",
+        "select#pageSize \"10 25 50\": 53x30 px",
+        "button \"1\": 28x28 px",
+        "button \"2\": 28x28 px",
+        "button \"3\": 28x28 px",
+        "button \"›\": 28x28 px"
+      ]
+    },
+    {
+      "id": "text-contrast",
+      "level": "measured",
+      "laws": [
+        "Von Restorff Effect"
+      ],
+      "source": "WCAG 2.2 SC 1.4.3",
+      "title": "Text has 4.5:1 contrast against its background (3:1 for large text)",
+      "status": "fail",
+      "value": "31 faint text elements",
+      "offenders": [
+        "div.sect \"REPORTS\": 3.90:1, needs 4.5:1 [desktop]",
+        "div.h \"Show everything\": 2.58:1, needs 4.5:1 [desktop, mobile]",
+        "div.h \"Paid · unfulfilled\": 2.58:1, needs 4.5:1 [desktop, mobile]",
+        "div.h \"Awaiting capture\": 2.58:1, needs 4.5:1 [desktop, mobile]",
+        "div.h \"16 paid orders\": 2.58:1, needs 4.5:1 [desktop, mobile]",
+        "kbd \"/\": 2.49:1, needs 4.5:1 [desktop, mobile]",
+        "span.time \"1:24 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"8:01 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"9:51 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"9:45 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"10:58 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"3:40 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"3:23 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"9:58 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"5:56 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"6:34 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"7:57 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"9:19 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"5:58 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"12:43 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"4:23 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"9:36 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"8:00 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"11:59 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"9:25 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"7:40 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"10:01 AM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"12:01 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"10:10 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"1:03 PM\": 2.58:1, needs 4.5:1 [desktop]",
+        "span.time \"1:07 PM\": 2.58:1, needs 4.5:1 [desktop]"
+      ]
+    },
+    {
+      "id": "mobile-reflow",
+      "level": "measured",
+      "laws": [
+        "Postel's Law"
+      ],
+      "source": "WCAG 2.2 SC 1.4.10",
+      "title": "At 320 px wide the page fits without sideways scrolling",
+      "status": "fail",
+      "value": "643 px wider than the screen",
+      "offenders": [
+        "table \"Order Customer Email Date▼ Items Total P\"",
+        "thead \"Order Customer Email Date▼ Items Total P\"",
+        "tr \"Order Customer Email Date▼ Items Total P\"",
+        "th.sortable \"Email\"",
+        "th.sortable \"Date▼\""
+      ]
+    },
+    {
+      "id": "visible-labels",
+      "level": "measured",
+      "laws": [
+        "Working Memory",
+        "Cognitive Load"
+      ],
+      "source": "NN/g placeholders, WCAG 2.2 SC 3.3.2",
+      "title": "Every field has a label that stays visible while typing",
+      "status": "fail",
+      "value": "6 of 33 labeled",
+      "offenders": [
+        "select#fPreset \"Quick range… Last 7 days Last 30 days La\": no visible label",
+        "input#chkAll \"Select all orders on this page\": no visible label",
+        "input \"Select order HC-10562\": no visible label",
+        "input \"Select order HC-10558\": no visible label",
+        "input \"Select order HC-10556\": no visible label",
+        "input \"Select order HC-10552\": no visible label",
+        "input \"Select order HC-10550\": no visible label",
+        "input \"Select order HC-10548\": no visible label",
+        "input \"Select order HC-10544\": no visible label",
+        "input \"Select order HC-10541\": no visible label",
+        "input \"Select order HC-10538\": no visible label",
+        "input \"Select order HC-10537\": no visible label",
+        "input \"Select order HC-10536\": no visible label",
+        "input \"Select order HC-10532\": no visible label",
+        "input \"Select order HC-10528\": no visible label",
+        "input \"Select order HC-10527\": no visible label",
+        "input \"Select order HC-10523\": no visible label",
+        "input \"Select order HC-10519\": no visible label",
+        "input \"Select order HC-10518\": no visible label",
+        "input \"Select order HC-10515\": no visible label",
+        "input \"Select order HC-10511\": no visible label",
+        "input \"Select order HC-10508\": no visible label",
+        "input \"Select order HC-10507\": no visible label",
+        "input \"Select order HC-10503\": no visible label",
+        "input \"Select order HC-10500\": no visible label",
+        "input \"Select order HC-10499\": no visible label",
+        "input \"Select order HC-10495\": no visible label"
+      ]
+    },
+    {
+      "id": "label-proximity",
+      "level": "measured",
+      "laws": [
+        "Law of Proximity"
+      ],
+      "source": "lawsofux.com/law-of-proximity",
+      "title": "A label sits closer to its own field than to any other field",
+      "status": "pass",
+      "value": "0 labels nearer to another field",
+      "offenders": []
+    },
+    {
+      "id": "input-assist",
+      "level": "measured",
+      "laws": [
+        "Postel's Law",
+        "Parkinson's Law",
+        "Tesler's Law"
+      ],
+      "source": "lawsofux.com/parkinsons-law, WCAG 2.2 SC 1.3.5",
+      "title": "Personal-data fields carry the right type and autocomplete, so the browser can fill them",
+      "status": "n/a",
+      "value": "no personal-data fields",
+      "offenders": []
+    },
+    {
+      "id": "focus-visible",
+      "level": "measured",
+      "laws": [
+        "Visibility of system status (Nielsen 1)"
+      ],
+      "source": "WCAG 2.2 SC 2.4.7",
+      "title": "Keyboard focus is visible on every stop",
+      "status": "pass",
+      "value": "15 of 15 stops show focus",
+      "offenders": []
+    },
+    {
+      "id": "keyboard-reachable",
+      "level": "measured",
+      "laws": [
+        "Jakob's Law"
+      ],
+      "source": "WCAG 2.2 SC 2.1.1",
+      "title": "Everything clickable is a real control that the keyboard can reach, in page order",
+      "status": "fail",
+      "value": "8 problems",
+      "offenders": [
+        "th.sortable \"Order\": looks clickable but is not focusable",
+        "th.sortable \"Customer\": looks clickable but is not focusable",
+        "th.sortable \"Email\": looks clickable but is not focusable",
+        "th.sortable \"Date▼\": looks clickable but is not focusable",
+        "th.sortable \"Items\": looks clickable but is not focusable",
+        "th.sortable \"Total\": looks clickable but is not focusable",
+        "th.sortable \"Payment\": looks clickable but is not focusable",
+        "th.sortable \"Fulfillment\": looks clickable but is not focusable"
+      ]
+    },
+    {
+      "id": "link-distinguishable",
+      "level": "measured",
+      "laws": [
+        "Law of Similarity"
+      ],
+      "source": "lawsofux.com/law-of-similarity, WCAG 2.2 SC 1.4.1",
+      "title": "Links in running text look different from the text around them",
+      "status": "n/a",
+      "value": "no links in running text",
+      "offenders": []
+    },
+    {
+      "id": "feedback-time",
+      "level": "measured",
+      "laws": [
+        "Doherty Threshold"
+      ],
+      "source": "lawsofux.com/doherty-threshold",
+      "title": "Every button shows a visible reaction within 400 ms of the click",
+      "status": "pass",
+      "value": "12 of 12 buttons react in time",
+      "offenders": []
+    },
+    {
+      "id": "error-messages",
+      "level": "measured",
+      "laws": [
+        "Help users recover from errors (Nielsen 9)",
+        "Postel's Law"
+      ],
+      "source": "NN/g error guidelines, WCAG 2.2 SC 3.3.1",
+      "title": "Submitting an empty form shows a message at each required field",
+      "status": "n/a",
+      "value": "no form with required fields",
+      "offenders": []
+    },
+    {
+      "id": "destructive-guard",
+      "level": "measured",
+      "laws": [
+        "Error prevention (Nielsen 5)",
+        "User control and freedom (Nielsen 3)"
+      ],
+      "source": "NN/g confirmation dialogs",
+      "title": "A destructive action asks first or offers undo",
+      "status": "n/a",
+      "value": "no destructive buttons visible",
+      "offenders": []
+    },
+    {
+      "id": "primary-emphasis",
+      "level": "advisory",
+      "laws": [
+        "Von Restorff Effect",
+        "Hick's Law"
+      ],
+      "source": "lawsofux.com/von-restorff-effect",
+      "title": "One filled, high-emphasis action per screen",
+      "status": "pass",
+      "value": "up to 0 filled actions on one screen",
+      "offenders": []
+    },
+    {
+      "id": "navigation-choices",
+      "level": "advisory",
+      "laws": [
+        "Hick's Law",
+        "Choice Overload"
+      ],
+      "source": "lawsofux.com/hicks-law",
+      "title": "Navigation offers a short list of choices or groups them",
+      "status": "pass",
+      "value": "largest navigation has 7 choices",
+      "offenders": []
+    },
+    {
+      "id": "field-chunking",
+      "level": "advisory",
+      "laws": [
+        "Chunking",
+        "Miller's Law"
+      ],
+      "source": "lawsofux.com/chunking",
+      "title": "Long forms are split into labeled groups",
+      "status": "pass",
+      "value": "largest group has 7 fields",
+      "offenders": []
+    },
+    {
+      "id": "heading-structure",
+      "level": "advisory",
+      "laws": [
+        "Chunking",
+        "Law of Prägnanz"
+      ],
+      "source": "lawsofux.com/chunking",
+      "title": "One h1 and no skipped heading levels",
+      "status": "pass",
+      "value": "1 h1, 0 skipped levels",
+      "offenders": []
+    },
+    {
+      "id": "type-scale",
+      "level": "advisory",
+      "laws": [
+        "Law of Similarity",
+        "Consistency and standards (Nielsen 4)"
+      ],
+      "source": "lawsofux.com/law-of-similarity",
+      "title": "Text uses a small set of sizes and families",
+      "status": "pass",
+      "value": "7 font sizes, 2 families",
+      "offenders": []
+    },
+    {
+      "id": "clipped-text",
+      "level": "advisory",
+      "laws": [
+        "Law of Prägnanz",
+        "Aesthetic-Usability Effect"
+      ],
+      "source": "WCAG 2.2 SC 1.4.10",
+      "title": "No text or placeholder is cut off",
+      "status": "pass",
+      "value": "0 cut-off texts",
+      "offenders": []
+    },
+    {
+      "id": "emoji-icons",
+      "level": "advisory",
+      "laws": [
+        "Selective Attention",
+        "Jakob's Law"
+      ],
+      "source": "lawsofux.com/selective-attention",
+      "title": "Buttons, links and headings use real icons or words, not emoji",
+      "status": "pass",
+      "value": "0 emoji used as icons",
+      "offenders": []
+    },
+    {
+      "id": "reduced-motion",
+      "level": "advisory",
+      "laws": [
+        "Von Restorff Effect"
+      ],
+      "source": "WCAG 2.2 SC 2.3.3",
+      "title": "Looping animation stops when the user asks for reduced motion",
+      "status": "pass",
+      "value": "0 animations keep looping",
+      "offenders": []
+    }
+  ]
+}

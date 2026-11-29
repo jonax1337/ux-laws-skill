@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register · Northwind Dev Days 2027</title>
+<style>
+  :root{
+    --bg:#f4f6fb; --surface:#ffffff; --ink:#141a2e; --muted:#4a5470; --line:#d5dbe8;
+    --brand:#3b2fd6; --brand-ink:#ffffff; --brand-soft:#ecebff; --accent:#0d7d6c;
+    --danger:#b3261e; --danger-soft:#fdecea; --ok:#0d7d6c; --ok-soft:#e3f5f1;
+    --mono:ui-monospace,SFMono-Regular,"Cascadia Code",Consolas,"Liberation Mono",monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --radius:12px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.5;font-size:16px}
+  h1,h2,h3{line-height:1.2;margin:0}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* Header */
+  .hero{background:#121735;color:#fff;padding:20px 20px 40px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:18px 18px;pointer-events:none}
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+  .brand-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#6d5ef8,#19b39b);display:grid;place-items:center;font-family:var(--mono);font-size:14px}
+  .hero h1{font-size:clamp(28px,5vw,42px);margin-top:28px}
+  .hero h1 .prompt{font-family:var(--mono);color:#8fe3d4;font-weight:600}
+  .hero p{margin:10px 0 0;color:#d6daf0;max-width:640px}
+  .facts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-family:var(--mono);font-size:14px;color:#e4e7f7}
+  .facts span::before{content:"› ";color:#8fe3d4}
+
+  /* Layout */
+  .wrap{max-width:1120px;margin:-20px auto 0;padding:0 16px 64px;position:relative}
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+  @media (max-width:880px){.grid{grid-template-columns:minmax(0,1fr)}}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  @media (max-width:480px){.card{padding:18px 16px}}
+  form .card + .card{margin-top:20px}
+  .section-head{display:flex;align-items:baseline;gap:10px;margin-bottom:16px}
+  .step-no{font-family:var(--mono);font-size:13px;color:var(--brand);background:var(--brand-soft);border-radius:6px;padding:2px 7px;font-weight:700}
+  .section-head h2{font-size:20px}
+  .section-note{margin:-8px 0 16px;color:var(--muted);font-size:15px}
+
+  /* Option cards */
+  .options{display:grid;gap:12px}
+  .tickets{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:640px){.tickets{grid-template-columns:minmax(0,1fr)}}
+  .opt{position:relative;display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;background:#fff;min-height:44px;transition:border-color .15s,background .15s}
+  .opt:hover{border-color:#9aa4c4}
+  .opt input{margin:3px 0 0;width:20px;height:20px;accent-color:var(--brand);flex:none}
+  .opt:has(input:checked){border-color:var(--brand);background:var(--brand-soft)}
+  .opt:has(input:focus-visible){outline:3px solid var(--brand);outline-offset:2px}
+  .opt-body{flex:1;min-width:0}
+  .opt-title{font-weight:650;display:block}
+  .opt-price{font-family:var(--mono);font-weight:700;font-size:18px;display:block;margin-top:2px}
+  .opt-desc{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:#fff3d6;color:#6b4a00;margin-left:4px;vertical-align:2px}
+  .tickets .opt{flex-direction:column}
+  .tickets .opt input{position:absolute;top:14px;right:14px;margin:0}
+  .tickets .opt-title{padding-right:28px}
+
+  /* Fields */
+  .field{margin-bottom:20px}
+  .field:last-child{margin-bottom:0}
+  .field label,.legend{display:block;font-weight:600;margin-bottom:6px}
+  .opt-label{font-weight:400;color:var(--muted)}
+  .hint{display:block;color:var(--muted);font-size:14px;margin:-2px 0 6px}
+  input[type=text],input[type=email],select{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #8d97b5;border-radius:8px;padding:10px 12px;min-height:48px}
+  input:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+  input[aria-invalid=true]{border-color:var(--danger);background:#fffafa}
+  .error{display:none;align-items:flex-start;gap:6px;color:var(--danger);font-size:14px;font-weight:600;margin-top:6px}
+  .error.show{display:flex}
+  .error::before{content:"!";flex:none;display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--danger);color:#fff;font-size:12px;margin-top:1px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  @media (max-width:560px){.two{grid-template-columns:1fr}}
+  fieldset{border:0;padding:0;margin:0 0 24px;min-width:0}
+  fieldset:last-child{margin-bottom:0}
+  legend{padding:0}
+
+  .sizes{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:56px;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;font-weight:600;background:#fff}
+  .chip input{position:absolute;opacity:0;width:1px;height:1px}
+  .chip:has(input:checked){border-color:var(--brand);background:var(--brand);color:#fff}
+  .chip:has(input:focus-visible){outline:3px solid var(--brand);outline-offset:2px}
+  .diet{grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (max-width:560px){.diet{grid-template-columns:minmax(0,1fr)}}
+  .diet .opt{padding:11px 14px}
+  #dietOtherWrap{margin-top:12px}
+
+  /* Workshops */
+  .slot{margin-bottom:18px}
+  .slot:last-child{margin-bottom:0}
+  .slot-head{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:8px}
+  .slot-time{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--accent)}
+  .slot-rule{font-size:14px;color:var(--muted)}
+  .ws-meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;color:var(--muted);margin-top:6px}
+  .ws-price{font-family:var(--mono);font-weight:700;color:var(--ink);white-space:nowrap}
+  .seats-low{color:#8a4b00;font-weight:600}
+  .swap-note{font-size:14px;color:var(--ok);font-weight:600;margin-top:8px;min-height:0}
+
+  /* Team */
+  #teamBlock{display:none;margin-top:20px;padding:16px;border-radius:10px;background:#f7f8fc;border:1px dashed #b7bfd6}
+  #teamBlock.show{display:block}
+  #teamBlock h3{font-size:16px;margin-bottom:4px}
+  #teamBlock .field{margin-bottom:12px}
+
+  /* Promo */
+  .promo-row{display:flex;gap:8px}
+  .promo-row input{flex:1;min-width:0;text-transform:uppercase;font-family:var(--mono)}
+  .promo-ok{display:none;color:var(--ok);font-weight:600;font-size:14px;margin-top:6px;align-items:center;gap:8px;flex-wrap:wrap}
+  .promo-ok.show{display:flex}
+
+  /* Buttons */
+  .btn{font:inherit;font-weight:650;border-radius:8px;min-height:48px;padding:0 18px;cursor:pointer;border:1.5px solid var(--brand);background:#fff;color:var(--brand);display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+  .btn:hover{background:var(--brand-soft)}
+  .btn:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:var(--brand);color:var(--brand-ink);width:100%;font-size:17px;min-height:54px}
+  .btn-primary:hover{background:#2f24b8}
+  .btn-primary[aria-busy=true]{opacity:.85;cursor:progress}
+  .btn-text{border-color:transparent;background:transparent;padding:0 10px;min-height:44px}
+  .spinner{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;display:none}
+  [aria-busy=true] .spinner{display:inline-block}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* Summary */
+  .summary{position:sticky;top:16px}
+  .summary h2{font-size:18px;margin-bottom:14px}
+  .lines{list-style:none;margin:0;padding:0}
+  .lines li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:15px}
+  .lines li span:last-child{font-family:var(--mono);white-space:nowrap}
+  .lines .sub{color:var(--muted);font-size:14px;padding-top:0}
+  .lines .disc{color:var(--ok);font-weight:600}
+  .total{display:flex;justify-content:space-between;align-items:baseline;border-top:1.5px solid var(--ink);margin-top:8px;padding-top:12px}
+  .total strong{font-size:16px}
+  .total output{font-family:var(--mono);font-size:26px;font-weight:800}
+  .vat{color:var(--muted);font-size:14px;margin:4px 0 0}
+  .submit-area{margin-top:20px}
+  .submit-area .fine{color:var(--muted);font-size:14px;margin:10px 0 0;text-align:center}
+  .form-alert{display:none;background:var(--danger-soft);color:#7a1610;border:1px solid #f1b8b3;border-radius:8px;padding:12px 14px;margin-bottom:14px;font-size:15px}
+  .form-alert.show{display:block}
+  .includes{margin:18px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+  .includes ul{margin:6px 0 0;padding-left:18px}
+  @media (max-width:880px){.summary{position:static}}
+
+  /* Ticket */
+  #ticketView{display:none;max-width:760px;margin:0 auto}
+  #ticketView.show{display:block}
+  .success-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px}
+  .check{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:800}
+  .success-head h2{font-size:24px}
+  .success-head p{margin:4px 0 0;color:var(--muted)}
+  .ticket{display:grid;grid-template-columns:minmax(0,1fr) 200px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  @media (max-width:620px){.ticket{grid-template-columns:minmax(0,1fr)}}
+  .ticket-main{padding:24px;background:linear-gradient(160deg,#121735 0%,#24206b 100%);color:#fff}
+  .ticket-main .eyebrow{font-family:var(--mono);font-size:13px;color:#8fe3d4}
+  .ticket-main h3{font-size:26px;margin-top:6px;overflow-wrap:anywhere}
+  .ticket-main .role{color:#d6daf0;margin-top:2px;overflow-wrap:anywhere}
+  .tdl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin:22px 0 0}
+  .tdl dt{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:#b9bfe0}
+  .tdl dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+  .tdl .full{grid-column:1/-1}
+  .ticket-stub{padding:24px 20px;border-left:2px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
+  @media (max-width:620px){.ticket-stub{border-left:0;border-top:2px dashed var(--line)}}
+  .code-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+  .booking-code{font-family:var(--mono);font-size:22px;font-weight:800;letter-spacing:1px}
+  .ticket-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .receipt{margin-top:20px}
+  .receipt h3{font-size:17px;margin-bottom:8px}
+  .copied{font-size:14px;color:var(--ok);font-weight:600;min-height:20px}
+  @media print{.hero,.ticket-actions,.receipt-note{display:none}.wrap{margin:0}body{background:#fff}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span> Northwind Dev Days</div>
+    <h1><span class="prompt">$</span> register --2027</h1>
+    <p>Two days of talks and hands-on workshops on platform engineering, web performance and the tools we actually ship with. Built by developers, for developers.</p>
+    <div class="facts">
+      <span>18–19 March 2027</span>
+      <span>Speicherhalle 7, Hamburg</span>
+      <span>32 talks · 3 workshops</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <form id="regForm" novalidate>
+    <div class="grid">
+      <div>
+        <!-- 1 Ticket -->
+        <section class="card" aria-labelledby="h-ticket">
+          <div class="section-head"><span class="step-no">01</span><h2 id="h-ticket">Choose your ticket</h2></div>
+          <fieldset>
+            <legend class="sr-only">Ticket type</legend>
+            <div class="options tickets" id="ticketOptions"></div>
+          </fieldset>
+          <div id="teamBlock" aria-live="polite">
+            <h3>Your four teammates</h3>
+            <p class="hint" style="margin:0 0 12px">We email each of them a personal ticket so they can pick their own T-shirt and workshops (the workshops in step 04 are for you). You can also add them later from your confirmation email.</p>
+            <div id="teamFields"></div>
+          </div>
+        </section>
+
+        <!-- 2 Attendee -->
+        <section class="card" aria-labelledby="h-you">
+          <div class="section-head"><span class="step-no">02</span><h2 id="h-you">About you</h2></div>
+          <p class="section-note">This goes on your badge. All fields are required.</p>
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-err" placeholder="e.g. Ada Lovelace">
+            <div class="error" id="name-err" role="alert"></div>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required aria-describedby="email-hint email-err" placeholder="ada@company.dev">
+            <span class="hint" id="email-hint" style="margin:6px 0 0">Your ticket and invoice go here.</span>
+            <div class="error" id="email-err" role="alert"></div>
+          </div>
+          <div class="two">
+            <div class="field">
+              <label for="company" id="company-label">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization" required aria-describedby="company-err" placeholder="e.g. Hafenwerk GmbH">
+              <div class="error" id="company-err" role="alert"></div>
+            </div>
+            <div class="field">
+              <label for="job">Job title</label>
+              <input type="text" id="job" name="job" autocomplete="organization-title" required aria-describedby="job-err" placeholder="e.g. Backend developer">
+              <div class="error" id="job-err" role="alert"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3 Preferences -->
+        <section class="card" aria-labelledby="h-prefs">
+          <div class="section-head"><span class="step-no">03</span><h2 id="h-prefs">T-shirt and food</h2></div>
+          <fieldset>
+            <legend class="legend">T-shirt size</legend>
+            <span class="hint">Unisex fit, organic cotton. M runs like a regular medium.</span>
+            <div class="sizes" id="sizeOptions"></div>
+          </fieldset>
+          <fieldset>
+            <legend class="legend">Dietary preference</legend>
+            <span class="hint">Lunch and snacks are served both days.</span>
+            <div class="options diet" id="dietOptions"></div>
+            <div id="dietOtherWrap" hidden>
+              <label for="dietOther">Tell the caterer what you need</label>
+              <input type="text" id="dietOther" name="dietOther" aria-describedby="dietOther-err" placeholder="e.g. nut allergy, halal, lactose-free">
+              <div class="error" id="dietOther-err" role="alert"></div>
+            </div>
+          </fieldset>
+        </section>
+
+        <!-- 4 Workshops -->
+        <section class="card" aria-labelledby="h-ws">
+          <div class="section-head"><span class="step-no">04</span><h2 id="h-ws">Add workshops <span class="opt-label">(optional)</span></h2></div>
+          <p class="section-note">Hands-on, laptop required, max. 24 people each. 79 EUR per workshop, all on Day 1 (18 March).</p>
+          <div id="workshopSlots"></div>
+        </section>
+      </div>
+
+      <!-- Summary -->
+      <aside class="summary" aria-labelledby="h-sum">
+        <div class="card">
+          <h2 id="h-sum">Your order</h2>
+          <ul class="lines" id="lines"></ul>
+
+          <div class="field" style="margin-top:14px">
+            <label for="promo">Promo code <span class="opt-label">(optional)</span></label>
+            <div class="promo-row">
+              <input type="text" id="promo" name="promo" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="promo-err promo-ok" placeholder="DEVDAYS20">
+              <button type="button" class="btn" id="applyPromo">Apply</button>
+            </div>
+            <div class="error" id="promo-err" role="alert"></div>
+            <div class="promo-ok" id="promo-ok" aria-live="polite"><span id="promo-ok-text"></span><button type="button" class="btn btn-text" id="removePromo">Remove code</button></div>
+            <div class="promo-ok" id="promo-removed" aria-live="polite" style="color:var(--muted)"><span>Code removed, discount no longer applied.</span><button type="button" class="btn btn-text" id="undoPromo">Undo</button></div>
+          </div>
+
+          <div class="total"><strong>Total</strong><output id="total" aria-live="polite">249 EUR</output></div>
+          <p class="vat">Including 19% VAT. Invoice by email, payable within 14 days.</p>
+
+          <div class="submit-area">
+            <div class="form-alert" id="formAlert" role="alert" tabindex="-1"></div>
+            <button type="submit" class="btn btn-primary" id="submitBtn"><span class="spinner" aria-hidden="true"></span><span id="submitLabel">Register · 249 EUR</span></button>
+            <p class="fine">Free cancellation until 18 February 2027.</p>
+          </div>
+
+          <div class="includes">
+            <strong style="color:var(--ink)">Every ticket includes</strong>
+            <ul>
+              <li>All talks on both days, recordings after</li>
+              <li>Lunch, coffee and the Thursday evening meetup</li>
+              <li>Conference T-shirt</li>
+            </ul>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </form>
+
+  <!-- Ticket / confirmation -->
+  <section id="ticketView" aria-labelledby="h-done">
+    <div class="card">
+      <div class="success-head">
+        <div class="check" aria-hidden="true">✓</div>
+        <div>
+          <h2 id="h-done" tabindex="-1">You're in! See you in Hamburg.</h2>
+          <p id="sentTo"></p>
+        </div>
+      </div>
+
+      <div class="ticket">
+        <div class="ticket-main">
+          <div class="eyebrow">NORTHWIND DEV DAYS 2027 · <span id="tType"></span></div>
+          <h3 id="tName"></h3>
+          <div class="role" id="tRole"></div>
+          <dl class="tdl">
+            <div><dt>Dates</dt><dd>18–19 March 2027</dd></div>
+            <div><dt>Doors open</dt><dd>08:30</dd></div>
+            <div class="full"><dt>Venue</dt><dd>Speicherhalle 7, Am Sandtorkai 7, 20457 Hamburg</dd></div>
+            <div><dt>T-shirt</dt><dd id="tShirt"></dd></div>
+            <div><dt>Food</dt><dd id="tDiet"></dd></div>
+            <div class="full"><dt>Workshops</dt><dd id="tWs"></dd></div>
+          </dl>
+        </div>
+        <div class="ticket-stub">
+          <div id="qr" aria-hidden="true"></div>
+          <div class="code-label">Booking code</div>
+          <div class="booking-code" id="tCode"></div>
+          <button type="button" class="btn btn-text" id="copyCode">Copy code</button>
+          <div class="copied" id="copied" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="receipt">
+        <h3>Payment summary</h3>
+        <ul class="lines" id="receiptLines"></ul>
+        <div class="total"><strong>Total due</strong><output id="receiptTotal"></output></div>
+        <p class="vat receipt-note">Invoice <span id="invNo"></span> is on its way. Show the booking code at check-in, on your phone or printed.</p>
+      </div>
+
+      <div class="ticket-actions">
+        <button type="button" class="btn" id="calBtn">Add to calendar (.ics)</button>
+        <button type="button" class="btn" id="printBtn">Print ticket</button>
+        <button type="button" class="btn btn-text" id="anotherBtn">Register another person</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  // ---------- Fake in-memory data ----------
+  const TICKETS = [
+    { id:'standard', name:'Standard', price:249, desc:'Full access to both conference days.', tag:'Most popular' },
+    { id:'student',  name:'Student',  price:99,  desc:'For students with a valid ID, checked at entry.' },
+    { id:'team',     name:'Team of five', price:999, desc:'Five tickets, saves 246 EUR against Standard.' }
+  ];
+  const SIZES = ['XS','S','M','L','XL','XXL','No shirt'];
+  const DIETS = [
+    { id:'none', name:'No restrictions' },
+    { id:'vegetarian', name:'Vegetarian' },
+    { id:'vegan', name:'Vegan' },
+    { id:'glutenfree', name:'Gluten-free' },
+    { id:'other', name:'Something else' }
+  ];
+  const SLOTS = [
+    { id:'am', time:'Thu 09:30–12:30', rule:'', workshops:[
+      { id:'ws-perf', title:'Web performance in practice', who:'Lena Petersen, Calibre Labs', blurb:'Profile a real app, fix the Core Web Vitals and set a perf budget in CI.', seats:11 }
+    ]},
+    { id:'pm', time:'Thu 14:00–17:00', rule:'These two run at the same time, so you can pick one.', workshops:[
+      { id:'ws-k8s', title:'Kubernetes without the pain', who:'Mateo Ruiz, Tidal Cloud', blurb:'From a bare cluster to a GitOps-driven deploy with Argo CD and sane defaults.', seats:4 },
+      { id:'ws-ai',  title:'Shipping LLM features safely', who:'Priya Natarajan, Fjord AI', blurb:'Evals, guardrails and cost control for AI features in production code.', seats:15 }
+    ]}
+  ];
+  const WS_PRICE = 79;
+  const PROMOS = { DEVDAYS20: { pct:20, label:'DEVDAYS20 · 20% off' } };
+  const bookings = [ // pretend these already exist on the server
+    { code:'NDD27-4FQK-82MZ', email:'ada@northwind.dev' }
+  ];
+  const WS_BY_ID = {}; SLOTS.forEach(s => s.workshops.forEach(w => WS_BY_ID[w.id] = { ...w, slot:s }));
+
+  // ---------- State ----------
+  const state = { ticket:'standard', size:'M', diet:'none', workshops:new Set(), promo:null };
+
+  const $ = id => document.getElementById(id);
+  const eur = n => n.toLocaleString('en-GB', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits:2 }) + ' EUR';
+
+  // ---------- Render options ----------
+  $('ticketOptions').innerHTML = TICKETS.map(t => `
+    <label class="opt">
+      <input type="radio" name="ticket" value="${t.id}" ${t.id===state.ticket?'checked':''}>
+      <span class="opt-body">
+        <span class="opt-title">${t.name}${t.tag?` <span class="tag">${t.tag}</span>`:''}</span>
+        <span class="opt-price">${eur(t.price)}</span>
+        <span class="opt-desc">${t.desc}</span>
+      </span>
+    </label>`).join('');
+
+  $('sizeOptions').innerHTML = SIZES.map(s => `
+    <label class="chip"><input type="radio" name="size" value="${s}" ${s===state.size?'checked':''}>${s}</label>`).join('');
+
+  $('dietOptions').innerHTML = DIETS.map(d => `
+    <label class="opt"><input type="radio" name="diet" value="${d.id}" ${d.id===state.diet?'checked':''}><span class="opt-body"><span class="opt-title" style="font-weight:500">${d.name}</span></span></label>`).join('');
+
+  $('workshopSlots').innerHTML = SLOTS.map(s => `
+    <div class="slot" role="group" aria-labelledby="slot-${s.id}">
+      <div class="slot-head"><span class="slot-time" id="slot-${s.id}">${s.time}</span>${s.rule?`<span class="slot-rule">${s.rule}</span>`:''}</div>
+      <div class="options">
+        ${s.workshops.map(w => `
+        <label class="opt">
+          <input type="checkbox" name="workshop" value="${w.id}">
+          <span class="opt-body">
+            <span class="opt-title">${w.title}</span>
+            <span class="opt-desc">${w.blurb}</span>
+            <span class="ws-meta"><span>${w.who}</span><span class="${w.seats<=5?'seats-low':''}">${w.seats} seats left</span><span class="ws-price">+ ${WS_PRICE} EUR</span></span>
+          </span>
+        </label>`).join('')}
+      </div>
+      ${s.workshops.length>1?`<div class="swap-note" id="swap-${s.id}" aria-live="polite"></div>`:''}
+    </div>`).join('');
+
+  $('teamFields').innerHTML = [2,3,4,5].map(n => `
+    <div class="field">
+      <label for="mate${n}">Teammate ${n-1} email <span class="opt-label">(optional)</span></label>
+      <input type="email" id="mate${n}" name="mate${n}" inputmode="email" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="mate${n}-err" placeholder="colleague@company.dev">
+      <div class="error" id="mate${n}-err" role="alert"></div>
+    </div>`).join('');
+
+  // ---------- Pricing ----------
+  function calc() {
+    const t = TICKETS.find(x => x.id === state.ticket);
+    const ws = [...state.workshops].map(id => WS_BY_ID[id]);
+    const subtotal = t.price + ws.length * WS_PRICE;
+    const discount = state.promo ? Math.round(subtotal * PROMOS[state.promo].pct) / 100 : 0;
+    return { t, ws, subtotal, discount, total: subtotal - discount };
+  }
+
+  function linesHTML(c) {
+    let h = `<li><span>${c.t.name} ticket</span><span>${eur(c.t.price)}</span></li>`;
+    if (c.t.id === 'team') h += `<li class="sub"><span>5 people × 199.80 EUR</span><span></span></li>`;
+    c.ws.forEach(w => h += `<li><span>Workshop: ${w.title}</span><span>${eur(WS_PRICE)}</span></li>`);
+    if (!c.ws.length) h += `<li class="sub"><span>No workshops added</span><span></span></li>`;
+    if (c.discount) h += `<li class="disc"><span>${PROMOS[state.promo].label}</span><span>− ${eur(c.discount)}</span></li>`;
+    return h;
+  }
+
+  function update() {
+    const c = calc();
+    $('lines').innerHTML = linesHTML(c);
+    $('total').textContent = eur(c.total);
+    $('submitLabel').textContent = `Register · ${eur(c.total)}`;
+    $('teamBlock').classList.toggle('show', state.ticket === 'team');
+    const student = state.ticket === 'student';
+    $('company-label').textContent = student ? 'University or company' : 'Company';
+    $('company').placeholder = student ? 'e.g. TU Hamburg' : 'e.g. Hafenwerk GmbH';
+    $('job').placeholder = student ? 'e.g. Computer science student' : 'e.g. Backend developer';
+  }
+
+  // ---------- Events ----------
+  const form = $('regForm');
+  form.addEventListener('change', e => {
+    const el = e.target;
+    if (el.name === 'ticket') state.ticket = el.value;
+    if (el.name === 'size') state.size = el.value;
+    if (el.name === 'diet') {
+      state.diet = el.value;
+      $('dietOtherWrap').hidden = el.value !== 'other';
+      if (el.value === 'other') $('dietOther').focus(); else clearErr($('dietOther'));
+    }
+    if (el.name === 'workshop') {
+      const ws = WS_BY_ID[el.value];
+      const note = $('swap-' + ws.slot.id);
+      if (el.checked) {
+        // parallel sessions: picking one replaces the other in the same slot
+        let swapped = null;
+        ws.slot.workshops.forEach(o => {
+          if (o.id !== ws.id && state.workshops.has(o.id)) {
+            state.workshops.delete(o.id);
+            form.querySelector(`input[value="${o.id}"]`).checked = false;
+            swapped = o;
+          }
+        });
+        state.workshops.add(ws.id);
+        if (note) note.textContent = swapped ? `Swapped “${swapped.title}” for “${ws.title}”, they run at the same time.` : '';
+      } else {
+        state.workshops.delete(ws.id);
+        if (note) note.textContent = '';
+      }
+    }
+    update();
+  });
+
+  // ---------- Promo ----------
+  function applyPromo() {
+    const input = $('promo');
+    const code = input.value.replace(/\s+/g, '').toUpperCase();
+    if (!code) { setErr(input, 'Type a promo code first, for example the one from your invite email.'); return; }
+    if (!PROMOS[code]) { setErr(input, `“${code}” isn't a valid code. Check the spelling, codes look like DEVDAYS20.`); return; }
+    clearErr(input);
+    $('promo-removed').classList.remove('show');
+    state.promo = code;
+    input.value = code;
+    $('promo-ok-text').textContent = `✓ ${PROMOS[code].label} applied`;
+    $('promo-ok').classList.add('show');
+    update();
+  }
+  $('applyPromo').addEventListener('click', applyPromo);
+  $('promo').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); applyPromo(); } });
+  $('promo').addEventListener('input', () => {
+    if (state.promo && $('promo').value.replace(/\s+/g,'').toUpperCase() !== state.promo) removePromo(false);
+  });
+  let lastPromo = null;
+  function removePromo(explicit = true) {
+    lastPromo = state.promo;
+    state.promo = null;
+    $('promo-ok').classList.remove('show');
+    if (explicit) { $('promo').value = ''; $('promo-removed').classList.add('show'); $('undoPromo').focus(); }
+    update();
+  }
+  $('removePromo').addEventListener('click', () => removePromo(true));
+  $('undoPromo').addEventListener('click', () => { $('promo').value = lastPromo; applyPromo(); $('removePromo').focus(); });
+
+  // ---------- Validation ----------
+  function setErr(input, msg) {
+    input.setAttribute('aria-invalid', 'true');
+    const el = $(input.id + '-err'); el.textContent = msg; el.classList.add('show');
+  }
+  function clearErr(input) {
+    input.removeAttribute('aria-invalid');
+    const el = $(input.id + '-err'); if (el) { el.textContent = ''; el.classList.remove('show'); }
+  }
+  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  const validators = {
+    name: v => !v ? 'Enter your full name, as it should appear on your badge.' : v.length < 2 ? 'That looks too short, enter your first and last name.' : '',
+    email: v => {
+      if (!v) return 'Enter your email address so we can send your ticket.';
+      if (!emailRe.test(v)) return 'That email looks incomplete. It should look like name@company.dev.';
+      const dupe = bookings.find(b => b.email === v.toLowerCase());
+      if (dupe) return `This email is already registered (booking ${dupe.code}). Use another email, or check your inbox for that ticket.`;
+      return '';
+    },
+    company: v => !v ? (state.ticket === 'student' ? 'Enter your university or company.' : 'Enter your company. Freelancing? Just write “Freelance”.') : '',
+    job: v => !v ? 'Enter your job title, for example “Frontend developer”.' : '',
+    dietOther: v => state.diet === 'other' && !v ? 'Tell us what you need, or choose one of the options above.' : ''
+  };
+  [2,3,4,5].forEach(n => validators['mate'+n] = v => {
+    if (state.ticket !== 'team' || !v) return '';
+    if (!emailRe.test(v)) return 'That email looks incomplete. Leave it empty if you want to add this person later.';
+    return '';
+  });
+  const norm = input => { input.value = input.value.trim().replace(/\s{2,}/g, ' '); if (input.type === 'email') input.value = input.value.replace(/\s/g, ''); return input.value; };
+  function validate(input) {
+    const fn = validators[input.id]; if (!fn) return true;
+    const msg = fn(norm(input));
+    msg ? setErr(input, msg) : clearErr(input);
+    return !msg;
+  }
+  Object.keys(validators).forEach(id => {
+    const input = $(id);
+    input.addEventListener('blur', () => { if (input.value || input.getAttribute('aria-invalid')) validate(input); });
+    input.addEventListener('input', () => { if (input.getAttribute('aria-invalid') && !validators[id](input.value.trim())) clearErr(input); });
+  });
+
+  // ---------- Submit ----------
+  let busy = false;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (busy) return;
+    const alertBox = $('formAlert');
+    const bad = Object.keys(validators).map(id => $(id)).filter(i => !validate(i));
+    if (bad.length) {
+      alertBox.textContent = bad.length === 1 ? 'One field needs your attention, it is marked above.' : `${bad.length} fields need your attention, they are marked above.`;
+      alertBox.classList.add('show');
+      bad[0].focus();
+      return;
+    }
+    alertBox.classList.remove('show');
+    busy = true;
+    const btn = $('submitBtn');
+    btn.setAttribute('aria-busy', 'true');
+    $('submitLabel').textContent = 'Registering…';
+    setTimeout(() => { // pretend network round-trip
+      busy = false;
+      btn.removeAttribute('aria-busy');
+      update();
+      showTicket(createBooking());
+    }, 1100);
+  });
+
+  function makeCode() {
+    const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    const part = () => Array.from({ length:4 }, () => A[Math.floor(Math.random() * A.length)]).join('');
+    let c; do { c = `NDD27-${part()}-${part()}`; } while (bookings.some(b => b.code === c));
+    return c;
+  }
+  function createBooking() {
+    const c = calc();
+    const b = {
+      code: makeCode(),
+      invoice: 'INV-2027-' + String(1040 + bookings.length).padStart(5, '0'),
+      name: $('name').value, email: $('email').value.toLowerCase(),
+      company: $('company').value, job: $('job').value,
+      ticket: c.t, size: state.size,
+      diet: state.diet === 'other' ? $('dietOther').value : DIETS.find(d => d.id === state.diet).name,
+      workshops: c.ws, promo: state.promo, calc: c,
+      mates: state.ticket === 'team' ? [2,3,4,5].map(n => $('mate'+n).value).filter(Boolean) : []
+    };
+    bookings.push(b);
+    return b;
+  }
+
+  // Decorative check-in pattern derived from the booking code
+  function qrSVG(code) {
+    let h = 2166136261; for (const ch of code) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); }
+    const n = 21, s = 6, rnd = () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return (h >>> 0) / 4294967296; };
+    let r = '';
+    const finder = (x, y) => r += `<rect x="${x*s}" y="${y*s}" width="${7*s}" height="${7*s}" fill="#141a2e"/><rect x="${(x+1)*s}" y="${(y+1)*s}" width="${5*s}" height="${5*s}" fill="#fff"/><rect x="${(x+2)*s}" y="${(y+2)*s}" width="${3*s}" height="${3*s}" fill="#141a2e"/>`;
+    for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+      const inF = (x < 8 && y < 8) || (x > n-9 && y < 8) || (x < 8 && y > n-9);
+      if (!inF && rnd() > .52) r += `<rect x="${x*s}" y="${y*s}" width="${s}" height="${s}" fill="#141a2e"/>`;
+    }
+    finder(0,0); finder(n-7,0); finder(0,n-7);
+    return `<svg width="${n*s}" height="${n*s}" viewBox="0 0 ${n*s} ${n*s}">${r}</svg>`;
+  }
+
+  let current = null;
+  function showTicket(b) {
+    current = b;
+    $('tType').textContent = b.ticket.name.toUpperCase();
+    $('tName').textContent = b.name;
+    $('tRole').textContent = `${b.job} · ${b.company}`;
+    $('tShirt').textContent = b.size;
+    $('tDiet').textContent = b.diet;
+    $('tWs').textContent = b.workshops.length ? b.workshops.map(w => `${w.title} (${w.slot.time})`).join(' · ') : 'None booked, you can add one later while seats last.';
+    $('tCode').textContent = b.code;
+    $('qr').innerHTML = qrSVG(b.code);
+    $('receiptLines').innerHTML = linesHTML(b.calc).replace(/<li class="sub"><span>No workshops added<\/span><span><\/span><\/li>/, '');
+    $('receiptTotal').textContent = eur(b.calc.total);
+    $('invNo').textContent = b.invoice;
+    $('sentTo').textContent = `We sent your ticket and invoice to ${b.email}.` + (b.mates.length ? ` Invites went to ${b.mates.length} teammate${b.mates.length>1?'s':''}.` : b.ticket.id === 'team' ? ' Add your teammates from the confirmation email.' : '');
+    $('copied').textContent = '';
+    form.style.display = 'none';
+    $('ticketView').classList.add('show');
+    window.scrollTo(0, 0);
+    $('h-done').focus();
+  }
+
+  $('copyCode').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(current.code); $('copied').textContent = 'Copied to clipboard'; }
+    catch { $('copied').textContent = 'Copy failed, select the code above instead'; }
+  });
+  $('printBtn').addEventListener('click', () => window.print());
+  $('calBtn').addEventListener('click', () => {
+    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Northwind Dev Days//EN','BEGIN:VEVENT',
+      `UID:${current.code}@northwind-devdays`,'DTSTAMP:20261128T090000Z','DTSTART;VALUE=DATE:20270318','DTEND;VALUE=DATE:20270320',
+      'SUMMARY:Northwind Dev Days 2027','LOCATION:Speicherhalle 7\\, Am Sandtorkai 7\\, 20457 Hamburg',
+      `DESCRIPTION:Booking code ${current.code}. Doors open 08:30.`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([ics], { type:'text/calendar' }));
+    a.download = 'northwind-dev-days-2027.ics';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    $('copied').textContent = 'Calendar file downloaded';
+  });
+  $('anotherBtn').addEventListener('click', () => {
+    // keep ticket type and company; clear personal fields
+    ['name','email','job','dietOther'].forEach(id => { $(id).value = ''; clearErr($(id)); });
+    [2,3,4,5].forEach(n => $('mate'+n).value = '');
+    $('ticketView').classList.remove('show');
+    form.style.display = '';
+    window.scrollTo(0, 0);
+    $('name').focus();
+  });
+
+  update();
+})();
+</script>
+</body>
+</html>

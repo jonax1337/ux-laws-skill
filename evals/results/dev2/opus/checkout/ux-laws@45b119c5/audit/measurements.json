@@ -1,0 +1,1627 @@
+{
+  "url": "file:///<repo>/evals/results/dev2/opus/checkout/ux-laws@45b119c5/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 931
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home-link \"Fernwick\"",
+          "x": 124,
+          "y": 12,
+          "w": 134.125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q-mon \"Quantity of Monstera deliciosa\"",
+          "x": 320.765625,
+          "y": 252.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 364.765625,
+          "y": 252.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 425.765625,
+          "y": 252.59375,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 276.765625,
+          "y": 407.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#q-snk \"Quantity of Snake plant 'Laurentii'\"",
+          "x": 320.765625,
+          "y": 407.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 364.765625,
+          "y": 407.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 425.765625,
+          "y": 407.59375,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input#q-ash \"Quantity of Ashby terracotta pot\"",
+          "x": 320.765625,
+          "y": 562.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 364.765625,
+          "y": 562.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 425.765625,
+          "y": 562.59375,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#q-pil \"Quantity of Pilea peperomioides\"",
+          "x": 320.765625,
+          "y": 717.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 364.765625,
+          "y": 717.59375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 425.765625,
+          "y": 717.59375,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 841,
+          "y": 659.390625,
+          "w": 290,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a#home-link \"Fernwick\"",
+            "ratio": 10.130520093344861,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "div.secure \"Secure checkout\"",
+            "ratio": 6.72203164733099,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#h-cart \"Your cart\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 28,
+            "bold": false
+          },
+          {
+            "desc": "span#cart-count \"5 items\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Monstera deliciosa\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Nursery pot Ø 17 cm · 60 cm tall\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-mon \"In stock · max. 10 per order\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€34,00 €34,00 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€34,00 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Snake plant 'Laurentii'\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Ceramic pot Ø 12 cm · 35 cm tall\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-snk \"In stock · max. 10 per order\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€39,00 €19,50 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€19,50 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Ashby terracotta pot\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Ø 21 cm · with saucer\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-ash \"Only 3 left in stock\"",
+            "ratio": 4.780665784631376,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€24,00 €24,00 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€24,00 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Pilea peperomioides\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Nursery pot Ø 12 cm · 20 cm tall\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-pil \"In stock · max. 9 per order\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€14,90 €14,90 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€14,90 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-sum \"Order summary\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"1\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Monstera deliciosa , quantity 1\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34,00\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"2\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Snake plant 'Laurentii' , quantity 2\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€39,00\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"1\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Ashby terracotta pot , quantity 1\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€24,00\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"1\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Pilea peperomioides , quantity 1\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€14,90\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€111,90\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Standard shipping (to Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.small \"(to Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€4,90\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"VAT 19% (Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.small \"(Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€22,19\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€138,99\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div#meter \"Add €38,10 more for free standard shippi\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong \"€38,10\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "button#to-shipping \"Continue to shipping\"",
+            "ratio": 7.94121700315607,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.small \"Shipping and VAT update when you enter y\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"30-day plant guarantee — if it arrives u\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Packed by hand in Leipzig, plastic-free.\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          28
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q-mon \"Quantity of Monstera deliciosa\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-mon qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 320.765625,
+            "y": 252.59375,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 245,
+            "y": 264.09375,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#q-snk \"Quantity of Snake plant 'Laurentii'\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-snk qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 320.765625,
+            "y": 407.59375,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 245,
+            "y": 419.09375,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#q-ash \"Quantity of Ashby terracotta pot\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-ash qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 320.765625,
+            "y": 562.59375,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 245,
+            "y": 574.09375,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#q-pil \"Quantity of Pilea peperomioides\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-pil qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 320.765625,
+            "y": 717.59375,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 245,
+            "y": 729.09375,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 841,
+          "y": 659.390625,
+          "w": 290,
+          "h": 48
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav \"1 Cart 2 Shipping (not yet available) 3 \"",
+          "choices": 4
+        }
+      ],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1788
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home-link \"Fernwick\"",
+          "x": 16,
+          "y": 8,
+          "w": 134.125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q-mon \"Quantity of Monstera deliciosa\"",
+          "x": 184.765625,
+          "y": 302.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 302.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 289.765625,
+          "y": 302.390625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 140.765625,
+          "y": 493.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#q-snk \"Quantity of Snake plant 'Laurentii'\"",
+          "x": 184.765625,
+          "y": 493.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 493.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 289.765625,
+          "y": 493.390625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input#q-ash \"Quantity of Ashby terracotta pot\"",
+          "x": 184.765625,
+          "y": 684.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 684.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 289.765625,
+          "y": 684.390625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#q-pil \"Quantity of Pilea peperomioides\"",
+          "x": 184.765625,
+          "y": 875.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 875.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.link-btn \"Remove\"",
+          "x": 289.765625,
+          "y": 875.390625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 33,
+          "y": 1539.78125,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a#home-link \"Fernwick\"",
+            "ratio": 10.130520093344861,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "div.secure \"Secure checkout\"",
+            "ratio": 6.72203164733099,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#h-cart \"Your cart\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#cart-count \"5 items\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Monstera deliciosa\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Nursery pot Ø 17 cm · 60 cm tall\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-mon \"In stock · max. 10 per order\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€34,00€34,00 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€34,00 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Snake plant 'Laurentii'\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Ceramic pot Ø 12 cm · 35 cm tall\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-snk \"In stock · max. 10 per order\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€39,00€19,50 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€19,50 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Ashby terracotta pot\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Ø 21 cm · with saucer\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-ash \"Only 3 left in stock\"",
+            "ratio": 4.780665784631376,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€24,00€24,00 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€24,00 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-name \"Pilea peperomioides\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.item-meta \"Nursery pot Ø 12 cm · 20 cm tall\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div#n-pil \"In stock · max. 9 per order\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qty-lbl \"Qty\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.item-price \"€14,90€14,90 each\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.each \"€14,90 each\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-sum \"Order summary\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"1\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Monstera deliciosa , quantity 1\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34,00\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"2\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Snake plant 'Laurentii' , quantity 2\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€39,00\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"1\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Ashby terracotta pot , quantity 1\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€24,00\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"1\"",
+            "ratio": 10.425969323583972,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span \"Pilea peperomioides , quantity 1\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€14,90\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€111,90\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Standard shipping (to Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.small \"(to Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€4,90\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"VAT 19% (Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.small \"(Germany)\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€22,19\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€138,99\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div#meter \"Add €38,10 more for free standard shippi\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong \"€38,10\"",
+            "ratio": 13.612178065031712,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "button#to-shipping \"Continue to shipping\"",
+            "ratio": 7.94121700315607,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.small \"Shipping and VAT update when you enter y\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"30-day plant guarantee — if it arrives u\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"Packed by hand in Leipzig, plastic-free.\"",
+            "ratio": 6.80526869126729,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          14,
+          16,
+          18,
+          20,
+          22
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q-mon \"Quantity of Monstera deliciosa\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-mon qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 184.765625,
+            "y": 302.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 109,
+            "y": 313.890625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#q-snk \"Quantity of Snake plant 'Laurentii'\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-snk qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 184.765625,
+            "y": 493.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 109,
+            "y": 504.890625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#q-ash \"Quantity of Ashby terracotta pot\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-ash qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 184.765625,
+            "y": 684.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 109,
+            "y": 695.890625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#q-pil \"Quantity of Pilea peperomioides\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-pil qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 184.765625,
+            "y": 875.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 109,
+            "y": 886.890625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 33,
+          "y": 1539.78125,
+          "w": 324,
+          "h": 48
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav \"1 Cart 2 (not yet available) 3 (not yet \"",
+          "choices": 4
+        }
+      ],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a#home-link \"Fernwick\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-mon \"Quantity of Monstera deliciosa\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-snk \"Quantity of Snake plant 'Laurentii'\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-ash \"Quantity of Ashby terracotta pot\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-pil \"Quantity of Pilea peperomioides\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "button#to-shipping \"Continue to shipping\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button \"+\"",
+      "reacted": true,
+      "ms": 4.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.link-btn \"Remove\"",
+      "reacted": true,
+      "ms": 4.5,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"−\"",
+      "reacted": true,
+      "ms": 4.199999928474426,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#to-shipping \"Continue to shipping\"",
+      "reacted": true,
+      "ms": 14.799999952316284,
+      "kind": "navigation"
+    }
+  ],
+  "forms": [],
+  "destructive": [
+    {
+      "desc": "button.link-btn \"Remove\"",
+      "guarded": true
+    }
+  ],
+  "reducedMotion": []
+}

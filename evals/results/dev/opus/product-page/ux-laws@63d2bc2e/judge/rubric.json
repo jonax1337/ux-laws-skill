@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the rust-filled `.btn-primary` \"Add to cart · €189.00\" is filled on the page; the related-product \"Add to cart\" buttons and the header Cart button are outlined, and the drawer has one filled \"Checkout\" above an outlined \"Continue shopping\"."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Colour starts on the first colour with stock (Moss); size starts empty, but the legend says \"Size (torso length) · not selected\" and the stock line says \"Choose a size to see stock for Moss\" before Add to cart is pressed."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each colour chip shows availability on the chip (\"All sizes\", \"Only M/L, L/XL\"), and each size chip shows its torso range and stock (\"Only 3 left\", or \"Sold out in Ember\" with strike-through and a dashed disabled style)."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size are separate fieldsets with legends and 10px gaps inside versus 26px between them, and Description, Specifications, Shipping & returns, Customer reviews and Goes well with each have an h2 and a top border."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends repeat the chosen values (\"Colour · Moss\"), the added message names \"1 × Ridge 38, Moss, M/L\", and each cart line shows its variant and unit price."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: quantity defaults to 1 and colour is preselected."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The quantity field strips non-digits with `replace(/\\D/g,\"\")` and clamps the value to 1–max, with a message, instead of rejecting it."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The quantity field shows \"Max. 10 per order\" (or \"You can add up to N\") under it, and the size group explains \"Pack sizes follow your back length\" and has a size guide, all visible before input."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Submitting without a size shows \"Please choose a size. Not sure? Open the size guide below.\" in `#sizeError` inside the size fieldset, outlines the options in red, focuses the first available size and keeps the other choices."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart turns green with \"✓ Added to cart\", shows an \"Added:\" status line, bumps the badge and opens the drawer; related items show \"✓ Added · N in cart\"; Checkout is disabled and changes to \"Placing order…\" while it runs."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows an icon, \"Your cart is empty\" and \"Pick a colour and size for the Ridge 38, then press 'Add to cart'\", and a review filter with no matches says so and offers \"Show all reviews\"."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "The page has no multi-step flow: checkout goes straight from the cart drawer to a confirmation."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "After checkout the drawer shows \"Thanks — order placed\", an FJ- order number, the list of items, the total and the delivery date, with a \"Continue shopping\" button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove takes the line out and shows \"Removed 1 × Ridge 38 (Moss · M/L).\" with a focused Undo button that puts the line back in its old position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native `<dialog>` opened with showModal, so Escape closes it, and it also has a × \"Close cart\" button, a backdrop click and \"Continue shopping\"."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Choices are native radios in labels, actions are `<button>`s, jump links are anchors to existing section ids, and the breadcrumb is plain text rather than dead links."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the standard shop product page: gallery on the left and buy box on the right, a side cart drawer, a review histogram with filter and sort, and plain shopper wording."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "A shared `--radius`, 48px control heights and a small set of colour tokens are used throughout, and the three size chips use `flex:1 1 130px` so they line up in equal widths."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the product (Haute Route testing, 210D recycled ripstop, torso ranges per size, Garmisch warehouse), and the gradients only shade the coloured placeholders that were requested."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All requested parts are there and work: four colours, three sizes with sold-out combinations in STOCK, €189, quantity, a mini cart with change/remove and subtotal, description, specs, shipping/returns, 8 rated reviews and 4 related products."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures both show a finished layout with no overlap or clipping; on desktop the Glacier colour chip wraps neatly onto a second row."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a careful, polished product page: stock is shown on every option, sold-out combinations are handled, the cart drawer offers undo and a free-shipping meter, and checkout ends on a real confirmation. The weak spots are small: the confirmation says \"Confirmation sent to your email\" even though no email was ever entered, and it labels the amount \"Total paid\" right after saying no payment was taken.",
+  "costUsd": 0.365894
+}

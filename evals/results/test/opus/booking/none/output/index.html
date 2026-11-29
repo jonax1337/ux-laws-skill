@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf5f0">
+<title>Book an appointment · Salon Mireille</title>
+<style>
+  :root{
+    --bg:#fbf5f0; --card:#ffffff; --ink:#3b2d29; --muted:#7a6862; --line:#eedfd6;
+    --rose:#a85a4a; --rose-dark:#8c4637; --blush:#f6e3db; --blush-2:#fbeee8;
+    --sage:#6f9a80; --sage-soft:#e3efe7; --err:#b3261e;
+    --radius:18px; --shadow:0 1px 2px rgba(90,50,40,.06),0 6px 20px rgba(90,50,40,.06);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);
+    background-image:radial-gradient(1200px 400px at 100% -10%,#f7e1d8 0,transparent 60%),radial-gradient(900px 380px at -10% 0,#eef3ec 0,transparent 55%);
+    background-repeat:no-repeat;min-height:100vh}
+  button,input,textarea{font:inherit;color:inherit}
+  button{cursor:pointer}
+  :focus-visible{outline:3px solid #d99a88;outline-offset:2px}
+  .wrap{max-width:640px;margin:0 auto;padding:0 18px}
+  header.top{padding:22px 0 8px;text-align:center}
+  .brand{font-family:var(--serif);font-size:1.75rem;letter-spacing:.02em;margin:0;font-weight:500}
+  .brand .amp{color:var(--rose)}
+  .tag{color:var(--muted);font-size:.9rem;margin-top:2px}
+  .leaf{display:block;margin:0 auto 6px;width:34px;height:20px;color:var(--rose);opacity:.8}
+
+  /* progress */
+  .progress{display:flex;gap:6px;list-style:none;padding:0;margin:14px 0 4px}
+  .progress li{flex:1;min-width:0}
+  .progress button,.progress span{display:block;width:100%;border:0;background:none;padding:0 0 4px;text-align:left;font-size:.78rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .progress .bar-i{display:block;height:5px;border-radius:5px;background:var(--line);margin-bottom:6px}
+  .progress .done .bar-i{background:#d9a999}
+  .progress .current .bar-i{background:var(--rose)}
+  .progress .current{color:var(--ink);font-weight:600}
+  .progress button:hover{color:var(--ink)}
+
+  main{padding-bottom:140px}
+  .back{display:inline-flex;align-items:center;gap:6px;border:0;background:none;color:var(--rose-dark);padding:10px 0;font-weight:600;font-size:.95rem}
+  .back svg{width:18px;height:18px}
+  h1.title{font-family:var(--serif);font-weight:500;font-size:1.6rem;line-height:1.2;margin:6px 0 4px}
+  h1.title:focus{outline:none}
+  .lead{color:var(--muted);margin:0 0 18px}
+  h2.sub{font-family:var(--serif);font-weight:500;font-size:1.2rem;margin:0 0 4px}
+
+  .list{display:grid;gap:12px}
+  .opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);transition:border-color .15s,background .15s,transform .1s}
+  .opt:hover{border-color:#e2c2b6}
+  .opt:active{transform:scale(.99)}
+  .opt[aria-pressed="true"]{border-color:var(--rose);background:var(--blush-2);box-shadow:0 0 0 3px rgba(168,90,74,.12),var(--shadow)}
+  .opt .ic{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--blush);color:var(--rose-dark)}
+  .opt .ic svg{width:24px;height:24px}
+  .opt .body{flex:1;min-width:0}
+  .opt .name{font-weight:600;display:block}
+  .opt .desc{color:var(--muted);font-size:.88rem;display:block;margin-top:1px}
+  .opt .meta{display:block;font-size:.88rem;margin-top:6px;color:var(--ink)}
+  .opt .price{flex:none;font-family:var(--serif);font-size:1.25rem;color:var(--rose-dark)}
+  .check{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid #dcc6bc;display:grid;place-items:center;color:#fff}
+  .opt[aria-pressed="true"] .check{background:var(--rose);border-color:var(--rose)}
+  .check svg{width:14px;height:14px;opacity:0}
+  .opt[aria-pressed="true"] .check svg{opacity:1}
+  .avatar{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:1.25rem;color:var(--ink)}
+  .avatar.any{background:conic-gradient(#f1d6cc 0 25%,#e3dcef 0 50%,#d7e6dc 0 75%,#f5e6c8 0)}
+  .avatar.any svg{width:22px;height:22px;background:#fff;border-radius:50%;padding:3px}
+  .note-sm{font-size:.85rem;color:var(--muted);margin:14px 4px 0}
+
+  .card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:16px}
+  .cal-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px;gap:8px;flex-wrap:wrap}
+  .cal-head .hours{font-size:.8rem;color:var(--muted)}
+  .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .dow{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:center;padding-bottom:4px}
+  .day{position:relative;aspect-ratio:1/1.05;min-height:44px;border:1.5px solid transparent;border-radius:12px;background:var(--blush-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;font-size:.95rem;font-weight:600}
+  .day .mo{font-size:.6rem;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);line-height:1}
+  .day .dot{width:6px;height:6px;border-radius:50%;background:var(--sage)}
+  .day .lbl{font-size:.58rem;font-weight:500;color:var(--muted);line-height:1}
+  .day:hover:not(:disabled){border-color:#e2c2b6}
+  .day[aria-pressed="true"]{background:var(--rose);color:#fff;border-color:var(--rose)}
+  .day[aria-pressed="true"] .dot{background:#fff}
+  .day[aria-pressed="true"] .mo{color:#f6dcd3}
+  .day.today:not([aria-pressed="true"]){border-color:#e6c9be}
+  .day:disabled{cursor:default;background:transparent;color:#bfaea8;font-weight:500}
+  .day.blank{visibility:hidden}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:12px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:8px;height:8px;border-radius:50%;background:var(--sage);display:inline-block}
+  .legend i.full{background:#d8c9c3}
+
+  #times{scroll-margin-top:12px;scroll-margin-bottom:130px}
+  .tgroup{margin-top:14px}
+  .tgroup h3{font-size:.78rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 8px;font-weight:600}
+  .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  @media (min-width:480px){.slots{grid-template-columns:repeat(4,1fr)}}
+  .slot{border:1.5px solid #e6d2c9;background:#fff;border-radius:12px;min-height:46px;padding:8px 4px;font-weight:600;font-size:.95rem}
+  .slot:hover:not(:disabled){border-color:var(--rose)}
+  .slot[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+  .slot:disabled{background:#f6f0ed;border-color:#f6f0ed;color:#b9a8a2;text-decoration:line-through;font-weight:500;cursor:not-allowed}
+  .empty{text-align:center;color:var(--muted);padding:18px 8px}
+  .empty strong{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+  .linkish{border:0;background:none;color:var(--rose-dark);text-decoration:underline;padding:0;font-weight:600}
+  .pairing{margin-top:14px;padding:10px 12px;border-radius:12px;background:var(--sage-soft);font-size:.9rem;color:#2f4a3a}
+
+  .recap{display:grid;gap:8px;font-size:.93rem}
+  .recap .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+  .recap .k{color:var(--muted)}
+  .recap .v{text-align:right;font-weight:600}
+  .recap .chg{margin-left:8px;font-size:.85rem}
+
+  .field{margin-bottom:16px}
+  .field label{display:block;font-weight:600;margin-bottom:6px}
+  .field .opt-l{font-weight:400;color:var(--muted);font-size:.88rem}
+  .field input,.field textarea{width:100%;border:1.5px solid #e3cfc6;background:#fff;border-radius:12px;padding:12px 14px;font-size:16px;transition:border-color .15s,box-shadow .15s}
+  .field textarea{min-height:96px;resize:vertical}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px rgba(168,90,74,.15)}
+  .field input[aria-invalid="true"]{border-color:var(--err)}
+  .err{color:var(--err);font-size:.86rem;margin-top:6px;display:none}
+  .err.show{display:block}
+  .hint{color:var(--muted);font-size:.82rem;margin-top:6px;display:flex;justify-content:space-between;gap:8px}
+  .policy{font-size:.85rem;color:var(--muted);background:var(--blush-2);border-radius:12px;padding:10px 12px}
+
+  /* bottom bar */
+  .bar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom));z-index:10}
+  .bar .wrap{display:flex;align-items:center;gap:12px}
+  .sum{flex:1;min-width:0;font-size:.88rem;line-height:1.35}
+  .sum .a{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sum .b{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .btn{border:0;border-radius:999px;background:var(--rose);color:#fff;font-weight:600;padding:14px 22px;min-height:50px;box-shadow:0 4px 14px rgba(168,90,74,.28);transition:background .15s,transform .1s;white-space:nowrap}
+  .btn:hover{background:var(--rose-dark)}
+  .btn:active{transform:scale(.98)}
+  .btn[aria-disabled="true"]{background:#dcc8c0;box-shadow:none;cursor:not-allowed}
+  .btn.ghost{background:#fff;color:var(--rose-dark);border:1.5px solid #e3cfc6;box-shadow:none}
+  .btn.ghost:hover{background:var(--blush-2)}
+  .btn.block{width:100%}
+
+  /* confirmation */
+  .done-hero{text-align:center;padding:10px 0 6px}
+  .tick{width:72px;height:72px;margin:6px auto 12px;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center;color:var(--sage)}
+  .tick svg{width:36px;height:36px}
+  .ref{display:inline-block;margin:10px 0 4px;padding:10px 18px;border-radius:14px;background:var(--blush);font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:1.35rem;letter-spacing:.12em;font-weight:700;color:var(--rose-dark)}
+  .reflabel{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .actions{display:grid;gap:10px;margin-top:6px}
+  .demo{font-size:.78rem;color:#a2918b;text-align:center;margin:26px 0 0}
+  .toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:.9rem;z-index:20;max-width:90vw;box-shadow:var(--shadow)}
+  .sr,.progress .sr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <svg class="leaf" viewBox="0 0 34 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M17 18C17 10 12 4 3 2c0 8 5 14 14 16Zm0 0c0-8 5-14 14-16-1 8-5 14-14 16Z"/></svg>
+    <p class="brand">Salon Mireille</p>
+    <div class="tag">Hair <span class="amp">&amp;</span> beauty studio · Online booking</div>
+  </header>
+  <nav aria-label="Booking steps"><ol class="progress" id="progress"></ol></nav>
+  <main id="view"></main>
+</div>
+<div class="bar" id="bar">
+  <div class="wrap">
+    <div class="sum" id="sum" aria-live="polite"></div>
+    <button class="btn" id="next" type="button">Continue</button>
+  </div>
+</div>
+<div class="sr" aria-live="polite" id="live"></div>
+
+<script>
+(function(){
+"use strict";
+
+/* ---------- Data ---------- */
+var ICONS = {
+  scissors:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg>',
+  comb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="5" width="18" height="5" rx="2"/><path d="M5 10v8M8 10v6M11 10v8M14 10v6M17 10v8M20 10v6" /></svg>',
+  palette:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2 0-1.5-1.5-2-1.5-3.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4c0-4-4-7-9-7Z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10" cy="7" r="1.2"/><circle cx="15" cy="7" r="1.2"/></svg>',
+  wind:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7"/></svg>',
+  hand:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-6.5a1.5 1.5 0 0 1 3 0V11m0-5a1.5 1.5 0 0 1 3 0v5m0-3a1.5 1.5 0 0 1 3 0v6a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L4.3 14a1.5 1.5 0 0 1 2.4-1.8L8 14"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17 19 7"/></svg>',
+  back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18 9 12l6-6"/></svg>',
+  spark:'<svg viewBox="0 0 24 24" fill="none" stroke="#a85a4a" stroke-width="1.8" stroke-linecap="round"><path d="M12 4v4M12 16v4M4 12h4M16 12h4M6.5 6.5l2 2M15.5 15.5l2 2M17.5 6.5l-2 2M8.5 15.5l-2 2"/></svg>'
+};
+
+var SERVICES = [
+  {id:'womens', name:"Women's cut", dur:60, price:65, icon:'scissors', desc:'Consultation, wash, precision cut and finish.'},
+  {id:'mens', name:"Men's cut", dur:30, price:38, icon:'comb', desc:'Scissor or clipper cut, wash and style.'},
+  {id:'colour', name:'Colour and tone', dur:120, price:140, icon:'palette', desc:'Full colour or tone refresh with gloss and blow-dry.'},
+  {id:'blowdry', name:'Blow-dry', dur:45, price:45, icon:'wind', desc:'Wash and a smooth, bouncy or sleek finish.'},
+  {id:'mani', name:'Manicure', dur:45, price:40, icon:'hand', desc:'Shaping, cuticle care, hand massage and polish.'}
+];
+
+// days: 0=Sun … 6=Sat
+var STYLISTS = [
+  {id:'mireille', name:'Mireille', role:'Owner · Senior stylist', days:[2,3,4,5,6], services:['womens','mens','colour','blowdry'], hue:'#f1d6cc', lunch:[750,780]},
+  {id:'camille', name:'Camille', role:'Colour specialist', days:[1,3,4,5,6], services:['womens','colour','blowdry'], hue:'#e3dcef', lunch:[780,810]},
+  {id:'theo', name:'Théo', role:'Stylist & barber', days:[1,2,3,4,5], services:['womens','mens','blowdry'], hue:'#d7e6dc', lunch:[720,750]},
+  {id:'ana', name:'Ana', role:'Nails & beauty', days:[1,2,4,5,6], services:['mani','blowdry'], hue:'#f5e6c8', lunch:[765,795]}
+];
+var DAY_NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+// Opening hours in minutes from midnight. Sunday closed.
+var HOURS = {1:[540,1050],2:[540,1050],3:[540,1050],4:[540,1140],5:[540,1140],6:[540,960]};
+var DAYS_AHEAD = 28;
+var SLOT_STEP = 30;
+
+/* ---------- Helpers ---------- */
+function pad(n){return String(n).padStart(2,'0')}
+function keyOf(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function fromKey(k){var p=k.split('-').map(Number);return new Date(p[0],p[1]-1,p[2])}
+function addDays(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
+function fmtTime(m){var h=Math.floor(m/60),mm=m%60,ap=h>=12?'pm':'am';h=h%12||12;return h+':'+pad(mm)+' '+ap}
+function fmtDur(m){return m<60?m+' min':(m%60?Math.floor(m/60)+' hr '+(m%60)+' min':(m/60)+' hr')}
+function fmtLong(d){return d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})}
+function fmtShort(d){return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function svc(){return SERVICES.find(function(s){return s.id===state.service})}
+function stylistById(id){return STYLISTS.find(function(s){return s.id===id})}
+function hash(str){var h=2166136261;for(var i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;var t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function nowMinutes(){var n=new Date();return n.getHours()*60+n.getMinutes()}
+
+var today = new Date(); today.setHours(0,0,0,0);
+var todayKey = keyOf(today);
+
+/* ---------- Fake in-memory bookings ---------- */
+// bookings[stylistId][dateKey] = [{start,end}]
+var bookings = {};
+(function seed(){
+  var durs = {}; SERVICES.forEach(function(s){durs[s.id]=s.dur});
+  STYLISTS.forEach(function(s){ bookings[s.id] = {}; });
+  for (var d=0; d<DAYS_AHEAD; d++){
+    var date = addDays(today,d), dow = date.getDay(), h = HOURS[dow], key = keyOf(date);
+    if(!h) continue;
+    STYLISTS.forEach(function(s){
+      if(s.days.indexOf(dow)<0) return;
+      var r = rng(hash(key+':'+s.id));
+      var list = [{start:s.lunch[0], end:s.lunch[1]}];
+      // busier soon, busier on Thu–Sat
+      var p = 0.26 - d*0.006 + (dow===6?0.1:0) + (dow===4||dow===5?0.04:0);
+      p = Math.max(0.08, Math.min(0.45, p));
+      var t = h[0];
+      while(t < h[1]){
+        if(r() < p){
+          var sv = s.services[Math.floor(r()*s.services.length)], len = durs[sv];
+          var end = t+len;
+          var clash = list.some(function(b){return t<b.end && end>b.start});
+          if(end<=h[1] && !clash){ list.push({start:t,end:end}); t = end + (r()<0.5?15:30); continue; }
+        }
+        t += 15;
+      }
+      bookings[s.id][key] = list;
+    });
+  }
+})();
+
+/* ---------- Availability ---------- */
+function qualified(){return STYLISTS.filter(function(s){return s.services.indexOf(state.service)>=0})}
+function candidates(){return state.stylist==='any'?qualified():[stylistById(state.stylist)].filter(Boolean)}
+function isFree(s,key,start,dur){
+  var date=fromKey(key),h=HOURS[date.getDay()];
+  if(!h || s.days.indexOf(date.getDay())<0) return false;
+  if(start<h[0] || start+dur>h[1]) return false;
+  if(key===todayKey && start < nowMinutes()+45) return false;
+  return !(bookings[s.id][key]||[]).some(function(b){return start<b.end && start+dur>b.start});
+}
+function slotsFor(key){
+  var date=fromKey(key),h=HOURS[date.getDay()];
+  if(!h) return [];
+  var dur=svc().dur,cands=candidates(),out=[],isToday=key===todayKey,nm=nowMinutes();
+  var working=cands.filter(function(s){return s.days.indexOf(date.getDay())>=0});
+  if(!working.length) return [];
+  for(var t=h[0]; t+dur<=h[1]; t+=SLOT_STEP){
+    if(isToday && t < nm+45) continue;   // past or too soon: hide
+    out.push({t:t, free:working.filter(function(s){return isFree(s,key,t,dur)})});
+  }
+  return out;
+}
+function dayStatus(date){
+  var key=keyOf(date), dow=date.getDay();
+  if(date<today || date>addDays(today,DAYS_AHEAD-1)) return {kind:'out'};
+  if(!HOURS[dow]) return {kind:'closed'};
+  var cands=candidates();
+  if(!cands.some(function(s){return s.days.indexOf(dow)>=0})) return {kind:'off'};
+  var n=slotsFor(key).filter(function(x){return x.free.length}).length;
+  return n?{kind:'open',count:n}:{kind:'full'};
+}
+function pickStylist(free,key){
+  // "Any available": the least busy stylist that day
+  return free.slice().sort(function(a,b){return (bookings[a.id][key]||[]).length-(bookings[b.id][key]||[]).length})[0];
+}
+
+/* ---------- State ---------- */
+var state = {step:1, service:null, stylist:null, date:null, time:null, assigned:null,
+  details:{name:'',phone:'',email:'',note:''}, confirmed:null};
+var STEPS = ['Service','Stylist','Date & time','Your details'];
+
+function maxStep(){ if(!state.service) return 1; if(!state.stylist) return 2; if(state.time==null) return 3; return 4; }
+
+/* ---------- Navigation (keeps phone back button in sync) ---------- */
+var histOK = true;
+try { history.replaceState({step:1},''); } catch(e){ histOK=false; }
+function forward(step){
+  state.step=step;
+  if(histOK){ try{history.pushState({step:step},'')}catch(e){histOK=false} }
+  render(true);
+}
+function backTo(step){
+  if(histOK && history.state && history.state.step===state.step && step<state.step){ history.go(step-state.step); }
+  else { state.step=step; render(true); }
+}
+window.addEventListener('popstate',function(e){
+  var s=(e.state&&e.state.step)||1;
+  if(state.confirmed && s<5){ resetBooking(); if(s>1){ history.go(1-s); return; } }
+  state.step=Math.min(s, state.confirmed?5:maxStep());
+  render(true);
+});
+function resetBooking(){
+  state.service=null; state.stylist=null; state.date=null; state.time=null; state.assigned=null;
+  state.details.note=''; state.confirmed=null;
+}
+
+/* ---------- Rendering ---------- */
+var view=document.getElementById('view'), sum=document.getElementById('sum'), nextBtn=document.getElementById('next'),
+    bar=document.getElementById('bar'), progress=document.getElementById('progress'), live=document.getElementById('live');
+
+function backBtn(){return state.step>1?'<button class="back" type="button" data-back>'+ICONS.back+'Back</button>':'<div style="height:12px"></div>'}
+
+function renderProgress(){
+  if(state.step===5){ progress.parentNode.hidden=true; return; }
+  progress.parentNode.hidden=false;
+  progress.innerHTML = STEPS.map(function(label,i){
+    var n=i+1, cls=n<state.step?'done':(n===state.step?'current':'');
+    var inner='<span class="bar-i"></span>'+label;
+    if(n<state.step) return '<li class="'+cls+'"><button type="button" data-goto="'+n+'" aria-label="Step '+n+': '+label+', completed. Go back">'+inner+'</button></li>';
+    return '<li class="'+cls+'"><span'+(n===state.step?' aria-current="step"':'')+'>'+inner+'<span class="sr"> (step '+n+' of 4)</span></span></li>';
+  }).join('');
+}
+
+function renderService(){
+  return backBtn()+
+  '<h1 class="title" tabindex="-1">What can we do for you?</h1><p class="lead">Choose a service to get started.</p>'+
+  '<div class="list">'+SERVICES.map(function(s){
+    var on=state.service===s.id;
+    return '<button type="button" class="opt" data-service="'+s.id+'" aria-pressed="'+on+'">'+
+      '<span class="ic" aria-hidden="true">'+ICONS[s.icon]+'</span>'+
+      '<span class="body"><span class="name">'+esc(s.name)+'</span><span class="desc">'+esc(s.desc)+'</span>'+
+      '<span class="meta">'+fmtDur(s.dur)+'</span></span>'+
+      '<span class="price">$'+s.price+'</span></button>';
+  }).join('')+'</div>';
+}
+
+function renderStylist(){
+  var s=svc(), q=qualified();
+  var anyOpt='<button type="button" class="opt" data-stylist="any" aria-pressed="'+(state.stylist==='any')+'">'+
+    '<span class="avatar any" aria-hidden="true">'+ICONS.spark+'</span>'+
+    '<span class="body"><span class="name">Any available</span><span class="desc">Most choice of times — we\'ll match you with a great stylist.</span></span>'+
+    '<span class="check" aria-hidden="true">'+ICONS.check+'</span></button>';
+  return backBtn()+
+  '<h1 class="title" tabindex="-1">Who would you like?</h1><p class="lead">'+q.length+' of our team offer '+esc(s.name.toLowerCase())+'.</p>'+
+  '<div class="list">'+anyOpt+q.map(function(p){
+    var days=p.days.map(function(d){return DAY_NAMES[d].slice(0,3)}).join(', ');
+    return '<button type="button" class="opt" data-stylist="'+p.id+'" aria-pressed="'+(state.stylist===p.id)+'">'+
+      '<span class="avatar" style="background:'+p.hue+'" aria-hidden="true">'+p.name.charAt(0)+'</span>'+
+      '<span class="body"><span class="name">'+esc(p.name)+'</span><span class="desc">'+esc(p.role)+'</span>'+
+      '<span class="meta">Works '+days+'</span></span>'+
+      '<span class="check" aria-hidden="true">'+ICONS.check+'</span></button>';
+  }).join('')+'</div>';
+}
+
+function ensureDate(){
+  if(state.date){ var st=dayStatus(fromKey(state.date)); if(st.kind==='open') return; }
+  state.date=null; state.time=null; state.assigned=null;
+  for(var i=0;i<DAYS_AHEAD;i++){ var d=addDays(today,i); if(dayStatus(d).kind==='open'){ state.date=keyOf(d); return; } }
+}
+
+function renderDateTime(){
+  ensureDate();
+  var who = state.stylist==='any' ? 'any available stylist' : stylistById(state.stylist).name;
+  // Calendar grid from Monday of this week to Sunday of the last week in range
+  var start=addDays(today, -((today.getDay()+6)%7));
+  var last=addDays(today,DAYS_AHEAD-1); var end=addDays(last,(7-last.getDay())%7);
+  var first=today, lastD=last;
+  var monthLabel = first.getMonth()===lastD.getMonth()
+     ? first.toLocaleDateString('en-US',{month:'long',year:'numeric'})
+     : first.toLocaleDateString('en-US',{month:'long'})+' – '+lastD.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+  var cells=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(function(d){return '<div class="dow" aria-hidden="true">'+d.charAt(0)+'</div>'}).join('');
+  for(var d=new Date(start); d<=end; d=addDays(d,1)){
+    var st=dayStatus(d), key=keyOf(d), on=state.date===key;
+    var showMo = d.getDate()===1 || key===todayKey;
+    var mo = showMo?'<span class="mo">'+(key===todayKey?'Today':d.toLocaleDateString('en-US',{month:'short'}))+'</span>':'';
+    var label=fmtLong(d), inner='', dis=false;
+    if(st.kind==='out'){ dis=true; label+=', unavailable'; }
+    else if(st.kind==='closed'){ dis=true; label+=', closed'; inner='<span class="lbl">Closed</span>'; }
+    else if(st.kind==='off'){ dis=true; label+=', '+who+' is not working'; inner='<span class="lbl">Off</span>'; }
+    else if(st.kind==='full'){ dis=true; label+=', fully booked'; inner='<span class="lbl">Full</span>'; }
+    else { inner='<span class="dot" aria-hidden="true"></span>'; label+=', '+st.count+' time'+(st.count>1?'s':'')+' available'; }
+    cells+='<button type="button" class="day'+(key===todayKey?' today':'')+'" data-date="'+key+'" aria-pressed="'+on+'"'+(dis?' disabled':'')+' aria-label="'+esc(label)+'">'+
+      (showMo?mo:'')+'<span aria-hidden="true">'+d.getDate()+'</span>'+(showMo&&st.kind==='open'?'':inner)+'</button>';
+  }
+  var calendar='<div class="card"><div class="cal-head"><h2 class="sub">'+monthLabel+'</h2><span class="hours">Mon–Sat · Closed Sundays</span></div>'+
+    '<div class="cal" role="group" aria-label="Choose a date">'+cells+'</div>'+
+    '<div class="legend" aria-hidden="true"><span><i></i>Times available</span><span><i class="full"></i>Full / closed</span></div></div>';
+
+  var times='';
+  if(!state.date){
+    times='<div class="card" id="times"><div class="empty"><strong>No free times in the next four weeks</strong>'+
+      (state.stylist!=='any'?'Try <button class="linkish" type="button" data-stylist-any>any available stylist</button> for more choice.':'Please call the salon and we\'ll do our best to fit you in.')+'</div></div>';
+  } else {
+    var date=fromKey(state.date), slots=slotsFor(state.date);
+    var groups=[['Morning',0,720],['Afternoon',720,1020],['Evening',1020,1440]];
+    var body=groups.map(function(g){
+      var list=slots.filter(function(x){return x.t>=g[1]&&x.t<g[2]});
+      if(!list.length) return '';
+      return '<div class="tgroup"><h3>'+g[0]+'</h3><div class="slots">'+list.map(function(x){
+        var taken=!x.free.length, on=state.time===x.t;
+        return '<button type="button" class="slot" data-time="'+x.t+'" aria-pressed="'+on+'"'+(taken?' disabled aria-label="'+fmtTime(x.t)+', taken"':' aria-label="'+fmtTime(x.t)+' to '+fmtTime(x.t+svc().dur)+'"')+'>'+fmtTime(x.t)+'</button>';
+      }).join('')+'</div></div>';
+    }).join('');
+    var free=slots.filter(function(x){return x.free.length}).length;
+    var pairing='';
+    if(state.time!=null && state.assigned){
+      pairing='<div class="pairing">'+(state.stylist==='any'?'You\'ll be with <strong>'+esc(stylistById(state.assigned).name)+'</strong>, ':'With <strong>'+esc(stylistById(state.assigned).name)+'</strong>, ')+
+        fmtTime(state.time)+' – '+fmtTime(state.time+svc().dur)+'.</div>';
+    }
+    times='<div class="card" id="times"><h2 class="sub">'+fmtLong(date)+'</h2>'+
+      '<p class="lead" style="margin:0">'+free+' of '+slots.length+' times free · '+fmtDur(svc().dur)+' appointment</p>'+body+pairing+'</div>';
+  }
+  return backBtn()+'<h1 class="title" tabindex="-1">Pick a date &amp; time</h1><p class="lead">Showing times for '+esc(svc().name.toLowerCase())+' with '+esc(who)+'.</p>'+calendar+times;
+}
+
+function recapRows(){
+  var s=svc(), d=fromKey(state.date), st=stylistById(state.assigned);
+  return [
+    ['Service', esc(s.name)+' · '+fmtDur(s.dur), 1],
+    ['Stylist', esc(st.name)+(state.stylist==='any'?' <span style="font-weight:400;color:var(--muted)">(any available)</span>':''), 2],
+    ['When', fmtShort(d)+', '+fmtTime(state.time)+' – '+fmtTime(state.time+s.dur), 3],
+    ['Price', '$'+s.price+' <span style="font-weight:400;color:var(--muted)">pay at the salon</span>', 0]
+  ];
+}
+
+function renderDetails(){
+  var dt=state.details;
+  var recap='<div class="card"><div class="recap">'+recapRows().map(function(r){
+    return '<div class="row"><span class="k">'+r[0]+'</span><span class="v">'+r[1]+(r[2]?'<button type="button" class="linkish chg" data-goto="'+r[2]+'" aria-label="Change '+r[0].toLowerCase()+'">Change</button>':'')+'</span></div>';
+  }).join('')+'</div></div>';
+  function field(id,label,type,ac,extra){
+    return '<div class="field"><label for="f-'+id+'">'+label+'</label>'+
+      '<input id="f-'+id+'" name="'+id+'" type="'+type+'" autocomplete="'+ac+'" value="'+esc(dt[id])+'" aria-describedby="e-'+id+'" '+(extra||'')+'>'+
+      '<div class="err" id="e-'+id+'"></div></div>';
+  }
+  return backBtn()+'<h1 class="title" tabindex="-1">Your details</h1><p class="lead">So we can confirm and remind you before your visit.</p>'+recap+
+    '<form class="card" id="form" novalidate>'+
+      field('name','Full name','text','name','autocapitalize="words" enterkeyhint="next"')+
+      field('phone','Mobile phone','tel','tel','inputmode="tel" placeholder="e.g. (555) 123-4567" enterkeyhint="next"')+
+      field('email','Email','email','email','inputmode="email" autocapitalize="off" spellcheck="false" placeholder="you@example.com" enterkeyhint="next"')+
+      '<div class="field"><label for="f-note">Note for your stylist <span class="opt-l">(optional)</span></label>'+
+      '<textarea id="f-note" name="note" maxlength="300" aria-describedby="h-note" placeholder="Allergies, inspiration, anything we should know">'+esc(dt.note)+'</textarea>'+
+      '<div class="hint" id="h-note"><span>Allergies, hair goals, accessibility needs…</span><span id="cnt">'+dt.note.length+'/300</span></div></div>'+
+      '<p class="policy">Free to change or cancel up to 24 hours before your appointment.</p>'+
+      '<button type="submit" hidden></button>'+
+    '</form>';
+}
+
+function renderDone(){
+  var c=state.confirmed, s=c.service, d=fromKey(c.date);
+  var rows=[
+    ['Service', esc(s.name)],['Stylist', esc(c.stylist.name)],
+    ['Date', fmtLong(d)],['Time', fmtTime(c.time)+' – '+fmtTime(c.time+s.dur)+' ('+fmtDur(s.dur)+')'],
+    ['Price', '$'+s.price+' · pay at the salon'],
+    ['Name', esc(c.name)],['Phone', esc(c.phone)],['Email', esc(c.email)]
+  ];
+  if(c.note) rows.push(['Note', esc(c.note)]);
+  return '<div class="done-hero"><div class="tick" aria-hidden="true">'+ICONS.check+'</div>'+
+    '<h1 class="title" tabindex="-1">You\'re booked in, '+esc(c.name.split(/\s+/)[0])+'!</h1>'+
+    '<p class="lead" style="margin:0">We can\'t wait to see you.</p>'+
+    '<div class="reflabel" style="margin-top:14px">Booking reference</div><div class="ref">'+c.ref+'</div>'+
+    '<p class="note-sm" style="margin-top:4px">Quote this if you need to change your booking.</p></div>'+
+    '<div class="card"><div class="recap">'+rows.map(function(r){return '<div class="row"><span class="k">'+r[0]+'</span><span class="v" style="overflow-wrap:anywhere">'+r[1]+'</span></div>'}).join('')+'</div></div>'+
+    '<div class="actions"><button type="button" class="btn ghost block" data-ics>Add to calendar</button>'+
+    '<button type="button" class="btn block" data-again>Book another appointment</button></div>'+
+    '<p class="demo">Demo booking — stored only in this browser tab; no message was sent.</p>';
+}
+
+function renderBar(){
+  if(state.step===5){ bar.hidden=true; return; }
+  bar.hidden=false;
+  var a='',b='',ready=false,label='Continue';
+  var s=svc();
+  if(state.step===1){ ready=!!s; a=s?esc(s.name):'Choose a service'; b=s?fmtDur(s.dur)+' · $'+s.price:'Tap a service above'; }
+  else if(state.step===2){ ready=!!state.stylist; a=esc(s.name)+' · $'+s.price;
+    b=state.stylist?('With '+(state.stylist==='any'?'any available stylist':esc(stylistById(state.stylist).name))):'Choose a stylist'; }
+  else if(state.step===3){ ready=state.time!=null; a=esc(s.name)+' · $'+s.price;
+    b=ready?fmtShort(fromKey(state.date))+', '+fmtTime(state.time)+' · '+esc(stylistById(state.assigned).name):'Choose a time'; }
+  else { ready=true; label='Confirm booking'; a='$'+s.price+' · pay at the salon'; b=fmtShort(fromKey(state.date))+', '+fmtTime(state.time); }
+  sum.innerHTML='<div class="a">'+a+'</div><div class="b">'+b+'</div>';
+  nextBtn.textContent=label;
+  nextBtn.setAttribute('aria-disabled', String(!ready));
+}
+
+function render(stepChanged, focusSel){
+  var y=window.scrollY;
+  var html = state.step===1?renderService():state.step===2?renderStylist():state.step===3?renderDateTime():state.step===4?renderDetails():renderDone();
+  view.innerHTML=html;
+  renderProgress(); renderBar();
+  if(state.step===4) bindForm();
+  if(stepChanged){
+    window.scrollTo(0,0);
+    var h=view.querySelector('h1'); if(h) h.focus({preventScroll:true});
+    document.title=(state.step===5?'Booked':STEPS[state.step-1])+' · Salon Mireille';
+  } else {
+    window.scrollTo(0,y);
+    if(focusSel){ var el=view.querySelector(focusSel); if(el) el.focus({preventScroll:true}); }
+  }
+}
+
+/* ---------- Form ---------- */
+var VALID = {
+  name:function(v){ v=v.trim(); if(!v) return 'Please enter your name.'; if(v.length<2) return 'Please enter your full name.'; return ''; },
+  phone:function(v){ var d=v.replace(/\D/g,''); if(!v.trim()) return 'Please enter a phone number.';
+    if(/[^\d\s()+.\-]/.test(v)) return 'Use digits, spaces, +, - or brackets only.';
+    if(d.length<7||d.length>15) return 'That number looks too '+(d.length<7?'short':'long')+'.'; return ''; },
+  email:function(v){ v=v.trim(); if(!v) return 'Please enter your email.'; if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'Please check your email address, e.g. name@example.com.'; return ''; }
+};
+var touched={};
+function showErr(id){
+  var input=document.getElementById('f-'+id), msg=VALID[id](input.value), e=document.getElementById('e-'+id);
+  e.textContent=msg; e.classList.toggle('show',!!msg);
+  input.setAttribute('aria-invalid', msg?'true':'false');
+  return msg;
+}
+function bindForm(){
+  var form=document.getElementById('form');
+  form.addEventListener('input',function(e){
+    var t=e.target; state.details[t.name]=t.value;
+    if(t.name==='note') document.getElementById('cnt').textContent=t.value.length+'/300';
+    if(VALID[t.name] && touched[t.name]) showErr(t.name);
+  });
+  form.addEventListener('focusout',function(e){
+    var t=e.target; if(VALID[t.name] && t.value.trim()){ touched[t.name]=true; showErr(t.name); }
+  });
+  form.addEventListener('keydown',function(e){
+    if(e.key==='Enter' && e.target.tagName==='INPUT'){
+      e.preventDefault();
+      var order=['name','phone','email','note'], i=order.indexOf(e.target.name);
+      document.getElementById('f-'+order[i+1]).focus();
+    }
+  });
+  form.addEventListener('submit',function(e){e.preventDefault();confirmBooking();});
+}
+
+function makeRef(){
+  var abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r='';
+  for(var i=0;i<6;i++) r+=abc[Math.floor(Math.random()*abc.length)];
+  return 'SM-'+r.slice(0,3)+'-'+r.slice(3);
+}
+
+function confirmBooking(){
+  var bad=['name','phone','email'].filter(function(id){touched[id]=true;return showErr(id)});
+  if(bad.length){ document.getElementById('f-'+bad[0]).focus(); announce('Please fix '+bad.length+' field'+(bad.length>1?'s':'')+' before confirming.'); return; }
+  var s=svc(), st=stylistById(state.assigned);
+  if(!isFree(st,state.date,state.time,s.dur)){
+    toast('Sorry — that time was just taken. Please pick another.');
+    state.time=null; state.assigned=null; backTo(3); return;
+  }
+  bookings[st.id][state.date].push({start:state.time,end:state.time+s.dur});
+  var dt=state.details;
+  state.confirmed={ref:makeRef(),service:s,stylist:st,date:state.date,time:state.time,
+    name:dt.name.trim(),phone:dt.phone.trim(),email:dt.email.trim(),note:dt.note.trim()};
+  forward(5);
+  announce('Booking confirmed. Reference '+state.confirmed.ref.split('').join(' '));
+}
+
+function downloadIcs(){
+  var c=state.confirmed, d=fromKey(c.date);
+  function stamp(min){ return c.date.replace(/-/g,'')+'T'+pad(Math.floor(min/60))+pad(min%60)+'00'; }
+  var now=new Date(), dtstamp=now.toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+  var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Salon Mireille//Booking//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT',
+    'UID:'+c.ref+'@salon-mireille','DTSTAMP:'+dtstamp,'DTSTART:'+stamp(c.time),'DTEND:'+stamp(c.time+c.service.dur),
+    'SUMMARY:'+c.service.name.replace(/[,;]/g,'\\$&')+' at Salon Mireille',
+    'DESCRIPTION:With '+c.stylist.name+'. Booking ref '+c.ref+'.',
+    'BEGIN:VALARM','TRIGGER:-PT2H','ACTION:DISPLAY','DESCRIPTION:Salon Mireille appointment','END:VALARM',
+    'END:VEVENT','END:VCALENDAR'].join('\r\n');
+  var url=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+  var a=document.createElement('a'); a.href=url; a.download='salon-mireille-'+c.ref+'.ics';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){URL.revokeObjectURL(url)},1000);
+}
+
+function announce(msg){ live.textContent=''; setTimeout(function(){live.textContent=msg},30); }
+var toastTimer;
+function toast(msg){
+  var t=document.querySelector('.toast'); if(!t){ t=document.createElement('div'); t.className='toast'; t.setAttribute('role','status'); document.body.appendChild(t); }
+  t.textContent=msg; clearTimeout(toastTimer); toastTimer=setTimeout(function(){t.remove()},4000);
+}
+
+/* ---------- Events ---------- */
+document.addEventListener('click',function(e){
+  var el=e.target.closest('button'); if(!el) return;
+  var ds=el.dataset;
+  if('back' in ds){ backTo(state.step-1); return; }
+  if(ds.goto){ backTo(+ds.goto); return; }
+  if(ds.service){
+    if(state.service!==ds.service){
+      state.service=ds.service; state.time=null; state.assigned=null;
+      if(state.stylist && state.stylist!=='any' && stylistById(state.stylist).services.indexOf(ds.service)<0) state.stylist=null;
+    }
+    render(false,'[data-service="'+ds.service+'"]'); return;
+  }
+  if(ds.stylist){
+    if(state.stylist!==ds.stylist){ state.stylist=ds.stylist; state.time=null; state.assigned=null; }
+    render(false,'[data-stylist="'+ds.stylist+'"]'); return;
+  }
+  if('stylistAny' in ds){ state.stylist='any'; state.time=null; state.assigned=null; render(false); return; }
+  if(ds.date){
+    if(state.date!==ds.date){ state.date=ds.date; state.time=null; state.assigned=null; }
+    render(false,'[data-date="'+ds.date+'"]');
+    var t=document.getElementById('times');
+    if(t){ var r=t.getBoundingClientRect(); if(r.top>window.innerHeight-220) t.scrollIntoView({behavior:'smooth',block:'start'}); }
+    return;
+  }
+  if(ds.time){
+    var tm=+ds.time, slot=slotsFor(state.date).find(function(x){return x.t===tm});
+    if(!slot||!slot.free.length) return;
+    state.time=tm;
+    var keep = state.assigned && slot.free.some(function(s){return s.id===state.assigned});
+    state.assigned = keep?state.assigned:pickStylist(slot.free,state.date).id;
+    render(false,'[data-time="'+tm+'"]');
+    announce(fmtTime(tm)+' selected with '+stylistById(state.assigned).name+'.');
+    return;
+  }
+  if('ics' in ds){ downloadIcs(); return; }
+  if('again' in ds){ resetBooking(); backTo(1); return; }
+});
+
+nextBtn.addEventListener('click',function(){
+  if(nextBtn.getAttribute('aria-disabled')==='true'){
+    var hint={1:'Please choose a service first.',2:'Please choose a stylist, or "Any available".',3:'Please choose a time slot.'}[state.step];
+    toast(hint); announce(hint); return;
+  }
+  if(state.step<4) forward(state.step+1); else confirmBooking();
+});
+
+render(true);
+})();
+</script>
+</body>
+</html>

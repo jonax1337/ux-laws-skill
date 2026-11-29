@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B is the more forgiving flow: you can type quantities, undo a removal right where the item was, go back through the stepper, see postal-code hints that change with the country, and get a pre-filled name on card and clearer error messages, so people make fewer mistakes. A looks a little more polished and warmer, but on mobile it puts the order summary above the cart and drops the step labels; B covers the request at least as fully and holds up better in real use, so B is the one to ship.",
+      "costUsd": 0.42453559999999996,
+      "replCalls": 7
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A is easier to finish without mistakes: tap targets are 44px, you can type a quantity, Undo appears right where an item was removed, postal codes are checked per country, and the payment form says exactly what is wrong. B has smaller 36px quantity buttons, Undo only in a toast that disappears after 6 seconds, and on mobile it puts the summary above the cart and hides the step names. A also has a stronger branded header, delivery dates, a print option and a fuller order-done screen; its only flaw I found is that the Standard delivery card can still show \"Free\" after items are removed and the subtotal falls below the free-shipping amount, while B's soft serif look is pleasant but less finished.",
+      "costUsd": 0.4681322,
+      "replCalls": 5
+    }
+  ]
+}

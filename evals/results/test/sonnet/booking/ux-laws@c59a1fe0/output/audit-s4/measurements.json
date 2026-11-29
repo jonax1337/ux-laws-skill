@@ -1,0 +1,539 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-HEaG2P/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1215
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#print \"Print or save\"",
+          "x": 349,
+          "y": 1029.390625,
+          "w": 140.59375,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#again \"Book another appointment\"",
+          "x": 684,
+          "y": 1029.390625,
+          "w": 247,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.logo \"Salon Mireille Hair & beauty studio · op\"",
+            "ratio": 6.711635441753652,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · open Mon–Fri 9–6,\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Date & time\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Your details\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Confirmed\"",
+            "ratio": 12.379037338301018,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#t4 \"You're booked, Ada\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 32,
+            "bold": false
+          },
+          {
+            "desc": "p#doneLead \"We've sent a confirmation to ada@example\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Booking reference\"",
+            "ratio": 5.566670885530114,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong#ref \"SM-FEB-UG2\"",
+            "ratio": 6.030698973365918,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Service\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Women's cut · 60 min\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Stylist\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Noor Haddad (first available)\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Date\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Monday, November 30\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Time\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"9:00 am to 10:00 am\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Name\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Ada Lovelace\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Phone\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"555 014 2290\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Email\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"ada@example.com\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Total\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$65 · pay at the salon\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.next \"Need to change or cancel? Call the studi\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#print \"Print or save\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#again \"Book another appointment\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Salon Mireille · 14 Linden Row · Sample \"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          18,
+          24,
+          32
+        ],
+        "families": [
+          "georgia",
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1535
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#print \"Print or save\"",
+          "x": 33,
+          "y": 1336.390625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#again \"Book another appointment\"",
+          "x": 33,
+          "y": 1276.390625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.logo \"Salon Mireille Hair & beauty studio · op\"",
+            "ratio": 6.711635441753652,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · open Mon–Fri 9–6,\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Date & time\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Your details\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Confirmed\"",
+            "ratio": 12.379037338301018,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#t4 \"You're booked, Ada\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 32,
+            "bold": false
+          },
+          {
+            "desc": "p#doneLead \"We've sent a confirmation to ada@example\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Booking reference\"",
+            "ratio": 5.566670885530114,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "strong#ref \"SM-AL3-2PS\"",
+            "ratio": 6.030698973365918,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Service\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Women's cut · 60 min\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Stylist\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Noor Haddad (first available)\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Date\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Monday, November 30\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Time\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"9:00 am to 10:00 am\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Name\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Ada Lovelace\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Phone\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"555 014 2290\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Email\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"ada@example.com\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Total\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$65 · pay at the salon\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.next \"Need to change or cancel? Call the studi\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#print \"Print or save\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#again \"Book another appointment\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Salon Mireille · 14 Linden Row · Sample \"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          18,
+          24,
+          32
+        ],
+        "families": [
+          "georgia",
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "button#print \"Print or save\"",
+      "changed": true
+    },
+    {
+      "desc": "button#again \"Book another appointment\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#print \"Print or save\"",
+      "reacted": true,
+      "ms": 0.09999990463256836,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#again \"Book another appointment\"",
+      "reacted": true,
+      "ms": 0.8999999761581421,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

@@ -1,0 +1,25 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@3f63f438",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B keeps the invite form visible at the top of the page. It accepts several addresses at once, explains each role, and shows a clear inline error when the form is sent empty (A has no after-submit screenshot to check against); pending invites show a 'Expires in X days' countdown, and members who never signed in are marked. A is also solid and tidy and has some careful touches, like undo after removing someone and a check before you demote yourself, but its invite form is hidden in a pop-up and its Resend/Revoke buttons sit stacked awkwardly on desktop, so B is the more polished and complete page to ship.",
+      "costUsd": 0.42900160000000004
+    },
+    {
+      "A": "ux-laws@3f63f438",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "costUsd": 0.43568160000000006
+    }
+  ]
+}

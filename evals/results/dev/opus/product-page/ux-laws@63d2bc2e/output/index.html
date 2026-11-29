@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridge 38 Trekking Backpack · Fjell Outdoor</title>
+<style>
+:root{
+  --paper:#f3ede2; --paper-2:#e9e0d0; --card:#fbf8f2;
+  --ink:#23201b; --muted:#5b5247; --line:#cdbfa8;
+  --forest:#26372b; --forest-2:#334a39; --rust:#a3421b; --rust-dark:#7f3214;
+  --ok:#2f6b3a; --warn:#8a5300; --err:#a1261b;
+  --radius:6px;
+  --head:"Bahnschrift","DIN Alternate","Arial Narrow","Roboto Condensed","Segoe UI",sans-serif;
+  --body:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:16px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg fill='none' stroke='%23d9cdb8' stroke-width='1'%3E%3Cpath d='M-20 60c40-30 80 20 120-5s70-40 160 10'/%3E%3Cpath d='M-20 100c50-30 90 25 130-5s60-35 150 15'/%3E%3Cpath d='M-20 150c40-20 100 30 140 0s70-30 140 10'/%3E%3Cpath d='M-20 200c60-25 90 20 140-5s60-25 140 5'/%3E%3C/g%3E%3C/svg%3E");}
+h1,h2,h3{font-family:var(--head);letter-spacing:.02em;line-height:1.15;margin:0}
+h2{font-size:1.6rem;text-transform:uppercase;margin-bottom:20px}
+h3{font-size:1.1rem}
+p{margin:0 0 12px}
+a{color:var(--rust-dark);text-decoration:underline;text-underline-offset:2px}
+:focus-visible{outline:3px solid #1f6fd1;outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Buttons */
+.btn{font:600 1rem/1 var(--body);min-height:48px;padding:0 22px;border-radius:var(--radius);border:2px solid var(--forest);
+  background:transparent;color:var(--forest);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:background .15s,transform .1s}
+.btn:hover{background:var(--paper-2)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--rust);border-color:var(--rust);color:#fff;text-transform:uppercase;letter-spacing:.06em;font-family:var(--head);font-size:1.1rem}
+.btn-primary:hover{background:var(--rust-dark);border-color:var(--rust-dark)}
+.btn-primary.done{background:var(--ok);border-color:var(--ok)}
+.btn-text{background:none;border:0;color:var(--rust-dark);font:600 .95rem var(--body);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;min-width:44px;padding:0 6px}
+.btn-text:hover{color:var(--ink)}
+
+/* Header */
+header.site{background:var(--forest);color:#f3ede2;position:sticky;top:0;z-index:20;border-bottom:4px solid var(--rust)}
+.hdr{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--head);font-size:1.35rem;letter-spacing:.12em;text-transform:uppercase;min-height:44px}
+.logo svg{flex:none}
+.hdr nav{flex:1}
+.hdr nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px}
+.hdr nav a{color:#efe6d6;text-decoration:none;font-weight:600;font-size:.95rem;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:4px}
+.hdr nav a:hover{background:var(--forest-2);color:#fff}
+.cart-btn{margin-left:auto;background:transparent;color:#fff;border:2px solid #8fa08f;border-radius:var(--radius);min-height:48px;padding:0 14px;display:flex;align-items:center;gap:10px;cursor:pointer;font:600 .95rem var(--body)}
+.cart-btn:hover{background:var(--forest-2)}
+.badge{background:var(--rust);color:#fff;border-radius:999px;min-width:24px;height:24px;padding:0 7px;display:inline-grid;place-items:center;font-size:.8rem}
+.badge.bump{animation:bump .35s}
+@keyframes bump{50%{transform:scale(1.35)}}
+
+.crumbs{font-size:.9rem;color:var(--muted);padding:18px 0 6px}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.crumbs li+li::before{content:"/";margin-right:6px}
+
+/* Product top */
+.product{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;padding:12px 0 56px}
+.gallery-main{aspect-ratio:4/4.3;border-radius:10px;position:relative;overflow:hidden;display:grid;place-items:center;border:1px solid rgba(0,0,0,.15);transition:background .3s}
+.gallery-main svg{width:62%;height:auto;filter:drop-shadow(0 18px 18px rgba(0,0,0,.3));transition:transform .3s}
+.gallery-tag{position:absolute;left:14px;bottom:14px;background:rgba(20,20,15,.78);color:#fff;font-size:.85rem;padding:6px 10px;border-radius:4px}
+.ph-note{position:absolute;right:14px;top:14px;background:rgba(255,255,255,.85);color:#3a332a;font-size:.75rem;padding:4px 8px;border-radius:4px;text-transform:uppercase;letter-spacing:.08em}
+.thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.thumb{aspect-ratio:1;border-radius:6px;border:2px solid transparent;cursor:pointer;display:grid;place-items:center;padding:0;position:relative;overflow:hidden}
+.thumb svg{width:55%}
+.thumb span{position:absolute;bottom:0;left:0;right:0;background:rgba(20,20,15,.75);color:#fff;font-size:.72rem;padding:2px 0}
+.thumb[aria-current="true"]{border-color:var(--ink);box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--ink)}
+
+.eyebrow{font-family:var(--head);text-transform:uppercase;letter-spacing:.16em;color:var(--rust-dark);font-size:.9rem;margin-bottom:6px}
+.buy h1{font-size:clamp(2rem,4vw,2.9rem);text-transform:uppercase}
+.sub{color:var(--muted);margin:6px 0 12px;font-size:1.05rem}
+.rating-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.rating-line a{display:inline-flex;align-items:center;min-height:44px}
+.stars{color:#7d4a00;letter-spacing:2px;font-size:1.05rem}
+.stars .off{color:#7d4a00}
+.price{font-family:var(--head);font-size:2.1rem;margin:0}
+.price-note{color:var(--muted);font-size:.9rem;margin:2px 0 24px}
+
+fieldset{border:0;padding:0;margin:0 0 26px;min-width:0}
+legend{font-weight:700;margin-bottom:10px;padding:0;display:flex;gap:8px;align-items:baseline;width:100%}
+legend .chosen{font-weight:400;color:var(--muted)}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{position:relative;cursor:pointer;border:2px solid var(--line);background:var(--card);border-radius:var(--radius);display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 12px;transition:border-color .15s}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer;width:100%;height:100%}
+.opt:hover{border-color:var(--forest-2)}
+.opt:has(input:checked){border-color:var(--forest);box-shadow:inset 0 0 0 1px var(--forest);background:#fff}
+.opt:has(input:focus-visible){outline:3px solid #1f6fd1;outline-offset:2px}
+.opt:has(input:disabled){cursor:not-allowed;background:var(--paper-2);border-style:dashed}
+.opt:has(input:disabled) input{cursor:not-allowed}
+.sw{width:28px;height:28px;border-radius:50%;border:2px solid rgba(0,0,0,.25);flex:none}
+.opt-txt{display:flex;flex-direction:column;line-height:1.2}
+.opt-name{font-weight:600}
+.opt-meta{font-size:.8rem;color:var(--muted)}
+.opt-meta.low{color:var(--warn);font-weight:600}
+.opt-meta.out{color:var(--err);font-weight:600}
+.opt:has(input:disabled) .opt-name{text-decoration:line-through;color:var(--muted)}
+.size-opts .opt{flex:1 1 130px}
+
+.field-error{color:var(--err);font-weight:600;font-size:.95rem;margin:10px 0 0;display:flex;gap:6px;align-items:flex-start}
+.field-error::before{content:"!";flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--err);color:#fff;font-size:.8rem;margin-top:1px}
+.field-error[hidden]{display:none}
+.field-note{color:var(--warn);font-weight:600;font-size:.92rem;margin:8px 0 0}
+fieldset[aria-invalid="true"] .opt:not(:has(input:disabled)){border-color:var(--err)}
+
+details.guide{margin-top:12px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+details.guide summary{cursor:pointer;font-weight:600;padding:0 14px;min-height:44px;display:flex;align-items:center;color:var(--rust-dark)}
+details.guide div{padding:0 14px 14px;font-size:.93rem}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700}
+
+.qty-row{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap}
+.qty-label{display:block;font-weight:700;margin-bottom:6px}
+.stepper{display:inline-flex;border:2px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden}
+.stepper button{width:48px;min-height:48px;border:0;background:transparent;font-size:1.4rem;cursor:pointer;color:var(--ink)}
+.stepper button:hover:not(:disabled){background:var(--paper-2)}
+.stepper button:disabled{color:#8f8576;cursor:not-allowed}
+.stepper input{width:56px;border:0;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font:600 1.05rem var(--body);background:transparent;color:var(--ink)}
+.qty-hint{color:var(--muted);font-size:.88rem;margin:6px 0 0}
+.add-wrap{flex:1;min-width:220px}
+.add-wrap .btn-primary{width:100%;min-height:56px}
+.stock-line{display:flex;align-items:center;gap:8px;margin:14px 0 0;font-size:.95rem}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--ok);flex:none}
+.dot.low{background:#c77a00}.dot.out{background:var(--err)}.dot.none{background:#9a8f7f}
+.added-msg{margin-top:12px;padding:12px 14px;border-left:4px solid var(--ok);background:#e4ecdf;border-radius:4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.added-msg[hidden]{display:none}
+.perks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px;border-top:1px solid var(--line);padding-top:18px}
+.perks li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem}
+.perks svg{flex:none;margin-top:2px}
+
+/* Sections */
+.section{padding:52px 0;border-top:2px solid var(--line)}
+.jump{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.jump ul{list-style:none;margin:0 auto;padding:0 20px;max-width:1180px;display:flex;gap:4px;overflow-x:auto}
+.jump a{display:flex;align-items:center;min-height:48px;padding:0 14px;color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
+.jump a:hover{border-bottom-color:var(--rust)}
+.desc-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px}
+.desc-grid .lead{font-size:1.15rem}
+.features{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.features li{padding-left:18px;border-left:3px solid var(--rust)}
+.features strong{display:block;font-family:var(--head);font-size:1.05rem;letter-spacing:.03em}
+.specs{background:var(--card);border:1px solid var(--line);border-radius:8px}
+.specs th{width:38%;color:var(--forest);font-family:var(--head);letter-spacing:.03em;font-weight:600}
+.specs tr:last-child th,.specs tr:last-child td{border-bottom:0}
+.ship-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ship-grid h3{margin-bottom:10px;text-transform:uppercase;color:var(--forest)}
+.ship-grid ul{padding-left:18px;margin:0}
+.ship-grid li{margin-bottom:6px}
+
+/* Reviews */
+.rev-top{display:grid;grid-template-columns:300px 1fr;gap:48px}
+.rev-score{font-family:var(--head);font-size:3.4rem;line-height:1}
+.bars{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:6px}
+.bars li{display:grid;grid-template-columns:52px 1fr 28px;align-items:center;gap:8px;font-size:.9rem}
+.bar{height:10px;background:var(--paper-2);border-radius:5px;overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:#b8730f}
+.rev-tools{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.rev-tools label{display:block;font-weight:700;font-size:.9rem;margin-bottom:4px}
+select{font:1rem var(--body);min-height:48px;padding:0 12px;border:2px solid var(--line);border-radius:var(--radius);background:var(--card);color:var(--ink)}
+.rev-list{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.review{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 20px}
+.review header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.review h3{font-size:1.1rem;margin:4px 0 8px}
+.review .who{font-size:.9rem;color:var(--muted)}
+.review .fit{font-size:.85rem;color:var(--muted);margin:8px 0 0}
+.verified{color:var(--ok);font-weight:600}
+
+/* Related */
+.related{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.rp{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.rp-img{aspect-ratio:4/3;display:grid;place-items:center;color:rgba(255,255,255,.9);font-family:var(--head);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
+.rp-img svg{width:44%;height:auto}
+.rp-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.rp-body h3{font-size:1.05rem}
+.rp-body .rp-sub{color:var(--muted);font-size:.9rem}
+.rp-price{font-weight:700;font-size:1.05rem;margin-top:auto;padding-top:8px}
+.rp .btn{margin-top:10px;width:100%}
+.rp-msg{font-size:.85rem;color:var(--ok);font-weight:600;min-height:1.3em}
+
+footer{background:var(--forest);color:#e6dccb;margin-top:40px;padding:36px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* Cart drawer */
+dialog.drawer{margin:0 0 0 auto;height:100%;max-height:100%;width:min(440px,100%);max-width:100%;border:0;padding:0;background:var(--paper);color:var(--ink);box-shadow:-10px 0 40px rgba(0,0,0,.3)}
+dialog.drawer[open]{display:flex;flex-direction:column;animation:slide .25s ease-out}
+@keyframes slide{from{transform:translateX(40px);opacity:.4}}
+dialog::backdrop{background:rgba(20,25,20,.55)}
+.dr-head{display:flex;align-items:center;justify-content:space-between;padding:12px 12px 12px 20px;background:var(--forest);color:#fff}
+.dr-head h2{margin:0;font-size:1.3rem}
+.icon-btn{width:48px;height:48px;border:0;background:transparent;color:#fff;font-size:1.7rem;cursor:pointer;border-radius:6px}
+.icon-btn:hover{background:var(--forest-2)}
+.dr-body{flex:1;overflow-y:auto;padding:16px 20px}
+.dr-foot{border-top:2px solid var(--line);padding:16px 20px 20px;background:var(--card)}
+.ship-prog{font-size:.9rem;margin-bottom:12px}
+.ship-prog .bar{margin-top:6px}
+.ship-prog .bar i{background:var(--ok)}
+.sum-row{display:flex;justify-content:space-between;margin-bottom:4px}
+.sum-row.total{font-family:var(--head);font-size:1.35rem;margin-top:6px}
+.dr-foot .btn{width:100%;margin-top:14px}
+.dr-foot .btn + .btn{margin-top:10px}
+.lines{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.line{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.line-img{width:64px;height:72px;border-radius:6px;display:grid;place-items:center}
+.line-img svg{width:70%}
+.line h3{font-size:1rem}
+.line .var{font-size:.88rem;color:var(--muted)}
+.line .ctl{display:flex;align-items:center;gap:10px;margin-top:8px;flex-wrap:wrap}
+.line .stepper button{width:44px;min-height:44px;font-size:1.2rem}
+.line .stepper output{width:40px;display:grid;place-items:center;font-weight:700;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.line .lp{font-weight:700;white-space:nowrap}
+.line .note{grid-column:2/4;font-size:.85rem;color:var(--warn);font-weight:600;margin:0}
+.undo{background:#ece3d3;border-radius:6px;padding:8px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.93rem}
+.empty{text-align:center;padding:40px 10px}
+.empty svg{margin-bottom:12px}
+.empty p{color:var(--muted)}
+.order-box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin-top:12px;text-align:left}
+.order-num{font-family:var(--head);font-size:1.4rem;letter-spacing:.06em}
+
+@media (max-width:900px){
+  .product,.desc-grid,.rev-top{grid-template-columns:1fr;gap:32px}
+  .ship-grid{grid-template-columns:1fr}
+  .related{grid-template-columns:repeat(2,1fr)}
+  .hdr nav{display:none}
+}
+@media (max-width:520px){
+  .wrap{padding:0 14px}
+  .related{grid-template-columns:1fr}
+  .cart-btn .cart-label{display:none}
+  .logo{font-size:1.1rem;letter-spacing:.08em}
+  .hdr{gap:10px}
+  .line{grid-template-columns:56px 1fr}
+  .line .lp{grid-column:2}
+  .line-img{width:56px;height:64px}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="site">
+  <div class="wrap hdr">
+    <a class="logo" href="#top" aria-label="Fjell Outdoor, back to top">
+      <svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><path d="M1 27 12 6l5 8 4-6 12 19z" fill="#e7dcc6"/><path d="M12 6l3 5-3 2-2-3z" fill="#fff"/><path d="M21 8l3 4-2 1z" fill="#fff"/></svg>
+      Fjell Outdoor
+    </a>
+    <nav aria-label="On this page">
+      <ul>
+        <li><a href="#description">Description</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#shipping">Shipping &amp; returns</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </nav>
+    <button class="cart-btn" id="cartBtn" type="button" aria-haspopup="dialog" aria-controls="cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-label">Cart</span>
+      <span class="badge" id="cartCount">0</span>
+      <span class="sr-only" id="cartBtnSr">items</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol><li>Home</li><li>Backpacks</li><li>Trekking packs</li><li aria-current="page">Ridge 38</li></ol>
+    </nav>
+
+    <section class="product" aria-labelledby="pname">
+      <div class="gallery">
+        <div class="gallery-main" id="mainImg" role="img" aria-label="Ridge 38 in Moss, front view (placeholder image)">
+          <span class="ph-note" aria-hidden="true">Photo placeholder</span>
+          <span id="mainSvg"></span>
+          <span class="gallery-tag" id="mainTag" aria-hidden="true">Front · Moss</span>
+        </div>
+        <div class="thumbs" id="thumbs" aria-label="Choose view"></div>
+      </div>
+
+      <div class="buy">
+        <p class="eyebrow">Trekking backpack · 38 litres</p>
+        <h1 id="pname">Ridge 38</h1>
+        <p class="sub">A carry-everything pack for hut-to-hut routes and long ridge days — light enough to forget, tough enough for scree.</p>
+        <div class="rating-line">
+          <span class="stars" id="topStars" aria-hidden="true"></span>
+          <a href="#reviews" id="topRating">4.5 out of 5 · 8 reviews</a>
+        </div>
+        <p class="price">€189.00</p>
+        <p class="price-note">Incl. VAT · Free shipping in Germany &amp; Austria</p>
+
+        <form id="buyForm" novalidate>
+          <fieldset id="colourSet">
+            <legend>Colour <span class="chosen" id="colourChosen"></span></legend>
+            <div class="opts" id="colourOpts"></div>
+          </fieldset>
+
+          <fieldset id="sizeSet" aria-describedby="sizeHelp sizeError">
+            <legend>Size (torso length) <span class="chosen" id="sizeChosen"></span></legend>
+            <p class="qty-hint" id="sizeHelp" style="margin:-4px 0 10px">Pack sizes follow your back length, not your clothing size.</p>
+            <div class="opts size-opts" id="sizeOpts"></div>
+            <p class="field-error" id="sizeError" hidden></p>
+            <p class="field-note" id="sizeNote" hidden></p>
+            <details class="guide">
+              <summary>Size guide: which size fits me?</summary>
+              <div>
+                <p>Measure from the bony bump at the base of your neck (C7) down to the top of your hip bones.</p>
+                <table>
+                  <thead><tr><th scope="col">Size</th><th scope="col">Torso length</th><th scope="col">Volume</th></tr></thead>
+                  <tbody>
+                    <tr><td>S/M</td><td>40–46 cm</td><td>36 L</td></tr>
+                    <tr><td>M/L</td><td>45–51 cm</td><td>38 L</td></tr>
+                    <tr><td>L/XL</td><td>50–56 cm</td><td>40 L</td></tr>
+                  </tbody>
+                </table>
+                <p style="margin:10px 0 0">Between two sizes? Most people of 170–185 cm take <strong>M/L</strong>. The harness adjusts by 6 cm either way.</p>
+              </div>
+            </details>
+          </fieldset>
+
+          <div class="qty-row">
+            <div>
+              <label class="qty-label" for="qty">Quantity</label>
+              <div class="stepper">
+                <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+                <input id="qty" name="qty" type="text" inputmode="numeric" pattern="[0-9]*" value="1" aria-describedby="qtyHint" autocomplete="off">
+                <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+            </div>
+            <div class="add-wrap">
+              <button type="submit" class="btn btn-primary" id="addBtn">Add to cart · €189.00</button>
+            </div>
+          </div>
+          <p class="qty-hint" id="qtyHint">Max. 10 per order</p>
+          <p class="stock-line" id="stockLine" aria-live="polite"><span class="dot none"></span><span>Choose a size to see stock</span></p>
+          <div class="added-msg" id="addedMsg" role="status" hidden></div>
+        </form>
+
+        <ul class="perks">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6b3a" stroke-width="2.2" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span>Ships in 1–2 working days from our warehouse in Garmisch</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6b3a" stroke-width="2.2" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg><span>30 days free returns</span></li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2f6b3a" stroke-width="2.2" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>5-year warranty and lifetime repair service</span></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <nav class="jump" aria-label="Product details">
+    <ul>
+      <li><a href="#description">Description</a></li>
+      <li><a href="#specs">Specs</a></li>
+      <li><a href="#shipping">Shipping &amp; returns</a></li>
+      <li><a href="#reviews">Reviews (8)</a></li>
+      <li><a href="#related">Goes well with</a></li>
+    </ul>
+  </nav>
+
+  <div class="wrap">
+    <section class="section" id="description" aria-labelledby="h-desc" style="border-top:0">
+      <h2 id="h-desc">Description</h2>
+      <div class="desc-grid">
+        <div>
+          <p class="lead">The Ridge 38 was built for the days that start in the dark and end at a hut above the tree line. It carries a full three-day kit for hut-to-hut trekking without the bulk of an expedition pack.</p>
+          <p>We tested it for two seasons on the Haute Route, the Kungsleden and the Alta Via 1. The result: a suspended mesh back panel that keeps you dry on long climbs, a hipbelt that actually transfers load to your hips, and a body cut narrow enough to move freely on scrambles and via ferrata.</p>
+          <p>The outer is 210D recycled ripstop nylon with a PFAS-free water-repellent finish. Seams in high-wear areas are bar-tacked, and the base is reinforced with 420D fabric so it shrugs off granite and sharp limestone.</p>
+        </div>
+        <ul class="features">
+          <li><strong>Adjustable harness</strong>Slide the yoke up or down 6 cm to match your torso — set it once, then forget it.</li>
+          <li><strong>Air-channel back</strong>A tensioned mesh panel leaves a 3 cm gap between pack and back.</li>
+          <li><strong>Front stretch pocket</strong>Stash a wet shell or crampons without opening the main compartment.</li>
+          <li><strong>Side zip access</strong>Get to the bottom of the pack without unpacking the top.</li>
+          <li><strong>Hipbelt pockets</strong>Two zipped pockets, big enough for a phone, snacks and a map.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="specs" aria-labelledby="h-specs">
+      <h2 id="h-specs">Specifications</h2>
+      <table class="specs">
+        <tbody>
+          <tr><th scope="row">Volume</th><td>36 L (S/M) · 38 L (M/L) · 40 L (L/XL)</td></tr>
+          <tr><th scope="row">Weight</th><td>1.42 kg (size M/L)</td></tr>
+          <tr><th scope="row">Dimensions</th><td>68 × 32 × 24 cm (H × W × D)</td></tr>
+          <tr><th scope="row">Recommended load</th><td>8–15 kg</td></tr>
+          <tr><th scope="row">Main fabric</th><td>210D recycled ripstop nylon, PFAS-free DWR</td></tr>
+          <tr><th scope="row">Base fabric</th><td>420D high-tenacity nylon</td></tr>
+          <tr><th scope="row">Frame</th><td>Single aluminium stay, HDPE frame sheet</td></tr>
+          <tr><th scope="row">Back system</th><td>Suspended mesh, adjustable torso length (±6 cm)</td></tr>
+          <tr><th scope="row">Access</th><td>Top lid with drawcord, side zip to main compartment</td></tr>
+          <tr><th scope="row">Pockets</th><td>Lid (2), front stretch, 2 side mesh, 2 hipbelt</td></tr>
+          <tr><th scope="row">Hydration</th><td>Sleeve and hose port, fits reservoirs up to 3 L</td></tr>
+          <tr><th scope="row">Extras</th><td>Ice-axe and pole loops, whistle on sternum strap, rain cover sold separately</td></tr>
+          <tr><th scope="row">Warranty</th><td>5 years</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section" id="shipping" aria-labelledby="h-ship">
+      <h2 id="h-ship">Shipping &amp; returns</h2>
+      <div class="ship-grid">
+        <div>
+          <h3>Shipping</h3>
+          <ul>
+            <li>Germany &amp; Austria: free from €150, otherwise €4.90 · 1–2 working days</li>
+            <li>Rest of the EU: €9.90 · 3–5 working days</li>
+            <li>Switzerland &amp; Norway: €14.90 · 4–7 working days, duties included</li>
+            <li>Orders placed before 14:00 leave the same day</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Returns</h3>
+          <ul>
+            <li>30 days to return, free of charge in the EU</li>
+            <li>Items should be unused, with labels still attached</li>
+            <li>Refund within 5 working days after we receive your parcel</li>
+            <li>Wrong size? We swap it for free</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Warranty &amp; repair</h3>
+          <ul>
+            <li>5-year warranty on materials and workmanship</li>
+            <li>Broken buckle or torn seam after that? Our workshop repairs it at cost</li>
+            <li>Spare buckles and hipbelt pads available for every Ridge model</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="h-rev">
+      <h2 id="h-rev">Customer reviews</h2>
+      <div class="rev-top">
+        <div>
+          <div class="rev-score" id="revScore">4.5</div>
+          <div class="stars" id="revStars" aria-hidden="true"></div>
+          <p class="qty-hint" id="revCount"></p>
+          <ul class="bars" id="revBars" aria-label="Rating distribution"></ul>
+        </div>
+        <div>
+          <div class="rev-tools">
+            <p style="margin:0" id="revShowing" aria-live="polite"></p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <div>
+                <label for="revFilter">Show</label>
+                <select id="revFilter">
+                  <option value="0">All ratings</option>
+                  <option value="5">5 stars</option>
+                  <option value="4">4 stars</option>
+                  <option value="3">3 stars</option>
+                  <option value="2">2 stars and below</option>
+                </select>
+              </div>
+              <div>
+                <label for="revSort">Sort by</label>
+                <select id="revSort">
+                  <option value="new">Most recent</option>
+                  <option value="high">Highest rating</option>
+                  <option value="low">Lowest rating</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <ul class="rev-list" id="revList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="related" aria-labelledby="h-rel">
+      <h2 id="h-rel">Goes well with the Ridge 38</h2>
+      <div class="related" id="relatedGrid"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0"><strong>Fjell Outdoor</strong> · Gear for the high country since 2011</p>
+    <p style="margin:0">Questions about fit? Call +49 8821 555 038 · Mon–Fri 9–18</p>
+  </div>
+</footer>
+
+<dialog class="drawer" id="cart" aria-labelledby="cartTitle">
+  <div class="dr-head">
+    <h2 id="cartTitle">Your cart</h2>
+    <button class="icon-btn" type="button" id="cartClose" aria-label="Close cart">×</button>
+  </div>
+  <div class="dr-body" id="cartBody"></div>
+  <div class="dr-foot" id="cartFoot"></div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  const MAX_PER_ORDER = 10, FREE_SHIP = 150, SHIP_FEE = 4.90;
+  const eur = n => new Intl.NumberFormat("en-IE",{style:"currency",currency:"EUR"}).format(n);
+
+  const COLOURS = [
+    {id:"moss",    name:"Moss",    hex:"#56693f", bg:"linear-gradient(160deg,#9fae84,#5f6f4b)"},
+    {id:"slate",   name:"Slate",   hex:"#4a5561", bg:"linear-gradient(160deg,#9aa6b1,#56616d)"},
+    {id:"ember",   name:"Ember",   hex:"#b2502a", bg:"linear-gradient(160deg,#e0a682,#9c4a2a)"},
+    {id:"glacier", name:"Glacier", hex:"#5f93a8", bg:"linear-gradient(160deg,#c3dbe3,#6c99ab)"}
+  ];
+  const SIZES = [
+    {id:"sm", name:"S/M",  torso:"Torso 40–46 cm"},
+    {id:"ml", name:"M/L",  torso:"Torso 45–51 cm"},
+    {id:"lx", name:"L/XL", torso:"Torso 50–56 cm"}
+  ];
+  const STOCK = {
+    moss:{sm:7, ml:14, lx:3},
+    slate:{sm:0, ml:5, lx:9},
+    ember:{sm:4, ml:0, lx:0},
+    glacier:{sm:2, ml:0, lx:6}
+  };
+  const VIEWS = [
+    {id:"front", name:"Front", t:"none"},
+    {id:"back",  name:"Back panel", t:"scaleX(-1)"},
+    {id:"side",  name:"Side", t:"scaleX(.72) rotate(-4deg)"},
+    {id:"detail",name:"Detail", t:"scale(1.7) translateY(12%)"}
+  ];
+
+  const RELATED = [
+    {id:"cover", name:"Ridge Rain Cover", sub:"35–45 L · fits Ridge 38", price:24.95, rating:4.7, count:112, bg:"linear-gradient(160deg,#e6b85a,#b5832a)", icon:"cover"},
+    {id:"poles", name:"Kvarts Carbon Poles", sub:"Foldable · 380 g per pair", price:119.00, rating:4.6, count:64, bg:"linear-gradient(160deg,#8b8f94,#3f4449)", icon:"poles"},
+    {id:"bottle",name:"Tind Bottle 1 L", sub:"Insulated steel · 12 h cold", price:34.90, rating:4.8, count:201, bg:"linear-gradient(160deg,#7fb0a0,#3e7466)", icon:"bottle"},
+    {id:"hip",   name:"Skar Hip Pack 4", sub:"4 L · day trips & summit push", price:49.00, rating:4.3, count:38, bg:"linear-gradient(160deg,#a58c6f,#6b5640)", icon:"hip"}
+  ];
+
+  const REVIEWS = [
+    {name:"Katrin M.", loc:"Innsbruck", date:"2026-10-19", rating:5, title:"Carried it across the Stubai High Trail", text:"Seven days, hut to hut, around 11 kg. The hipbelt takes the weight properly and my shoulders were fine every evening. The side zip is the feature I didn't know I needed.", fit:"Bought M/L · Torso 48 cm · Fit: true to size"},
+    {name:"Lars E.", loc:"Tromsø", date:"2026-09-30", rating:4, title:"Great pack, lid could be bigger", text:"Very comfortable and the Slate colour looks good. The top lid is a bit small for gloves, hat and a headlamp together. Otherwise no complaints after a wet week in Lyngen.", fit:"Bought L/XL · Torso 53 cm · Fit: true to size"},
+    {name:"Sophie R.", loc:"Freiburg", date:"2026-09-12", rating:5, title:"Finally a pack that fits a short torso", text:"I'm 162 cm and most packs ride up to my neck. The S/M with the yoke at its lowest setting sits perfectly. Back panel ventilation is genuinely good on hot climbs.", fit:"Bought S/M · Torso 42 cm · Fit: true to size"},
+    {name:"Tomás H.", loc:"Bilbao", date:"2026-08-27", rating:3, title:"Solid, but runs warm in high summer", text:"Build quality is excellent. In 32 °C in the Picos the mesh helped, but I still sweated through my shirt. Probably every pack does. Hipbelt pockets are a little tight for a large phone.", fit:"Bought M/L · Torso 49 cm · Fit: true to size"},
+    {name:"Anna-Lena B.", loc:"Munich", date:"2026-08-03", rating:5, title:"Survived the Alta Via 1 and a lot of scree", text:"Scraped it down limestone gullies and the base still looks new. Waterproofness is fine in a shower; in proper rain I used the rain cover. Would buy again.", fit:"Bought S/M · Torso 45 cm · Fit: true to size"},
+    {name:"Pieter V.", loc:"Utrecht", date:"2026-07-21", rating:4, title:"Comfortable and well thought out", text:"Excellent pole loops and the whistle on the sternum strap is a nice touch. Took me a while to find the right torso setting – watch the video before your first trip.", fit:"Bought L/XL · Torso 51 cm · Fit: slightly long"},
+    {name:"Marit S.", loc:"Bergen", date:"2026-06-15", rating:5, title:"Kungsleden approved", text:"Ten days in Lapland with food for four days at a time. At 14 kg it was at the top of its range but still comfortable. Mosquitos were the only problem, not the pack.", fit:"Bought M/L · Torso 47 cm · Fit: true to size"},
+    {name:"Jonathan K.", loc:"Zürich", date:"2026-05-28", rating:2, title:"Too small for my winter kit", text:"Nice pack, but for winter hut tours with a shovel, probe and down jacket 38 litres is just not enough. Returned it for the bigger model – return was easy and quick.", fit:"Bought L/XL · Torso 54 cm · Fit: true to size"}
+  ];
+
+  /* ---------- SVG placeholders ---------- */
+  function packSvg(hex){
+    return `<svg viewBox="0 0 120 160" aria-hidden="true" focusable="false">
+      <path d="M30 30c0-14 12-22 30-22s30 8 30 22" fill="none" stroke="#2a2a24" stroke-width="5"/>
+      <rect x="18" y="28" width="84" height="124" rx="20" fill="${hex}"/>
+      <path d="M22 44c0-14 10-20 38-20s38 6 38 20v6H22z" fill="${hex}" stroke="rgba(0,0,0,.35)" stroke-width="2"/>
+      <path d="M22 50h76" stroke="rgba(0,0,0,.35)" stroke-width="2"/>
+      <rect x="34" y="78" width="52" height="58" rx="10" fill="rgba(0,0,0,.18)"/>
+      <path d="M34 92h52" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="4 3"/>
+      <rect x="10" y="70" width="10" height="60" rx="4" fill="rgba(0,0,0,.28)"/>
+      <rect x="100" y="70" width="10" height="60" rx="4" fill="rgba(0,0,0,.28)"/>
+      <rect x="54" y="56" width="12" height="16" rx="2" fill="#2a2a24"/>
+      <path d="M40 150v6M80 150v6" stroke="#2a2a24" stroke-width="4"/>
+    </svg>`;
+  }
+  const ICONS = {
+    cover:`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M20 30c0-15 60-15 60 0v50c0 12-60 12-60 0z" fill="rgba(255,255,255,.85)"/><path d="M20 40c20 6 40 6 60 0" stroke="#7a5418" stroke-width="3" fill="none"/></svg>`,
+    poles:`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M38 10l8 80M62 10l-8 80" stroke="rgba(255,255,255,.9)" stroke-width="6" stroke-linecap="round"/><rect x="31" y="8" width="12" height="20" rx="4" fill="#d9472b"/><rect x="57" y="8" width="12" height="20" rx="4" fill="#d9472b"/></svg>`,
+    bottle:`<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="38" y="6" width="24" height="12" rx="3" fill="#20302b"/><rect x="30" y="18" width="40" height="76" rx="12" fill="rgba(255,255,255,.88)"/><rect x="30" y="44" width="40" height="18" fill="#3e7466" opacity=".6"/></svg>`,
+    hip:`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M5 52h90" stroke="#2a2a24" stroke-width="6"/><rect x="24" y="34" width="52" height="36" rx="14" fill="rgba(255,255,255,.85)"/><path d="M30 46h40" stroke="#6b5640" stroke-width="3"/></svg>`
+  };
+
+  /* ---------- State ---------- */
+  const state = { colour:null, size:null, qty:1, view:"front" };
+  let cart = [];           // {key, kind, name, variant, price, qty, max, hex|bg, icon}
+  let removed = null;      // {line, index}
+  let lastOrder = null;
+
+  const $ = id => document.getElementById(id);
+  const colour = () => COLOURS.find(c => c.id === state.colour);
+  const size = () => SIZES.find(s => s.id === state.size);
+  const totalStock = cid => Object.values(STOCK[cid]).reduce((a,b)=>a+b,0);
+  const inCartQty = key => (cart.find(l => l.key === key) || {qty:0}).qty;
+  const variantKey = () => `ridge38-${state.colour}-${state.size}`;
+
+  // open in a working state: first colour with stock
+  state.colour = (COLOURS.find(c => totalStock(c.id) > 0) || COLOURS[0]).id;
+
+  /* ---------- Gallery ---------- */
+  function renderGallery(){
+    const c = colour(), v = VIEWS.find(x => x.id === state.view);
+    $("mainImg").style.background = c.bg;
+    $("mainSvg").innerHTML = packSvg(c.hex);
+    $("mainSvg").firstChild.style.transform = v.t;
+    $("mainSvg").style.display = "contents";
+    $("mainTag").textContent = `${v.name} · ${c.name}`;
+    $("mainImg").setAttribute("aria-label", `Ridge 38 in ${c.name}, ${v.name.toLowerCase()} view (placeholder image)`);
+    $("thumbs").innerHTML = VIEWS.map(x => `<button type="button" class="thumb" data-view="${x.id}" style="background:${c.bg}" aria-label="Show ${x.name.toLowerCase()} view" aria-current="${x.id===state.view}">${packSvg(c.hex).replace('<svg','<svg style="transform:'+x.t+'"')}<span aria-hidden="true">${x.name}</span></button>`).join("");
+  }
+  $("thumbs").addEventListener("click", e => {
+    const b = e.target.closest("[data-view]"); if(!b) return;
+    state.view = b.dataset.view; renderGallery();
+    $("thumbs").querySelector(`[data-view="${state.view}"]`).focus();
+  });
+
+  /* ---------- Options ---------- */
+  function colourMeta(c){
+    const avail = SIZES.filter(s => STOCK[c.id][s.id] > 0);
+    if(!avail.length) return {txt:"Sold out", cls:"out"};
+    if(state.size && STOCK[c.id][state.size] === 0) return {txt:`Sold out in ${size().name}`, cls:"out"};
+    if(avail.length === SIZES.length) return {txt:"All sizes", cls:""};
+    return {txt:"Only " + avail.map(s=>s.name).join(", "), cls:"low"};
+  }
+  function sizeMeta(s){
+    const n = STOCK[state.colour][s.id];
+    if(n === 0) return {txt:"Sold out in " + colour().name, cls:"out"};
+    if(n <= 3) return {txt:`Only ${n} left`, cls:"low"};
+    return {txt:"In stock", cls:""};
+  }
+  function renderOptions(){
+    $("colourOpts").innerHTML = COLOURS.map(c => {
+      const m = colourMeta(c), dis = totalStock(c.id) === 0;
+      return `<label class="opt"><input type="radio" name="colour" value="${c.id}" ${c.id===state.colour?"checked":""} ${dis?"disabled":""}>
+        <span class="sw" style="background:${c.hex}" aria-hidden="true"></span>
+        <span class="opt-txt"><span class="opt-name">${c.name}</span><span class="opt-meta ${m.cls}">${m.txt}</span></span></label>`;
+    }).join("");
+    $("sizeOpts").innerHTML = SIZES.map(s => {
+      const m = sizeMeta(s), dis = STOCK[state.colour][s.id] === 0;
+      return `<label class="opt"><input type="radio" name="size" value="${s.id}" ${s.id===state.size?"checked":""} ${dis?"disabled":""}>
+        <span class="opt-txt"><span class="opt-name">${s.name}</span><span class="opt-meta">${s.torso}</span><span class="opt-meta ${m.cls}">${m.txt}</span></span></label>`;
+    }).join("");
+    $("colourChosen").textContent = "· " + colour().name;
+    $("sizeChosen").textContent = state.size ? "· " + size().name : "· not selected";
+  }
+  $("colourOpts").addEventListener("change", e => {
+    if(e.target.name !== "colour") return;
+    state.colour = e.target.value;
+    const note = $("sizeNote");
+    if(state.size && STOCK[state.colour][state.size] === 0){
+      note.textContent = `${SIZES.find(s=>s.id===state.size).name} is sold out in ${colour().name}, so your size choice was cleared. Please pick another size or colour.`;
+      note.hidden = false;
+      state.size = null;
+    } else note.hidden = true;
+    renderOptions(); renderGallery(); updateQtyLimits(false);
+    const r = $("colourOpts").querySelector(`input[value="${state.colour}"]`); r && r.focus();
+  });
+  $("sizeOpts").addEventListener("change", e => {
+    if(e.target.name !== "size") return;
+    state.size = e.target.value;
+    $("sizeNote").hidden = true;
+    clearSizeError();
+    renderOptions(); updateQtyLimits(false);
+    const r = $("sizeOpts").querySelector(`input[value="${state.size}"]`); r && r.focus();
+  });
+  function showSizeError(msg){
+    $("sizeError").textContent = msg; $("sizeError").hidden = false;
+    $("sizeSet").setAttribute("aria-invalid","true");
+  }
+  function clearSizeError(){ $("sizeError").hidden = true; $("sizeSet").removeAttribute("aria-invalid"); }
+
+  /* ---------- Quantity ---------- */
+  function maxQty(){
+    if(!state.size) return MAX_PER_ORDER;
+    const left = STOCK[state.colour][state.size] - inCartQty(variantKey());
+    return Math.max(0, Math.min(MAX_PER_ORDER - inCartQty(variantKey()), left));
+  }
+  function updateQtyLimits(announceClamp){
+    const max = maxQty(), hint = $("qtyHint");
+    let clampedMsg = "";
+    if(max > 0 && state.qty > max){ clampedMsg = `Quantity changed to ${max}: `; state.qty = max; }
+    if(max === 0) state.qty = 1;
+    $("qty").value = state.qty;
+    $("qtyMinus").disabled = state.qty <= 1;
+    $("qtyPlus").disabled = max === 0 || state.qty >= max;
+
+    const inC = state.size ? inCartQty(variantKey()) : 0;
+    let base;
+    if(!state.size) base = `Max. ${MAX_PER_ORDER} per order`;
+    else if(max === 0) base = inC ? `You already have all available (${inC}) in your cart` : "Sold out";
+    else if(STOCK[state.colour][state.size] <= MAX_PER_ORDER || inC) base = `You can add up to ${max}` + (inC ? ` more (${inC} already in cart)` : "");
+    else base = `Max. ${MAX_PER_ORDER} per order`;
+    hint.textContent = (announceClamp ? clampedMsg : "") + base;
+    hint.style.color = announceClamp && clampedMsg ? "var(--warn)" : "";
+    hint.style.fontWeight = announceClamp && clampedMsg ? "600" : "";
+
+    const sl = $("stockLine");
+    if(!state.size) sl.innerHTML = `<span class="dot none"></span><span>Choose a size to see stock for ${colour().name}</span>`;
+    else {
+      const n = STOCK[state.colour][state.size];
+      if(n === 0) sl.innerHTML = `<span class="dot out"></span><span>Sold out</span>`;
+      else if(n <= 3) sl.innerHTML = `<span class="dot low"></span><span>Only ${n} left in ${colour().name}, ${size().name} · ships in 1–2 working days</span>`;
+      else sl.innerHTML = `<span class="dot"></span><span>In stock · ships in 1–2 working days</span>`;
+    }
+    $("addBtn").textContent = `Add to cart · ${eur(189 * state.qty)}`;
+  }
+  $("qtyMinus").addEventListener("click", () => { state.qty = Math.max(1, state.qty - 1); updateQtyLimits(false); });
+  $("qtyPlus").addEventListener("click", () => { state.qty = state.qty + 1; updateQtyLimits(true); });
+  $("qty").addEventListener("change", () => {
+    const raw = $("qty").value.replace(/\D/g,"");
+    let n = parseInt(raw,10);
+    if(!n || n < 1){ n = 1; state.qty = n; updateQtyLimits(false); $("qtyHint").textContent = "Quantity set to 1 (minimum). " + $("qtyHint").textContent; return; }
+    state.qty = n; updateQtyLimits(true);
+  });
+  $("qty").addEventListener("keydown", e => {
+    if(e.key === "ArrowUp"){ e.preventDefault(); $("qtyPlus").click(); }
+    if(e.key === "ArrowDown"){ e.preventDefault(); $("qtyMinus").click(); }
+  });
+
+  /* ---------- Add to cart ---------- */
+  let addTimer;
+  $("buyForm").addEventListener("submit", e => {
+    e.preventDefault();
+    if($("qty").value !== String(state.qty)) $("qty").dispatchEvent(new Event("change"));
+    if(!state.size){
+      showSizeError("Please choose a size. Not sure? Open the size guide below.");
+      const first = $("sizeOpts").querySelector("input:not(:disabled)"); first && first.focus();
+      return;
+    }
+    const max = maxQty();
+    if(max === 0){ showSizeError(`You already have all available ${colour().name} ${size().name} packs in your cart.`); return; }
+    const c = colour(), s = size(), key = variantKey();
+    const qty = Math.min(state.qty, max);
+    const existing = cart.find(l => l.key === key);
+    if(existing) existing.qty += qty;
+    else cart.push({key, kind:"ridge", name:"Ridge 38", variant:`${c.name} · ${s.name}`, price:189, qty, max:Math.min(MAX_PER_ORDER, STOCK[c.id][s.id]), hex:c.hex, bg:c.bg});
+    removed = null; lastOrder = null;
+    const btn = $("addBtn");
+    btn.classList.add("done"); btn.textContent = "✓ Added to cart";
+    clearTimeout(addTimer);
+    addTimer = setTimeout(() => { btn.classList.remove("done"); updateQtyLimits(false); }, 1800);
+    const msg = $("addedMsg");
+    msg.innerHTML = `<span><strong>Added:</strong> ${qty} × Ridge 38, ${c.name}, ${s.name}</span> <button type="button" class="btn-text" id="viewCart">View cart</button>`;
+    msg.hidden = false;
+    $("viewCart").addEventListener("click", () => openCart($("viewCart")));
+    state.qty = 1;
+    renderCart(); bumpBadge();
+    updateQtyLimitsKeepBtn();
+    openCart(btn);
+  });
+  function updateQtyLimitsKeepBtn(){ const t = $("addBtn").textContent; updateQtyLimits(false); $("addBtn").textContent = t; }
+
+  /* ---------- Related ---------- */
+  function renderRelated(){
+    $("relatedGrid").innerHTML = RELATED.map(p => `
+      <article class="rp">
+        <div class="rp-img" style="background:${p.bg}" role="img" aria-label="${p.name} (placeholder image)">${ICONS[p.icon]}</div>
+        <div class="rp-body">
+          <h3>${p.name}</h3>
+          <span class="rp-sub">${p.sub}</span>
+          <span><span class="stars" aria-hidden="true">${stars(p.rating)}</span> <span class="rp-sub">${p.rating.toFixed(1)} (${p.count})<span class="sr-only"> out of 5 stars</span></span></span>
+          <span class="rp-price">${eur(p.price)}</span>
+          <button type="button" class="btn" data-add="${p.id}">Add to cart</button>
+          <span class="rp-msg" id="msg-${p.id}" role="status"></span>
+        </div>
+      </article>`).join("");
+  }
+  $("relatedGrid").addEventListener("click", e => {
+    const b = e.target.closest("[data-add]"); if(!b) return;
+    const p = RELATED.find(x => x.id === b.dataset.add), key = "rel-" + p.id;
+    const ex = cart.find(l => l.key === key);
+    const msg = $("msg-" + p.id);
+    if(ex){
+      if(ex.qty >= MAX_PER_ORDER){ msg.style.color = "var(--warn)"; msg.textContent = `Max. ${MAX_PER_ORDER} per order reached`; return; }
+      ex.qty++;
+    } else cart.push({key, kind:"rel", name:p.name, variant:p.sub, price:p.price, qty:1, max:MAX_PER_ORDER, bg:p.bg, icon:p.icon});
+    removed = null; lastOrder = null;
+    msg.style.color = ""; msg.textContent = `✓ Added · ${inCartQty(key)} in cart`;
+    renderCart(); bumpBadge();
+  });
+
+  /* ---------- Cart ---------- */
+  const dlg = $("cart"); let opener = null;
+  function openCart(from){ opener = from || document.activeElement; renderCart(); if(!dlg.open) dlg.showModal(); $("cartClose").focus(); }
+  function closeCart(){ dlg.close(); }
+  dlg.addEventListener("close", () => { if(opener && document.contains(opener)) opener.focus(); else $("cartBtn").focus(); });
+  dlg.addEventListener("click", e => { if(e.target === dlg) closeCart(); });
+  $("cartBtn").addEventListener("click", () => openCart($("cartBtn")));
+  $("cartClose").addEventListener("click", closeCart);
+
+  function bumpBadge(){ const b = $("cartCount"); b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump"); }
+  const count = () => cart.reduce((a,l)=>a+l.qty,0);
+  const subtotal = () => cart.reduce((a,l)=>a+l.qty*l.price,0);
+  function lineImg(l){
+    return `<div class="line-img" style="background:${l.bg}" aria-hidden="true">${l.kind==="ridge" ? packSvg(l.hex) : ICONS[l.icon]}</div>`;
+  }
+  function renderCart(){
+    const n = count();
+    $("cartCount").textContent = n;
+    $("cartBtnSr").textContent = n === 1 ? "item" : "items";
+    $("cartBtn").setAttribute("aria-label", `Cart, ${n} ${n===1?"item":"items"}${n?", "+eur(subtotal()):""}`);
+    const body = $("cartBody"), foot = $("cartFoot");
+
+    let undoHtml = removed ? `<div class="undo" role="status"><span>Removed ${removed.line.qty} × ${removed.line.name} (${removed.line.variant}).</span><button type="button" class="btn-text" data-undo>Undo</button></div>` : "";
+
+    if(lastOrder){
+      body.innerHTML = `<div class="empty" role="status">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#2f6b3a" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 12.5l3 3 7-7"/></svg>
+        <h3 style="font-size:1.4rem">Thanks — order placed</h3>
+        <p>This is a demo shop, so no payment was taken and nothing will ship.</p>
+        <div class="order-box">
+          <div class="qty-hint" style="margin:0">Order number</div>
+          <div class="order-num">${lastOrder.id}</div>
+          <ul style="padding-left:18px;margin:10px 0">${lastOrder.lines.map(l=>`<li>${l.qty} × ${l.name} (${l.variant}) — ${eur(l.qty*l.price)}</li>`).join("")}</ul>
+          <div class="sum-row"><span>Total paid</span><strong>${eur(lastOrder.total)}</strong></div>
+          <p class="qty-hint" style="margin:6px 0 0">Confirmation sent to your email · Estimated delivery ${lastOrder.eta}</p>
+        </div></div>`;
+      foot.innerHTML = `<button type="button" class="btn btn-primary" data-close>Continue shopping</button>`;
+      return;
+    }
+    if(!cart.length){
+      body.innerHTML = undoHtml + `<div class="empty">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#8a7f6e" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <h3>Your cart is empty</h3>
+        <p>Pick a colour and size for the Ridge 38, then press “Add to cart”.</p></div>`;
+      foot.innerHTML = `<button type="button" class="btn" data-close>Continue shopping</button>`;
+      return;
+    }
+    body.innerHTML = undoHtml + `<ul class="lines">` + cart.map(l => {
+      const atMax = l.qty >= l.max;
+      return `<li class="line" data-key="${l.key}">
+        ${lineImg(l)}
+        <div>
+          <h3>${l.name}</h3>
+          <div class="var">${l.variant} · ${eur(l.price)} each</div>
+          <div class="ctl">
+            <div class="stepper" role="group" aria-label="Quantity of ${l.name}, ${l.variant}">
+              <button type="button" data-dec aria-label="Decrease quantity" ${l.qty<=1?"disabled":""}>−</button>
+              <output aria-live="polite">${l.qty}</output>
+              <button type="button" data-inc aria-label="Increase quantity" ${atMax?"disabled":""}>+</button>
+            </div>
+            <button type="button" class="btn-text" data-remove aria-label="Remove ${l.name}, ${l.variant}">Remove</button>
+          </div>
+        </div>
+        <div class="lp">${eur(l.qty*l.price)}</div>
+        ${atMax ? `<p class="note">${l.kind==="ridge" && l.max < MAX_PER_ORDER ? `Only ${l.max} in stock — all are in your cart` : `Max. ${MAX_PER_ORDER} per order`}</p>` : ""}
+      </li>`;
+    }).join("") + `</ul>`;
+    const sub = subtotal(), free = sub >= FREE_SHIP;
+    foot.innerHTML = `
+      <div class="ship-prog">${free ? "✓ You get <strong>free shipping</strong> to Germany &amp; Austria" : `Add <strong>${eur(FREE_SHIP-sub)}</strong> for free shipping`}
+        <div class="bar" aria-hidden="true"><i style="width:${Math.min(100, sub/FREE_SHIP*100)}%"></i></div></div>
+      <div class="sum-row"><span>Subtotal (${count()} ${count()===1?"item":"items"})</span><span>${eur(sub)}</span></div>
+      <div class="sum-row"><span>Shipping (DE/AT)</span><span>${free ? "Free" : eur(SHIP_FEE)}</span></div>
+      <div class="sum-row total"><span>Total</span><span>${eur(sub + (free?0:SHIP_FEE))}</span></div>
+      <p class="qty-hint" style="margin:2px 0 0">Incl. VAT · Other countries: rates at checkout</p>
+      <button type="button" class="btn btn-primary" data-checkout>Checkout</button>
+      <button type="button" class="btn" data-close>Continue shopping</button>`;
+  }
+
+  dlg.addEventListener("click", e => {
+    const t = e.target.closest("button"); if(!t) return;
+    const li = t.closest(".line"), line = li && cart.find(l => l.key === li.dataset.key);
+    if(t.hasAttribute("data-close")){ if(lastOrder){ lastOrder = null; } closeCart(); renderCart(); return; }
+    if(t.hasAttribute("data-inc") && line){ line.qty = Math.min(line.max, line.qty+1); after(li.dataset.key, "[data-inc]"); }
+    if(t.hasAttribute("data-dec") && line){ line.qty = Math.max(1, line.qty-1); after(li.dataset.key, "[data-dec]"); }
+    if(t.hasAttribute("data-remove") && line){
+      const idx = cart.indexOf(line);
+      removed = {line, index:idx}; cart.splice(idx,1);
+      renderCart(); syncPage();
+      const u = dlg.querySelector("[data-undo]"); u && u.focus();
+    }
+    if(t.hasAttribute("data-undo") && removed){
+      const k = removed.line.key;
+      cart.splice(Math.min(removed.index, cart.length), 0, removed.line); removed = null;
+      renderCart(); syncPage();
+      const r = dlg.querySelector(`[data-key="${k}"] [data-remove]`); r && r.focus();
+    }
+    if(t.hasAttribute("data-checkout")){
+      t.disabled = true; t.textContent = "Placing order…";
+      setTimeout(() => {
+        const d = new Date(); d.setDate(d.getDate() + 2);
+        lastOrder = { id:"FJ-" + Math.floor(100000 + Math.random()*900000), lines:cart.map(l=>({...l})), total:subtotal() + (subtotal()>=FREE_SHIP?0:SHIP_FEE),
+          eta:d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"}) };
+        // deduct stock
+        cart.forEach(l => { if(l.kind==="ridge"){ const [,c,s] = l.key.split("-"); STOCK[c][s] -= l.qty; } });
+        cart = []; removed = null;
+        renderCart(); renderOptions(); syncPage();
+        $("cartClose").focus();
+      }, 900);
+    }
+  });
+  function after(key, sel){
+    removed = null; renderCart(); syncPage();
+    const b = dlg.querySelector(`[data-key="${key}"] ${sel}`);
+    (b && !b.disabled ? b : dlg.querySelector(`[data-key="${key}"] [data-remove]`)).focus();
+  }
+  function syncPage(){ updateQtyLimits(false); }
+
+  /* ---------- Reviews ---------- */
+  function stars(r){
+    const full = Math.round(r);
+    return "★".repeat(full) + `<span class="off">${"☆".repeat(5-full)}</span>`;
+  }
+  function renderReviewSummary(){
+    const avg = REVIEWS.reduce((a,r)=>a+r.rating,0)/REVIEWS.length;
+    $("revScore").textContent = avg.toFixed(1);
+    $("revStars").innerHTML = stars(avg); $("topStars").innerHTML = stars(avg);
+    $("revCount").textContent = `${avg.toFixed(1)} out of 5 · based on ${REVIEWS.length} reviews`;
+    $("topRating").textContent = `${avg.toFixed(1)} out of 5 · ${REVIEWS.length} reviews`;
+    $("revBars").innerHTML = [5,4,3,2,1].map(s => {
+      const n = REVIEWS.filter(r=>r.rating===s).length;
+      return `<li><span>${s} star${s>1?"s":""}</span><span class="bar"><i style="width:${n/REVIEWS.length*100}%"></i></span><span>${n}</span></li>`;
+    }).join("");
+  }
+  function renderReviews(){
+    const f = +$("revFilter").value, s = $("revSort").value;
+    let list = REVIEWS.filter(r => !f || (f===2 ? r.rating<=2 : r.rating===f));
+    list.sort((a,b) => s==="high" ? b.rating-a.rating || b.date.localeCompare(a.date)
+                     : s==="low" ? a.rating-b.rating || b.date.localeCompare(a.date)
+                     : b.date.localeCompare(a.date));
+    $("revShowing").textContent = `Showing ${list.length} of ${REVIEWS.length} reviews`;
+    $("revList").innerHTML = list.length ? list.map(r => `
+      <li class="review"><article>
+        <header><span><span class="stars" aria-hidden="true">${stars(r.rating)}</span><span class="sr-only">${r.rating} out of 5 stars</span></span>
+        <span class="who">${new Date(r.date).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}</span></header>
+        <h3>${r.title}</h3>
+        <p style="margin:0">${r.text}</p>
+        <p class="fit">${r.fit}</p>
+        <p class="who" style="margin:6px 0 0"><strong style="color:var(--ink)">${r.name}</strong>, ${r.loc} · <span class="verified">✓ Verified purchase</span></p>
+      </article></li>`).join("")
+      : `<li class="review">No reviews with this rating yet. <button type="button" class="btn-text" id="showAll">Show all reviews</button></li>`;
+    const sa = $("showAll"); if(sa) sa.addEventListener("click", () => { $("revFilter").value = "0"; renderReviews(); $("revFilter").focus(); });
+  }
+  $("revFilter").addEventListener("change", renderReviews);
+  $("revSort").addEventListener("change", renderReviews);
+
+  /* ---------- Init ---------- */
+  renderGallery(); renderOptions(); updateQtyLimits(false);
+  renderRelated(); renderReviewSummary(); renderReviews(); renderCart();
+})();
+</script>
+</body>
+</html>

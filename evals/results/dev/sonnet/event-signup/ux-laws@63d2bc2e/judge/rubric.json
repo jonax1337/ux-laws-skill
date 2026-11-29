@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The filled style appears only on the single 'Register' button in the order summary, and on 'Print ticket' on the confirmation; 'Apply', 'Copy booking code', 'Add to calendar' and 'Register another person' are outlined."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The T-shirt select starts on 'Choose a size…' and nothing points out that it is still missing until Register is pressed, though the ticket (Standard) and diet ('No preference') are preselected."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Ticket cards show their price, and each workshop card shows €79, seats left ('Only 4 seats left') and which workshop it overlaps with before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Numbered fieldsets ('01 Choose your ticket' … '04 Add workshops') are 40px apart, with 20px between fields inside each, and the order is in its own bordered 'Your order' panel."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The 'Your order' summary lists the ticket, workshops, promo and total beside the form, and the confirmation ticket repeats the name, company, shirt, food, workshops and total."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each value is asked once, with Standard and 'No preference' as defaults and autocomplete attributes on the name, email, organization and title fields."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo strips whitespace and uppercases the code, and the email and name are trimmed before they are checked and stored."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Hints show before typing, such as 'Students: your university.', 'Students: \"Student\" is fine.' and the sizing hint under T-shirt size; the free-text fields have no other constraints."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "after-submit.png shows a message at each field (e.g. 'Enter your company, or your university if you're a student.'), and check() leaves the typed values in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Submit switches to 'Registering…' with aria-busy and a sending guard, the promo shows '✓ DEVDAYS20 applied', copy shows 'Copied ✓', and workshop toggles update the summary."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The summary shows 'No workshops added', the ticket says 'None added. You can still add one at the registration desk…', and the earlier-tickets list stays hidden while it is empty."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Registration is one page with numbered sections followed by a confirmation, not a multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The confirmation says 'You're in, <name>!' and shows the ticket with booking code NDD-XXXX-XXXX, the full order details and actions to print, copy, add to calendar or register another person."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "Nothing is destructive: 'Remove code' and unticking a workshop are trivially reversible, and 'Register another person' keeps earlier tickets under 'My tickets'."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no overlays, and the confirmation offers 'Register another person' plus the 'My tickets' header button to move on."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Choices are native radios, checkboxes and selects; actions are buttons; the mobile 'Review & register' is a real link to #summary, and every control has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard checkout form with a sticky order summary and promo field, and the wording ('Choose your ticket', 'Your order', 'Register') is user language."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "On the confirmation, the primary 'Print ticket' (.btn.primary, min-height 54px) sits in the same row as 48px .btn buttons, and the CSS uses about ten different font sizes from .75rem to 1.75rem."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the event (Speicherstadt Hall, named workshop leads, the student-ID note), and the terminal-style eyebrows support the requested technical feel without fake stats or testimonials."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the details fields, shirt and diet, the three €79 workshops with conflict enforcement, DEVDAYS20 at 20% off, the live total and the ticket with booking code are all implemented in memory."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures are clean and aligned; the mobile total bar over the form is only the fixed-element capture artifact."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, well-structured registration page: it states prices and workshop conflicts up front, keeps a live order summary, gives specific field errors and ends on a useful ticket with a booking code. Its weak spots are minor: the T-shirt size starts empty with no sign it is missing until submit, and the confirmation buttons differ in height while the type scale is loose.",
+  "costUsd": 0.2956314
+}

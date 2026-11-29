@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled button on the page is \"Invite people\"; each dialog has one filled button (\"Send invitation\" / the danger confirm), and the row actions Remove, Resend and Revoke use the quiet .btn-ghost style."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "In the invite dialog the Member radio is preselected with `checked`, and each row's role select opens on that member's current role."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each role option in the invite dialog shows its name and a one-line description of its permissions on the option card, and the selected card is highlighted with `:has(input:checked)`."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Seats, Members and Pending invitations are separate cards with headings and 28px gaps between them; the tighter spacing inside each card keeps the search and filter tools grouped in the section header."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The remove confirmation names the person (\"Remove Daniel Okafor?\"), the invite dialog names the workspace and shows how many seats remain, and the success toast repeats the email and role."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The invite asks only for email and role, the role defaults to Member, and the 'Invited by' value comes from the current user automatically."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The submit handler runs `emailIn.value.trim().toLowerCase()` before validating and checking for duplicates."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field shows the placeholder \"name@company.com\", and the seat limit is stated in the dialog before typing (\"This will use 1 of your N remaining seats\")."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setErr shows a field-specific message under the email input (empty, invalid, already a member by name, or already invited with a pointer to Resend), marks the field aria-invalid and keeps the typed value."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Invite, role change, remove, resend and revoke each show a toast that describes the result and flash the affected row; the invite dialog closes synchronously when submitted, so it cannot be submitted twice."
+    },
+    "empty-states": {
+      "answer": "no",
+      "evidence": "When the invitations list empties, #inviteEmpty shows only the bare line \"No pending invitations.\", with no guidance and no invite action."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; inviting is a single dialog."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "No flow has several steps; actions end with a toast and the updated list."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove opens a confirmation that names the person and has a \"Remove member\" button plus Undo afterwards; revoke and role changes get Undo toasts, and demoting yourself asks for confirmation with a \"Make me Member\" button."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Both native <dialog> elements have a Cancel button and close on Escape through showModal."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The sidebar links (Home, Projects, My tasks, General, Billing & plan, Integrations) all have href=\"#\" and lead nowhere."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the usual SaaS members-settings layout (seat meter, members table with inline role select and Remove, pending invites with Resend/Revoke) in plain user wording."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are 12 sample members with name, email, role and last active; inviting with a role, changing roles, removing, the pending list with resend and revoke, and the 15-seat usage all work on in-memory state."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In desktop.png the Resend and Revoke buttons in the 170px invitations actions column wrap onto two stacked lines, so they don't line up with the single-line Remove buttons above."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a calm, thorough team screen: seat usage is clear, invite validation is specific and tolerant, and destructive actions are well protected with named confirmations and undo. The remaining problems are minor polish: the invite actions wrap into a stacked layout on desktop, the empty invitations state is bare, and the sidebar links are dead.",
+  "costUsd": 0.256265
+}

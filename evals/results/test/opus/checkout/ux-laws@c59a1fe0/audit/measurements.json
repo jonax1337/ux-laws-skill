@@ -1,0 +1,1554 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/checkout/ux-laws@c59a1fe0/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1037
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home \"Fernwick\"",
+          "x": 116,
+          "y": 10,
+          "w": 152,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q-mon-m \"Quantity of Monstera Deliciosa\"",
+          "x": 304.765625,
+          "y": 343.78125,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 352.765625,
+          "y": 343.78125,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+          "x": 531.90625,
+          "y": 343.78125,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 260.765625,
+          "y": 477.171875,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#q-pot-h \"Quantity of Golden Pothos, hanging\"",
+          "x": 304.765625,
+          "y": 477.171875,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 352.765625,
+          "y": 477.171875,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+          "x": 539.453125,
+          "y": 477.171875,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input#q-snk-s \"Quantity of Snake Plant ‘Laurentii’\"",
+          "x": 304.765625,
+          "y": 610.5625,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 352.765625,
+          "y": 610.5625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+          "x": 493.46875,
+          "y": 610.5625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#q-tc-18 \"Quantity of Terracotta Pot with Saucer\"",
+          "x": 304.765625,
+          "y": 743.953125,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 352.765625,
+          "y": 743.953125,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.btn-text \"Remove Terracotta Pot with Saucer\"",
+          "x": 539.453125,
+          "y": 743.953125,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#toShip \"Continue to shipping\"",
+          "x": 562.171875,
+          "y": 837.953125,
+          "w": 204.828125,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a#home \"Fernwick\"",
+            "ratio": 7.518117936802176,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "div.secure \"Secure checkout · demo, no real payments\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"· demo, no real payments\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"1\"",
+            "ratio": 5.356070643810094,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lab \"Cart\"",
+            "ratio": 12.841035109941703,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lab \"Shipping\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lab \"Payment\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lab \"Done\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Review your cart\"",
+            "ratio": 12.841035109941703,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"Check sizes and quantities before your p\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Monstera Deliciosa\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Medium · 14 cm nursery pot, ~60 cm tall\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-mon-m \"Max. 6 per order\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$42.00 $42.00 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$42.00 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Golden Pothos, hanging\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Small · 12 cm basket\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-pot-h \"Max. 10 per order\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$37.00 $18.50 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$18.50 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Snake Plant ‘Laurentii’\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Small · 10 cm nursery pot\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-snk-s \"Only 3 left\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$24.00 $24.00 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$24.00 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Terracotta Pot with Saucer\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"18 cm diameter · unglazed\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-tc-18 \"Max. 10 per order\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Terracotta Pot with Saucer\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$16.00 $16.00 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$16.00 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Prices in USD. Tax is estimated until yo\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#toShip \"Continue to shipping\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2#sumh \"Order summary\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Subtotal (5 items)\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$119.00\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping · Standard\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Estimated tax (8%)\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$9.52\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.total \"Total\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "dd.total \"$128.52\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "p.free \"You’ve unlocked free standard shipping.\"",
+            "ratio": 6.34927292626114,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Fernwick Plant Co. · Free standard shipp\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          18,
+          20,
+          24,
+          32
+        ],
+        "families": [
+          "arial",
+          "georgia",
+          "segoe ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q-mon-m \"Quantity of Monstera Deliciosa\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-mon-m qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 304.765625,
+            "y": 343.78125,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 229,
+            "y": 355.28125,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#q-pot-h \"Quantity of Golden Pothos, hanging\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-pot-h qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 304.765625,
+            "y": 477.171875,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 229,
+            "y": 488.671875,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#q-snk-s \"Quantity of Snake Plant ‘Laurentii’\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-snk-s qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 304.765625,
+            "y": 610.5625,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 229,
+            "y": 622.0625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#q-tc-18 \"Quantity of Terracotta Pot with Saucer\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-tc-18 qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 304.765625,
+            "y": 743.953125,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 229,
+            "y": 755.453125,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#toShip \"Continue to shipping\"",
+          "x": 562.171875,
+          "y": 837.953125,
+          "w": 204.828125,
+          "h": 48
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav \"1 Cart (current step) 2 Shipping 3 Payme\"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1847
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home \"Fernwick\"",
+          "x": 16,
+          "y": 10,
+          "w": 152,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q-mon-m \"Quantity of Monstera Deliciosa\"",
+          "x": 180.765625,
+          "y": 650.984375,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 650.984375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+          "x": 223.140625,
+          "y": 695.984375,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 136.765625,
+          "y": 892.375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#q-pot-h \"Quantity of Golden Pothos, hanging\"",
+          "x": 180.765625,
+          "y": 892.375,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 892.375,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+          "x": 230.6875,
+          "y": 937.375,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input#q-snk-s \"Quantity of Snake Plant ‘Laurentii’\"",
+          "x": 180.765625,
+          "y": 1133.765625,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 1133.765625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+          "x": 105,
+          "y": 1178.765625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#q-tc-18 \"Quantity of Terracotta Pot with Saucer\"",
+          "x": 180.765625,
+          "y": 1375.15625,
+          "w": 48,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 228.765625,
+          "y": 1375.15625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.btn-text \"Remove Terracotta Pot with Saucer\"",
+          "x": 230.6875,
+          "y": 1420.15625,
+          "w": 65.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#toShip \"Continue to shipping\"",
+          "x": 33,
+          "y": 1577.15625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a#home \"Fernwick\"",
+            "ratio": 7.518117936802176,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "div.secure \"Secure checkout\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"1\"",
+            "ratio": 5.356070643810094,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lab \"Cart\"",
+            "ratio": 12.841035109941703,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Review your cart\"",
+            "ratio": 12.841035109941703,
+            "sizePx": 28,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"Check sizes and quantities before your p\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Monstera Deliciosa\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Medium · 14 cm nursery pot, ~60 cm tall\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-mon-m \"Max. 6 per order\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$42.00 $42.00 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$42.00 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Golden Pothos, hanging\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Small · 12 cm basket\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-pot-h \"Max. 10 per order\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$37.00 $18.50 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$18.50 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Snake Plant ‘Laurentii’\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Small · 10 cm nursery pot\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-snk-s \"Only 3 left\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$24.00 $24.00 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$24.00 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2.h3 \"Terracotta Pot with Saucer\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"18 cm diameter · unglazed\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlbl \"Qty\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span#h-tc-18 \"Max. 10 per order\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Remove Terracotta Pot with Saucer\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.price \"$16.00 $16.00 each\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.unit \"$16.00 each\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Prices in USD. Tax is estimated until yo\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#toShip \"Continue to shipping\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2#sumh \"Order summary\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Subtotal (5 items)\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$119.00\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping · Standard\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Estimated tax (8%)\"",
+            "ratio": 6.812605488252036,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$9.52\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.total \"Total\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "dd.total \"$128.52\"",
+            "ratio": 14.219805721752744,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "p.free \"You’ve unlocked free standard shipping.\"",
+            "ratio": 6.34927292626114,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Fernwick Plant Co. · Free standard shipp\"",
+            "ratio": 6.152046517133638,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          18,
+          20,
+          24,
+          28
+        ],
+        "families": [
+          "arial",
+          "georgia",
+          "segoe ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q-mon-m \"Quantity of Monstera Deliciosa\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-mon-m qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 180.765625,
+            "y": 650.984375,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 105,
+            "y": 662.484375,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#q-pot-h \"Quantity of Golden Pothos, hanging\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-pot-h qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 180.765625,
+            "y": 892.375,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 105,
+            "y": 903.875,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#q-snk-s \"Quantity of Snake Plant ‘Laurentii’\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-snk-s qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 180.765625,
+            "y": 1133.765625,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 105,
+            "y": 1145.265625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#q-tc-18 \"Quantity of Terracotta Pot with Saucer\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "q-tc-18 qty",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 180.765625,
+            "y": 1375.15625,
+            "w": 48,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 105,
+            "y": 1386.65625,
+            "w": 22.765625,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#toShip \"Continue to shipping\"",
+          "x": 33,
+          "y": 1577.15625,
+          "w": 324,
+          "h": 48
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav \"1 Cart (current step) 2 3 4\"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a#home \"Fernwick\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-mon-m \"Quantity of Monstera Deliciosa\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-pot-h \"Quantity of Golden Pothos, hanging\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-snk-s \"Quantity of Snake Plant ‘Laurentii’\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-tc-18 \"Quantity of Terracotta Pot with Saucer\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn-text \"Remove Terracotta Pot with Saucer\"",
+      "changed": true
+    },
+    {
+      "desc": "button#toShip \"Continue to shipping\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button \"+\"",
+      "reacted": true,
+      "ms": 2.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+      "reacted": true,
+      "ms": 4.600000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"−\"",
+      "reacted": true,
+      "ms": 2.600000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+      "reacted": true,
+      "ms": 4.700000047683716,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+      "reacted": true,
+      "ms": 4.299999952316284,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn-text \"Remove Terracotta Pot with Saucer\"",
+      "reacted": true,
+      "ms": 5,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#toShip \"Continue to shipping\"",
+      "reacted": true,
+      "ms": 20.90000009536743,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [
+    {
+      "desc": "button.btn-text \"Remove Monstera Deliciosa\"",
+      "guarded": true
+    },
+    {
+      "desc": "button.btn-text \"Remove Golden Pothos, hanging\"",
+      "guarded": true
+    },
+    {
+      "desc": "button.btn-text \"Remove Snake Plant ‘Laurentii’\"",
+      "guarded": true
+    }
+  ],
+  "reducedMotion": []
+}

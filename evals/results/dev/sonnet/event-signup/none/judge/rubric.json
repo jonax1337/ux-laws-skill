@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has one filled button: on the form it is 'Complete registration' and the promo 'Apply' button is a ghost button; on the confirmation it is 'Print ticket' and 'Register another person' is a ghost button."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The T-shirt select starts on 'Select a size…' and nothing says it is still missing until 'Complete registration' is pressed, although Standard ticket and 'No preference' diet are preselected."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Ticket and workshop cards show the name, price and time on the card, and a workshop that clashes with a ticked one is dashed, disabled and says 'Overlaps with “…”. Untick it to pick this one.' on the card itself."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each step is its own .panel fieldset with a heading, fields inside sit 14px apart in .grid2, and panels are 20px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The 'Your order' aside lists the ticket, workshops and promo with the total and sits sticky beside the form, and the confirmation ticket repeats every choice."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each detail is asked once, the fields have autocomplete attributes and the diet select defaults to 'No preference'."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo() uses .trim().toUpperCase(), and the email rule trims the value before testing it."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The only field with a constraint is the standard email field, and the promo field shows its effect when applied, so no field depends on a hidden format."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "The rules in the script give field-specific messages such as 'That email doesn't look right. Expected something like name@company.com.', shown in the .err paragraph under each field without clearing what was typed."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Applying a promo shows '✓ DEVDAYS20 applied…' and the summary updates, and submit hides the form at once and shows the ticket, so it cannot be submitted twice."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The order summary always has a ticket line, and the confirmation shows 'Workshops: None' when no workshop was added."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is one scrolling form with STEP 1–4 labels on its sections, not a flow of separate steps."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The #done section says 'You're in', shows a ticket with all details, a barcode and an NDD-XXXX-XXXX booking code, and offers Print and Register another person."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "'Register another person' throws away the confirmation and its booking code with no confirmation and no way back to it."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no overlays, the promo can be removed with its 'Remove' link, and the confirmation offers a way to start again."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets use native radio buttons, workshops native checkboxes, sizes and diet native selects, and every action is a working <button>."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows a standard checkout: options in the main column and a sticky order summary with total and submit button on the right, in plain user wording."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The section legends render at normal weight while the 'Your order' h2 is bold, and prices are written as '249 €' on the cards but '€249.00' in the summary."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the event (Speicherstadt Forum, named workshop leaders, OpenTelemetry and CRDT workshops) and has no filler testimonials or badges; only a 🎉 decorates the confirmation heading."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the attendee fields, T-shirt and diet selects, three workshops with the overlap enforced, DEVDAYS20 at 20%, a live total and a ticket with booking code are present and implemented."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In both screenshots each fieldset legend ('STEP 1 Choose your ticket' and the others) breaks through the panel's top border, with the step label floating outside the card, which looks like an unstyled leftover."
+    }
+  },
+  "overall": 7,
+  "summary": "This is a solid, fully working registration page with a live order summary, clear workshop overlap handling, field-level errors and a proper ticket at the end. It loses points because the fieldset legends break the panel borders, heading and price styles are inconsistent, the T-shirt size isn't flagged as missing before submit, and 'Register another person' discards the ticket without asking.",
+  "costUsd": 0.2442962
+}

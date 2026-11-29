@@ -1,0 +1,62 @@
+{
+  "briefId": "product-page",
+  "model": "sonnet",
+  "modelIds": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "condition": "ux-laws",
+  "skillFingerprint": "ce61f00c",
+  "startedAt": "2026-11-28T15:19:14.426Z",
+  "wallMs": 325602,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 0.6261605000000001,
+  "durationMs": 324698,
+  "numTurns": 11,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 53059,
+    "cache_read_input_tokens": 376485,
+    "output_tokens": 37624,
+    "output_tokens_details": {
+      "thinking_tokens": 11324
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 53059,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 823,
+        "cache_read_input_tokens": 58089,
+        "cache_creation_input_tokens": 934,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 934
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [
+    "ux-laws"
+  ],
+  "auditRuns": 2,
+  "toolCallCount": 9,
+  "outputFiles": [
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

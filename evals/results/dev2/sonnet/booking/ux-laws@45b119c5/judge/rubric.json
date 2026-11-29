@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each step's `actions()` renders a single filled `.btn.primary`, with Back outlined. On the confirmation, only \"Add to calendar\" is filled; \"Copy reference\" is outlined and \"Book another appointment\" is a ghost button."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Stylist starts on \"Any available stylist\", marked Recommended, and `prepareTime()` preselects the first open date. Service and time start empty, but the main button tells the user what is missing (\"Choose a treatment\" / \"Choose a time\")."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Service cards show duration and price. Calendar days show \"Closed\", \"Full\" or \"n left\" with hatching, and taken slots are struck through and labelled \"Taken\"."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each step sits in a `.panel` with an h2. The time step has h3 \"Day\" and \"Times on …\" headings and Morning/Afternoon/Evening `.grp` labels, with tighter gaps inside the slot grids than between sections."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The `summary()` chips (\"Your booking so far · tap to change\") show the chosen service, stylist and time above later steps, and the details step repeats the total with the service name."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "`resetFlow()` keeps `S.d` name, phone and email when the user books another appointment, and nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`checkField` trims name and phone and trims and lowercases email. The phone regex accepts spaces, dashes, dots, parentheses and +."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Label hints show \"Spaces and dashes are fine, e.g. 555 014 2368\", \"e.g. alex@example.com\" and \"Up to 300 characters\" before the user types."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "`VALIDATE` returns field-specific messages such as \"Use 7–15 digits, for example 555 014 2368\" in `#err-<id>` under each input, and the typed value is kept in `S.d`."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "On submit, `S.sending` blocks resubmission and the button changes to \"Booking…\" with aria-busy. Copy changes to \"Copied\", and selections show as filled or ticked."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When no date is open, `viewTime` shows an `.empty` box: \"No openings in the next four weeks for this combination\" with a \"Choose another stylist\" button."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The `stepper()` shows Service/Stylist/Time/Details, marks the current step with a dark number and bold label, and gives finished steps a check and a linked label."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`viewDone` shows \"You're booked in\", the MR- reference, a full details list, and Add to calendar, Copy reference and Book another actions."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "There is no delete, cancel-booking or other destructive action."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Steps 2–4 have a Back button wired to `history.back()`, finished stepper steps and chips link back, and there are no overlays."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Cards, days, slots and chips are `<button>`s with aria-pressed, the form uses a real submit, and every data-action has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the common salon-booking flow (service → stylist → calendar with slots → details → confirmation) in plain customer wording such as \"Who should look after you?\"."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "Several elements (.chip .k, .rec, .dow, .day .sl, .slot .s, .steps .n) hard-code font-size:12px next to the 13px --t1 token, slots and days use a 10px radius against the 14px --r, and the confirmation uses an inline margin-top:16px."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "Copy is about the salon: stylist roles, working days, an allergies note and opening hours. The only decoration is a soft corner blob that fits the requested welcoming feel; there are no stats, testimonials or emoji."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All five services with their prices and durations are there, along with stylist or any, a 4-week calendar closed on Sundays and holidays, seeded taken slots, name/phone/email/optional note, and a confirmation with a reference, all against in-memory data."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots render cleanly. The action bar covering the Manicure card is the capture artifact of the sticky `.actions` bar, not a defect of the page."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a careful, warm booking flow: services, days and slots show their state up front, a summary of earlier choices stays visible, validation is tolerant, and the confirmation has a reference and useful next actions. Weaknesses are minor: a few font sizes and radii outside the token set, and no preselected service or time, though the primary button always says what is still missing.",
+  "costUsd": 0.31378459999999997,
+  "replCalls": 4
+}

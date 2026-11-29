@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Steps 1–4 each have a single filled control, the rose #next \"Continue\"/\"Confirm booking\" button in the bottom bar, and the confirmation page pairs a filled \"Book another appointment\" with a quieter ghost \"Add to calendar\"."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The stylist step starts with nothing selected (state.stylist:null), even though \"Any available\" is a safe default that could have been preselected or marked as recommended. The time slot also starts empty."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Service cards show duration and price, stylist cards show the days each person works, calendar days are labeled Closed/Off/Full, and taken slots are disabled and struck through before any click."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The calendar and the times sit in separate .card containers with h2 headings, slots are grouped under Morning/Afternoon/Evening h3s with 8px gaps inside versus 14–16px between groups, and the details form is its own card."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The fixed bottom bar (#sum) repeats service, price, stylist and time on every step, and the details step shows a recap card with \"Change\" links."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the first open date is auto-selected by ensureDate(), the fields use autocomplete, and resetBooking() keeps name, phone and email for \"Book another appointment\"."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "VALID trims name and email, and the phone check strips non-digits after allowing spaces, +, -, dots and brackets."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The phone field has the placeholder \"e.g. (555) 123-4567\", email has \"you@example.com\", and the note shows a 0/300 counter before any typing."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "showErr writes field-specific messages (e.g. \"That number looks too short.\", \"Please check your email address, e.g. name@example.com.\") into the .err element under each input, and the typed value is left in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Selections are highlighted and announced, the bar summary updates, a disabled Continue shows a toast hint, and confirmBooking replaces the form with the confirmation view at once, so it cannot be submitted twice."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When no date has free times, the #times card shows \"No free times in the next four weeks\" and offers either a switch to any available stylist or a suggestion to call the salon."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "renderProgress lists Service, Stylist, Date & time and Your details, marks the current step with a dark rose bar and bold label, and shows finished steps in a lighter rose as clickable buttons."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "renderDone shows \"You're booked in\", a reference like SM-XXX-XXX, a full summary, and \"Add to calendar\" plus \"Book another appointment\"."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The flow has no delete or cancel-booking action; it only creates a booking."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Each step from 2 on has a \"Back\" button, finished progress steps can be clicked, browser back is handled through pushState/popstate, and there are no overlays that would need Escape."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Services, stylists, days and slots are all <button>s with aria-pressed, the form uses labeled native inputs, and the aria-disabled Continue still responds with a hint, so no control is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The service → stylist → calendar/time slots → details → confirmation layout with a sticky bottom CTA matches common salon booking apps, and the wording (\"Who would you like?\", \"Pay at the salon\") is the customer's language."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The CSS uses many close one-off type sizes (.58, .6, .72, .78, .8, .82, .85, .86, .88, .9, .93, .95rem) and inline color/weight styles instead of a small set."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy names real salon services, stylists with roles and working days, and the 24-hour policy; the icons are SVGs rather than emoji, and the soft background gradients serve the requested welcoming feel without any filler stats or badges."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All five services with the requested durations and prices, stylist or any available, a 28-day calendar with Sundays closed, seeded taken slots, the contact fields with an optional note, and a confirmation with a reference all work in memory."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Desktop and mobile both show a finished, aligned service list and progress bar; the only overlap is the fixed bottom bar placed by the capture."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, mobile-first booking flow that keeps a running summary, shows real availability states on days and slots, and ends on a strong confirmation with a reference and a calendar export. Its weak points are that \"Any available\" is not preselected as the stylist default and that the type scale is spread across many near-duplicate sizes.",
+  "costUsd": 0.3715968,
+  "replCalls": 4
+}

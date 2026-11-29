@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@45b119c5",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "tie",
+      "ship": "B",
+      "reason": "B shows stock for each size and colour (\"Only 4 left\", \"Sold out in this colour\") and keeps every colour clickable, whereas A disables a whole colour such as Ember Rust whenever the preselected size is out, so a colour that is still available looks completely sold out and buyers can miss it. A has the bolder, more rugged look and a few extras such as an FAQ and helpful votes, but B's variant handling is clearer and gives the more trustworthy buying flow, and both carts let items be changed, removed with undo, and update the subtotal.",
+      "costUsd": 0.3186292,
+      "replCalls": 7
+    },
+    {
+      "A": "ux-laws@45b119c5",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A makes buyers pick a size, with a torso-length guide and stock shown for each option, and it keeps every colour selectable while greying out only the sold-out sizes, so sold-out combinations are clear and nobody ends up with a default size by accident; its dialog cart also has steppers, undo, inline limit messages and a free-shipping meter. B looks more polished, with bolder type, a contour texture, FAQ accordions and 'helpful' votes, but it starts every buyer on size M and disables whole colours depending on the size chosen, which hides what is available and makes wrong-size orders more likely.",
+      "costUsd": 0.423924,
+      "replCalls": 6
+    }
+  ]
+}

@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · Lumio</title>
+<style>
+:root{
+  --bg:#f6f4f0; --surface:#fff; --ink:#1d1b19; --muted:#59544e; --line:#dcd7cf; --edge:#837d74;
+  --accent:#0d6a5c; --accent-soft:#e3f1ee; --danger:#b42318; --danger-soft:#fdeceb;
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px;
+  --t-sm:.875rem; --t-md:1rem; --t-lg:1.25rem; --t-xl:1.75rem;
+  --r:10px;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  color:var(--ink); background:var(--bg);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--s4)}
+body{margin:0;font-size:var(--t-md);line-height:1.5}
+h1,h2,h3,p{margin:0}
+h1{font-size:var(--t-xl);line-height:1.2}
+h2{font-size:var(--t-lg);line-height:1.3}
+h3{font-size:var(--t-md);font-weight:650}
+.muted{color:var(--muted)}
+.small{font-size:var(--t-sm)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+[tabindex="-1"]:focus{outline:none}
+
+header.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top-in{max-width:68rem;margin:0 auto;padding:var(--s2) var(--s3);display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:56px}
+.logo{display:flex;align-items:center;gap:var(--s2);font-weight:700;font-size:var(--t-lg);letter-spacing:-.01em}
+.me{display:flex;align-items:center;gap:var(--s2);min-width:0}
+.me span.nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:16ch}
+
+.wrap{max-width:68rem;margin:0 auto;padding:var(--s5) var(--s3) var(--s6);display:grid;grid-template-columns:13rem minmax(0,1fr);gap:var(--s5);align-items:start}
+.page-head{grid-column:1/-1}
+.page-head p{margin-top:var(--s1)}
+nav.sections{position:sticky;top:var(--s3);display:flex;flex-direction:column;gap:var(--s1)}
+nav.sections a{display:flex;align-items:center;min-height:44px;padding:0 var(--s3);border-radius:var(--r);color:var(--ink);text-decoration:none;font-weight:550}
+nav.sections a:hover{background:#ebe7e0}
+nav.sections a[aria-current="true"]{background:var(--accent-soft);color:var(--accent)}
+nav.sections a.danger{color:var(--danger)}
+main{display:flex;flex-direction:column;gap:var(--s5);min-width:0}
+
+section.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+section.panel>header{margin-bottom:var(--s4)}
+section.panel>header p{margin-top:var(--s1)}
+section.danger{border-color:#e2a9a4}
+.group+.group{margin-top:var(--s5);padding-top:var(--s5);border-top:1px solid var(--line)}
+.group>h3{margin-bottom:var(--s1)}
+.group>p.muted{margin-bottom:var(--s3)}
+
+/* forms */
+form.stack{display:flex;flex-direction:column;gap:var(--s3);max-width:34rem}
+.field{display:flex;flex-direction:column;gap:var(--s1)}
+.field label,.lbl{font-weight:600;font-size:var(--t-sm)}
+.opt{font-weight:400;color:var(--muted)}
+input[type=text],input[type=email],input[type=password],input[type=search],textarea{
+  font:inherit;color:inherit;width:100%;min-height:44px;padding:var(--s2) 12px;background:#fff;border:1.5px solid var(--edge);border-radius:var(--r)}
+textarea{resize:vertical;min-height:96px}
+input[aria-invalid=true],textarea[aria-invalid=true]{border-color:var(--danger);background:var(--danger-soft)}
+.hint{font-size:var(--t-sm);color:var(--muted)}
+.err{font-size:var(--t-sm);color:var(--danger);font-weight:600;display:flex;gap:6px}
+.err:empty{display:none}
+.err::before{content:"Error:";font-weight:700}
+.err:empty::before{content:none}
+.prefix{display:flex;align-items:stretch}
+.prefix>span{display:flex;align-items:center;padding:0 12px;border:1.5px solid var(--edge);border-right:0;border-radius:var(--r) 0 0 var(--r);background:#efece6;color:var(--muted)}
+.prefix input{border-radius:0 var(--r) var(--r) 0}
+.pw{display:flex;gap:var(--s2)}
+.row-between{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s2)}
+
+.btn{font:inherit;font-weight:600;min-height:44px;padding:0 var(--s3);border-radius:var(--r);border:1.5px solid var(--edge);background:#fff;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);text-align:center}
+.btn:hover{background:#f1eee9}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:#0a5a4e}
+.btn.quiet{border-color:transparent;background:transparent;color:var(--accent)}
+.btn.quiet:hover{background:var(--accent-soft)}
+.btn.warn{border-color:var(--danger);color:var(--danger)}
+.btn.warn:hover{background:var(--danger-soft)}
+.btn.solid-danger{background:var(--danger);border-color:var(--danger);color:#fff}
+.btn.solid-danger:hover{background:#8f1a11}
+.btn[aria-busy=true]{opacity:.75;cursor:progress}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3);margin-top:var(--s1)}
+.status{font-size:var(--t-sm);font-weight:600;color:var(--accent);min-height:1.5em}
+.status.bad{color:var(--danger)}
+.status:empty{display:none}
+.status.block{display:block;margin-top:var(--s3)}
+
+/* avatar */
+.avatar{border-radius:50%;display:grid;place-items:center;background:#b2442d;color:#fff;font-weight:700;overflow:hidden;flex:none;user-select:none}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.avatar.lg{width:96px;height:96px;font-size:2rem}
+.avatar.sm{width:36px;height:36px;font-size:var(--t-sm)}
+.avatar-row{display:flex;gap:var(--s4);align-items:center;flex-wrap:wrap}
+.avatar-row .btns{display:flex;gap:var(--s2);flex-wrap:wrap}
+.avatar-col{display:flex;flex-direction:column;gap:var(--s2)}
+
+/* notifications */
+.notif{list-style:none;margin:0;padding:0}
+.notif li{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);padding:var(--s2) 0;border-top:1px solid var(--line)}
+.notif li:first-child{border-top:0}
+.notif .what{min-width:0;flex:1 1 12rem}
+.notif .what b{display:block}
+.notif .ctl{display:flex;gap:var(--s3);flex:none}
+.sw{display:flex;align-items:center;gap:var(--s2);min-height:44px;cursor:pointer;font-size:var(--t-sm);font-weight:600}
+input.switch{appearance:none;-webkit-appearance:none;margin:0;width:56px;height:44px;position:relative;cursor:pointer;border-radius:12px;background:transparent;flex:none}
+input.switch::before{content:"";position:absolute;left:4px;top:8px;width:48px;height:28px;border-radius:14px;background:#6f6a62;transition:background .15s}
+input.switch::after{content:"";position:absolute;left:8px;top:12px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .15s}
+input.switch:checked::before{background:var(--accent)}
+input.switch:checked::after{transform:translateX(20px)}
+.sw-line{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);max-width:34rem}
+
+/* sessions */
+.sess{list-style:none;margin:0;padding:0}
+.sess li{display:flex;align-items:center;gap:var(--s3);padding:var(--s3) 0;border-top:1px solid var(--line)}
+.sess li:last-child{border-bottom:1px solid var(--line)}
+.sess .ico{width:40px;height:40px;border-radius:var(--r);background:#efece6;display:grid;place-items:center;flex:none;color:var(--muted)}
+.sess .info{flex:1;min-width:0}
+.sess .info b{overflow-wrap:anywhere}
+.badge{display:inline-block;margin-left:var(--s2);padding:0 var(--s2);border-radius:99px;background:var(--accent-soft);color:var(--accent);font-size:var(--t-sm);font-weight:650;white-space:nowrap}
+.sess-head{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);flex-wrap:wrap;margin-bottom:var(--s2)}
+.empty{padding:var(--s3) 0;color:var(--muted)}
+
+/* dialogs */
+dialog{border:0;border-radius:14px;padding:0;width:min(92vw,30rem);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(20,18,16,.55)}
+dialog form{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s3)}
+dialog .btns{display:flex;flex-wrap:wrap;gap:var(--s3);justify-content:flex-end;margin-top:var(--s2)}
+.secret{font-family:ui-monospace,Consolas,monospace;font-size:var(--t-lg);letter-spacing:.08em;background:#efece6;border-radius:var(--r);padding:var(--s2) var(--s3);overflow-wrap:anywhere}
+.consq{margin:0;padding-left:var(--s4)}
+
+/* goodbye */
+#gone{max-width:36rem;margin:var(--s6) auto;padding:0 var(--s3)}
+#gone .panel{display:flex;flex-direction:column;gap:var(--s3)}
+#gone h1:focus{outline:none}
+dl.sum{margin:0;display:grid;grid-template-columns:auto 1fr;gap:var(--s1) var(--s3)}
+dl.sum dt{color:var(--muted)} dl.sum dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+
+@media (max-width:760px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:var(--s3);padding-top:var(--s4)}
+  nav.sections{position:static;flex-direction:row;flex-wrap:wrap;gap:var(--s2)}
+  nav.sections a{background:#ebe7e0}
+  section.panel{padding:var(--s3)}
+  .notif li{flex-direction:column;align-items:flex-start;gap:0}
+  .sess li{flex-wrap:wrap}
+  .sess .btn{margin-left:calc(40px + var(--s3))}
+  .btn.block-m{width:100%}
+  dialog .btns .btn{flex:1 1 100%}
+  dialog .btns{flex-direction:column-reverse}
+  .me span.nm{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div id="app">
+<header class="top">
+  <div class="top-in">
+    <div class="logo">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#0d6a5c"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.5"/><circle cx="20" cy="8" r="2" fill="#f2b84b"/></svg>
+      Lumio
+    </div>
+    <div class="me"><span class="nm small" id="me-name"></span><span class="avatar sm" id="me-avatar" aria-hidden="true"></span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="page-head">
+    <h1>Settings</h1>
+    <p class="muted">Signed in as <b id="signed-as"></b></p>
+  </div>
+
+  <nav class="sections" aria-label="Settings sections">
+    <a href="#profile" aria-current="true">Profile</a>
+    <a href="#notifications">Notifications</a>
+    <a href="#security">Security</a>
+    <a href="#delete" class="danger">Delete account</a>
+  </nav>
+
+  <main>
+  <!-- PROFILE -->
+  <section class="panel" id="profile" aria-labelledby="h-profile">
+    <header><h2 id="h-profile">Profile</h2><p class="muted">What other people see on your Lumio page.</p></header>
+
+    <div class="avatar-row" style="margin-bottom:var(--s4)">
+      <span class="avatar lg" id="avatar-lg" aria-hidden="true"></span>
+      <div class="avatar-col">
+        <div class="btns" style="display:flex;gap:var(--s2);flex-wrap:wrap">
+          <button type="button" class="btn" id="avatar-change">Change photo</button>
+          <button type="button" class="btn quiet" id="avatar-remove">Remove photo</button>
+        </div>
+        <p class="hint">JPG, PNG or WebP, up to 5 MB. Applies right away.</p>
+        <p class="err" id="avatar-err" role="alert"></p>
+        <p class="status" id="avatar-status" role="status"></p>
+      </div>
+      <input type="file" id="avatar-file" accept="image/jpeg,image/png,image/webp" hidden aria-label="Choose a profile photo">
+    </div>
+
+    <form class="stack" id="profile-form" novalidate>
+      <div class="field">
+        <label for="name">Display name</label>
+        <input type="text" id="name" name="name" autocomplete="name" maxlength="50" aria-describedby="name-h name-e" required>
+        <p class="hint" id="name-h">Your real name or a nickname, up to 50 characters.</p>
+        <p class="err" id="name-e"></p>
+      </div>
+      <div class="field">
+        <label for="username">Username</label>
+        <div class="prefix"><span aria-hidden="true">@</span>
+          <input type="text" id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="21" aria-describedby="username-h username-e" required></div>
+        <p class="hint" id="username-h">3–20 letters, numbers, dots or underscores. Not case-sensitive.</p>
+        <p class="err" id="username-e"></p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" inputmode="email" aria-describedby="email-h email-e" required>
+        <p class="hint" id="email-h">For sign-in and account notices. Never shown on your profile.</p>
+        <p class="err" id="email-e"></p>
+      </div>
+      <div class="field">
+        <div class="row-between"><label for="bio">Bio <span class="opt">(optional)</span></label><span class="hint" id="bio-count" aria-hidden="true"></span></div>
+        <textarea id="bio" name="bio" maxlength="160" aria-describedby="bio-h bio-e"></textarea>
+        <p class="hint" id="bio-h">Up to 160 characters. Tell people what you shoot.</p>
+        <p class="err" id="bio-e"></p>
+      </div>
+      <div class="actions">
+        <button type="submit" class="btn primary" id="profile-save">Save changes</button>
+        <button type="button" class="btn" id="profile-reset">Cancel</button>
+        <span class="status" id="profile-status" role="status"></span>
+      </div>
+    </form>
+  </section>
+
+  <!-- NOTIFICATIONS -->
+  <section class="panel" id="notifications" aria-labelledby="h-notif">
+    <header><h2 id="h-notif">Notifications</h2><p class="muted">Choose how Lumio reaches you. Each switch saves as soon as you flip it.</p></header>
+    <ul class="notif" id="notif-list"></ul>
+    <p class="status block" id="notif-status" role="status"></p>
+  </section>
+
+  <!-- SECURITY -->
+  <section class="panel" id="security" aria-labelledby="h-sec">
+    <header><h2 id="h-sec">Security</h2><p class="muted">Keep your account and your photos yours.</p></header>
+
+    <div class="group" aria-labelledby="h-pw">
+      <h3 id="h-pw">Password</h3>
+      <p class="muted small">Last changed <span id="pw-changed"></span>.</p>
+      <form class="stack" id="pw-form" novalidate>
+        <div class="field">
+          <label for="pw-cur">Current password</label>
+          <input type="password" id="pw-cur" autocomplete="current-password" aria-describedby="pw-cur-h pw-cur-e">
+          <p class="hint" id="pw-cur-h">Prototype: the current password is lumio-demo-1</p>
+          <p class="err" id="pw-cur-e"></p>
+        </div>
+        <div class="field">
+          <label for="pw-new">New password</label>
+          <input type="password" id="pw-new" autocomplete="new-password" aria-describedby="pw-new-h pw-new-e">
+          <p class="hint" id="pw-new-h">At least 10 characters. A few random words work well.</p>
+          <p class="err" id="pw-new-e"></p>
+        </div>
+        <div class="field">
+          <label for="pw-conf">Repeat new password</label>
+          <input type="password" id="pw-conf" autocomplete="new-password" aria-describedby="pw-conf-e">
+          <p class="err" id="pw-conf-e"></p>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn" id="pw-save">Update password</button>
+          <button type="button" class="btn quiet" id="pw-show" aria-pressed="false">Show passwords</button>
+          <span class="status" id="pw-status" role="status"></span>
+        </div>
+      </form>
+    </div>
+
+    <div class="group" aria-labelledby="h-2fa">
+      <div class="sw-line">
+        <div><h3 id="h-2fa">Two-factor authentication</h3>
+          <p class="muted small" id="tfa-desc"></p></div>
+        <input type="checkbox" class="switch" id="tfa" role="switch" aria-labelledby="h-2fa">
+      </div>
+      <p class="status block" id="tfa-status" role="status"></p>
+    </div>
+
+    <div class="group" aria-labelledby="h-sess">
+      <div class="sess-head">
+        <h3 id="h-sess" tabindex="-1">Active sessions</h3>
+        <button type="button" class="btn warn" id="signout-others">Sign out all other sessions</button>
+      </div>
+      <p class="muted small" style="margin-bottom:var(--s2)">Devices currently signed in to your account. Don’t recognise one? Sign it out and change your password.</p>
+      <ul class="sess" id="sess-list"></ul>
+      <p class="empty" id="sess-empty" hidden>No other devices are signed in. Only this one has access to your account.</p>
+      <p class="status block" id="sess-status" role="status"></p>
+    </div>
+  </section>
+
+  <!-- DELETE -->
+  <section class="panel danger" id="delete" aria-labelledby="h-del">
+    <header style="margin-bottom:var(--s3)"><h2 id="h-del">Delete account</h2></header>
+    <p>Permanently remove your profile, photos, comments and followers. You can still change your mind for 30 days by signing back in.</p>
+    <div class="actions" style="margin-top:var(--s3)"><button type="button" class="btn warn" id="delete-open">Delete my account…</button></div>
+  </section>
+  </main>
+</div>
+</div>
+
+<!-- AFTER DELETION -->
+<div id="gone" hidden>
+  <section class="panel" aria-labelledby="gone-h">
+    <svg width="40" height="40" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="#0d6a5c"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.5"/></svg>
+    <h1 id="gone-h" tabindex="-1">Your account has been deleted</h1>
+    <p>Thanks for sharing your photos on Lumio. You’ve been signed out on every device.</p>
+    <dl class="sum">
+      <dt>Account</dt><dd id="g-user"></dd>
+      <dt>Confirmation sent to</dt><dd id="g-email"></dd>
+      <dt>Removed for good on</dt><dd id="g-date"></dd>
+    </dl>
+    <p class="muted small">Until then your profile is hidden. Restoring brings back your photos, followers and settings exactly as they were.</p>
+    <div class="actions">
+      <button type="button" class="btn primary" id="restore">Restore my account</button>
+      <button type="button" class="btn" id="reset-demo">Reset prototype data</button>
+    </div>
+    <p class="status" id="gone-status" role="status"></p>
+  </section>
+</div>
+
+<!-- DIALOGS -->
+<dialog id="dlg-confirm" aria-labelledby="c-title">
+  <form method="dialog" id="c-form">
+    <h2 id="c-title"></h2><p id="c-body"></p>
+    <div class="btns"><button type="button" class="btn" id="c-cancel" autofocus></button><button type="submit" class="btn" id="c-ok"></button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-2fa" aria-labelledby="t-title">
+  <form id="t-form" novalidate>
+    <h2 id="t-title">Turn on two-factor authentication</h2>
+    <p>1. In your authenticator app, add a new account with this key:</p>
+    <p class="secret" aria-label="Setup key">JBSW Y3DP EHPK 3PXP</p>
+    <div class="field">
+      <label for="t-code">2. Enter the 6-digit code the app shows</label>
+      <input type="text" id="t-code" inputmode="numeric" autocomplete="one-time-code" maxlength="8" aria-describedby="t-h t-e">
+      <p class="hint" id="t-h">Prototype: any 6 digits will do.</p>
+      <p class="err" id="t-e"></p>
+    </div>
+    <div class="btns"><button type="button" class="btn" id="t-cancel">Cancel</button><button type="submit" class="btn primary" id="t-ok">Turn on</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlg-delete" aria-labelledby="d-title">
+  <form id="d-form" novalidate>
+    <h2 id="d-title"></h2>
+    <ul class="consq" id="d-list"></ul>
+    <p class="small muted">After 30 days, none of this can be restored.</p>
+    <div class="field">
+      <label for="d-confirm" id="d-label"></label>
+      <input type="text" id="d-confirm" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="d-e">
+      <p class="err" id="d-e"></p>
+    </div>
+    <div class="btns"><button type="button" class="btn" id="d-cancel">Keep my account</button><button type="submit" class="btn solid-danger" id="d-ok">Delete account</button></div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+"use strict";
+const $=s=>document.querySelector(s);
+const SEED=()=>({
+  name:"Mara Lindqvist", username:"maralindqvist", email:"mara.lindqvist@example.com",
+  bio:"Film photographer in Gothenburg. Harbours, fog and the 6:40 tram. Shot mostly on a 35mm Olympus.",
+  avatar:null, pwChanged:"3 months ago", tfa:false, password:"lumio-demo-1",
+  notif:{
+    followers:{email:true,push:true}, comments:{email:true,push:true}, likes:{email:false,push:true},
+    digest:{email:true,push:false}, news:{email:false,push:false}
+  },
+  sessions:[
+    {id:1,device:"MacBook Pro · Chrome",kind:"laptop",place:"Gothenburg, Sweden",ago:0,current:true},
+    {id:2,device:"iPhone 15 · Lumio app",kind:"phone",place:"Gothenburg, Sweden",ago:12},
+    {id:3,device:"iPad Air · Safari",kind:"tablet",place:"Stockholm, Sweden",ago:60*26},
+    {id:4,device:"Windows PC · Firefox",kind:"laptop",place:"Copenhagen, Denmark",ago:60*24*9}
+  ],
+  stats:{photos:1284,comments:312,followers:2046}
+});
+let S=SEED();
+
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const fmt=n=>n.toLocaleString("en-US");
+
+/* ---------- shared helpers ---------- */
+function setErr(input,msg){
+  const e=$("#"+input.id+"-e"); if(!e) return;
+  e.textContent=msg||"";
+  if(msg) input.setAttribute("aria-invalid","true"); else input.removeAttribute("aria-invalid");
+}
+function status(el,msg,bad){ el.textContent=msg||""; el.classList.toggle("bad",!!bad); }
+async function busy(btn,label,ms,work){
+  const orig=btn.textContent; btn.textContent=label; btn.setAttribute("aria-busy","true"); btn.disabled=true;
+  await wait(ms); work&&work();
+  btn.textContent=orig; btn.removeAttribute("aria-busy"); btn.disabled=false;
+}
+function firstInvalid(form){ const el=form.querySelector("[aria-invalid=true]"); el&&el.focus(); return !!el; }
+function initials(n){ const p=n.trim().split(/\s+/).filter(Boolean); return ((p[0]||"?")[0]+(p.length>1?p[p.length-1][0]:"")).toUpperCase(); }
+function paintAvatar(el){
+  el.textContent="";
+  if(S.avatar){ const i=document.createElement("img"); i.src=S.avatar; i.alt=""; el.appendChild(i); }
+  else el.textContent=initials(S.name);
+}
+function paintIdentity(){
+  $("#me-name").textContent=S.name; $("#signed-as").textContent=S.email;
+  paintAvatar($("#me-avatar")); paintAvatar($("#avatar-lg"));
+  $("#avatar-remove").hidden=!S.avatar;
+}
+
+/* ---------- profile ---------- */
+const f={name:$("#name"),username:$("#username"),email:$("#email"),bio:$("#bio")};
+function fillProfile(){
+  f.name.value=S.name; f.username.value=S.username; f.email.value=S.email; f.bio.value=S.bio;
+  Object.values(f).forEach(i=>setErr(i,"")); bioCount();
+}
+function bioCount(){ $("#bio-count").textContent=f.bio.value.length+" / 160"; }
+f.bio.addEventListener("input",bioCount);
+const TAKEN=["admin","lumio","support","maralindqvist2"];
+const val={
+  name(){ const v=f.name.value.trim(); return v?"":"Enter a display name so people know who you are."; },
+  username(){
+    const v=f.username.value.trim().replace(/^@/,"").toLowerCase();
+    if(!v) return "Choose a username.";
+    if(!/^[a-z0-9._]+$/.test(v)) return "Use only letters, numbers, dots and underscores.";
+    if(v.length<3||v.length>20) return "Make it between 3 and 20 characters (now "+v.length+").";
+    if(TAKEN.includes(v)&&v!==S.username) return "@"+v+" is already taken. Try adding a number or a dot.";
+    return "";
+  },
+  email(){
+    const v=f.email.value.trim();
+    if(!v) return "Enter your email address.";
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return "That doesn’t look like an email address. Check it for a missing @ or domain, e.g. name@example.com.";
+    return "";
+  }
+};
+["name","username","email"].forEach(k=>f[k].addEventListener("blur",()=>{ if(f[k].value!==""||f[k].hasAttribute("aria-invalid")) setErr(f[k],val[k]()); }));
+$("#profile-form").addEventListener("submit",async e=>{
+  e.preventDefault();
+  ["name","username","email"].forEach(k=>setErr(f[k],val[k]()));
+  if(firstInvalid(e.target)){ status($("#profile-status"),"Not saved yet. Fix the highlighted fields.",true); return; }
+  status($("#profile-status"),"");
+  const oldEmail=S.email, newEmail=f.email.value.trim().toLowerCase();
+  await busy($("#profile-save"),"Saving…",700,()=>{
+    S.name=f.name.value.trim().replace(/\s+/g," "); S.username=f.username.value.trim().replace(/^@/,"").toLowerCase();
+    S.email=newEmail; S.bio=f.bio.value.trim();
+    fillProfile(); paintIdentity();
+  });
+  status($("#profile-status"), newEmail!==oldEmail ? "Saved. We sent a confirmation link to "+newEmail+"." : "Changes saved.");
+});
+$("#profile-reset").addEventListener("click",()=>{ fillProfile(); status($("#profile-status"),"Edits reverted to your saved profile."); });
+["input"].forEach(ev=>$("#profile-form").addEventListener(ev,()=>status($("#profile-status"),"")));
+
+/* avatar */
+$("#avatar-change").addEventListener("click",()=>{ status($("#avatar-status"),"Choose a photo from your device…"); $("#avatar-err").textContent=""; $("#avatar-file").click(); });
+$("#avatar-file").addEventListener("change",e=>{
+  const file=e.target.files[0]; e.target.value=""; if(!file) return;
+  const err=$("#avatar-err"); err.textContent=""; status($("#avatar-status"),"");
+  if(!/^image\/(jpeg|png|webp)$/.test(file.type)){ err.textContent="“"+file.name+"” isn’t a JPG, PNG or WebP image. Choose a different file."; return; }
+  if(file.size>5*1024*1024){ err.textContent="That photo is "+(file.size/1048576).toFixed(1)+" MB. Choose one under 5 MB."; return; }
+  const rd=new FileReader();
+  status($("#avatar-status"),"Uploading…");
+  rd.onload=async()=>{ await wait(500); S.avatar=rd.result; paintIdentity(); status($("#avatar-status"),"Photo updated."); };
+  rd.onerror=()=>{ status($("#avatar-status"),""); err.textContent="Couldn’t read that file. Try another one."; };
+  rd.readAsDataURL(file);
+});
+$("#avatar-remove").addEventListener("click",()=>{
+  S.avatar=null; paintIdentity(); $("#avatar-err").textContent=""; status($("#avatar-status"),"Photo removed. Your initials are shown instead.");
+  $("#avatar-change").focus();
+});
+
+/* ---------- notifications ---------- */
+const NOTIF=[
+  ["followers","New followers","When someone starts following you."],
+  ["comments","Comments","Replies and comments on your photos."],
+  ["likes","Likes","When people like your photos. Can get busy."],
+  ["digest","Weekly digest","Your best photos and top moments, every Monday."],
+  ["news","Product news","New Lumio features and tips. About once a month."]
+];
+function renderNotif(){
+  const ul=$("#notif-list"); ul.innerHTML="";
+  NOTIF.forEach(([k,t,d])=>{
+    const li=document.createElement("li");
+    li.innerHTML='<div class="what"><b>'+esc(t)+'</b><span class="muted small">'+esc(d)+'</span></div><div class="ctl">'+
+      ["email","push"].map(ch=>'<label class="sw"><span>'+(ch==="email"?"Email":"Push")+'</span><input type="checkbox" class="switch" role="switch" data-k="'+k+'" data-ch="'+ch+'" aria-label="'+esc(t)+' by '+ch+'"'+(S.notif[k][ch]?" checked":"")+'></label>').join("")+'</div>';
+    ul.appendChild(li);
+  });
+}
+$("#notif-list").addEventListener("change",e=>{
+  const i=e.target; if(!i.dataset.k) return;
+  S.notif[i.dataset.k][i.dataset.ch]=i.checked;
+  const t=NOTIF.find(n=>n[0]===i.dataset.k)[1];
+  status($("#notif-status"),t+" by "+i.dataset.ch+" turned "+(i.checked?"on":"off")+".");
+});
+
+/* ---------- security: password ---------- */
+const pw={cur:$("#pw-cur"),nw:$("#pw-new"),conf:$("#pw-conf")};
+const pwErr={
+  cur(){ return pw.cur.value?(pw.cur.value===S.password?"":"That isn’t your current password. Check it and try again."):"Enter your current password to confirm it’s you."; },
+  nw(){ const v=pw.nw.value; if(!v) return "Enter a new password."; if(v.length<10) return "Use at least 10 characters (now "+v.length+")."; if(v===pw.cur.value) return "Choose a password you haven’t used for this account."; return ""; },
+  conf(){ return pw.conf.value===pw.nw.value?(pw.conf.value?"":"Repeat the new password."):"The two passwords don’t match."; }
+};
+[["cur","#pw-cur"],["nw","#pw-new"],["conf","#pw-conf"]].forEach(([k])=>pw[k].addEventListener("blur",()=>{ if(pw[k].value) setErr(pw[k],pwErr[k]()); }));
+$("#pw-form").addEventListener("submit",async e=>{
+  e.preventDefault(); status($("#pw-status"),"");
+  ["cur","nw","conf"].forEach(k=>setErr(pw[k],pwErr[k]()));
+  if(firstInvalid(e.target)){ status($("#pw-status"),"Password not changed.",true); return; }
+  await busy($("#pw-save"),"Updating…",800,()=>{ S.password=pw.nw.value; S.pwChanged="just now"; $("#pw-changed").textContent=S.pwChanged; });
+  Object.values(pw).forEach(i=>{ i.value=""; setErr(i,""); });
+  status($("#pw-status"),"Password updated. Your other devices stay signed in.");
+});
+$("#pw-show").addEventListener("click",e=>{
+  const on=e.currentTarget.getAttribute("aria-pressed")!=="true";
+  e.currentTarget.setAttribute("aria-pressed",on); e.currentTarget.textContent=on?"Hide passwords":"Show passwords";
+  Object.values(pw).forEach(i=>i.type=on?"text":"password");
+});
+
+/* ---------- confirm dialog ---------- */
+function confirmDlg({title,body,ok,cancel,danger}){
+  return new Promise(res=>{
+    const d=$("#dlg-confirm"); $("#c-title").textContent=title; $("#c-body").textContent=body;
+    const okb=$("#c-ok"); okb.textContent=ok; okb.className="btn "+(danger?"solid-danger":"primary");
+    $("#c-cancel").textContent=cancel;
+    let result=false;
+    const done=()=>{ d.close(); };
+    $("#c-form").onsubmit=e=>{ e.preventDefault(); result=true; done(); };
+    $("#c-cancel").onclick=done;
+    d.onclose=()=>res(result);
+    d.showModal();
+  });
+}
+
+/* ---------- 2FA ---------- */
+function paintTfa(){
+  $("#tfa").checked=S.tfa;
+  $("#tfa-desc").textContent=S.tfa?"On. Sign-ins also need a code from your authenticator app.":"Off. Add a second step at sign-in so a stolen password isn’t enough.";
+}
+$("#tfa").addEventListener("click",async e=>{
+  e.preventDefault();
+  status($("#tfa-status"),"");
+  if(!S.tfa){ openTfa(); return; }
+  const ok=await confirmDlg({title:"Turn off two-factor authentication?",body:"Anyone with your password will be able to sign in to your account. You can turn it back on at any time.",ok:"Turn off",cancel:"Keep it on",danger:true});
+  if(ok){ S.tfa=false; paintTfa(); status($("#tfa-status"),"Two-factor authentication is off."); }
+  $("#tfa").focus();
+});
+function openTfa(){
+  const d=$("#dlg-2fa"), c=$("#t-code"); c.value=""; setErr(c,""); d.showModal(); c.focus();
+}
+$("#t-cancel").addEventListener("click",()=>$("#dlg-2fa").close());
+$("#dlg-2fa").addEventListener("close",()=>$("#tfa").focus());
+$("#t-form").addEventListener("submit",async e=>{
+  e.preventDefault(); const c=$("#t-code"); const v=c.value.replace(/[\s-]/g,"");
+  if(!/^\d{6}$/.test(v)){ setErr(c,v?"The code has 6 digits. You entered "+v.length+".":"Enter the 6-digit code from your app."); c.focus(); return; }
+  setErr(c,"");
+  await busy($("#t-ok"),"Checking…",700);
+  S.tfa=true; paintTfa(); $("#dlg-2fa").close();
+  status($("#tfa-status"),"Two-factor authentication is on.");
+});
+
+/* ---------- sessions ---------- */
+const ICON={
+  laptop:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg>',
+  phone:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>',
+  tablet:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M11 18h2"/></svg>'
+};
+function ago(m){
+  if(m<1) return "Active now"; if(m<60) return m+" min ago";
+  const h=Math.round(m/60); if(h<24) return h+(h===1?" hour":" hours")+" ago";
+  const d=Math.round(h/24); return d+(d===1?" day":" days")+" ago";
+}
+function renderSessions(){
+  const ul=$("#sess-list"); ul.innerHTML="";
+  S.sessions.forEach(s=>{
+    const li=document.createElement("li");
+    li.innerHTML='<span class="ico">'+ICON[s.kind]+'</span><div class="info"><b>'+esc(s.device)+'</b>'+(s.current?'<span class="badge">This device</span>':"")+
+      '<div class="muted small">'+esc(s.place)+' · '+esc(s.current?"Active now":ago(s.ago))+'</div></div>'+
+      (s.current?"":'<button type="button" class="btn" data-id="'+s.id+'" aria-label="Sign out '+esc(s.device)+'">Sign out</button>');
+    ul.appendChild(li);
+  });
+  const others=S.sessions.filter(s=>!s.current).length;
+  $("#signout-others").hidden=others===0; $("#sess-empty").hidden=others>0;
+}
+$("#sess-list").addEventListener("click",async e=>{
+  const b=e.target.closest("button[data-id]"); if(!b) return;
+  const s=S.sessions.find(x=>x.id==b.dataset.id);
+  b.textContent="Signing out…"; b.setAttribute("aria-busy","true"); b.disabled=true;
+  await wait(600);
+  S.sessions=S.sessions.filter(x=>x!==s); renderSessions();
+  status($("#sess-status"),s.device+" was signed out. It will need your password to get back in.");
+  $("#h-sess").focus();
+});
+$("#signout-others").addEventListener("click",async()=>{
+  const others=S.sessions.filter(s=>!s.current); const n=others.length;
+  const ok=await confirmDlg({title:"Sign out "+n+(n===1?" other device?":" other devices?"),
+    body:others.map(s=>s.device).join(", ")+(n===1?" will":" will all")+" need to sign in again. This device stays signed in.",
+    ok:"Sign out "+n+(n===1?" device":" devices"),cancel:"Cancel",danger:true});
+  if(!ok){ $("#signout-others").focus(); return; }
+  const b=$("#signout-others"); b.textContent="Signing out…"; b.disabled=true; await wait(700);
+  S.sessions=S.sessions.filter(s=>s.current); b.textContent="Sign out all other sessions"; b.disabled=false;
+  renderSessions(); status($("#sess-status"),n+(n===1?" device was":" devices were")+" signed out.");
+  $("#h-sess").focus();
+});
+
+/* ---------- delete ---------- */
+$("#delete-open").addEventListener("click",()=>{
+  $("#d-title").textContent="Delete @"+S.username+"?";
+  $("#d-list").innerHTML="<li>Your profile and "+fmt(S.stats.photos)+" photos</li><li>"+fmt(S.stats.comments)+" comments you’ve written</li><li>Your "+fmt(S.stats.followers)+" followers and everyone you follow</li>";
+  $("#d-label").textContent="To confirm, type your username: "+S.username;
+  const c=$("#d-confirm"); c.value=""; setErr(c,""); $("#dlg-delete").showModal(); $("#d-cancel").focus();
+});
+$("#d-cancel").addEventListener("click",()=>$("#dlg-delete").close());
+$("#dlg-delete").addEventListener("close",()=>{ if(!S.deleted) $("#delete-open").focus(); });
+$("#d-form").addEventListener("submit",async e=>{
+  e.preventDefault(); const c=$("#d-confirm");
+  if(c.value.trim().replace(/^@/,"").toLowerCase()!==S.username){ setErr(c,"That doesn’t match. Type "+S.username+" exactly to confirm."); c.focus(); return; }
+  setErr(c,"");
+  await busy($("#d-ok"),"Deleting…",1100);
+  S.deleted=true; $("#dlg-delete").close();
+  const when=new Date(); when.setDate(when.getDate()+30);
+  $("#g-user").textContent="@"+S.username; $("#g-email").textContent=S.email;
+  $("#g-date").textContent=when.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  $("#app").hidden=true; $("#gone").hidden=false; document.title="Account deleted · Lumio"; window.scrollTo(0,0);
+  status($("#gone-status"),""); $("#gone-h").focus();
+});
+$("#restore").addEventListener("click",async()=>{
+  await busy($("#restore"),"Restoring…",800);
+  S.deleted=false; show(); status($("#profile-status"),"Welcome back. Your account was restored.");
+  $("#h-profile").setAttribute("tabindex","-1"); $("#h-profile").focus();
+});
+$("#reset-demo").addEventListener("click",()=>{ S=SEED(); show(); });
+
+/* ---------- init ---------- */
+function show(){
+  $("#gone").hidden=true; $("#app").hidden=false; document.title="Settings · Lumio";
+  fillProfile(); paintIdentity(); renderNotif(); paintTfa(); renderSessions();
+  $("#pw-changed").textContent=S.pwChanged;
+  ["#avatar-status","#notif-status","#tfa-status","#sess-status","#pw-status"].forEach(s=>status($(s),""));
+  window.scrollTo(0,0);
+}
+show();
+
+/* section nav highlight */
+const links=[...document.querySelectorAll("nav.sections a")];
+links.forEach(a=>a.addEventListener("click",()=>links.forEach(l=>l.setAttribute("aria-current",l===a))));
+})();
+</script>
+</body>
+</html>

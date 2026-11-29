@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment · Salon Mireille</title>
+<style>
+:root{
+  --bg:#fbf6f1; --card:#ffffff; --blush:#f6e8e3; --blush-2:#ecd3cc; --line:#e2cfc8;
+  --ink:#3a2c2e; --muted:#6a585a; --accent:#8a3f52; --accent-ink:#ffffff; --accent-soft:#f3dfe3;
+  --err:#a3262f; --ok:#2f6a4f;
+  --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px;
+  --t-sm:.875rem; --t-base:1rem; --t-md:1.125rem; --t-lg:1.5rem; --t-xl:2rem;
+  --r:14px;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--t-base)/1.5 var(--sans);}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:680px;margin:0 auto;padding:var(--s4) var(--s3) var(--s6)}
+header.brand{padding:var(--s3) 0 var(--s4)}
+.logo{font-family:var(--serif);font-size:var(--t-lg);letter-spacing:.02em;color:var(--accent);font-weight:600}
+.logo small{display:block;font-family:var(--sans);font-size:var(--t-sm);letter-spacing:0;color:var(--muted);font-weight:400}
+
+/* progress */
+.steps{display:flex;list-style:none;margin:0 0 var(--s4);padding:0;gap:var(--s2)}
+.steps li{flex:1;font-size:var(--t-sm);color:var(--muted);display:flex;flex-direction:column;gap:var(--s1);}
+.steps .bar{height:6px;border-radius:3px;background:var(--blush-2)}
+.steps li.done .bar,.steps li.current .bar{background:var(--accent)}
+.steps li.current{color:var(--ink);font-weight:600}
+.steps li.done .lbl::before{content:"✓ ";color:var(--ok);font-weight:700}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4) var(--s3)}
+@media(min-width:600px){.panel{padding:var(--s5)}}
+h1.step-title{font-size:var(--t-xl);margin-bottom:var(--s2)}
+h1.step-title:focus{outline:none}
+.lead{color:var(--muted);margin:0 0 var(--s4)}
+fieldset{border:0;margin:0 0 var(--s5);padding:0;min-width:0}
+legend{font-family:var(--serif);font-size:var(--t-lg);font-weight:600;padding:0;margin-bottom:var(--s3)}
+.hint{font-size:var(--t-sm);color:var(--muted);margin:var(--s2) 0 0}
+.stack{display:grid;gap:var(--s2)}
+
+/* radio cards */
+.choice{position:relative;display:block}
+.choice input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:1}
+.choice input:disabled{cursor:not-allowed}
+.face{display:flex;align-items:center;gap:var(--s3);min-height:64px;padding:var(--s3);border:1.5px solid var(--line);border-radius:var(--r);background:#fff;transition:background .15s,border-color .15s}
+.choice:hover input:not(:disabled)+.face{background:var(--blush)}
+.choice input:checked+.face{border-color:var(--accent);background:var(--accent-soft)}
+.choice input:focus-visible+.face{outline:3px solid var(--ink);outline-offset:2px}
+.dot{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--muted);background:#fff;display:grid;place-items:center}
+.choice input:checked+.face .dot{border-color:var(--accent)}
+.choice input:checked+.face .dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.grow{flex:1;min-width:0}
+.name{display:block;font-weight:600}
+.sub{display:block;font-size:var(--t-sm);color:var(--muted)}
+.price{font-family:var(--serif);font-size:var(--t-md);font-weight:600;white-space:nowrap}
+.tag{display:inline-block;font-size:var(--t-sm);color:var(--accent);font-weight:600}
+.avatar{flex:none;width:44px;height:44px;border-radius:50%;background:var(--blush-2);color:var(--accent);display:grid;place-items:center;font-family:var(--serif);font-weight:600}
+.choice input:checked+.face .avatar{background:#fff}
+
+/* dates */
+.datebar{display:flex;align-items:center;gap:var(--s2)}
+.strip{display:flex;gap:var(--s2);overflow-x:auto;scroll-snap-type:x proximity;padding:var(--s1);margin:-4px;flex:1;scrollbar-width:thin}
+.chip{flex:none;position:relative;scroll-snap-align:start}
+.chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:1}
+.chip input:disabled{cursor:not-allowed}
+.chip .face{flex-direction:column;gap:0;justify-content:center;width:68px;min-height:84px;padding:var(--s2) 0;text-align:center}
+.chip .wd{font-size:var(--t-sm);color:var(--muted)}
+.chip .dn{font-family:var(--serif);font-size:var(--t-lg);font-weight:600;line-height:1.2}
+.chip .st{font-size:var(--t-sm);color:var(--muted)}
+.chip input:disabled+.face{background:var(--bg);border-style:dashed}
+.chip input:disabled+.face .dn{color:var(--muted);font-weight:400}
+.chip input:checked+.face{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip input:checked+.face .wd,.chip input:checked+.face .st{color:var(--accent-ink)}
+.arrow{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--accent)}
+.arrow:hover{background:var(--blush)}
+.arrow svg{width:20px;height:20px}
+
+/* times */
+.tgroup{margin-bottom:var(--s3)}
+.tgroup .gh{margin:0 0 var(--s2);font-size:var(--t-sm);font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}
+@media(min-width:520px){.slots{grid-template-columns:repeat(4,1fr)}}
+.slot .face{justify-content:center;min-height:48px;padding:var(--s2);font-weight:600;font-size:var(--t-base)}
+.slot input:checked+.face{background:var(--accent);color:var(--accent-ink)}
+.slot input:disabled+.face{background:var(--bg);color:var(--muted);font-weight:400;text-decoration:line-through;border-style:dashed}
+.note{font-size:var(--t-sm);margin:var(--s2) 0 0;color:var(--ink);background:var(--blush);border-radius:10px;padding:var(--s2) var(--s3)}
+.empty{padding:var(--s3);border:1.5px dashed var(--line);border-radius:var(--r);color:var(--muted)}
+
+/* selection summary */
+.recap{display:flex;align-items:center;gap:var(--s3);background:var(--blush);border-radius:var(--r);padding:var(--s2) var(--s2) var(--s2) var(--s3);margin-bottom:var(--s4)}
+.recap p{margin:0;flex:1;min-width:0;font-size:var(--t-sm)}
+.recap strong{display:block;font-size:var(--t-base)}
+
+/* fields */
+.field{margin-bottom:var(--s4)}
+.field label{display:block;font-weight:600;margin-bottom:var(--s1)}
+.opt{font-weight:400;color:var(--muted)}
+.field .hint{margin:var(--s2) 0 0}
+.field input,.field textarea{display:block;width:100%;min-height:48px;padding:var(--s2) var(--s3);border:1.5px solid #9d8a8c;border-radius:12px;background:#fff}
+.field textarea{min-height:96px;resize:vertical}
+.field input:focus-visible,.field textarea:focus-visible{outline:3px solid var(--ink);outline-offset:1px;border-color:var(--ink)}
+.field.bad input{border-color:var(--err);border-width:2px}
+.error{display:flex;gap:var(--s2);margin:var(--s2) 0 0;color:var(--err);font-size:var(--t-sm);font-weight:600}
+.error::before{content:"!";flex:none;width:20px;height:20px;border-radius:50%;background:var(--err);color:#fff;text-align:center;line-height:20px;font-size:var(--t-sm)}
+.error:empty{display:none}
+
+/* actions */
+.actions{display:flex;flex-direction:column-reverse;gap:var(--s2);margin-top:var(--s4)}
+@media(min-width:520px){.actions{flex-direction:row;justify-content:space-between}}
+.btn{min-height:52px;padding:0 var(--s4);border-radius:999px;border:1.5px solid var(--accent);background:#fff;color:var(--accent);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:var(--s2)}
+.btn:hover{background:var(--accent-soft)}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:#74323f}
+.btn.small{min-height:44px;padding:0 var(--s3);font-size:var(--t-sm)}
+.btn:focus-visible,.arrow:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.btn[aria-busy=true]{opacity:.85;cursor:progress}
+.last{margin:0 0 var(--s4);padding:var(--s2) var(--s3);background:var(--blush);border-radius:12px;font-size:var(--t-sm)}
+
+/* confirmation */
+.ok-mark{width:56px;height:56px;border-radius:50%;background:var(--ok);display:grid;place-items:center;margin-bottom:var(--s3)}
+.ok-mark svg{width:28px;height:28px}
+.ref{background:var(--blush);border-radius:var(--r);padding:var(--s3);text-align:center;margin:var(--s4) 0}
+.ref span{display:block;font-size:var(--t-sm);color:var(--muted)}
+.ref strong{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:var(--t-lg);letter-spacing:.08em;color:var(--accent);overflow-wrap:anywhere}
+dl.sum{margin:0}
+dl.sum div{display:grid;grid-template-columns:1fr;gap:0;padding:var(--s3) 0;border-top:1px solid var(--line)}
+@media(min-width:520px){dl.sum div{grid-template-columns:130px 1fr;gap:var(--s3)}}
+dl.sum dt{color:var(--muted);font-size:var(--t-sm)}
+dl.sum dd{margin:0;overflow-wrap:anywhere}
+.total dd{font-family:var(--serif);font-weight:600;font-size:var(--t-md)}
+.next{margin-top:var(--s3);color:var(--muted);font-size:var(--t-sm)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+footer{margin-top:var(--s5);text-align:center;font-size:var(--t-sm);color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.steps,.actions,header,footer,.last{display:none}body{background:#fff}.panel{border:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand">
+    <div class="logo">Salon Mireille<small>Hair &amp; beauty studio · open Mon–Fri 9–6, Sat 9–4, closed Sundays</small></div>
+  </header>
+
+  <ol class="steps" id="steps" aria-label="Booking progress">
+    <li data-n="1"><span class="bar"></span><span class="lbl">Service</span></li>
+    <li data-n="2"><span class="bar"></span><span class="lbl">Date &amp; time</span></li>
+    <li data-n="3"><span class="bar"></span><span class="lbl">Your details</span></li>
+    <li data-n="4"><span class="bar"></span><span class="lbl">Confirmed</span></li>
+  </ol>
+
+  <main class="panel">
+    <!-- STEP 1 -->
+    <section id="s1" aria-labelledby="t1">
+      <h1 class="step-title" id="t1" tabindex="-1">What would you like done?</h1>
+      <p class="lead">Choose a service. Prices are paid at the salon.</p>
+      <p class="last" id="lastBooking" hidden></p>
+      <form id="f1" novalidate>
+        <fieldset aria-describedby="e-service">
+          <legend class="vh">Service</legend>
+          <div class="stack" id="services"></div>
+          <p class="error" id="e-service" role="alert"></p>
+        </fieldset>
+        <div class="actions"><span></span><button class="btn primary" type="submit" id="go1">Choose a service</button></div>
+      </form>
+    </section>
+
+    <!-- STEP 2 -->
+    <section id="s2" hidden aria-labelledby="t2">
+      <h1 class="step-title" id="t2" tabindex="-1">Pick a stylist and time</h1>
+      <div class="recap"><p id="recap2"></p><button type="button" class="btn small" data-goto="1">Change</button></div>
+      <form id="f2" novalidate>
+        <fieldset>
+          <legend>Stylist</legend>
+          <div class="stack" id="stylists"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Date</legend>
+          <div class="datebar">
+            <button type="button" class="arrow" id="prev" aria-label="Earlier dates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <div class="strip" id="dates" role="presentation"></div>
+            <button type="button" class="arrow" id="next" aria-label="Later dates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+          <p class="hint">The next three weeks. Dashed days are closed, off or fully booked.</p>
+          <p class="note" id="dateNote" role="status" hidden></p>
+        </fieldset>
+        <fieldset aria-describedby="e-time">
+          <legend id="timeLegend">Time</legend>
+          <div id="times"></div>
+          <p class="hint">Crossed-out times are already taken.</p>
+          <p class="error" id="e-time" role="alert"></p>
+        </fieldset>
+        <div class="actions"><button type="button" class="btn" data-goto="1">Back</button><button class="btn primary" type="submit" id="go2">Choose a time</button></div>
+      </form>
+    </section>
+
+    <!-- STEP 3 -->
+    <section id="s3" hidden aria-labelledby="t3">
+      <h1 class="step-title" id="t3" tabindex="-1">Your details</h1>
+      <div class="recap"><p id="recap3"></p><button type="button" class="btn small" data-goto="2">Change</button></div>
+      <form id="f3" novalidate>
+        <div class="field" id="fld-name">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="e-name">
+          <p class="error" id="e-name"></p>
+        </div>
+        <div class="field" id="fld-phone">
+          <label for="phone">Mobile phone</label>
+                    <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="e.g. 555 014 2290" aria-describedby="h-phone e-phone">
+          <p class="hint" id="h-phone">We only call if something changes. Spaces and dashes are fine.</p>
+          <p class="error" id="e-phone"></p>
+        </div>
+        <div class="field" id="fld-email">
+          <label for="email">Email</label>
+                    <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="name@example.com" aria-describedby="h-email e-email">
+          <p class="hint" id="h-email">Your confirmation is sent here.</p>
+          <p class="error" id="e-email"></p>
+        </div>
+        <div class="field">
+          <label for="note">Note for your stylist <span class="opt">(optional)</span></label>
+          <textarea id="note" name="note" maxlength="300" aria-describedby="h-note"></textarea>
+          <p class="hint" id="h-note" style="margin-top:8px">Allergies, inspiration, anything we should know. Up to 300 characters.</p>
+        </div>
+        <div class="actions"><button type="button" class="btn" data-goto="2">Back</button><button class="btn primary" type="submit" id="go3">Confirm booking</button></div>
+      </form>
+    </section>
+
+    <!-- STEP 4 -->
+    <section id="s4" hidden aria-labelledby="t4">
+      <div class="ok-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h1 class="step-title" id="t4" tabindex="-1">You're booked</h1>
+      <p class="lead" id="doneLead"></p>
+      <div class="ref"><span>Booking reference</span><strong id="ref"></strong></div>
+      <dl class="sum" id="summary"></dl>
+      <p class="next">Need to change or cancel? Call the studio on (555) 014-2290 at least 24 hours ahead and quote your reference.</p>
+      <div class="actions"><button type="button" class="btn" id="print">Print or save</button><button type="button" class="btn" id="again">Book another appointment</button></div>
+    </section>
+  </main>
+  <footer>Salon Mireille · 14 Linden Row · Sample booking demo, nothing is sent anywhere</footer>
+</div>
+
+<script>
+"use strict";
+const SERVICES=[
+  {id:"womens",name:"Women's cut",min:60,price:65,desc:"Consultation, wash, cut and finish"},
+  {id:"mens",name:"Men's cut",min:30,price:38,desc:"Cut, neck shave and style"},
+  {id:"colour",name:"Colour and tone",min:120,price:140,desc:"Full colour or toner with gloss and finish"},
+  {id:"blow",name:"Blow-dry",min:45,price:45,desc:"Wash and styled blow-dry"},
+  {id:"mani",name:"Manicure",min:45,price:40,desc:"Shape, cuticle care and polish"}
+];
+const STYLISTS=[
+  {id:"amelie",name:"Amélie Laurent",role:"Senior stylist",off:3,does:["womens","mens","colour","blow"]},
+  {id:"noor",name:"Noor Haddad",role:"Colour specialist",off:2,does:["womens","colour","blow"]},
+  {id:"theo",name:"Theo Marsh",role:"Barber and stylist",off:1,does:["mens","womens"]},
+  {id:"lena",name:"Lena Ortiz",role:"Beauty therapist",off:4,does:["blow","mani"]},
+  {id:"priya",name:"Priya Nair",role:"Nail artist",off:5,does:["mani"]}
+];
+const HOURS={1:[540,1080],2:[540,1080],3:[540,1080],4:[540,1080],5:[540,1080],6:[540,960]}; // minutes; Sunday closed
+const booked=new Set();
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const state={step:1,service:null,stylist:"any",date:null,time:null,who:null,last:null};
+const today=new Date(); today.setHours(0,0,0,0);
+const DATES=Array.from({length:21},(_,i)=>{const d=new Date(today);d.setDate(d.getDate()+i);return d});
+const key=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const fmt=(d,o)=>d.toLocaleDateString("en-US",o);
+const longDate=d=>fmt(d,{weekday:"long",month:"long",day:"numeric"});
+const shortDate=d=>fmt(d,{weekday:"short",month:"short",day:"numeric"});
+const clock=m=>{const h=Math.floor(m/60),mm=m%60;return (h%12||12)+":"+String(mm).padStart(2,"0")+" "+(h<12?"am":"pm")};
+const svc=()=>SERVICES.find(s=>s.id===state.service);
+const sty=id=>STYLISTS.find(s=>s.id===id);
+function hash(str){let h=2166136261;for(const c of str){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0)}
+function blocked(sid,d,m){return booked.has(sid+"|"+key(d)+"|"+m)||hash(sid+key(d)+m)%100<36}
+function works(st,d){return d.getDay()!==0&&d.getDay()!==st.off}
+function freeFor(st,d,m,dur){
+  for(let t=m;t<m+dur;t+=30) if(blocked(st.id,d,t)) return false;
+  return true;
+}
+// Returns [{min,free,who}] for the service on a date, for the chosen stylist or any.
+function slots(d,sv,who){
+  const h=HOURS[d.getDay()]; if(!h) return [];
+  const pool=STYLISTS.filter(s=>s.does.includes(sv.id)&&works(s,d)&&(who==="any"||s.id===who));
+  const now=new Date(), cutoff=key(d)===key(now)?now.getHours()*60+now.getMinutes()+60:0;
+  const out=[];
+  for(let m=h[0];m+sv.min<=h[1];m+=30){
+    if(m<cutoff) continue;
+    const ok=pool.filter(s=>freeFor(s,d,m,Math.ceil(sv.min/30)*30));
+    out.push({min:m,free:ok.length>0,who:ok.length?ok[hash(key(d)+m)%ok.length].id:null});
+  }
+  return out;
+}
+function dayStatus(d){
+  if(d.getDay()===0) return "Closed";
+  const sv=svc();
+  if(state.stylist!=="any"&&!works(sty(state.stylist),d)) return "Off";
+  return slots(d,sv,state.stylist).some(s=>s.free)?"":"Full";
+}
+
+/* ---------- step 1 ---------- */
+$("#services").innerHTML=SERVICES.map(s=>'<label class="choice"><input type="radio" name="service" value="'+s.id+'"><span class="face"><span class="dot"></span><span class="grow"><span class="name">'+s.name+'</span><span class="sub">'+s.min+' min · '+s.desc+'</span></span><span class="price">$'+s.price+'</span></span></label>').join("");
+$("#services").addEventListener("change",e=>{
+  state.service=e.target.value; $("#e-service").textContent=""; $("#go1").textContent="Continue";
+});
+
+/* ---------- step 2 ---------- */
+function buildStylists(){
+  const sv=svc();
+  const list=STYLISTS.filter(s=>s.does.includes(sv.id));
+  if(state.stylist!=="any"&&!list.some(s=>s.id===state.stylist)) state.stylist="any";
+  let h='<label class="choice"><input type="radio" name="stylist" value="any"><span class="face"><span class="dot"></span><span class="grow"><span class="name">Any available <span class="tag">· most times</span></span><span class="sub">We assign whoever is free at your time</span></span></span></label>';
+  h+=list.map(s=>'<label class="choice"><input type="radio" name="stylist" value="'+s.id+'"><span class="face"><span class="dot"></span><span class="grow"><span class="name">'+s.name+'</span><span class="sub">'+s.role+'</span></span><span class="avatar" aria-hidden="true">'+s.name[0]+'</span></span></label>').join("");
+  $("#stylists").innerHTML=h;
+  $('#stylists input[value="'+state.stylist+'"]').checked=true;
+}
+$("#stylists").addEventListener("change",e=>{state.stylist=e.target.value;refresh2(true)});
+
+DATES.forEach((d,i)=>{
+  const l=document.createElement("label");l.className="choice chip";
+  l.innerHTML='<input type="radio" name="date" value="'+key(d)+'"><span class="face"><span class="wd"></span><span class="dn"></span><span class="st"></span></span>';
+  l.querySelector(".wd").textContent=fmt(d,{weekday:"short"});
+  l.querySelector(".dn").textContent=d.getDate();
+  $("#dates").appendChild(l);
+});
+$("#dates").setAttribute("role","radiogroup");$("#dates").setAttribute("aria-label","Date");
+$("#dates").addEventListener("change",e=>{state.date=DATES.find(d=>key(d)===e.target.value);refresh2(false)});
+$("#prev").onclick=()=>$("#dates").scrollBy({left:-280,behavior:"smooth"});
+$("#next").onclick=()=>$("#dates").scrollBy({left:280,behavior:"smooth"});
+
+function refreshDates(){
+  $$("#dates .chip").forEach((l,i)=>{
+    const d=DATES[i],st=dayStatus(d),inp=l.querySelector("input");
+    inp.disabled=!!st; inp.checked=!!state.date&&key(d)===key(state.date)&&!st;
+    l.querySelector(".st").textContent=st||(i===0?"Today":(d.getDate()===1?fmt(d,{month:"short"}):"Open"));
+    inp.setAttribute("aria-label",longDate(d)+(st?", "+st.toLowerCase():""));
+  });
+}
+function note(msg){const n=$("#dateNote");n.hidden=!msg;n.textContent=msg||""}
+function refresh2(){
+  const msgs=[];
+  const prevDate=state.date,prevTime=state.time;
+  if(!state.date||dayStatus(state.date)){
+    const next=DATES.find(d=>!dayStatus(d)&&(!prevDate||d>prevDate))||DATES.find(d=>!dayStatus(d));
+    if(next){
+      if(prevDate) msgs.push(shortDate(prevDate)+" isn't available"+(state.stylist!=="any"?" with "+sty(state.stylist).name.split(" ")[0]:"")+", so we moved you to "+shortDate(next)+".");
+      state.date=next;
+    } else state.date=null;
+  }
+  refreshDates();
+  const chk=$("#dates input:checked"); if(chk&&!chk.dataset.seen){chk.dataset.seen=1}
+  if(state.date&&prevDate!==state.date){const c=$("#dates input:checked");if(c){const l=c.parentElement,s=$("#dates");s.scrollTo({left:l.offsetLeft-s.offsetLeft-8,behavior:"auto"})}}
+  renderTimes();
+  if(prevTime!=null&&state.time==null) msgs.push("The "+clock(prevTime)+" time isn't open then. Please choose another.");
+  note(msgs.join(" "));
+  updateRecap();
+  $("#go2").textContent=state.time==null?"Choose a time":"Continue";
+}
+function renderTimes(){
+  const box=$("#times"),sv=svc();
+  if(!state.date){box.innerHTML='<p class="empty">No openings in the next three weeks for this choice. Try another stylist.</p>';state.time=null;$("#timeLegend").textContent="Time";return}
+  const list=slots(state.date,sv,state.stylist);
+  if(state.time!=null&&!(list.find(s=>s.min===state.time)||{}).free) state.time=null;
+  const free=list.filter(s=>s.free).length;
+  $("#timeLegend").textContent="Time on "+shortDate(state.date)+" · "+free+" open";
+  const groups=[["Morning",s=>s.min<720],["Afternoon",s=>s.min>=720&&s.min<960],["Evening",s=>s.min>=960]];
+  box.innerHTML=groups.map(([n,f])=>{
+    const g=list.filter(f); if(!g.length) return "";
+    return '<div class="tgroup"><p class="gh">'+n+'</p><div class="slots" role="radiogroup" aria-label="'+n+' times">'+g.map(s=>'<label class="choice slot"><input type="radio" name="time" value="'+s.min+'"'+(s.free?"":" disabled")+(s.min===state.time?" checked":"")+' aria-label="'+clock(s.min)+(s.free?"":", taken")+'"><span class="face">'+clock(s.min)+'</span></label>').join("")+'</div></div>';
+  }).join("")||'<p class="empty">No more times today. Choose another day.</p>';
+}
+$("#times").addEventListener("change",e=>{
+  state.time=+e.target.value;$("#e-time").textContent="";$("#go2").textContent="Continue";
+  const s=slots(state.date,svc(),state.stylist).find(x=>x.min===state.time);state.who=s.who;updateRecap();
+});
+function whoFor(){const s=slots(state.date,svc(),state.stylist).find(x=>x.min===state.time);return s&&s.who}
+function updateRecap(){
+  const sv=svc();
+  $("#recap2").innerHTML="<strong></strong><span></span>";
+  $("#recap2 strong").textContent=sv.name;$("#recap2 span").textContent=sv.min+" min · $"+sv.price;
+  if(state.time!=null&&state.date){
+    const w=sty(whoFor()||state.stylist);
+    $("#recap3").innerHTML="<strong></strong><span></span>";
+    $("#recap3 strong").textContent=sv.name+" · $"+sv.price;
+    $("#recap3 span").textContent=shortDate(state.date)+", "+clock(state.time)+" with "+(w?w.name:"")+(state.stylist==="any"?" (first available)":"");
+  }
+}
+
+/* ---------- step 3 ---------- */
+const V={
+  name:v=>v.trim().length<2?"Enter your full name so we know who to expect.":"",
+  phone:v=>{const d=v.replace(/[\s().\-]/g,"");return /^\+?\d{7,15}$/.test(d)?"":"Enter a phone number with 7 to 15 digits, like 555 014 2290."},
+  email:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())?"":"Enter an email like name@example.com so we can send your confirmation."
+};
+function check(id){
+  const el=$("#"+id),msg=V[id](el.value);
+  $("#e-"+id).textContent=msg;$("#fld-"+id).classList.toggle("bad",!!msg);
+  msg?el.setAttribute("aria-invalid","true"):el.removeAttribute("aria-invalid");
+  return !msg;
+}
+["name","phone","email"].forEach(id=>$("#"+id).addEventListener("blur",()=>{if($("#"+id).value||$("#"+id).getAttribute("aria-invalid"))check(id)}));
+["name","phone","email"].forEach(id=>$("#"+id).addEventListener("input",()=>{if($("#"+id).getAttribute("aria-invalid"))check(id)}));
+
+/* ---------- navigation ---------- */
+function goTo(n){
+  state.step=n;
+  [1,2,3,4].forEach(i=>$("#s"+i).hidden=i!==n);
+  $$("#steps li").forEach(li=>{const i=+li.dataset.n;li.classList.toggle("done",i<n||n===4);li.classList.toggle("current",i===n&&n!==4||(n===4&&i===4));
+    i===n?li.setAttribute("aria-current","step"):li.removeAttribute("aria-current")});
+  if(n===2){buildStylists();refresh2()}
+  if(n===3)updateRecap();
+  window.scrollTo(0,0);
+  $("#t"+n).focus({preventScroll:true});
+}
+$$("[data-goto]").forEach(b=>b.onclick=()=>goTo(+b.dataset.goto));
+
+$("#f1").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!state.service){$("#e-service").textContent="Choose a service to continue.";$("#services input").focus();return}
+  goTo(2);
+});
+$("#f2").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(state.time==null){
+    $("#e-time").textContent=state.date?"Choose a time for your appointment.":"No times are open for this choice. Try another stylist.";
+    const f=$("#times input:not(:disabled)");f?f.focus():$("#stylists input:checked").focus();return;
+  }
+  state.who=whoFor();goTo(3);
+});
+$("#f3").addEventListener("submit",e=>{
+  e.preventDefault();
+  const bad=["name","phone","email"].filter(id=>!check(id));
+  if(bad.length){$("#"+bad[0]).focus();return}
+  const btn=$("#go3");if(btn.getAttribute("aria-busy")==="true")return;
+  btn.setAttribute("aria-busy","true");btn.disabled=true;btn.textContent="Confirming…";
+  setTimeout(()=>{
+    btn.removeAttribute("aria-busy");btn.disabled=false;btn.textContent="Confirm booking";
+    finish();
+  },900);
+});
+
+function makeRef(){const a="ABCDEFGHJKLMNPQRSTUVWXYZ23456789";let r="";for(let i=0;i<6;i++)r+=a[Math.floor(Math.random()*a.length)];return "SM-"+r.slice(0,3)+"-"+r.slice(3)}
+function finish(){
+  const sv=svc(),w=sty(state.who),d=state.date;
+  for(let t=state.time;t<state.time+Math.ceil(sv.min/30)*30;t+=30) booked.add(w.id+"|"+key(d)+"|"+t);
+  const name=$("#name").value.trim().replace(/\s+/g," "),phone=$("#phone").value.trim(),email=$("#email").value.trim().toLowerCase(),note=$("#note").value.trim();
+  const ref=makeRef();
+  state.last={ref,when:shortDate(d)+", "+clock(state.time)};
+  $("#ref").textContent=ref;
+  $("#t4").textContent="You're booked, "+name.split(" ")[0];
+  $("#doneLead").textContent="We've sent a confirmation to "+email+". See you soon.";
+  const rows=[["Service",sv.name+" · "+sv.min+" min"],["Stylist",w.name+(state.stylist==="any"?" (first available)":"")],["Date",longDate(d)],["Time",clock(state.time)+" to "+clock(state.time+sv.min)],["Name",name],["Phone",phone],["Email",email]];
+  if(note)rows.push(["Your note",note]);
+  rows.push(["Total","$"+sv.price+" · pay at the salon"]);
+  const dl=$("#summary");dl.innerHTML="";
+  rows.forEach(([k,v])=>{const r=document.createElement("div"),a=document.createElement("dt"),b=document.createElement("dd");a.textContent=k;b.textContent=v;r.append(a,b);if(k==="Total")r.className="total";dl.appendChild(r)});
+  goTo(4);
+}
+$("#print").onclick=e=>{const b=e.currentTarget;b.textContent="Opening print…";setTimeout(()=>{window.print();b.textContent="Print or save"},150)};
+$("#again").onclick=()=>{
+  state.service=null;state.time=null;state.date=null;state.who=null;state.stylist="any";
+  $$("#services input").forEach(i=>i.checked=false);$("#note").value="";$("#go1").textContent="Choose a service";
+  const l=$("#lastBooking");l.hidden=false;l.textContent="Your last booking: "+state.last.ref+" · "+state.last.when+". Your contact details are kept for this one.";
+  goTo(1);
+};
+goTo(1);
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "no",
+      "evidence": "When the cart is empty, the cart view shows two filled moss-green `.btn` controls at once: the 'Restore sample cart' button and the disabled (60% opacity) but still filled 'Continue to shipping' button."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Country starts on 'United States' and the delivery radio starts on 'standard' (`S.method`), so both choices have a valid option selected from the start."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each `.opt` delivery card shows its label, delivery time ('3–5 business days' / 'Next business day') and price, or 'Free' for standard when it qualifies, before it is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The cart, form and summary sit in separate `.card` containers with headings, and the delivery choice is its own fieldset with the legend 'Delivery option', spaced 22px from the 16px-gap address grid."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The 'Order summary' aside stays beside the shipping and payment steps, and the payment lead says 'Paying $X · sent to {city}'."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Shipping and payment values are kept in `S` when going back and forth, the country and delivery option are defaulted, and nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "Validators trim names, emails and cities, the postal code regex allows spaces and dashes, and the card, expiry and CVC inputs strip non-digits and reformat automatically."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The street field rejects addresses without a house number and the name field rejects a single name ('first and last name'), but neither rule is shown at the field before the user types."
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "The postal code error is only 'Enter a valid postal code.', which does not say what is wrong or what format is expected."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Quantity changes update the line and summary totals, removing an item shows a toast with Undo, and Pay changes to a disabled 'Processing…' button."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a designed `.empty` block with a plant illustration, 'Your cart is empty / Nothing growing here yet.' and a restore button."
+    },
+    "progress": {
+      "answer": "no",
+      "evidence": "On mobile, the CSS rule `.stepper li span{display:none}` hides the names of all steps except the current one, so mobile.png shows only the numbers 2, 3 and 4."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The done view shows 'Thank you', the order number in the `.order-no` pill, the address, delivery ETA, card's last four digits, items and totals, plus a 'Start a new order' button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove shows a toast '{item} removed' with an Undo button that puts the item back in its original position."
+    },
+    "way-out": {
+      "answer": "no",
+      "evidence": "The cart step has no 'Continue shopping' or back-to-shop link; only the shipping and payment steps have ghost Back buttons."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are real `<button>`s, delivery is a set of native radios inside labels, country is a native select, and no visible control is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows a standard checkout: a stepper, cart rows with quantity steppers, a sticky order summary, and a free-shipping progress bar, all in plain shopper wording."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "There is one 12px card radius, pill-shaped buttons, 44px-high inputs, and a small palette of CSS variables, and the side-by-side City/Postal code and Expiry/CVC fields are aligned."
+    },
+    "specific-not-generic": {
+      "answer": "no",
+      "evidence": "Emoji stand in for icons: the 🔒 in the header 'Demo checkout' note and the 🌿 in the free-shipping tip."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All four steps work against in-memory data: four plant and pot items with size, unit price and editable quantities, live subtotal/shipping/tax/total, every requested shipping and card field, standard and express delivery at different prices, and an order number on the done screen."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both desktop.png and mobile.png look finished, with aligned cart rows, a tidy summary card and no clipping or overlap."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, warm checkout that works throughout, with live totals, undo on remove, card formatting, a decline simulation and a complete confirmation screen. Its weaknesses are small: some field rules are not shown before the user types, the postal code error is vague, step names are hidden on mobile, emoji are used as icons, and the cart step has no link back to the shop.",
+  "costUsd": 0.266266,
+  "replCalls": 3
+}

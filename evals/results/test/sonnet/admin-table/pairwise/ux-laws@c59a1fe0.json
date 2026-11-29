@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "Both pages fully cover search, filters, sorting, row and bulk actions with confirm and undo, CSV export and paging, but A is denser and more scannable: real button-style row actions, sort arrows on every column, a summary stats strip and an 'Export filtered' option fit the professional admin brief. B has nice touches like date-range validation, tooltips on disabled actions and a better mobile header, but its order numbers don't follow date order, its link-style actions make disabled and enabled hard to tell apart, and it gives no hint that unsorted columns can be sorted.",
+      "costUsd": 0.41349460000000005,
+      "replCalls": 5
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A handles the risky operations more carefully: ship, refund and delete can all be undone, disabled actions show why they are unavailable, confirmations name the orders and warn that deleting a paid order does not refund it, and the layout holds together on mobile. B's desktop looks more polished, with KPI cards, real buttons and sort hints on every column, but its header overflows sideways on mobile, it lets unpaid (pending) orders be marked shipped, and only deletes can be undone.",
+      "costUsd": 0.2991424,
+      "replCalls": 5
+    }
+  ]
+}

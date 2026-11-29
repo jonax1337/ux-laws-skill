@@ -1,0 +1,2948 @@
+{
+  "url": "file:///<repo>/evals/results/dev/opus/team-members/ux-laws@3f63f438/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1774
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input#invite-email",
+          "x": 485,
+          "y": 339,
+          "w": 336.4375,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "select#invite-role \"Admin Member Guest\"",
+          "x": 833.4375,
+          "y": 339,
+          "w": 160,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button#invite-submit \"Send invite\"",
+          "x": 1005.4375,
+          "y": 338.5,
+          "w": 109.5625,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "summary \"What can each role do?\"",
+          "x": 485,
+          "y": 419,
+          "w": 137.890625,
+          "h": 32,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#member-search",
+          "x": 714,
+          "y": 536.796875,
+          "w": 260,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "select#role-filter \"All roles Owner Admin Member Guest\"",
+          "x": 986,
+          "y": 536.796875,
+          "w": 150,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "select#role-m3 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 717.296875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 717.296875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "select#role-m8 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 854.296875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 854.296875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "select#role-m5 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 922.796875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 922.796875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "select#role-m6 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 991.296875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 991.296875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "select#role-m7 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 1059.796875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 1059.796875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "select#role-m12 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 1128.296875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 1128.296875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "select#role-m4 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 1196.796875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 1196.796875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "select#role-m9 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 1265.296875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 1265.296875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "select#role-m10 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 1333.796875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 1333.796875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "select#role-m11 \"Admin Member Guest\"",
+          "x": 708.375,
+          "y": 1402.296875,
+          "w": 138,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 1038.375,
+          "y": 1402.296875,
+          "w": 80.625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.btn \"Resend\"",
+          "x": 960.90625,
+          "y": 1572.296875,
+          "w": 75.140625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.btn \"Revoke\"",
+          "x": 1044.046875,
+          "y": 1572.296875,
+          "w": 74.953125,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.btn \"Resend\"",
+          "x": 960.90625,
+          "y": 1640.796875,
+          "w": 75.140625,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button.btn \"Revoke\"",
+          "x": 1044.046875,
+          "y": 1640.796875,
+          "w": 74.953125,
+          "h": 36.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 29
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Loomly / Fernwood Studio\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.brand-team \"/ Fernwood Studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.me-name \"Signed in as Priya Raman (Admin)\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"PR\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.crumb \"Settings · Team\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Team members\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 26,
+            "bold": false
+          },
+          {
+            "desc": "p.lede \"Invite people to Fernwood Studio, choose\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p#seats-title \"Seats on Team plan\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div#seats-num \"14 of 15 seats taken\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 28,
+            "bold": false
+          },
+          {
+            "desc": "small \"of 15 seats taken\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#lg-members \"12 members\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#lg-pending \"2 pending invitations\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#lg-free \"1 seat available\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p#seats-note \"Only 1 seat left on your plan.\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#invite-title \"Invite people\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "p.section-sub \"They'll get an email with a link to join\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email addresses\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p#invite-email-hint \"Separate several addresses with commas o\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Role\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button#invite-submit \"Send invite\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "summary \"What can each role do?\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#members-title \"Members 12\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span#members-count \"12\"",
+            "ratio": 5.262401158544546,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "p.section-sub \"Role changes take effect immediately.\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.tool-label \"Search\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label.tool-label \"Role\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"NAME\"",
+            "ratio": 5.7771181418781765,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "th.col-role \"ROLE\"",
+            "ratio": 5.7771181418781765,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "th.col-active \"LAST ACTIVE\"",
+            "ratio": 5.7771181418781765,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"EV\"",
+            "ratio": 12.415078802675954,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Elena Vogt\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"elena.vogt@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.role-static \"Owner\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"2 hours ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"MO\"",
+            "ratio": 11.530128975237105,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Marcus Oyelaran\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"marcus.oyelaran@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"25 min ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"PR\"",
+            "ratio": 12.309894672730262,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Priya RamanYou\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"You\"",
+            "ratio": 5.262401158544546,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"priya.raman@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.role-static \"Admin (you)\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "small \"(you)\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Active now\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"AH\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Amira Haddad\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"amira.haddad@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"4 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"DO\"",
+            "ratio": 11.821915731955816,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Daniel Okafor\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"daniel.okafor@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"5 hours ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"HT\"",
+            "ratio": 11.530128975237105,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Hana Takahashi\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"hana.takahashi@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Yesterday\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"LM\"",
+            "ratio": 12.7497204975519,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Lucas Moreau\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"lucas.moreau@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"2 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"ML\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Mei-Ling Chen\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"meiling.chen@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Never signed in\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"SL\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Sofia Lindqvist\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"sofia.lindqvist@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Active now\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"TF\"",
+            "ratio": 12.309894672730262,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Tomás Ferreira\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"tomas.ferreira@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"9 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"GW\"",
+            "ratio": 12.158389056384937,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Grace Whitfield\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"grace@whitfield-copy.com\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"3 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"JK\"",
+            "ratio": 12.7497204975519,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Jonah Kessler\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"jonah.kessler@northpine.io\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Nov 5, 2026\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#pending-title \"Pending invitations 2\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span#pending-count \"2\"",
+            "ratio": 5.262401158544546,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "p.section-sub \"Invitations expire 14 days after they we\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"rafael.santos@fernwood.studio\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-meta \"Invited by Priya Raman, sent 2 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-role \"Member\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-meta \"Expires in 12 days\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Resend\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Revoke\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"ines@studio-kalt.de\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-meta \"Invited by Marcus Oyelaran, sent 12 days\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-role \"Guest\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.expiring \"Expires in 2 days\"",
+            "ratio": 6.8025326493810985,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Resend\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Revoke\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          17,
+          26,
+          28
+        ],
+        "families": [
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#invite-email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email invite-email email addresses",
+          "autocomplete": "off",
+          "inputmode": "email",
+          "placeholder": "e.g. sam@fernwood.studio",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 485,
+            "y": 339,
+            "w": 336.4375,
+            "h": 40.5
+          },
+          "labelBox": {
+            "x": 485,
+            "y": 313.5,
+            "w": 336.4375,
+            "h": 19.5
+          },
+          "group": 0
+        },
+        {
+          "desc": "select#invite-role \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role invite-role role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 833.4375,
+            "y": 339,
+            "w": 160,
+            "h": 40.5
+          },
+          "labelBox": {
+            "x": 833.4375,
+            "y": 313.5,
+            "w": 160,
+            "h": 19.5
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#member-search",
+          "tag": "input",
+          "type": "search",
+          "hints": "member-search search",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "Search by name or email",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 714,
+            "y": 536.796875,
+            "w": 260,
+            "h": 40.5
+          },
+          "labelBox": {
+            "x": 714,
+            "y": 513.296875,
+            "w": 260,
+            "h": 19.5
+          },
+          "group": 1
+        },
+        {
+          "desc": "select#role-filter \"All roles Owner Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-filter role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 986,
+            "y": 536.796875,
+            "w": 150,
+            "h": 40.5
+          },
+          "labelBox": {
+            "x": 986,
+            "y": 513.296875,
+            "w": 150,
+            "h": 19.5
+          },
+          "group": 1
+        },
+        {
+          "desc": "select#role-m3 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m3 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 717.296875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m8 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m8 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 854.296875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m5 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m5 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 922.796875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m6 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m6 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 991.296875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m7 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m7 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 1059.796875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m12 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m12 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 1128.296875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m4 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m4 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 1196.796875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m9 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m9 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 1265.296875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m10 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m10 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 1333.796875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m11 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m11 role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 708.375,
+            "y": 1402.296875,
+            "w": 138,
+            "h": 36.5
+          },
+          "labelBox": null,
+          "group": 1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#invite-submit \"Send invite\"",
+          "x": 1005.4375,
+          "y": 338.5,
+          "w": 109.5625,
+          "h": 40.5
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 3701
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input#invite-email",
+          "x": 37,
+          "y": 629.296875,
+          "w": 316,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "select#invite-role \"Admin Member Guest\"",
+          "x": 37,
+          "y": 736.296875,
+          "w": 316,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button#invite-submit \"Send invite\"",
+          "x": 37,
+          "y": 796.296875,
+          "w": 316,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "summary \"What can each role do?\"",
+          "x": 37,
+          "y": 854.296875,
+          "w": 137.890625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#member-search",
+          "x": 16,
+          "y": 1047.296875,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "select#role-filter \"All roles Owner Admin Member Guest\"",
+          "x": 16,
+          "y": 1126.796875,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "select#role-m3 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 1402.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 1418.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "select#role-m8 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 1713.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 1729.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "select#role-m5 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 1872.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 1888.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "select#role-m6 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2031.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 2047.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "select#role-m7 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2190.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 2206.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "select#role-m12 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2349.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 2365.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "select#role-m4 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2508.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 2525.046875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "select#role-m9 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2668.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 2684.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "select#role-m10 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2827.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 2843.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "select#role-m11 \"Admin Member Guest\"",
+          "x": 33,
+          "y": 2986.296875,
+          "w": 231.375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "button.btn \"Remove\"",
+          "x": 276.375,
+          "y": 3002.546875,
+          "w": 80.625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.btn \"Resend\"",
+          "x": 33,
+          "y": 3324.796875,
+          "w": 158,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.btn \"Revoke\"",
+          "x": 199,
+          "y": 3324.796875,
+          "w": 158,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.btn \"Resend\"",
+          "x": 33,
+          "y": 3548.296875,
+          "w": 158,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button.btn \"Revoke\"",
+          "x": 199,
+          "y": 3548.296875,
+          "w": 158,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 29
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Loomly / Fernwood Studio\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.brand-team \"/ Fernwood Studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"PR\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.crumb \"Settings · Team\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Team members\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "p.lede \"Invite people to Fernwood Studio, choose\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p#seats-title \"Seats on Team plan\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div#seats-num \"14 of 15 seats taken\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 28,
+            "bold": false
+          },
+          {
+            "desc": "small \"of 15 seats taken\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#lg-members \"12 members\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#lg-pending \"2 pending invitations\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#lg-free \"1 seat available\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p#seats-note \"Only 1 seat left on your plan.\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#invite-title \"Invite people\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "p.section-sub \"They'll get an email with a link to join\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email addresses\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p#invite-email-hint \"Separate several addresses with commas o\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Role\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button#invite-submit \"Send invite\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "summary \"What can each role do?\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#members-title \"Members 12\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span#members-count \"12\"",
+            "ratio": 5.262401158544546,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "p.section-sub \"Role changes take effect immediately.\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.tool-label \"Search\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label.tool-label \"Role\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"EV\"",
+            "ratio": 12.415078802675954,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Elena Vogt\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"elena.vogt@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.role-static \"Owner\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"2 hours ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"MO\"",
+            "ratio": 11.530128975237105,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Marcus Oyelaran\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"marcus.oyelaran@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"25 min ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"PR\"",
+            "ratio": 12.309894672730262,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Priya RamanYou\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"You\"",
+            "ratio": 5.262401158544546,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"priya.raman@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.role-static \"Admin (you)\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "small \"(you)\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Active now\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"AH\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Amira Haddad\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"amira.haddad@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"4 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"DO\"",
+            "ratio": 11.821915731955816,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Daniel Okafor\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"daniel.okafor@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"5 hours ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"HT\"",
+            "ratio": 11.530128975237105,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Hana Takahashi\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"hana.takahashi@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Yesterday\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"LM\"",
+            "ratio": 12.7497204975519,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Lucas Moreau\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"lucas.moreau@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"2 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"ML\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Mei-Ling Chen\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"meiling.chen@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Never signed in\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"SL\"",
+            "ratio": 11.881575383029231,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Sofia Lindqvist\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"sofia.lindqvist@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Active now\"",
+            "ratio": 5.905057256985911,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"TF\"",
+            "ratio": 12.309894672730262,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Tomás Ferreira\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"tomas.ferreira@fernwood.studio\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"9 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"GW\"",
+            "ratio": 12.158389056384937,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Grace Whitfield\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"grace@whitfield-copy.com\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"3 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"JK\"",
+            "ratio": 12.7497204975519,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"Jonah Kessler\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-email \"jonah.kessler@northpine.io\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.active \"Nov 5, 2026\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Remove\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#pending-title \"Pending invitations 2\"",
+            "ratio": 13.810928357395545,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span#pending-count \"2\"",
+            "ratio": 5.262401158544546,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "p.section-sub \"Invitations expire 14 days after they we\"",
+            "ratio": 5.576583668891184,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"rafael.santos@fernwood.studio\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-meta \"Invited by Priya Raman, sent 2 days ago\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-role \"Member\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-meta \"Expires in 12 days\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Resend\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Revoke\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.person-name \"ines@studio-kalt.de\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-meta \"Invited by Marcus Oyelaran, sent 12 days\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.invite-role \"Guest\"",
+            "ratio": 14.841807647448551,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.expiring \"Expires in 2 days\"",
+            "ratio": 6.8025326493810985,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Resend\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Revoke\"",
+            "ratio": 5.992832632374463,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          17,
+          22,
+          28
+        ],
+        "families": [
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#invite-email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email invite-email email addresses",
+          "autocomplete": "off",
+          "inputmode": "email",
+          "placeholder": "e.g. sam@fernwood.studio",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 629.296875,
+            "w": 316,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 603.796875,
+            "w": 316,
+            "h": 19.5
+          },
+          "group": 0
+        },
+        {
+          "desc": "select#invite-role \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role invite-role role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 736.296875,
+            "w": 316,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 710.796875,
+            "w": 316,
+            "h": 19.5
+          },
+          "group": 0
+        },
+        {
+          "desc": "input#member-search",
+          "tag": "input",
+          "type": "search",
+          "hints": "member-search search",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "Search by name or email",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 16,
+            "y": 1047.296875,
+            "w": 358,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 16,
+            "y": 1023.796875,
+            "w": 358,
+            "h": 19.5
+          },
+          "group": 1
+        },
+        {
+          "desc": "select#role-filter \"All roles Owner Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-filter role",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 16,
+            "y": 1126.796875,
+            "w": 358,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 16,
+            "y": 1103.296875,
+            "w": 358,
+            "h": 19.5
+          },
+          "group": 1
+        },
+        {
+          "desc": "select#role-m3 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m3",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 1402.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m8 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m8",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 1713.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m5 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m5",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 1872.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m6 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m6",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2031.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m7 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m7",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2190.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m12 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m12",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2349.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m4 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m4",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2508.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m9 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m9",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2668.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m10 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m10",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2827.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "select#role-m11 \"Admin Member Guest\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "role-m11",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": false,
+          "box": {
+            "x": 33,
+            "y": 2986.296875,
+            "w": 231.375,
+            "h": 44
+          },
+          "labelBox": null,
+          "group": 1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#invite-submit \"Send invite\"",
+          "x": 37,
+          "y": 796.296875,
+          "w": 316,
+          "h": 44
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input#invite-email",
+      "changed": true
+    },
+    {
+      "desc": "select#invite-role \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button#invite-submit \"Send invite\"",
+      "changed": true
+    },
+    {
+      "desc": "summary \"What can each role do?\"",
+      "changed": true
+    },
+    {
+      "desc": "input#member-search",
+      "changed": true
+    },
+    {
+      "desc": "select#role-filter \"All roles Owner Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m3 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m8 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m5 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m6 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m7 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m12 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m4 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m9 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m10 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "select#role-m11 \"Admin Member Guest\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Resend\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Revoke\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Resend\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Revoke\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#invite-submit \"Send invite\"",
+      "reacted": true,
+      "ms": 3.0999999046325684,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Remove\"",
+      "reacted": true,
+      "ms": 8,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Resend\"",
+      "reacted": true,
+      "ms": 0.40000009536743164,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.btn \"Revoke\"",
+      "reacted": true,
+      "ms": 0.30000007152557373,
+      "kind": "dom"
+    }
+  ],
+  "forms": [
+    {
+      "desc": "form#invite-form \"Invite people They'll get an email with \"",
+      "trigger": "button#invite-submit \"Send invite\"",
+      "required": 1,
+      "withMessage": 1,
+      "withoutMessage": [],
+      "markedInvalid": 1,
+      "focusOnInvalid": true,
+      "newTexts": 1,
+      "nativeOnly": false
+    }
+  ],
+  "destructive": [
+    {
+      "desc": "button.btn \"Remove\"",
+      "guarded": true
+    }
+  ],
+  "reducedMotion": []
+}

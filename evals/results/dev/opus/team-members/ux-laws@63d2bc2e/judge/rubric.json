@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "\"Send invite\" is the only filled button on the page; the row actions (Remove, Resend, Revoke) are quiet ghost buttons, and the filled red Remove button only appears inside the modal dialog, next to an outline \"Keep member\"."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The invite Role select starts with Member selected, and a hint under it explains what that role can do."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The role options are shown by name in native selects; Owner can't be assigned, so it isn't offered, and #roleHint describes the selected role before sending."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Invite, Members and Pending invitations each sit in their own headed card with 40px between sections, and fields inside a card have tighter 6–16px gaps."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The remove dialog names the person in its title, body and button (\"Remove Daniel Okafor from the team?\", \"Remove Daniel\"), and the success notice repeats the email and role that were sent."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice; the role defaults to Member and several emails can go in one field."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "parseEmails() splits on spaces, commas and semicolons, trims, removes <> brackets, lowercases and removes duplicates before validating."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field has the placeholder name@company.com and the hint \"Separate several addresses with commas or spaces\" before any typing."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "validate() returns field-specific messages (the bad address quoted, already a member, already invited with \"Use Resend\", not enough seats), shown in #emailError under the field, and the typed value stays in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Sending invites shows a spinner and \"Sending…\" and a `sending` guard blocks a second submit, Resend becomes disabled while sending, and every change shows a notice or toast."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "#pendingEmpty explains that invited people appear there until they join, and #membersEmpty names the search or filter that matched nothing and offers a Clear search button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single management screen with no multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "After sending, the green notice says who was invited, with which role, and that they now appear under Pending invitations, where the new row is highlighted."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove opens a dialog naming the member, with \"Keep member\" / \"Remove Daniel\" buttons, and a toast offers Undo; Revoke and role changes also have Undo in their toasts."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The remove dialog is a native <dialog> opened with showModal, so Escape closes it, and it has a \"Keep member\" cancel button."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are <button>s, role choices are native <select>s with screen-reader labels, the role help is a native <details>, and no button is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout matches team settings pages in other tools: a seat meter, an invite row, a member table with an inline role select and Remove, and pending invites with Resend/Revoke, all in user wording."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The scale includes a one-off 13.5px error text size and many font weights (550, 560, 600, 620, 650), and the row role selects are 36px tall while the other selects are 44px."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to this product (Northwind Studio workspace, seat reservations, 14-day link expiry), and the only decoration is the striped pending part of the seat meter, which carries meaning."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Twelve sample members with name, email, role and last active, inviting by email with a role, role changes, removal, resend/revoke of pending invites, and the 15-seat meter are all present and work in memory."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "On mobile, member emails break mid-word (\"maya.lindqvist@northwind.st / udio\") and the search placeholder is cut off as \"Name or emai\"."
+    }
+  },
+  "overall": 8,
+  "summary": "The screen is a calm, complete and carefully built team page: helpful defaults, multi-email invites, clear errors at the field, a confirmation that names the member, and Undo for every destructive action. Points come off for the mobile layout, where emails break mid-word and the search placeholder is cut off, and for small inconsistencies in type sizes, font weights and control heights.",
+  "costUsd": 0.300785
+}

@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@a3106cc3",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B has clear ticket cards, the promo field right next to the live total, and a sticky total bar on mobile. It also swaps clashing workshops with a visible note and catches a typed promo code that was never applied before submitting, while A's panel headings sit broken across the panel borders and look unfinished. B's confirmation is also more complete, with a ticket-style layout, scannable code graphic, copy-code button and next steps, whereas A's is more basic but correct.",
+      "costUsd": 0.36710840000000006
+    },
+    {
+      "A": "ux-laws@a3106cc3",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A keeps the promo code and a live total together in a sticky order summary, adds a fixed total bar on mobile, swaps clashing workshops automatically with a note, and catches a promo code that was typed but never applied, so people make fewer mistakes. B works, but its fieldset legends sit awkwardly across the panel borders with 'STEP n' floating above them, which looks broken, and A's confirmation ticket is richer (QR-style graphic, copy-code button, next steps that depend on the ticket type).",
+      "costUsd": 0.366904
+    }
+  ]
+}

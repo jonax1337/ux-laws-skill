@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "On the pricing view only the Team card's \"Choose Team\" button has the filled `.btn.fill` style while Starter and Business use outlines; in the dialog only \"Create account\" is filled, with Show as an outline and Cancel as an underlined text button."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The billing switch starts with the Yearly radio checked, and Team is marked with a \"Most popular\" flag."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The Yearly option shows \"2 months free\" on its label, and each plan card shows its name, price per month, the billed total and the saving before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each plan sits in its own `.plan` card with a divider above its feature list, the comparison has its own \"Compare plans\" heading and table container, and the form fields are spaced at 16px while sections are spaced 48–80px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The signup dialog shows a `.sum` bar with the chosen plan, billing period and price (for example \"Team · Yearly, $390 per year\"), and the welcome screen repeats plan, period, total and email."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The form asks only for name, work email and password, with no confirm-password or repeated fields, and the plan and period are carried over from the card that was clicked."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`submit()` trims the name and collapses its spaces, and trims and lowercases the email before checking its format and whether it is taken."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The password field shows the hint \"At least 8 characters.\" before typing, and the email field has a type=email input with a hint explaining what the address is used for."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Errors appear in a `.err` paragraph under each field and name the problem, for example \"Your password has 5 characters. Add 3 more to reach 8.\" or \"An account with this email already exists\"; the form is not re-rendered, so typed values stay."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Switching billing re-renders the prices and announces the change through a status region, and submitting changes the button to \"Creating account…\" with `aria-busy` before the welcome screen appears."
+    },
+    "empty-states": {
+      "answer": "n/a",
+      "evidence": "The page has no list or container that the user can empty; the plans and comparison rows are fixed data."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Signup is a single form in a dialog followed by a confirmation, so there are no multiple input steps to track."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`renderWelcome` says the account is ready, lists plan, billing period, total and sign-in email, gives three getting-started steps, and offers a \"Back to pricing\" button (the steps themselves are not links)."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The page has no destructive actions."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The dialog has a Close (×) button and a Cancel button, closes on a backdrop click, and is a native `<dialog>` opened with `showModal()`, so Escape closes it."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Plan actions are `<button>` elements, the nav uses anchor links to #plans and #compare, the billing switch uses native radios inside a fieldset with a legend, and every visible control does something."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the standard pricing layout of a billing toggle, three tier cards with the middle one highlighted, a comparison table below and a signup modal, and the copy uses plain user wording such as \"Billed $390 yearly · saves $78\"."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Type sizes and spacing come from CSS custom properties (`--t-*`, `--s*`), buttons share the 48px `.btn` height, and radii stay within a small set (10px, 8px, 6px, 14px for the dialog)."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about invoices, clients, receipts and payment reminders, and there are no testimonials, statistics, emoji or decorative gradients; the only badge is the requested \"Most popular\"."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has all three plans at $12/$39/$99 with yearly at ten months' price, six features per card, the Team badge, a working monthly/yearly switch, a comparison table, the name/email/password signup and a welcome screen naming the plan and billing period."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both the desktop and mobile screenshots show aligned cards, an unclipped comparison table that wraps on mobile, and no overlaps or unstyled leftovers."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, complete pricing page: the billing switch works and shows the saving, the comparison table is clear, and signup carries the chosen plan forward with specific, field-level validation. Weaker points: the submit button is not disabled while busy (the code sets `btn.disabled=false`), the welcome screen's next steps are plain text rather than actions, and on mobile Team is moved above Starter, which breaks the tier order.",
+  "costUsd": 0.23500700000000002,
+  "replCalls": 3
+}

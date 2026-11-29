@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@ce61f00c",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B is easier to finish: it has T-shirt size chips with a height guide, swaps clashing workshops automatically and says so, shows the total on the Register button and in a sticky bar on mobile, and lets people copy the booking code and reopen their bookings. A works correctly, but its section titles sit awkwardly across the card borders and on mobile the total only shows at the very bottom, while B looks cleaner and more finished; I'd still remove B's promo placeholder ('e.g. DEVDAYS20') before shipping, because it gives the real discount code to everyone.",
+      "costUsd": 0.3618468
+    },
+    {
+      "A": "ux-laws@ce61f00c",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A has a cleaner flow: T-shirt size chips with a height guide, the total on the Register button and in a sticky bar on mobile, workshop clashes handled with a clear swap notice, and a ticket view with copy, print and the bookings made this session. B works and has nice extras like the barcode ticket and a way to remove the promo code, but its fieldset legends break the panel borders, which looks unfinished; A's error state couldn't be compared from screenshots because it has no after-submit capture, though its code validates properly.",
+      "costUsd": 0.34612919999999997
+    }
+  ]
+}

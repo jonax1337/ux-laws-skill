@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "B",
+      "reason": "Both pages cover all three sections and handle deletion fully: each makes you type your username to confirm, offers a data export, and ends on a goodbye screen with a demo reset. A adds a bit more (IP addresses on sessions, five sessions, buttons to turn off all email or all push, an inline password form), so it wins on completeness. B is clearer and more polished, with a warm consistent palette, an illustrated avatar, a 'Use initials' option, password change in a dialog instead of a crowded inline form, and simpler session rows on mobile, so it is the one I would ship.",
+      "costUsd": 0.2182304,
+      "replCalls": 5
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "A",
+      "reason": "Both pages fully cover profile editing with avatar swap, email and push notification toggles, password change, two-factor setup with a confirmation step, signing out sessions and a confirmed deletion leading to a goodbye screen. B adds a few extras (IP addresses, bulk notification buttons, data download on the page), but A looks calmer and more polished, with clearer delete consequences and less clutter, while B shows a developer 'demo mode' banner with the password, which isn't fit for real users, and its session rows are cramped on mobile.",
+      "costUsd": 0.202096,
+      "replCalls": 7
+    }
+  ]
+}

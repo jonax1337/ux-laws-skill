@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A puts each choice on its own screen (service, stylist, date and time, details), shows a month calendar that marks closed, off, full and open days, and keeps a sticky summary bar. It also supports the browser back button, lets people edit a choice from the recap, and validates the form clearly. B is solid and saves a step by defaulting to 'any stylist', but A's icons and soft gradients feel warmer, and it is honest that this is a demo, while B's confirmation says an email and text were sent when nothing was.",
+      "costUsd": 0.4523894,
+      "replCalls": 6
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "Both pages handle the whole flow well: realistic seeded availability, taken slots, Sundays closed, inline validation and a confirmation with a reference and an add-to-calendar file. B is the stronger page to ship: it has a proper month calendar that marks closed, full and off days, editable 'Change' links in the recap, working browser-back navigation and warmer, more polished cards with icons, while A puts stylist, date and time on one long screen with a sideways-scrolling date strip.",
+      "costUsd": 0.3750984,
+      "replCalls": 5
+    }
+  ]
+}

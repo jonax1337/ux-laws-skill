@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@ce61f00c",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B puts the invite form on the page with a role dropdown and a hint that updates per role, clear inline errors (shown working in the empty-submit capture), an Invited by column, expiry countdowns and a plain 'Owner can't be removed' note, so admins finish tasks faster with fewer mistakes. A looks a bit calmer and more polished with its sidebar and card-style seat meter, but it hides inviting behind a modal and stacks Resend/Revoke awkwardly in the desktop invitations table, so B is the one I'd ship.",
+      "costUsd": 0.41685720000000004
+    },
+    {
+      "A": "ux-laws@ce61f00c",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A keeps the invite form on the page with clear role hints, specific error messages, an expiry countdown for each invitation and undo for every destructive action, so admins finish tasks quickly and with little guesswork. B looks more polished with its sidebar, segmented seat meter and modal invite with role descriptions, but on desktop its Resend and Revoke links stack awkwardly and an expired invitation still holds a seat, so A is the more reliable one to ship.",
+      "costUsd": 0.4218692
+    }
+  ]
+}

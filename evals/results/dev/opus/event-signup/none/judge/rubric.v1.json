@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled blue action is the \"Register & get ticket\" button (.btn-primary); Apply, Print ticket, Register someone else and Copy code are all outlined or transparent buttons."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "No T-shirt size chip is selected when the page loads (the SIZES radios are rendered without `checked`), and no size is marked as recommended, so submitting fails with the \"Pick a T-shirt size\" error."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket card shows its name and price; each workshop row shows the +€79.00 price, an \"N seats left\" or \"sold out\" tag, the \"afternoon slot · pick one\" tag and, while its slot is taken, the clash text before it is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each of the five numbered sections is its own headed card (01 Choose your ticket … 05 Promo code), with 14–16px gaps between fields inside a card and larger gaps between cards."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The sticky Order summary lists the ticket, each chosen workshop and the promo discount next to the form, and the confirmation ticket repeats the name, role, shirt, food, workshops, team and amount paid."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "No field is asked for twice: the team box asks only for attendees 2–5 because the registrant is attendee 1, and Ticket (Standard) and Dietary preference (No restrictions) start with defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo() trims the code, uppercases it and strips spaces; validateField trims every input; and the duplicate-email checks compare addresses in lower case."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email placeholder shows mira@example.com, the promo field shows the code format DEVDAYS20, and labels mark which fields are optional; the Company label drops \"(optional)\" when the team ticket makes it required."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each rule writes a field-specific message into that field's .err element (e.g. \"That doesn't look like a full email address — e.g. mira@example.com.\") and leaves the typed value in place, with a summary count shown above the submit button."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Submit disables the button and changes its label to \"Registering…\", Apply shows \"✓ DEVDAYS20 applied\" while the total updates, and Copy code changes to \"Copied ✓\"."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The summary always contains the ticket line, and the ticket's Workshops row says \"None — you can add one later if seats are left.\" when no workshop was chosen."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Registration is a single page with numbered sections followed by a confirmation, not a multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The \"You're in! 🎉\" view shows the ticket with booking code NWD27-XXXX-XXXX, a QR code and a full summary, and offers Copy code, Print ticket, Register someone else and a \"What happens next\" list."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "The only removal is the promo \"Remove\" link, which is fully reversible by applying the code again, and no saved data can be deleted."
+    },
+    "way-out": {
+      "answer": "n/a",
+      "evidence": "The page has no dialogs, drawers or multi-step navigation, only one form and its confirmation view."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets and sizes are native radios, workshops are native checkboxes inside labels, diet is a native select, and every button has a working handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the usual checkout layout, with the form on the left, a sticky order summary and total on the right, and a ticket-style confirmation, all in plain user-facing wording."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the four personal fields, shirt size, diet, three workshops with the afternoon clash, DEVDAYS20 at 20% off, a live total and a ticket with a booking code all work against in-memory data."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "The `.wrap` padding rule overrides `main`'s vertical padding, so on desktop the first cards sit directly against the dark header and the footer text is crammed about 10px under the promo card."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a thorough, well-built registration page: it handles workshop time clashes, shows seats left, updates the total live and ends on a ticket-style confirmation. The main flaws are that no T-shirt size is preselected, so an empty submit fails on it, and that the main content has no vertical spacing, so the cards touch the header and the footer is crammed against the last card.",
+  "costUsd": 0.2780798
+}

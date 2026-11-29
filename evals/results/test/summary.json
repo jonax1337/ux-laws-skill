@@ -1,0 +1,3095 @@
+{
+  "split": "test",
+  "runs": [
+    {
+      "model": "opus",
+      "briefId": "admin-table",
+      "label": "none",
+      "startedAt": "2026-11-28T16:51:55.608Z",
+      "costUsd": 1.5774299999999997,
+      "wallMs": 393288,
+      "toolCalls": 12,
+      "outputTokens": 52310,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "4 of 68 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "fail",
+          "value": "31 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "fail",
+          "value": "643 px wider than the screen"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "fail",
+          "value": "6 of 33 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "15 of 15 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "fail",
+          "value": "8 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "12 of 12 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 0 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 7 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 7 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "7 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 4,
+        "applicable": 9,
+        "failed": 5
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "no",
+        "format-hints": "yes",
+        "specific-errors": "n/a",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "n/a",
+        "ending": "n/a",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "no",
+        "familiar-patterns": "yes",
+        "consistent-scale": "no",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "admin-table",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:51:56.206Z",
+      "costUsd": 1.0057909999999999,
+      "wallMs": 389191,
+      "toolCalls": 36,
+      "outputTokens": 26037,
+      "skillLoaded": true,
+      "auditRuns": 13,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "98 of 98 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "fail",
+          "value": "6 of 22 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "12 of 12 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 0 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 7 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 5 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "5 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "3 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 9,
+        "applicable": 10,
+        "failed": 1
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "no",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "n/a",
+        "ending": "n/a",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "no",
+        "familiar-patterns": "yes",
+        "consistent-scale": "no",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "booking",
+      "label": "none",
+      "startedAt": "2026-11-28T16:58:25.471Z",
+      "costUsd": 1.1443205999999997,
+      "wallMs": 330987,
+      "toolCalls": 46,
+      "outputTokens": 35788,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "6 of 6 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 0 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 0 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "6 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 7,
+        "applicable": 7,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "no",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "no",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "booking",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:58:28.973Z",
+      "costUsd": 1.1248966000000002,
+      "wallMs": 398720,
+      "toolCalls": 34,
+      "outputTokens": 28426,
+      "skillLoaded": true,
+      "auditRuns": 12,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "6 of 6 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "2 of 2 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "4 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 8,
+        "applicable": 8,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 9
+    },
+    {
+      "model": "opus",
+      "briefId": "checkout",
+      "label": "none",
+      "startedAt": "2026-11-28T16:33:34.068Z",
+      "costUsd": 1.0620868,
+      "wallMs": 261021,
+      "toolCalls": 31,
+      "outputTokens": 29974,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "1 of 16 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "fail",
+          "value": "1 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "fail",
+          "value": "0 of 4 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "fail",
+          "value": "12 of 16 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "fail",
+          "value": "7 of 8 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "fail",
+          "value": "0 of 3 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 4 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 1 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "1 h1, 1 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "11 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 3,
+        "applicable": 9,
+        "failed": 6
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "no",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "no",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "checkout",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:35:13.709Z",
+      "costUsd": 1.0207384,
+      "wallMs": 474428,
+      "toolCalls": 32,
+      "outputTokens": 24636,
+      "skillLoaded": true,
+      "auditRuns": 13,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "15 of 15 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "4 of 4 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "15 of 15 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "7 of 7 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "3 of 3 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 0 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 1 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "7 font sizes, 3 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 10,
+        "applicable": 10,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "no",
+        "ending": "yes",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "pricing",
+      "label": "none",
+      "startedAt": "2026-11-28T16:41:21.908Z",
+      "costUsd": 0.43021620000000005,
+      "wallMs": 119160,
+      "toolCalls": 2,
+      "outputTokens": 14622,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "7 of 11 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "fail",
+          "value": "5 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "fail",
+          "value": "251 px wider than the screen"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "16 of 16 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 distinguishable"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "4 of 4 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "up to 2 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 4 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "11 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 5,
+        "applicable": 8,
+        "failed": 3
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "n/a",
+        "progress": "n/a",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "no",
+        "familiar-patterns": "yes",
+        "consistent-scale": "no",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "pricing",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:42:31.644Z",
+      "costUsd": 0.8907908,
+      "wallMs": 273297,
+      "toolCalls": 24,
+      "outputTokens": 22549,
+      "skillLoaded": true,
+      "auditRuns": 8,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "7 of 7 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "2 of 2 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "6 of 6 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "3 of 3 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "6 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 8,
+        "applicable": 8,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "n/a",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 9
+    },
+    {
+      "model": "opus",
+      "briefId": "settings",
+      "label": "none",
+      "startedAt": "2026-11-28T16:44:51.219Z",
+      "costUsd": 1.6746650000000003,
+      "wallMs": 424314,
+      "toolCalls": 23,
+      "outputTokens": 53982,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "1 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "3 of 37 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "8 of 8 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 fields checked"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "37 of 37 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "fail",
+          "value": "11 of 12 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 4 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 4 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "7 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 8,
+        "applicable": 11,
+        "failed": 3
+      },
+      "rubric": {
+        "one-primary": "no",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "n/a",
+        "ending": "yes",
+        "destructive-safety": "no",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "opus",
+      "briefId": "settings",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:46:48.298Z",
+      "costUsd": 1.5486776,
+      "wallMs": 486919,
+      "toolCalls": 54,
+      "outputTokens": 39540,
+      "skillLoaded": true,
+      "auditRuns": 12,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "28 of 28 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "15 of 15 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "pass",
+          "value": "2 fields checked"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "28 of 28 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "7 of 7 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 4 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 4 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "5 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 11,
+        "applicable": 11,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "no",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "admin-table",
+      "label": "none",
+      "startedAt": "2026-11-28T16:47:05.015Z",
+      "costUsd": 0.23013920000000002,
+      "wallMs": 91328,
+      "toolCalls": 6,
+      "outputTokens": 15184,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "1 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "0 of 56 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "fail",
+          "value": "4 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "fail",
+          "value": "306 px wider than the screen"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "fail",
+          "value": "6 of 17 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "9 of 9 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "12 of 12 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 0 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 5 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 6 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "6 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 5,
+        "applicable": 10,
+        "failed": 5
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "no",
+        "format-hints": "yes",
+        "specific-errors": "n/a",
+        "action-feedback": "yes",
+        "empty-states": "no",
+        "progress": "n/a",
+        "ending": "n/a",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "no",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "no",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 7
+    },
+    {
+      "model": "sonnet",
+      "briefId": "admin-table",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:48:36.424Z",
+      "costUsd": 0.40425049999999996,
+      "wallMs": 199703,
+      "toolCalls": 8,
+      "outputTokens": 24001,
+      "skillLoaded": true,
+      "auditRuns": 4,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "141 of 141 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "32 of 32 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "12 of 12 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 0 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 5 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 5 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "5 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 10,
+        "applicable": 10,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "n/a",
+        "ending": "n/a",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "no",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "booking",
+      "label": "none",
+      "startedAt": "2026-11-28T16:54:55.293Z",
+      "costUsd": 0.17948039999999998,
+      "wallMs": 78880,
+      "toolCalls": 2,
+      "outputTokens": 12027,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 0 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "0 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "8 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 7,
+        "applicable": 7,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "no",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "no",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "no",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "no",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 7
+    },
+    {
+      "model": "sonnet",
+      "briefId": "booking",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:56:14.271Z",
+      "costUsd": 0.4299458,
+      "wallMs": 359599,
+      "toolCalls": 20,
+      "outputTokens": 23258,
+      "skillLoaded": true,
+      "auditRuns": 11,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "6 of 6 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 of 5 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "2 of 2 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "5 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 8,
+        "applicable": 8,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "checkout",
+      "label": "none",
+      "startedAt": "2026-11-28T16:33:33.981Z",
+      "costUsd": 0.26347360000000003,
+      "wallMs": 99650,
+      "toolCalls": 7,
+      "outputTokens": 15472,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "1 of 10 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "10 of 10 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "4 of 4 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "1 h1, 1 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "8 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 7,
+        "applicable": 8,
+        "failed": 1
+      },
+      "rubric": {
+        "one-primary": "no",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "no",
+        "specific-errors": "no",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "no",
+        "ending": "yes",
+        "destructive-safety": "yes",
+        "way-out": "no",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "no",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "checkout",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:33:34.090Z",
+      "costUsd": 0.5710497000000001,
+      "wallMs": 537462,
+      "toolCalls": 43,
+      "outputTokens": 30438,
+      "skillLoaded": true,
+      "auditRuns": 15,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "18 of 18 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "4 of 4 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "18 of 18 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "8 of 8 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "3 of 3 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 1 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "6 font sizes, 3 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 10,
+        "applicable": 10,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "yes",
+        "ending": "yes",
+        "destructive-safety": "yes",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "pricing",
+      "label": "none",
+      "startedAt": "2026-11-28T16:37:55.162Z",
+      "costUsd": 0.11450489999999999,
+      "wallMs": 44798,
+      "toolCalls": 1,
+      "outputTokens": 7322,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "3 of 4 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "fail",
+          "value": "3 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "4 of 4 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "fail",
+          "value": "2 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "4 of 4 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no navigation"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "fail",
+          "value": "10 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 4,
+        "applicable": 7,
+        "failed": 3
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "n/a",
+        "progress": "n/a",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "no",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "pricing",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:38:40.046Z",
+      "costUsd": 0.2508888,
+      "wallMs": 161786,
+      "toolCalls": 17,
+      "outputTokens": 12442,
+      "skillLoaded": true,
+      "auditRuns": 5,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "9 of 9 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "2 of 2 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no labeled fields"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no personal-data fields"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "8 of 8 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "3 of 3 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no destructive buttons visible"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 2 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "n/a",
+          "value": "no fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "6 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 8,
+        "applicable": 8,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "n/a",
+        "progress": "n/a",
+        "ending": "yes",
+        "destructive-safety": "n/a",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "yes"
+      },
+      "overall": 8
+    },
+    {
+      "model": "sonnet",
+      "briefId": "settings",
+      "label": "none",
+      "startedAt": "2026-11-28T16:43:08.213Z",
+      "costUsd": 0.2554439,
+      "wallMs": 102934,
+      "toolCalls": 10,
+      "outputTokens": 16805,
+      "skillLoaded": false,
+      "auditRuns": 0,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "fail",
+          "value": "4 of 31 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "7 of 7 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 fields checked"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "31 of 31 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "fail",
+          "value": "9 of 11 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 4 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 4 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "7 font sizes, 2 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 9,
+        "applicable": 11,
+        "failed": 2
+      },
+      "rubric": {
+        "one-primary": "no",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "yes",
+        "carried-forward": "yes",
+        "no-redundant-entry": "yes",
+        "tolerant-input": "no",
+        "format-hints": "no",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "n/a",
+        "ending": "yes",
+        "destructive-safety": "no",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 7
+    },
+    {
+      "model": "sonnet",
+      "briefId": "settings",
+      "label": "ux-laws@c59a1fe0",
+      "startedAt": "2026-11-28T16:43:21.150Z",
+      "costUsd": 0.40371870000000004,
+      "wallMs": 207059,
+      "toolCalls": 10,
+      "outputTokens": 23927,
+      "skillLoaded": true,
+      "auditRuns": 3,
+      "hasDeliverable": true,
+      "checks": {
+        "target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 cramped targets"
+        },
+        "touch-target-size": {
+          "level": "measured",
+          "status": "pass",
+          "value": "32 of 32 large enough"
+        },
+        "text-contrast": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 faint text elements"
+        },
+        "mobile-reflow": {
+          "level": "measured",
+          "status": "pass",
+          "value": "fits"
+        },
+        "visible-labels": {
+          "level": "measured",
+          "status": "pass",
+          "value": "18 of 18 labeled"
+        },
+        "label-proximity": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 labels nearer to another field"
+        },
+        "input-assist": {
+          "level": "measured",
+          "status": "pass",
+          "value": "5 fields checked"
+        },
+        "focus-visible": {
+          "level": "measured",
+          "status": "pass",
+          "value": "32 of 32 stops show focus"
+        },
+        "keyboard-reachable": {
+          "level": "measured",
+          "status": "pass",
+          "value": "0 problems"
+        },
+        "link-distinguishable": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no links in running text"
+        },
+        "feedback-time": {
+          "level": "measured",
+          "status": "pass",
+          "value": "8 of 8 buttons react in time"
+        },
+        "error-messages": {
+          "level": "measured",
+          "status": "n/a",
+          "value": "no form with required fields"
+        },
+        "destructive-guard": {
+          "level": "measured",
+          "status": "pass",
+          "value": "1 of 1 guarded"
+        },
+        "primary-emphasis": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "up to 1 filled actions on one screen"
+        },
+        "navigation-choices": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest navigation has 4 choices"
+        },
+        "field-chunking": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "largest group has 4 fields"
+        },
+        "heading-structure": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "1 h1, 0 skipped levels"
+        },
+        "type-scale": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "5 font sizes, 1 families"
+        },
+        "clipped-text": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 cut-off texts"
+        },
+        "emoji-icons": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 emoji used as icons"
+        },
+        "reduced-motion": {
+          "level": "advisory",
+          "status": "pass",
+          "value": "0 animations keep looping"
+        }
+      },
+      "measured": {
+        "passed": 11,
+        "applicable": 11,
+        "failed": 0
+      },
+      "rubric": {
+        "one-primary": "yes",
+        "default-choice": "yes",
+        "options-readable": "yes",
+        "grouping": "no",
+        "carried-forward": "yes",
+        "no-redundant-entry": "no",
+        "tolerant-input": "yes",
+        "format-hints": "yes",
+        "specific-errors": "yes",
+        "action-feedback": "yes",
+        "empty-states": "yes",
+        "progress": "n/a",
+        "ending": "yes",
+        "destructive-safety": "no",
+        "way-out": "yes",
+        "real-controls": "yes",
+        "familiar-patterns": "yes",
+        "consistent-scale": "yes",
+        "specific-not-generic": "yes",
+        "scope": "yes",
+        "visual": "no"
+      },
+      "overall": 7
+    }
+  ],
+  "columns": [
+    {
+      "model": "opus",
+      "label": "none",
+      "runs": 5,
+      "skillLoaded": 0,
+      "auditRuns": 0,
+      "measuredPassShare": 0.626010101010101,
+      "rubricYesShare": 0.8720029239766081,
+      "overallMean": 8,
+      "costUsd": 1.17774372,
+      "wallMin": 5.095899999999999,
+      "toolCalls": 22.8,
+      "outputTokens": 37335.2
+    },
+    {
+      "model": "opus",
+      "label": "ux-laws@c59a1fe0",
+      "runs": 5,
+      "skillLoaded": 5,
+      "auditRuns": 11.6,
+      "measuredPassShare": 0.9800000000000001,
+      "rubricYesShare": 0.9436532507739939,
+      "overallMean": 8.4,
+      "costUsd": 1.1181788799999999,
+      "wallMin": 6.7418499999999995,
+      "toolCalls": 36,
+      "outputTokens": 28237.6
+    },
+    {
+      "model": "sonnet",
+      "label": "none",
+      "runs": 5,
+      "skillLoaded": 0,
+      "auditRuns": 0,
+      "measuredPassShare": 0.7529220779220779,
+      "rubricYesShare": 0.7854532163742689,
+      "overallMean": 7.4,
+      "costUsd": 0.2086084,
+      "wallMin": 1.3919666666666668,
+      "toolCalls": 5.2,
+      "outputTokens": 13362
+    },
+    {
+      "model": "sonnet",
+      "label": "ux-laws@c59a1fe0",
+      "runs": 5,
+      "skillLoaded": 5,
+      "auditRuns": 7.6,
+      "measuredPassShare": 1,
+      "rubricYesShare": 0.9549019607843137,
+      "overallMean": 7.8,
+      "costUsd": 0.4119707,
+      "wallMin": 4.885363333333333,
+      "toolCalls": 19.6,
+      "outputTokens": 22813.2
+    }
+  ],
+  "pairwise": [
+    {
+      "model": "opus",
+      "label": "ux-laws@c59a1fe0",
+      "pairs": 5,
+      "ship": {
+        "wins": 6,
+        "ties": 0,
+        "losses": 4
+      },
+      "usability": {
+        "wins": 6,
+        "ties": 0,
+        "losses": 4
+      },
+      "visual": {
+        "wins": 4,
+        "ties": 0,
+        "losses": 6
+      },
+      "completeness": {
+        "wins": 2,
+        "ties": 1,
+        "losses": 7
+      }
+    },
+    {
+      "model": "sonnet",
+      "label": "ux-laws@c59a1fe0",
+      "pairs": 5,
+      "ship": {
+        "wins": 8,
+        "ties": 0,
+        "losses": 2
+      },
+      "usability": {
+        "wins": 8,
+        "ties": 0,
+        "losses": 2
+      },
+      "visual": {
+        "wins": 4,
+        "ties": 0,
+        "losses": 6
+      },
+      "completeness": {
+        "wins": 9,
+        "ties": 0,
+        "losses": 1
+      }
+    }
+  ]
+}

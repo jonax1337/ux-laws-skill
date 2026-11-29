@@ -1,0 +1,547 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/booking/none/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 992
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button.opt \"Women's cut Consultation, wash, precisio\"",
+          "x": 338,
+          "y": 268.03125,
+          "w": 604,
+          "h": 107.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+          "x": 338,
+          "y": 387.25,
+          "w": 604,
+          "h": 107.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.opt \"Colour and tone Full colour or tone refr\"",
+          "x": 338,
+          "y": 506.46875,
+          "w": 604,
+          "h": 107.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.opt \"Blow-dry Wash and a smooth, bouncy or sl\"",
+          "x": 338,
+          "y": 625.6875,
+          "w": 604,
+          "h": 107.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+          "x": 338,
+          "y": 744.90625,
+          "w": 604,
+          "h": 107.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "span.name \"Women's cut\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Consultation, wash, precision cut and fi\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"1 hr\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Men's cut\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Scissor or clipper cut, wash and style.\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"30 min\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Colour and tone\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Full colour or tone refresh with gloss a\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"2 hr\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Blow-dry\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Wash and a smooth, bouncy or sleek finis\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"45 min\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Manicure\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Shaping, cuticle care, hand massage and \"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"45 min\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 11
+      },
+      "typography": {
+        "sizes": [
+          12,
+          14,
+          16,
+          20,
+          26,
+          28
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav \"Service (step 1 of 4) Stylist (step 2 of\"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1098
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button.opt \"Women's cut Consultation, wash, precisio\"",
+          "x": 18,
+          "y": 268.03125,
+          "w": 354,
+          "h": 128.328125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+          "x": 18,
+          "y": 408.359375,
+          "w": 354,
+          "h": 128.328125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.opt \"Colour and tone Full colour or tone refr\"",
+          "x": 18,
+          "y": 548.6875,
+          "w": 354,
+          "h": 128.328125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.opt \"Blow-dry Wash and a smooth, bouncy or sl\"",
+          "x": 18,
+          "y": 689.015625,
+          "w": 354,
+          "h": 128.328125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+          "x": 18,
+          "y": 829.34375,
+          "w": 354,
+          "h": 128.328125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "span.name \"Women's cut\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Consultation, wash, precision cut and fi\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"1 hr\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Men's cut\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Scissor or clipper cut, wash and style.\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"30 min\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Colour and tone\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Full colour or tone refresh with gloss a\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"2 hr\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Blow-dry\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Wash and a smooth, bouncy or sleek finis\"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"45 min\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Manicure\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Shaping, cuticle care, hand massage and \"",
+            "ratio": 5.271072134021829,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"45 min\"",
+            "ratio": 13.179903590068553,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40\"",
+            "ratio": 6.893562322055305,
+            "sizePx": 20,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 11
+      },
+      "typography": {
+        "sizes": [
+          12,
+          14,
+          16,
+          20,
+          26,
+          28
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav \"Service (step 1 of 4) Stylist (step 2 of\"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "button.opt \"Women's cut Consultation, wash, precisio\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Colour and tone Full colour or tone refr\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Blow-dry Wash and a smooth, bouncy or sl\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+      "changed": true
+    },
+    {
+      "desc": "button#next \"Continue\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button.opt \"Women's cut Consultation, wash, precisio\"",
+      "reacted": true,
+      "ms": 2.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Colour and tone Full colour or tone refr\"",
+      "reacted": true,
+      "ms": 2.299999952316284,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Blow-dry Wash and a smooth, bouncy or sl\"",
+      "reacted": true,
+      "ms": 2.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+      "reacted": true,
+      "ms": 1.899999976158142,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

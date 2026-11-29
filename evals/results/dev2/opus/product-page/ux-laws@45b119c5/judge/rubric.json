@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled control on the page is the add-to-cart button (#addBtn, .btn-primary), and in the cart drawer it is \"Go to checkout\"; the related-product \"Add to cart\" buttons are outlined, and \"Continue shopping\", \"Remove\" and \"Undo\" are plain text-style buttons."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The first colour that is in stock is preselected (state.colour = first with colourStock > 0); size starts empty, but the legend says \"— not chosen\" and the main button reads \"Choose a size\" until one is picked."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each colour card shows which sizes are left (\"Sizes S, M\") or \"Sold out in all sizes\" with a hatched, struck-through style, and each size card shows its torso range plus \"In stock\", \"Only 2 left\" or \"Sold out\" before it is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size are separate fieldsets with legends, 8px gaps inside and 32px between them, quantity and add-to-cart sit together in .qty-row, and every band (Details, Specifications, Shipping & returns, Customer reviews, Goes well with) has its own heading."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends repeat the choice (\"Colour — Lichen Green\", \"Size — M (torso 43–49 cm)\"), the button shows the running price, the added-note names \"1 × Ridge 38, Lichen Green, size M\", and each cart line shows its colour and size."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1 and colour is preselected, cart lines let you change colour and size in place instead of re-adding, and an item added twice merges into one line through addLine/changeVariant."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "setQty and the cart qty handler strip non-digits with replace(/\\D/g,'') and clamp out-of-range values to 1 or the stock maximum with a message instead of rejecting the input."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Before any typing, #qtyHint shows \"Max. 5 per order\" and then the live stock limit (\"You can add up to 4\"), and the size fieldset explains how to measure torso length."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Submitting with no size shows #sizeError inside the size fieldset (\"Please choose a size. Not sure? Measure your torso… most people are an M.\"), outlines the size options in red and moves focus to the first available size, and quantity corrections explain why the value was changed."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add-to-cart shows \"Adding…\" with an is-busy guard against a second submit, then \"Added to cart\", the #addedNote, a badge bump and the open drawer; the related-card buttons change to \"Added · 1 in cart\", and the cart lines show merge and cap messages."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a bag icon, \"Your cart is empty\", a line saying what to do next and a \"Back to the Ridge 38\" button, and a review filter with no matches shows \"No N-star reviews yet\" with \"Show all reviews\"."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with a cart drawer, not a flow with several steps."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "After adding, the drawer opens with the line item, subtotal, shipping and VAT, and offers \"Go to checkout\" and \"Continue shopping\"; the out-of-scope checkout ends on a clear demo note saying nothing was ordered."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove replaces the line with \"Removed 1 × Ridge 38 (Lichen Green, M).\" and an Undo button that puts it back in its original position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native <dialog> opened with showModal, so Escape closes it, and it also has the \"Close cart\" X, a backdrop click handler and \"Continue shopping\"; focus goes back to the opener."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Choices are real radio inputs inside labels, the in-page nav uses anchor links, the quantity steppers and cart actions are buttons, and every button does something; the breadcrumb is plain text rather than dead links."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard shop page (gallery on the left, buy box on the right, details, specs, shipping, reviews with a rating breakdown, related products, slide-in mini cart), and the wording is shopper language such as \"Only 2 left\", \"Free shipping unlocked\" and \"Which size fits?\"."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Type sizes come from a six-step --fs scale, one --r radius is used throughout, and option cards share a 56px minimum height; the smaller cart steppers (.stepper.sm) are a deliberate variant for a different context."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is tied to the product (7075 aluminium stay, Haute Route and Kungsleden, C7 torso measurement, reviews naming real routes and hydration-hose fit), icons are SVGs rather than emoji, and the fit meter's gradient shows an actual measure."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has four colours, three sizes with sold-out combinations, €189, quantity, a mini cart that shows items and subtotal and lets you change or remove them, description, specs, shipping and returns, 8 rated reviews and 4 related products, all driven by in-memory data."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both the desktop and mobile captures look finished: the buy box, option grids, spec tables, review cards and related cards are aligned, and nothing is clipped or overlapping."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, coherent product page: stock state is clear on every option, the cart can be edited in place with undo, and the copy is specific and outdoorsy throughout. The only small gaps are the non-clickable breadcrumb and the stubbed checkout, which the request didn't ask for anyway.",
+  "costUsd": 0.454072,
+  "replCalls": 5
+}

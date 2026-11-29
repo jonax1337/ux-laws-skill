@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@63d2bc2e",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "B",
+      "reason": "B labels each colour by name and shows which sizes are in stock, keeps the size guide on the buying form, and puts the price on the add-to-cart button, so shoppers make fewer wrong picks; A uses unlabeled colour circles, its sold-out notes are visible only as tooltips, and its size-guide link jumps away to the specs section. A looks more polished and does slightly more, with four different gallery views, reviewer avatars, helpful votes and a colour/size switcher inside the cart, but B's clearer path to buying matters more for real users, so I would ship B.",
+      "costUsd": 0.6256334
+    },
+    {
+      "A": "ux-laws@63d2bc2e",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "A is the more foolproof buy box: every colour shows its name and which sizes are in stock, the size guide opens right in the form, and the button shows the running total, so fewer people will pick a sold-out or wrong combination. B looks more polished and outdoorsy and covers the request more fully (you can change colour and size inside the cart, filter reviews by rating, vote reviews helpful, and see a fit scale and an 'on the trail' view), so I would ship B and add visible names and stock hints to its unlabelled colour swatches.",
+      "costUsd": 0.6313774000000001
+    }
+  ]
+}

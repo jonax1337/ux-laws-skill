@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@45b119c5",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "Both flows are solid: each has working quantity controls, remove with undo, totals that update, field-level validation, card formatting with a Luhn check, and an order-number summary screen. B goes further: shipping and VAT change with the destination country, Undo appears right in the cart row, it fills in the city from the postal code and the browser back button moves between steps, so it is the one to ship even though A's serif styling looks a little warmer and more polished.",
+      "costUsd": 0.4254754,
+      "replCalls": 9
+    },
+    {
+      "A": "ux-laws@45b119c5",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A is the more forgiving flow: removing an item leaves an undo row in the list instead of a toast that disappears after six seconds, quantities outside the allowed range get an explanation, the city fills in from the postal code, the browser back button moves between steps, and tax and shipping change with the country, so people should finish with fewer surprises. B looks a little more refined, with serif product names, a progress-bar stepper and an optional button that fills in sample shipping details, but its sample cart starts above the free-shipping threshold, so the shipping line doesn't visibly change when quantities change, and it is otherwise only on par with A on function, so A is the one to ship.",
+      "costUsd": 0.5169312,
+      "replCalls": 8
+    }
+  ]
+}

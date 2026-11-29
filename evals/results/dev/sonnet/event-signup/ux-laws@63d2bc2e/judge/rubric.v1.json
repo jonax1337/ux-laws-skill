@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The form has only one filled button, `.btn.primary` \"Register\". On the confirmation view only \"Print ticket\" is filled, while Copy, Add to calendar and Register another person use the outlined `.btn` style."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The T-shirt size select is required but opens on the empty \"Choose a size…\" option with no size preselected or marked as recommended, even though Standard ticket and \"No preference\" diet are preselected."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket card shows its price, and each workshop card shows €79, the seats left (\"Only 4 seats left\") and which workshop it clashes with (\"Runs at the same time as…\") before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Fieldsets have numbered legends (01–04) and are spaced 40px apart (`.sections`), while fields inside a group are 20px apart (`.stack`) and the order summary sits in its own bordered aside."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The sticky \"Your order\" aside lists the ticket, workshops, promo and total as the user fills the form, the mobile bar shows the running total, and the final ticket repeats every value entered."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each value is asked for once, Standard ticket and diet have defaults, and the details and confirmation reuse the entered name and email instead of asking again."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo strips whitespace and uppercases the code (`replace(/\\s+/g,'').toUpperCase()`), email is trimmed and lowercased, and name spaces are collapsed before the ticket is issued."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Fields with a constraint have hints before typing: company and job title explain what students should enter, and T-shirt size explains the unisex cut; email is a standard format with an explanatory hint."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "The after-submit screenshot shows a specific message under each field (e.g. \"It should look like name@company.com\", \"Choose a T-shirt size…\"), inputs keep their values, and the form-level message says \"Nothing you typed was lost\"."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Submit switches to \"Registering…\" with aria-busy and a `sending` guard against double submission, the promo shows a \"✓ DEVDAYS20 applied\" message, copy changes to \"Copied ✓\", and blocked workshop conflicts explain why at the card."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The summary shows \"No workshops added\" and the ticket shows \"None added. You can still add one at the registration desk…\"; the earlier-tickets list stays hidden until it has entries."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-page form with numbered sections followed by a confirmation, not a multi-step wizard."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "showTicket renders \"You're in, <name>!\" with the booking code, a full ticket summary and barcode, plus Print, Copy code, Add to calendar and Register another person actions."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "The only removals are \"Remove code\" and unticking a workshop, both reversed in one step, and \"Register another person\" keeps earlier tickets available under \"My tickets\" and \"Other tickets from this session\"."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no overlays, and the confirmation view offers \"Register another person\" to return to the form plus the header logo link."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets use native radios and workshops native checkboxes inside labels, actions are `<button>` elements, the mobile \"Review & register\" is an anchor link to #summary, and every button has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout matches common checkout pages, with selectable cards, a form and a sticky order summary with a promo field, and the wording speaks to the user (\"Your name goes on the badge\")."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the four detail fields, T-shirt size, diet, three €79 workshops with the overlap rule, DEVDAYS20 at 20%, a live total and a ticket with booking code all work from in-memory data, though workshops are charged once even on the Team of five ticket despite saying \"per person\"."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Desktop and after-submit are clean and aligned; on mobile the fixed \"Total / Review & register\" bar covers the \"02 Your details\" heading, but this is a full-page-capture artifact of a fixed-position bar and not a layout defect."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, well-structured registration page with a live order summary, clear conflict and seat information on the workshop cards, specific errors at each field, and a strong ticket confirmation with booking code. The weak spots are the required T-shirt size with no default and workshop pricing that ignores the team ticket's five people.",
+  "costUsd": 0.2950722
+}

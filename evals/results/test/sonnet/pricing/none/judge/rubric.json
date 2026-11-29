@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the Team card's \"Start with Team\" button is filled (`.pop .btn`); Starter and Business use outlined buttons, and the modal has a single filled `.btn.primary` submit."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Billing starts on Monthly (`yearly=false`, `#lblM.on`), and the Team card carries the \"Most popular\" pill and a highlighted border."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each plan card shows its name, its price for the current billing period, a \"Billed $X yearly (you save $Y)\" line and its features before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The plans sit in separate bordered cards, the billing switch is grouped with its labels, and \"Compare plans\" has its own heading and a 72px gap above it."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The signup modal's `#sum` line names the plan and its price (\"Team · $39 per month after your free trial\"), and the welcome `#recap` repeats plan, billing, price and email."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The form asks only for name, email and password once, and the plan and billing period carry over from the card that was clicked."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The submit handler trims name and email before checking them, and the email regex accepts any letter case."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The password field shows the hint \"At least 8 characters.\" (`#h-pw`) before typing, and the email field is a standard email field with no extra rules."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "`setErr` puts a message under each field (for example \"Enter a valid work email, like you@company.com.\"), marks that field `aria-invalid`, and leaves the typed values in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "The billing switch re-renders the prices and the \"Billed … yearly\" lines at once, and submitting replaces the form with the welcome step straight away, so it cannot be submitted twice."
+    },
+    "empty-states": {
+      "answer": "n/a",
+      "evidence": "The page has no list or container that can become empty; plans and comparison rows are fixed data."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Signup is one form followed by a confirmation, not a flow of several named steps."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The welcome step says \"Your 14-day free trial of the Team plan has started\", shows a recap of plan, billing, price and account email, and offers a next button."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The page has no destructive actions."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The modal has a × Close button, closes on a backdrop click, and the keydown handler closes it on Escape."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The \"Go to my dashboard\" button (`#done`) only calls `close()` and drops the user back on the pricing page with its signup buttons, so it does not do what its label says."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the standard SaaS pricing pattern: a monthly/yearly switch with a \"2 months free\" badge, three cards with the middle one highlighted, and a comparison table underneath."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Colors come from a small set of CSS variables, card and modal radii are 16px, buttons and inputs share a 10px radius, and the three cards' buttons are the same height."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about invoicing (active clients, recurring invoices, receipt photos, tax reports), with no testimonials, statistics or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Three plans at $12/$39/$99 with six features each, Team marked most popular, a working yearly switch ($10, $32.50 and $82.50 per month), a comparison table, a name/email/password signup and a welcome step that names the plan and billing period are all present."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png the comparison table is cut off at the Team column (\"Priori… 1 day\") and Business cannot be seen, with no visible sign that the table scrolls sideways."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, specific pricing page: a clear plan hierarchy, a working billing switch, and signup that carries the chosen plan through to a useful welcome recap. The weak spots are the \"Go to my dashboard\" button, which only closes the modal, and the mobile comparison table, which is clipped with no hint that it scrolls.",
+  "costUsd": 0.2103956,
+  "replCalls": 4
+}

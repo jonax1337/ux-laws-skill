@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the 'Add to cart' button (and 'Check out' or 'Continue shopping' inside the drawer) uses the filled ember .btn.primary style; the related-product 'Add to cart' buttons are outlined .btn and 'Remove' is a text link."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "Colour starts on Moss, but size starts as state.size=null with no option selected, and M is not marked on the option itself; it is only mentioned in the hint text below."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Size tiles show the torso range plus 'Sold out' (striped and disabled) or 'n left' on the tile, and colour tiles add '<size> sold out' or 'n left in <size>' once a size is picked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size each sit in their own fieldset with a legend and 10px gaps inside versus 22px between groups, and every lower section has an H2 heading with a heavy rule."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The add status reads '1 × Ridge 38 (Moss, M) added', cart lines show the variant ('Moss, size M · €189.00 each'), and the undo bar names the removed item and variant."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1, colour defaults to Moss, and nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "readQty() and the cart quantity handler trim whitespace before parsing the whole number, which is the only typed input."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The quantity field shows 'Max. 10 per order' beneath it before typing, and the size group shows the torso-measuring hint."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Quantity errors such as 'Enter a whole number from 1 to 10.' or 'You can add 2 more (only 2 in stock…)' appear under the field and leave the typed value in place; the missing size error appears in #sizeMsg within the size fieldset."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "doAdd shows 'Adding…' with aria-busy and then a '✓ … added. View cart' status, related buttons switch to 'Added ✓', the badge bumps, and cart edits re-render the subtotal right away."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a mountain illustration, 'Your cart is empty' with guidance to pick a colour and size or add an extra, and a 'Keep browsing' button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "The flow is a single cart drawer that leads straight to an order confirmation, with no named multi-step checkout."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The 'Order placed' view shows order number FJ-xxxxx, an itemised table with subtotal, shipping and total, the delivery estimate, and a 'Continue shopping' button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "removeItem() keeps lastRemoved and shows 'Removed Ridge 38 Backpack (Moss, size M).' with an Undo button that puts the line back at its original index."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native <dialog> opened with showModal, so Escape closes it, and it also has a 'Close' button in the header and closes on a backdrop click."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Options are native radio inputs inside labels, thumbnails are aria-pressed buttons, nav entries are anchor links to sections, and every button is wired in the click handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the standard shop pattern: gallery on the left, a sticky buy box on the right with price, swatches, size tiles, quantity stepper and Add to cart, plus a slide-in cart drawer, in plain shopper wording."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "The page has 4 colours, 3 sizes with sold-out combinations in STOCK, €189, quantity, a working mini cart with editable quantities, remove and subtotal, plus description, specs, shipping and returns, 8 reviews with a sortable distribution, and 4 related products."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots show a finished, consistently styled page with single-column stacking on mobile and no overlap or clipping."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, rugged product page with readable stock states on the options, a full mini cart with undo, and a clear order confirmation. The main gap is that size starts with nothing selected and M is not marked as recommended on the tile itself; also, the busy state during add does not disable the button.",
+  "costUsd": 0.29098359999999995
+}

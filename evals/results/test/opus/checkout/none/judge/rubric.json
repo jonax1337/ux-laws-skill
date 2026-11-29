@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each step has one filled .btn-primary button (Continue to shipping, Continue to payment, Pay $X, Continue shopping), and Back and Restore use the outlined .btn-ghost style while Remove is a quiet underlined .link-btn."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The Standard delivery radio has `checked` and the Country select starts on United States, so every required choice already has a valid value."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each delivery radio card shows its name, business-day range, arrival date and price (or 'Free') on the card itself, filled in by updateDeliveryOptions()."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The shipping form is split into Contact, Address and Delivery fieldsets with legends, gaps inside the grid are 14–16px against 22px between fieldsets, and cart rows are separated by dividers."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The payment step shows a recap (#recap) of contact, ship-to and delivery method with Edit links, and the sticky Order summary sidebar lists the items and totals on every step."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "prepPayment() prefills Name on card from the shipping Full name, and country and delivery have defaults, so nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "Card, expiry, CVC and quantity strip non-digits, email and name are trimmed, and the postal regexes allow either letter case and an optional space or dash."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Expiry has '(MM/YY)' in its label, CVC has the hint '3 digits on the back' (it changes for Amex), the card field has a grouped placeholder, and the postal placeholder changes with the selected country."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "showError() puts a message in the field's own .err span, for example 'Enter a valid postal code for Canada (e.g. V6B 1A1)' or 'This card has expired.', and it never clears the input value."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Remove shows a 'Removed X.' toast with Undo, quantity and delivery changes make the totals flash, and Pay disables the button and shows a spinner with 'Processing…'."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows #cart-empty with an illustration, 'Your cart is empty', an explanation and a Restore sample cart button, and the continue button is disabled."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The stepper names Cart, Shipping, Payment and Done, marks the current step with a filled forest-green dot and underline, and gives finished steps a ✓ in moss green."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "renderDone() shows 'Thank you, Maya! Your order is placed.', the FW- order number, shipping, delivery and payment cards, an itemised summary with totals, and a Continue shopping button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Removing a cart item can be undone with the Undo button in the toast, which puts the item back at its original position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Shipping has 'Back to cart', Payment has 'Back to shipping' plus Edit links in the recap, and finished steps in the stepper are clickable; there are no overlays to close."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The Fernwick logo is a link to href=\"#\" with onclick=\"return false\", so the visible 'Fernwick home' link does nothing."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It uses the standard checkout layout of a stepper, a main form panel and a sticky order summary on the right, with plain shopper wording like 'Continue to payment' and 'Pay $169.02'."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Colors and radii come from CSS variables, all text inputs and selects are 46px tall, buttons share the .btn pill style, and the Expiry/CVC/Name fields line up in one grid row."
+    },
+    "specific-not-generic": {
+      "answer": "no",
+      "evidence": "The free-shipping meter starts with a '🌿' emoji in place of an icon, and the summary adds unrequested perk badges ('30-day happy plant guarantee', 'Plastic-free, recyclable packaging')."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All four steps work against in-memory data: four realistic items with editable quantities and Remove, live subtotal, shipping, tax and total, every requested shipping and payment field, standard/express pricing, and an order number with a summary."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots show a polished layout without clipping or misalignment; the stray 'Undo' pill is the fixed toast drawn by the capture, not a page defect."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a thorough, warm checkout with strong validation, input formatting, undo on remove, a recap on later steps and a complete confirmation screen. Its few weaknesses are a dead logo link, an emoji used as an icon, and perk badges the request didn't ask for.",
+  "costUsd": 0.3907916,
+  "replCalls": 4
+}

@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "no",
+      "evidence": "Besides the orange 'Add to cart', each of the four related-product cards has a filled, shadowed, uppercase '+ ADD' button (.btn-dark), so these card actions use the same high-emphasis filled style as the main action instead of a quieter one."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The colour starts on Fjord Blue and quantity starts at 1, while size (a costly personal choice) starts empty but the legend says 'Size (back length): Choose a size' before Add to cart is pressed."
+    },
+    "options-readable": {
+      "answer": "no",
+      "evidence": "The colour swatches are plain circles whose names live only in a title tooltip or sr-only text, and the 'limited sizes' state is an unexplained orange dot, so the option itself shows neither name nor state until it is selected."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size sit in separate fieldsets with legends, quantity and Add to cart share a buy-row, and each lower section has a heading and 52px top padding, which is more than the spacing inside groups."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The chosen colour and size appear in the legends, the gallery tag reads e.g. 'Fjord Blue · Front', and each cart line shows its colour/size in a variant select."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the cart line reuses the chosen variant, and quantity defaults to 1."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed field, quantity, is parsed with parseInt and clamped to 1 and the cap (renderSelection/setQty) rather than rejected."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The 5-per-order limit on the quantity field is not shown before typing; a typed 8 is silently clamped to 5, and the limit only appears as 'Maximum in cart' or a toast afterwards."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Submitting without a size shows 'Please choose a size to continue.' directly under the size grid, outlines the size options in red and moves focus to the first available size, while colour and quantity stay as they were."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Adding opens the cart drawer, briefly flashes the new line, bumps the badge and changes the button to '✓ Added'; removing shows an Undo bar, and checkout shows a status message."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows an icon, 'Your cart is empty.' and a Continue shopping button, and an empty rating filter shows 'No reviews with this rating.'"
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "It is a single product page with a cart drawer and no multi-step flow, since checkout is a demo stub."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "No order is placed; the request ends at the mini cart, and 'Go to checkout' only shows a demo notice."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove in the cart shows 'Removed Ridge 38.' with an Undo button for 8 seconds, and undo puts the line back at its original position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart drawer has a Close (X) button, scrim click, Escape handling and Continue shopping, and focus returns to where it came from."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The header nav links (Tents, Clothing, Footwear…), the logo and the breadcrumb links all use href=\"#\" and lead nowhere."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard shop product page: gallery left, buy box right, sticky section tabs, specs tables, a review summary with distribution bars, related products and a slide-in cart drawer."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "Font sizes are scattered one-offs (.74, .75, .76, .78, .8, .82, .83, .84, .85, .86, .88, .9, .92, .93, .94rem), and the size-guide table rows stretch to a much taller height than the tech-details table beside it."
+    },
+    "specific-not-generic": {
+      "answer": "no",
+      "evidence": "The review 'Was this helpful?' buttons use a 👍 emoji in place of an icon, and the unrequested 'New for 2026' flag and 'est. 1987' tagline are filler."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are 4 colours, 3 sizes with sold-out combinations, €189, quantity, and a working mini cart with subtotal, qty change, variant change and remove, followed by description, specs, shipping/returns, 8 rated reviews and 4 related products, all on in-memory data."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures render cleanly with no overlap or clipping; the only oddity is the oversized row heights in the size-guide table."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a thorough, well-built product page: stock-aware size options, a mini cart that can change items, undo on remove, review filtering and specific outdoor content. Its weaknesses are unnamed colour swatches with an unexplained limited-stock dot, filled '+ ADD' buttons on the related cards competing with the main action, dead header and breadcrumb links, a scattered type scale and an emoji used as an icon.",
+  "costUsd": 0.42866940000000003
+}

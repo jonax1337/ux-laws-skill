@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B has a clearer Monthly/Yearly segmented control, and its signup modal is more careful: a show-password button, a Cancel action, specific error messages that clear as you type, a duplicate-email check and a summary of the chosen plan, period and price. Its comparison table also fits on mobile, while A's cuts off the Business column there. A is clean and works correctly, but B looks more distinctive, with better spacing and a fuller welcome screen with next steps, so B is the safer one to ship.",
+      "costUsd": 0.2922264,
+      "replCalls": 5
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "In A the comparison table fits on a phone screen, signup gives specific error messages, a show-password toggle and a check for emails already in use, and the welcome screen recaps the plan, billing period, total and email. B's centered blue layout with a highlighted Team column looks more polished on desktop, but its comparison table gets cut off on mobile and its errors are more generic, so A is the safer one to ship even though it opens on yearly prices ($10 instead of $12).",
+      "costUsd": 0.2366064,
+      "replCalls": 6
+    }
+  ]
+}

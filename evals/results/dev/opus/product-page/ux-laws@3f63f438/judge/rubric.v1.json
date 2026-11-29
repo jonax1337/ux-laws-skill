@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The rust-filled .btn-primary 'Add to cart' is the only filled action on the page and 'Checkout' is the only one in the drawer; the related-product 'Add to cart' buttons and the review 'Helpful' buttons are outlined."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The state starts with colour 'moss', size 'M' and qty 1, and pickColour switches to an in-stock size when the current one is sold out in the new colour."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each swatch shows a line like 'S sold out' or 'All sizes', sold-out size buttons show a struck-through letter and 'Sold out', and the cart selects label disabled options '(sold out in S)'."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and Size each sit in a fieldset with a legend, quantity and Add to cart share the .buy-row, and every lower section has an uppercase h2 and 48px padding with a border between sections."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends echo the chosen 'Moss' and 'M · torso 45–50 cm', the add status and cart lines name 'Ridge 38 (Moss, M)', and the order confirmation lists items and total."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the cart keeps the chosen colour and size as preselected values, and checkout asks for no data again."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed fields are the quantity inputs, which use parseInt(String(value).trim()) and fall back to 1 or clamp to stock instead of rejecting the input."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The main quantity field shows no stock limit when more than 4 are in stock ('In stock · ships in 1–2 days'), so the maximum is only found out when the value is silently clamped."
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "Clicking a sold-out size puts its error in the #status box under Add to cart instead of at the size picker, and typing a quantity above stock in #qty silently replaces it with the maximum and shows no message."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart shows 'Adding…' (aria-busy blocks a second click), then 'Added ✓', a status message with View cart and a badge bump; related adds show '✓ Added to cart'; checkout shows 'Placing order…'."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows 'Your cart is empty' with guidance and Continue shopping, and an empty review filter shows 'No N-star reviews yet' with a 'Show all reviews' button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow: checkout is a single button in the cart drawer."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The checkout confirmation shows 'Order placed, thank you!' with order number, items, total and estimated delivery, plus a Continue shopping button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove replaces the line with 'Removed Ridge 38 (Moss, M).' and an Undo button that restores it in place."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart drawer has a Close (X) button, a Continue shopping link and a scrim click, Escape calls closeDrawer, and focus is trapped while it is open and returned on close."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Actions are buttons, the section nav and 'Read the reviews' are anchor links, the swatches and sizes are role=radio buttons with aria-checked and arrow keys, and no visible control is dead (the breadcrumbs are plain text, not fake links)."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The page follows the usual product page layout: gallery left, buy box right with price, variants and quantity, a slide-in mini cart with a free-shipping bar, a review summary with rating bars, and 'Goes well with' cards, all worded for shoppers."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has 4 colours, 3 sizes with sold-out combinations, €189, a quantity stepper, a working mini cart with colour/size/qty changes and remove, a subtotal, description, specs, shipping/returns, 8 rated reviews and 4 related products."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Desktop and mobile screenshots show a finished, consistently styled page with no overlap or clipping; on mobile the layout stacks to one column and the related cards stack to one per row."
+    }
+  },
+  "overall": 8,
+  "summary": "A polished, complete product page: sold-out states are visible on the options, the cart can be edited with undo on remove, and both add to cart and checkout show clear feedback. The main weaknesses are feedback on bad input: the sold-out size error appears away from the size picker, and an over-stock quantity is silently reduced with no hint or message.",
+  "costUsd": 0.36355360000000003
+}

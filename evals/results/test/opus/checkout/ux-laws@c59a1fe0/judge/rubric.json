@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has one filled .btn-primary (Continue to shipping, Continue to payment, Place order, Start a new order, or Restore sample cart), while Back, Print receipt and Remove use the ghost or text-link style."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Delivery starts with Standard checked and tagged 'Most chosen', Country defaults to United States, and every quantity starts at a valid value."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each delivery option card shows its name, delivery window, arrival date and price ('Free' or $14.95), and each cart row shows stock limits such as 'Only 3 left' before the user clicks."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Shipping fields sit in fieldsets with the legends Contact, Address and Delivery; cart items are separated by rules; and spacing inside a field (4px) is smaller than between fields (24px) or fieldsets (32px)."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The Order summary aside lists the items and totals on later steps, the payment step adds a 'Shipping to' block with a 'Change shipping details' button, and the Place order button shows the total."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "renderPayment prefills Name on card from the shipping name (p.holder=state.ship.name), and values are saved in state when the user moves between steps."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The validators trim name, email and CVC, accept spaces and dashes in card numbers, accept spaces and dashes in postal codes, and parse expiry dates as MMYY, MM/YY or MM-YYYY, reformatting them on blur."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Card number, expiry (MM/YY) and CVC have hints and placeholders above the field, and the test-card note lists accepted values before the user types."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each V validator returns a message for that field (e.g. 'That number has 15 digits — most cards have 16'), and showErr writes it into the field's own .err element without clearing what was typed."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Quantity changes re-render the totals, removing an item shows an Undo bar, and Place order sets aria-busy with a spinner reading 'Placing order…' and ignores a second submit."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a designed panel with a pot illustration, the heading 'Your cart is empty', a sentence explaining it, and a Restore sample cart button."
+    },
+    "progress": {
+      "answer": "no",
+      "evidence": "On mobile the @media (max-width:820px) rule hides .lab for every step except the current one, so the other steps appear only as numbered circles with no names (visible in mobile.png)."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "renderDone shows a thank-you heading, order number FW-…, the confirmation email address, delivery date, address, card last four and an itemized summary, plus Print receipt and Start a new order buttons."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove is followed by an undo bar naming the item ('Removed Monstera Deliciosa from your cart.') with an Undo button that restores the item to its original position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Shipping has Back to cart, payment has Back to shipping, and the done screen has Start a new order; there are no overlays that would need Escape."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are <button> elements, delivery uses native radio buttons inside labels, and the logo link (href='#') is handled in JavaScript to go back to the cart."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the usual checkout pattern of a form on the left and a sticky Order summary on the right, with plain wording such as 'Where should we send them?' and 'Place order · $128.52'."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing, radius and color come from CSS variables (--s1 to --s6, --r:10px), inputs and buttons share heights of 44 to 48px, and City/Postal code and Expiry/CVC sit in aligned .row2 grids."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about plants (compostable wrap, shipping Monday to Wednesday, a care tip), the plant illustrations are custom SVGs, and there are no emoji, statistics or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All four steps work against in-memory data, with four realistic items, quantity steppers, removal, live recalculation of subtotal, shipping, tax and total, the requested shipping and payment fields, Standard/Express pricing, and an order number on the done screen."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png the footer text runs to the screen edges because it sits outside .wrap and has no side padding, and the cart rows wrap inconsistently: the Snake Plant's 'Only 3 left' stays beside the stepper and pushes Remove onto its own indented line."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, complete checkout with clear validation, undo on remove, a busy state on Place order, a carried-forward summary and a useful confirmation screen. The faults are minor: the progress bar loses its step names on mobile, and the mobile layout has loose ends in how the cart rows wrap and in the unpadded footer.",
+  "costUsd": 0.322411,
+  "replCalls": 4
+}

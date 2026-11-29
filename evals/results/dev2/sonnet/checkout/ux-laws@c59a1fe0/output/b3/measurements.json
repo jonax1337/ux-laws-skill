@@ -1,0 +1,1168 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-GinL4z/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 876
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartBtn \"Cart (5)\"",
+          "x": 1074.421875,
+          "y": 16,
+          "w": 81.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.st \"✓ Cart (completed)\"",
+          "x": 124,
+          "y": 120,
+          "w": 60.65625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.st \"✓ Shipping (completed)\"",
+          "x": 384,
+          "y": 120,
+          "w": 90.5625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#cc",
+          "x": 149,
+          "y": 342,
+          "w": 610,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#exp",
+          "x": 149,
+          "y": 443,
+          "w": 297,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#cvc",
+          "x": 462,
+          "y": 443,
+          "w": 297,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#cname \"Maren Lindqvist\"",
+          "x": 149,
+          "y": 573,
+          "w": 610,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.btn \"Back to shipping\"",
+          "x": 149,
+          "y": 751,
+          "w": 177.46875,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button#payBtn \"Pay €101.95\"",
+          "x": 519,
+          "y": 751,
+          "w": 240,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "span.secure \"Secure checkout\"",
+            "ratio": 7.937902634640873,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#cartBtn \"Cart (5)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.st \"✓ Cart (completed)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.st \"✓ Shipping (completed)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"3 Payment\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#h3 \"Payment\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"Your card is charged once, when you pres\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Card number\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Expiry\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Month and year, e.g. 08/28\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"CVC\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"3 digits on the back\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Name on card\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p.demo \"Demo shop: no real payment is made. Use \"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "code \"4242 4242 4242 4242\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "code \"4000 0000 0000 0002\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Back to shipping\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button#payBtn \"Pay €101.95\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "b \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€18.50\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 2\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€29.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€12.90\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.freeship \"Standard shipping is free on orders over\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22,
+          30
+        ],
+        "families": [
+          "georgia",
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#cc",
+          "tag": "input",
+          "type": "text",
+          "hints": "cc cc card number",
+          "autocomplete": "cc-number",
+          "inputmode": "numeric",
+          "placeholder": "1234 5678 9012 3456",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 342,
+            "w": 610,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 313,
+            "w": 610,
+            "h": 21
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#exp",
+          "tag": "input",
+          "type": "text",
+          "hints": "exp exp expiry",
+          "autocomplete": "cc-exp",
+          "inputmode": "numeric",
+          "placeholder": "MM/YY",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 443,
+            "w": 297,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 414,
+            "w": 297,
+            "h": 21
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#cvc",
+          "tag": "input",
+          "type": "text",
+          "hints": "cvc cvc cvc",
+          "autocomplete": "cc-csc",
+          "inputmode": "numeric",
+          "placeholder": "123",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 462,
+            "y": 443,
+            "w": 297,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 462,
+            "y": 414,
+            "w": 297,
+            "h": 21
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#cname \"Maren Lindqvist\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "cname cname name on card",
+          "autocomplete": "cc-name",
+          "inputmode": "",
+          "placeholder": "As printed on the card",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 573,
+            "w": 610,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 544,
+            "w": 610,
+            "h": 21
+          },
+          "group": 9
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#payBtn \"Pay €101.95\"",
+          "x": 519,
+          "y": 751,
+          "w": 240,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1590
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartBtn \"Cart (5)\"",
+          "x": 292.421875,
+          "y": 16,
+          "w": 81.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.st \"✓ Cart (completed)\"",
+          "x": 16,
+          "y": 112,
+          "w": 83.5,
+          "h": 53.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.st \"✓ Shipping (completed)\"",
+          "x": 107.5,
+          "y": 112,
+          "w": 83.5,
+          "h": 53.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#cc",
+          "x": 33,
+          "y": 349.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#exp",
+          "x": 33,
+          "y": 450.890625,
+          "w": 154,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#cvc",
+          "x": 203,
+          "y": 457.890625,
+          "w": 154,
+          "h": 55,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#cname \"Maren Lindqvist\"",
+          "x": 33,
+          "y": 601.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.btn \"Back to shipping\"",
+          "x": 33,
+          "y": 889.890625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button#payBtn \"Pay €101.95\"",
+          "x": 33,
+          "y": 821.890625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "button#cartBtn \"Cart (5)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.st \"✓ Cart (completed)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.st \"✓ Shipping (completed)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"3 Payment\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1#h3 \"Payment\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"Your card is charged once, when you pres\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Card number\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Expiry\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"Month and year, e.g. 08/28\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"CVC\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"3 digits on the back\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Name on card\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p.demo \"Demo shop: no real payment is made. Use \"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "code \"4242 4242 4242 4242\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "code \"4000 0000 0000 0002\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Back to shipping\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button#payBtn \"Pay €101.95\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "b \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€18.50\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 2\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€29.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€12.90\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.freeship \"Standard shipping is free on orders over\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22
+        ],
+        "families": [
+          "georgia",
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#cc",
+          "tag": "input",
+          "type": "text",
+          "hints": "cc cc card number",
+          "autocomplete": "cc-number",
+          "inputmode": "numeric",
+          "placeholder": "1234 5678 9012 3456",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 349.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 320.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#exp",
+          "tag": "input",
+          "type": "text",
+          "hints": "exp exp expiry",
+          "autocomplete": "cc-exp",
+          "inputmode": "numeric",
+          "placeholder": "MM/YY",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 450.890625,
+            "w": 154,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 421.890625,
+            "w": 154,
+            "h": 21
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#cvc",
+          "tag": "input",
+          "type": "text",
+          "hints": "cvc cvc cvc",
+          "autocomplete": "cc-csc",
+          "inputmode": "numeric",
+          "placeholder": "123",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 203,
+            "y": 457.890625,
+            "w": 154,
+            "h": 55
+          },
+          "labelBox": {
+            "x": 203,
+            "y": 421.890625,
+            "w": 154,
+            "h": 28
+          },
+          "group": 9
+        },
+        {
+          "desc": "input#cname \"Maren Lindqvist\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "cname cname name on card",
+          "autocomplete": "cc-name",
+          "inputmode": "",
+          "placeholder": "As printed on the card",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 601.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 572.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 9
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#payBtn \"Pay €101.95\"",
+          "x": 33,
+          "y": 821.890625,
+          "w": 324,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input#cc",
+      "changed": true
+    },
+    {
+      "desc": "input#exp",
+      "changed": true
+    },
+    {
+      "desc": "input#cvc",
+      "changed": true
+    },
+    {
+      "desc": "input#cname \"Maren Lindqvist\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Back to shipping\"",
+      "changed": true
+    },
+    {
+      "desc": "button#payBtn \"Pay €101.95\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#cartBtn \"Cart (5)\"",
+      "reacted": true,
+      "ms": 2.600000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.st \"✓ Cart (completed)\"",
+      "reacted": true,
+      "ms": 2.6999999284744263,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.st \"✓ Shipping (completed)\"",
+      "reacted": true,
+      "ms": 2.1999999284744263,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Back to shipping\"",
+      "reacted": true,
+      "ms": 2.1999999284744263,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#payBtn \"Pay €101.95\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has a single filled button (Continue to shipping, Continue to payment, Pay €X, Print receipt, or 'Put the sample plants back' in the empty cart); Back, Start a new order and Undo use the outlined .btn.line style, and Remove and Change are text links."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "fresh() preselects delivery:'standard', which is marked '· most chosen', and the country comes from guessCountry() with Germany as the fallback, so every choice starts valid."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each delivery card (.oc) shows its name, arrival dates, a note and its price, or 'Free' when the order passes the threshold, before it is selected."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The shipping form is split into headed Contact, Delivery address and Delivery method sections spaced --s6 apart, with --s4 between fields, and the cart rows are divided by rules."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The shipping and payment steps show an 'In your cart' item list and the Order summary in the aside, and payment adds a 'Delivering to …' recap with a Change link."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "payView() fills 'Name on card' from the shipping name, the country is guessed from navigator.language, and CITY_BY_POSTAL fills in the city from the postal code."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The focusout handlers trim fields and lowercase the email, NL/GB postal codes are uppercased and re-spaced, and the card, expiry, CVC and quantity fields strip non-digits before checking."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Hints sit at the fields before typing: postal code 'e.g. 10115' (changes with country), 'Spaces and dashes are fine.' for the card number, MM/YY plus 'Month and year' for expiry, '3 digits on the back' for CVC, and 'Street and house number' as a label."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "VALID returns a message per field (e.g. 'That's 15 digits, but Visa numbers have 16…', 'Add the house number as well…'), and showErr places it under the input with aria-invalid while the typed value stays in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Quantity changes redraw the line total and summary, Remove turns the row into 'X was removed from your cart' with Undo, and setBusy disables Pay and shows a spinner with 'Processing…'."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart shows a designed .empty block ('Your cart is empty', an explanation, and a 'Put the sample plants back' action), and the continue CTA and mini item list are hidden."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "#steps lists Cart, Shipping, Payment and Done; the current step gets a ring, bold text and aria-current, and finished steps get green check dots and a green underline."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "doneView() shows 'Thank you, X. Your order is placed.', the FW- order number, item and total summary, delivery address, card ending and receipt email, plus Print receipt and Start a new order."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove can be undone with an inline Undo, and 'Start a new order' asks for confirmation naming order FW-… with buttons labelled 'Start new order' and 'Keep this receipt'."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The shipping and payment steps have 'Back to cart' and 'Back to shipping' buttons, finished steps in the stepper are clickable, browser Back works through popstate, and Escape closes the new-order confirm."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Every action is a <button>, delivery uses native radios inside labels, country is a native select, and the quantity inputs have labels and aria-labelled +/- buttons; no control is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It uses a standard cart-plus-sticky-summary layout, a numbered stepper, and user-facing wording such as 'Where should we send your plants?' and 'The payment didn't go through'."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Sizes come from the --s1–--s7, --t1–--t6 and single --r tokens, fields and buttons are 48px, and the postal code and city sit side by side in an aligned .pair grid."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "Copy and the hand-drawn SVG plant thumbnails are specific to Fernwick's products, the free-shipping meter does a real job, and there are no testimonials, stats or emoji; the faint leaf-tinted background serves the requested leafy feel."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All four steps work against in-memory state: the four cart items' quantities and removal update subtotal, shipping, VAT and total; shipping has every requested field plus priced Standard/Express; payment takes card number, expiry, CVC and name; and the done screen shows the order number and summary."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both desktop.png and mobile.png show a finished, aligned layout with no clipping or overlap; the mobile cart rows correctly stack the quantity stepper under the item info."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, complete Fernwick checkout: tolerant inputs with hints and precise inline errors, undoable removal, a busy state on payment, and a strong confirmation screen. The issues are minor: a 'most chosen' label that isn't backed by any data, and an upsell meter nobody asked for. Neither hurts the flow.",
+  "costUsd": 0.3684862,
+  "replCalls": 4
+}

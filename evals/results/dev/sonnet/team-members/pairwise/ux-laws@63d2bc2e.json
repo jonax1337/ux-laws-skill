@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@63d2bc2e",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B lets you undo a role change, gives specific email errors that point to the fix, warns when only one seat is left and uses bigger touch targets on mobile, so admins make fewer mistakes and recover from them faster. A is solid and adds invitation expiry and a disabled form when seats are full, but B's branded layout is calmer and more polished, and it covers every requested flow just as fully.",
+      "costUsd": 0.2978642
+    },
+    {
+      "A": "ux-laws@63d2bc2e",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A makes mistakes easier to recover from: role changes can be undone from the toast, the email is checked when you leave the field, errors appear right under the email field and suggest the fix, and the larger touch targets help on mobile. B is close, with a compact header seat meter, invitation expiry dates and an invite form that locks when seats run out, but its caption under the seat meter wraps awkwardly, its error message sits below the whole form row, there is no undo, and A's seat card with its 'One seat left' warning looks calmer and clearer.",
+      "costUsd": 0.2978042
+    }
+  ]
+}

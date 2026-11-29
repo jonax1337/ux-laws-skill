@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@a3106cc3",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A opens with a colour and size combination that is in stock, shows colour names and per-size sold-out states on both the colour and size pickers, switches to an available size on its own with a message, and puts the running price on the add-to-cart button, so people buy faster and make fewer mistakes than in B, where colour swatches have no visible names and the size must be picked by hand. A's colour-filled gallery and labelled pickers also look more finished, and its mini cart takes the related products, shows a free-shipping progress bar and offers undo, while B's cart only holds the backpack and its related products are dead links (B's checkout confirmation is a nice touch, but it was not asked for).",
+      "costUsd": 0.0574468
+    },
+    {
+      "A": "ux-laws@a3106cc3",
+      "B": "none",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B starts with a size already chosen and shows each colour's name, which colours have the chosen size sold out, and the price on the add button, so buyers can add an item with fewer steps. A makes buyers pick a size first, though it does open the cart after adding. B also looks more finished, with named swatches, labelled thumbnails and description and specs side by side, and it covers the request just as fully, plus related products that can be added to the cart and a free-shipping progress bar.",
+      "costUsd": 0.4774502
+    }
+  ]
+}

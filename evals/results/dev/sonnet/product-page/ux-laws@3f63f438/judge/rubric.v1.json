@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The orange filled `.btn.primary` is used only for 'Add to cart' on the page, 'Checkout' in the drawer and 'Continue shopping' on the order-done view; the related-product 'Add to cart' buttons are outlined `.btn sm`, and the drawer's 'Continue shopping' is a `.linkbtn`."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "`state = {colour:'pine', size:'M'}` preselects an in-stock colour and size, and quantity starts at 1; `pickColour` switches to an available size if the chosen one is sold out."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Colour options show the sizes still available (e.g. 'Glacier – S, M left'), and size options show 'Sold out' with a dashed, struck-through, disabled style, or 'Only 2 left', before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size each sit in a fieldset with a legend, the quantity stepper and line total share a `.qtyrow`, and each lower section has an h2 with a heavy underline and 44px padding between sections."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends repeat the chosen values ('– Pine', '– M (torso 46–50 cm)'), cart rows show 'Pine · Size M · €189.00', and the order-done view lists the order number, items, total and delivery time."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: variant and quantity are entered once and carried into the cart, and the cart quantity is prefilled with the amount already added."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed field is quantity, and `clampQty` uses `parseInt` and falls back to 1 or the maximum instead of rejecting the input."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The quantity field has a hidden cap (`MAXQ = 10`, `max=` set in `updateBuy`) that is never shown at the field; the user only finds out when the value is silently reduced."
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "Typing an out-of-range quantity such as 25 is silently overwritten to 10 by `clampQty` with no message at the field, so the user's input is replaced without saying why."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart sets a status message ('Added 1 × Pine, size M.'), changes the button to 'Added to cart ✓', bumps the badge and opens the drawer; removing shows a 'Removed … Undo' note; checkout swaps straight to the done view, so it can't be submitted twice."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows an icon, 'Your cart is empty', a hint to pick a colour and size or add a suggestion, and a 'Continue shopping' button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow: Checkout goes straight from the cart drawer to the confirmation."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The done view says 'Order placed. Happy trails!' and lists the order number (FJ-xxxxx), items, total and delivery window, with a 'Continue shopping' button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove in the cart takes the item out and shows a note naming it ('Removed Ridge 38 Backpack (Pine · Size M)') with an Undo button that puts it back in its old position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native `<dialog>` opened with `showModal`, so Escape closes it; it also has a 'Close ✕' button, closes on a backdrop click and has 'Continue shopping'."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Colours and sizes are native radios inside labels, thumbnails and steppers are buttons, the in-page nav and rating are anchor links, and every button has a working handler (the breadcrumb is plain text, not a dead link)."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It uses the standard shop product layout (gallery left, buy box right, specs, reviews, related products) with a slide-in mini cart and shopper wording like 'Add to cart', 'Checkout' and 'Sold out'."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All requested parts are present and work with in-memory data: 4 colours, 3 sizes with sold-out combinations, €189, quantity, a mini cart with change, remove and subtotal, description, specs, shipping and returns, 8 sortable reviews and 4 related products."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots show a finished, consistent rugged style with no overlap, clipping or unstyled elements; the colour options wrap cleanly on mobile."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, complete product page: stock-aware variant options, a mini cart with undo for removals and a proper order confirmation. Its main weakness is the quantity field, which silently cuts values down to an unstated maximum instead of showing the limit or explaining the change.",
+  "costUsd": 0.30521159999999997
+}

@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@63d2bc2e",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B puts the invite form right on the page, with a role description under the role picker and specific error messages; it can invite several addresses at once and shows a clear inline error on empty submit, so admins get through the main tasks faster with fewer dead ends than A's dialog flow. A is solid, with its seat meter, expired badges and self-demotion guard, but its Resend/Revoke buttons stack awkwardly on desktop, while B's main flaw is email addresses breaking mid-word on mobile, which is easier to fix.",
+      "costUsd": 0.4353956
+    },
+    {
+      "A": "ux-laws@63d2bc2e",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A keeps the invite form on the page with role hints, accepts several addresses at once and shows a clear inline error when sent empty, and it backs up removing a member, changing a role and revoking an invitation with confirmations or undo, so admins finish tasks faster with fewer mistakes. B looks more polished, with a sidebar, a 15-block seat meter and cleaner mobile cards, and it guards against admins demoting themselves; but the invite form sits behind a dialog and its Resend/Revoke buttons stack awkwardly on desktop, so A is the safer one to ship.",
+      "costUsd": 0.41235999999999995
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the orange filled `.btn` 'Add to cart · 189,00 €' (and 'Checkout' inside the drawer) has the high-emphasis style, while the related-product 'Add to cart' buttons are outlined and quieter."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "`state={color:'pine',size:'M',qty:1}` preselects Pine Green, size M and quantity 1, and all three are valid and in stock."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Size labels show 'Sold out' with hatching and strikethrough, and colour pills show '(M sold out)' with a slashed dot before you click them."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size are separate fieldsets with legends, quantity and add-to-cart share a `.buy` row, and each page section has an uppercase h2 and a double-rule divider with more space between sections than inside them."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends show the chosen values ('– Pine Green', '– Medium (46–50 cm)'), and cart lines name the variant 'Pine Green · Size M'."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, and colour, size and quantity all start with defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The quantity fields use `parseInt`, which ignores surrounding whitespace, and out-of-range values are clamped rather than rejected."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The main quantity field doesn't show its maximum: stock is only counted when 3 or fewer are left ('Only N left'), so for Pine Green M (12 in stock) the limit appears only in the error 'Only 12 available for this combination.'"
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "In the cart, typing '0' or non-numeric text into a line's quantity input silently calls `removeLine(k)` instead of showing an error at the field, and the main quantity field overwrites what was typed with the clamped value."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add-to-cart shows a toast 'Added 1 × Ridge 38 (Pine Green, M)', updates the badge and shows a hint ('1 already in your cart…'), and removals and quantity changes re-render immediately with toasts."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart drawer shows an icon and 'Your cart is empty. The trail is calling – add some gear.'"
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "The request ends at the mini cart; checkout is out of scope and is labelled as a demo stub."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "'Remove', decreasing from 1 and 'Empty cart' all show a toast with an Undo button that restores the line or the whole cart."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native `<dialog>` opened with `showModal()`, so Escape closes it, and it also has a 'Close' button and closes on a backdrop click."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The main nav links (Packs, Tents, Apparel, Footwear, Sale) and the breadcrumb links all point to `href=\"#top\"`, so they are dead links."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard shop product page (gallery left, buy box right, specs, reviews with a rating histogram, related products, slide-in cart drawer) with shopper wording like 'Only 3 left'."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has four colours, three sizes with sold-out combinations in `STOCK`, €189, quantity, an editable and removable mini cart with subtotal, description, specs, shipping and returns, eight reviews and four working related products."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots show a finished, consistently styled rugged layout with no visible overlap or clipping; the mobile capture is too small to check fine detail."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, coherent product page: preselected variants, sold-out states shown on the options themselves, a working mini cart with undo, and good use of the native dialog. The weak points are dead placeholder nav and breadcrumb links, a cart quantity input that silently removes a line on bad input, and a quantity limit that is only revealed through an error.",
+  "costUsd": 0.290656
+}

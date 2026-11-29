@@ -1,0 +1,700 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-GinL4z/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1368
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#printBtn \"Print summary\"",
+          "x": 305,
+          "y": 1242.984375,
+          "w": 163.390625,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#newBtn \"Continue shopping\"",
+          "x": 755,
+          "y": 1242.984375,
+          "w": 220,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "span.secure \"Secure checkout\"",
+            "ratio": 7.937902634640873,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"✓ Cart (completed)\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"✓ Shipping (completed)\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"✓ Payment (completed)\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h1#h4 \"Thank you, Maren. Your order is placed.\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"A confirmation is on its way to maren@ex\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.ordno \"FW-170974\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "b \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Medium · 60 cm in a 17 cm nursery pot · \"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Small · 35 cm in a 12 cm pot · Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€18.50\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Small · 20 cm in a 10 cm pot · Qty 2\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€29.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"18 cm diameter · unglazed · Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€12.90\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total paid\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "h2 \"DELIVERING TO\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "p \"Maren Lindqvist Lindenallee 14 50667 Köl\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"DELIVERY\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "p \"Standard Arrives Wed 2 Dec – Fri 4 Dec\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"PAID WITH\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "p \"Card ending in 4242\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Unpack your plants within 48 hours and g\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#printBtn \"Print summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button#newBtn \"Continue shopping\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22,
+          30
+        ],
+        "families": [
+          "georgia",
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#newBtn \"Continue shopping\"",
+          "x": 755,
+          "y": 1242.984375,
+          "w": 220,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1689
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#printBtn \"Print summary\"",
+          "x": 33,
+          "y": 1588.265625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#newBtn \"Continue shopping\"",
+          "x": 33,
+          "y": 1520.265625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"✓ Cart (completed)\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"✓ Shipping (completed)\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"✓ Payment (completed)\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h1#h4 \"Thank you, Maren. Your order is placed.\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"A confirmation is on its way to maren@ex\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.ordno \"FW-344017\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "b \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Medium · 60 cm in a 17 cm nursery pot · \"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Small · 35 cm in a 12 cm pot · Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€18.50\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Small · 20 cm in a 10 cm pot · Qty 2\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€29.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"18 cm diameter · unglazed · Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€12.90\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total paid\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "h2 \"DELIVERING TO\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "p \"Maren Lindqvist Lindenallee 14 50667 Köl\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"DELIVERY\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "p \"Standard Arrives Wed 2 Dec – Fri 4 Dec\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"PAID WITH\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "p \"Card ending in 4242\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Unpack your plants within 48 hours and g\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#printBtn \"Print summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button#newBtn \"Continue shopping\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22
+        ],
+        "families": [
+          "georgia",
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#newBtn \"Continue shopping\"",
+          "x": 33,
+          "y": 1520.265625,
+          "w": 324,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "button#printBtn \"Print summary\"",
+      "changed": true
+    },
+    {
+      "desc": "button#newBtn \"Continue shopping\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#printBtn \"Print summary\"",
+      "reacted": true,
+      "ms": 0.20000004768371582,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#newBtn \"Continue shopping\"",
+      "reacted": true,
+      "ms": 2.3000000715255737,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

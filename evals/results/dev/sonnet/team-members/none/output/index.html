@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team · Loomly</title>
+<style>
+:root{
+  --bg:#f5f4f0; --card:#fff; --ink:#26302e; --muted:#66716e; --line:#e4e2da;
+  --accent:#3f6b61; --accent-ink:#fff; --accent-soft:#e6efec;
+  --warn:#9a5b13; --warn-soft:#fbf0dc; --danger:#a63d3d; --danger-soft:#f9e8e6;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:32px 20px 64px}
+header.top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:24px}
+h1{font-size:24px;margin:0 0 4px;font-weight:650;letter-spacing:-.01em}
+h2{font-size:16px;margin:0;font-weight:650}
+.sub{color:var(--muted);margin:0}
+.brand{font-size:13px;color:var(--muted);margin-bottom:6px;letter-spacing:.04em;text-transform:uppercase}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:20px}
+.card-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid var(--line)}
+.card-body{padding:16px 20px}
+.seats{min-width:260px;flex:0 1 320px}
+.seats .row{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.bar{height:8px;border-radius:99px;background:#ebe9e2;overflow:hidden;display:flex}
+.bar span{display:block;height:100%}
+.bar .used{background:var(--accent)} .bar .pend{background:#a9c5bd}
+.seats small{display:block;color:var(--muted);margin-top:6px;font-size:13px}
+.seats.full strong{color:var(--warn)}
+label{font-size:13px;font-weight:600;display:block;margin-bottom:4px}
+input,select,button{font:inherit;color:inherit}
+input[type=text],input[type=email],input[type=search],select{
+  height:38px;border:1px solid #cfccc2;border-radius:8px;padding:0 10px;background:#fff;width:100%}
+select{padding-right:6px}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button{cursor:pointer;height:38px;padding:0 14px;border-radius:8px;border:1px solid #cfccc2;background:#fff;font-weight:550}
+button:hover:not(:disabled){background:#f3f2ed}
+button:disabled{opacity:.5;cursor:not-allowed}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+button.primary:hover:not(:disabled){background:#355a51}
+button.danger{background:var(--danger);border-color:var(--danger);color:#fff}
+button.danger:hover:not(:disabled){background:#8f3232}
+button.link{height:auto;padding:4px 8px;border:0;background:none;color:var(--accent);font-size:14px}
+button.link:hover:not(:disabled){background:var(--accent-soft)}
+button.link.bad{color:var(--danger)} button.link.bad:hover:not(:disabled){background:var(--danger-soft)}
+.invite{display:grid;grid-template-columns:1fr 170px auto;gap:12px;align-items:end}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
+.err{color:var(--danger);font-size:13px;margin:6px 0 0;min-height:0}
+.notice{background:var(--warn-soft);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:14px;margin-bottom:12px}
+.tools{width:240px}
+table{width:100%;border-collapse:collapse}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);text-align:left;font-weight:600;padding:10px 20px;border-bottom:1px solid var(--line)}
+td{padding:12px 20px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+td.act,th.act{text-align:right;white-space:nowrap}
+.person{display:flex;align-items:center;gap:12px;min-width:0}
+.avatar{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:650}
+.name{font-weight:600}
+.you{font-size:12px;font-weight:500;color:var(--muted);background:#eeece5;border-radius:99px;padding:1px 8px;margin-left:6px}
+.email{color:var(--muted);font-size:14px;word-break:break-all}
+.role-select{width:120px}
+.badge{display:inline-block;font-size:13px;padding:3px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+.muted{color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#4f9a6b;margin-right:6px}
+.empty{padding:28px 20px;text-align:center;color:var(--muted)}
+dialog{border:0;border-radius:12px;padding:24px;max-width:420px;width:calc(100% - 32px);box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
+dialog::backdrop{background:rgba(30,38,36,.4)}
+dialog h3{margin:0 0 8px;font-size:18px} dialog p{margin:0 0 20px;color:var(--muted)}
+.dlg-actions{display:flex;justify-content:flex-end;gap:8px}
+#toasts{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);display:flex;flex-direction:column;gap:8px;align-items:center;z-index:10;width:calc(100% - 32px);pointer-events:none}
+.toast{background:#26302e;color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.2);animation:in .2s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){.toast{animation:none}}
+@media (max-width:720px){
+  .invite{grid-template-columns:1fr}
+  .tools{width:100%}
+  table,thead,tbody,tr,td{display:block}
+  thead{position:absolute;left:-9999px}
+  tr{padding:14px 20px;border-bottom:1px solid var(--line)}
+  tr:last-child{border-bottom:0}
+  td{padding:3px 0;border:0}
+  td.act{text-align:left;margin-top:6px}
+  td[data-l]::before{content:attr(data-l) ": ";color:var(--muted);font-size:13px}
+  td.person-cell::before{content:none}
+  .role-select{width:140px;display:inline-block}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div>
+      <div class="brand">Loomly · Settings</div>
+      <h1>Team</h1>
+      <p class="sub">Manage who has access to your workspace and what they can do.</p>
+    </div>
+    <div class="seats" id="seats" aria-live="polite"></div>
+  </header>
+
+  <section class="card" aria-labelledby="inv-h">
+    <div class="card-head"><h2 id="inv-h">Invite someone</h2></div>
+    <div class="card-body">
+      <div id="fullNotice" class="notice" hidden>All 15 seats are in use. Remove a member or revoke an invitation to free one up.</div>
+      <form class="invite" id="inviteForm" novalidate>
+        <div>
+          <label for="invEmail">Email address</label>
+          <input type="email" id="invEmail" placeholder="name@company.com" autocomplete="off" aria-describedby="invErr">
+        </div>
+        <div>
+          <label for="invRole">Role</label>
+          <select id="invRole">
+            <option>Admin</option><option selected>Member</option><option>Guest</option>
+          </select>
+        </div>
+        <button class="primary" type="submit" id="invBtn">Send invitation</button>
+      </form>
+      <p class="err" id="invErr" role="alert"></p>
+      <p class="hint" id="roleHint"></p>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mem-h">
+    <div class="card-head">
+      <h2 id="mem-h">Members <span class="muted" id="memCount"></span></h2>
+      <div class="tools"><label for="search" class="sr" style="position:absolute;left:-9999px">Search members</label>
+        <input type="search" id="search" placeholder="Search name or email"></div>
+    </div>
+    <table>
+      <thead><tr><th>Member</th><th>Role</th><th>Last active</th><th class="act"><span style="position:absolute;left:-9999px">Actions</span></th></tr></thead>
+      <tbody id="members"></tbody>
+    </table>
+    <div class="empty" id="noMatch" hidden>No members match your search.</div>
+  </section>
+
+  <section class="card" aria-labelledby="pen-h">
+    <div class="card-head"><h2 id="pen-h">Pending invitations <span class="muted" id="penCount"></span></h2></div>
+    <table id="penTable">
+      <thead><tr><th>Email</th><th>Role</th><th>Sent</th><th class="act"><span style="position:absolute;left:-9999px">Actions</span></th></tr></thead>
+      <tbody id="pending"></tbody>
+    </table>
+    <div class="empty" id="noPending" hidden>No pending invitations.</div>
+  </section>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <h3 id="dlgT"></h3><p id="dlgP"></p>
+  <div class="dlg-actions">
+    <button type="button" id="dlgNo">Cancel</button>
+    <button type="button" class="danger" id="dlgYes"></button>
+  </div>
+</dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var TOTAL = 15, ME = 'm2'; // signed-in user: an Admin
+  var MIN = 60e3, H = 60*MIN, D = 24*H, now = Date.now();
+  var ROLES = ['Owner','Admin','Member','Guest'];
+  var HINTS = {
+    Admin:'Admins can invite people, change roles and remove members.',
+    Member:'Members can create and edit projects, but not manage the team.',
+    Guest:'Guests can view and comment on projects they are added to.'
+  };
+  var members = [
+    {id:'m1',name:'Elena Marchetti',email:'elena@loomly.app',role:'Owner',last:now-2*MIN},
+    {id:'m2',name:'Priya Raman',email:'priya.raman@loomly.app',role:'Admin',last:now-1*MIN},
+    {id:'m3',name:'Tomás Herrera',email:'tomas.herrera@loomly.app',role:'Admin',last:now-3*H},
+    {id:'m4',name:'Hannah Weiss',email:'hannah.weiss@loomly.app',role:'Member',last:now-25*MIN},
+    {id:'m5',name:'Kofi Mensah',email:'kofi.mensah@loomly.app',role:'Member',last:now-5*H},
+    {id:'m6',name:'Sofia Lindqvist',email:'sofia@loomly.app',role:'Member',last:now-1*D-2*H},
+    {id:'m7',name:'Daniel Okafor',email:'daniel.okafor@loomly.app',role:'Member',last:now-2*D},
+    {id:'m8',name:'Mei-Ling Chen',email:'meiling.chen@loomly.app',role:'Member',last:now-4*D},
+    {id:'m9',name:'Lucas Bernard',email:'lucas.bernard@loomly.app',role:'Member',last:now-9*D},
+    {id:'m10',name:'Aisha Khan',email:'aisha.khan@northwind.co',role:'Guest',last:now-6*H},
+    {id:'m11',name:'Oliver Grant',email:'oliver@grantstudio.com',role:'Guest',last:now-12*D},
+    {id:'m12',name:'Nadia Petrova',email:'nadia.petrova@loomly.app',role:'Member',last:now-35*D}
+  ];
+  var pending = [
+    {id:'p1',email:'jamal.wright@loomly.app',role:'Member',sent:now-2*D},
+    {id:'p2',email:'carla@brightside.agency',role:'Guest',sent:now-6*D}
+  ];
+  var nextId = 100, query = '';
+
+  var $ = function(id){return document.getElementById(id)};
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function ago(t){
+    var d = now - t;
+    if (d < 5*MIN) return null;
+    if (d < H) return Math.round(d/MIN)+' min ago';
+    if (d < D) { var h=Math.round(d/H); return h+(h===1?' hour ago':' hours ago'); }
+    var n=Math.floor(d/D);
+    if (n===1) return 'Yesterday';
+    if (n<14) return n+' days ago';
+    if (n<60) return Math.floor(n/7)+' weeks ago';
+    return Math.floor(n/30)+' months ago';
+  }
+  function sentAgo(t){ var a=ago(t); return a===null?'Just now':a; }
+  var PAL = [['#e3ece8','#31574e'],['#efe8dc','#7a5a2b'],['#e5e8f0','#40507a'],['#f0e4e6','#7a3f4a'],['#e8e5ee','#5a4879'],['#e4edf0','#35616f']];
+  function avatar(seed,text){
+    var h=0; for (var i=0;i<seed.length;i++) h=(h*31+seed.charCodeAt(i))>>>0;
+    var c=PAL[h%PAL.length];
+    return '<span class="avatar" aria-hidden="true" style="background:'+c[0]+';color:'+c[1]+'">'+esc(text)+'</span>';
+  }
+  function initials(n){var p=n.split(/\s+/);return (p[0][0]+(p.length>1?p[p.length-1][0]:'')).toUpperCase()}
+  function toast(msg){
+    var t=document.createElement('div');t.className='toast';t.textContent=msg;
+    $('toasts').appendChild(t);setTimeout(function(){t.remove()},3500);
+  }
+  function used(){return members.length+pending.length}
+  function me(){return members.filter(function(m){return m.id===ME})[0]}
+  function canManage(m){ // admins manage everyone except the owner and themselves
+    return me().role!=='Member' && m.role!=='Owner' && m.id!==ME;
+  }
+
+  function renderSeats(){
+    var u=used(), full=u>=TOTAL;
+    var el=$('seats'); el.className='seats'+(full?' full':'');
+    el.innerHTML='<div class="row"><span><strong>'+u+' of '+TOTAL+'</strong> seats used</span><span class="muted">'+(TOTAL-u)+' available</span></div>'+
+      '<div class="bar" role="img" aria-label="'+members.length+' members and '+pending.length+' pending invitations use '+u+' of '+TOTAL+' seats">'+
+      '<span class="used" style="width:'+members.length/TOTAL*100+'%"></span><span class="pend" style="width:'+pending.length/TOTAL*100+'%"></span></div>'+
+      '<small>'+members.length+' members · '+pending.length+' pending (pending invitations hold a seat)</small>';
+    $('fullNotice').hidden=!full;
+    $('invBtn').disabled=full; $('invEmail').disabled=full; $('invRole').disabled=full;
+  }
+
+  function renderMembers(focusId){
+    var q=query.trim().toLowerCase();
+    var list=members.slice().sort(function(a,b){
+      return ROLES.indexOf(a.role)-ROLES.indexOf(b.role)||a.name.localeCompare(b.name);
+    }).filter(function(m){return !q||m.name.toLowerCase().indexOf(q)>-1||m.email.toLowerCase().indexOf(q)>-1});
+    $('memCount').textContent='('+members.length+')';
+    $('noMatch').hidden=list.length>0;
+    $('members').innerHTML=list.map(function(m){
+      var a=ago(m.last);
+      var roleCell = canManage(m)
+        ? '<select class="role-select" data-role="'+m.id+'" aria-label="Role for '+esc(m.name)+'">'+
+          ['Admin','Member','Guest'].map(function(r){return '<option'+(r===m.role?' selected':'')+'>'+r+'</option>'}).join('')+'</select>'
+        : '<span class="badge">'+m.role+'</span>';
+      var act = canManage(m)
+        ? '<button class="link bad" data-remove="'+m.id+'" aria-label="Remove '+esc(m.name)+' from team">Remove</button>' : '';
+      return '<tr><td class="person-cell"><div class="person">'+avatar(m.id,initials(m.name))+
+        '<div><div class="name">'+esc(m.name)+(m.id===ME?'<span class="you">You</span>':'')+'</div><div class="email">'+esc(m.email)+'</div></div></div></td>'+
+        '<td data-l="Role">'+roleCell+'</td>'+
+        '<td data-l="Last active">'+(a===null?'<span class="dot"></span>Active now':'<span class="muted">'+a+'</span>')+'</td>'+
+        '<td class="act">'+act+'</td></tr>';
+    }).join('');
+    if (focusId){var f=document.querySelector('[data-role="'+focusId+'"]');if(f)f.focus()}
+  }
+
+  function renderPending(){
+    $('penCount').textContent='('+pending.length+')';
+    $('penTable').hidden=pending.length===0;
+    $('noPending').hidden=pending.length>0;
+    $('pending').innerHTML=pending.map(function(p){
+      var left=Math.max(1,7-Math.floor((now-p.sent)/D));
+      return '<tr><td class="person-cell"><div class="person">'+avatar(p.email,'@')+'<div><div class="name">'+esc(p.email)+'</div>'+
+        '<div class="email">Expires in '+left+(left===1?' day':' days')+'</div></div></div></td>'+
+        '<td data-l="Role"><span class="badge">'+p.role+'</span></td>'+
+        '<td data-l="Sent"><span class="muted">'+sentAgo(p.sent)+'</span></td>'+
+        '<td class="act"><button class="link" data-resend="'+p.id+'" aria-label="Resend invitation to '+esc(p.email)+'">Resend</button>'+
+        '<button class="link bad" data-revoke="'+p.id+'" aria-label="Revoke invitation to '+esc(p.email)+'">Revoke</button></td></tr>';
+    }).join('');
+  }
+  function renderAll(f){renderSeats();renderMembers(f);renderPending()}
+
+  // confirm dialog
+  var onYes=null;
+  function confirmDlg(title,text,yes,fn,returnFocus){
+    $('dlgT').textContent=title;$('dlgP').textContent=text;$('dlgYes').textContent=yes;onYes=fn;
+    $('dlg').showModal();
+  }
+  $('dlgNo').onclick=function(){onYes=null;$('dlg').close()};
+  $('dlgYes').onclick=function(){var f=onYes;onYes=null;$('dlg').close();if(f)f()};
+
+  // invite
+  function updateHint(){$('roleHint').textContent=HINTS[$('invRole').value]}
+  $('invRole').onchange=updateHint;updateHint();
+  $('invEmail').oninput=function(){$('invErr').textContent=''};
+  $('inviteForm').onsubmit=function(e){
+    e.preventDefault();
+    var email=$('invEmail').value.trim(), lc=email.toLowerCase();
+    var err='';
+    if(!email) err='Enter an email address.';
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) err='That doesn’t look like a valid email address.';
+    else if(members.some(function(m){return m.email.toLowerCase()===lc})) err='This person is already on the team.';
+    else if(pending.some(function(p){return p.email.toLowerCase()===lc})) err='This address already has a pending invitation.';
+    else if(used()>=TOTAL) err='No seats available.';
+    $('invErr').textContent=err;
+    if(err){$('invEmail').focus();return}
+    var role=$('invRole').value;
+    pending.unshift({id:'p'+(nextId++),email:email,role:role,sent:Date.now()});
+    $('invEmail').value='';
+    renderAll();
+    toast('Invitation sent to '+email+' as '+role);
+  };
+
+  // delegated actions
+  document.addEventListener('change',function(e){
+    var id=e.target.getAttribute&&e.target.getAttribute('data-role');
+    if(!id)return;
+    var m=members.filter(function(x){return x.id===id})[0];
+    m.role=e.target.value;
+    renderAll(id);
+    toast(m.name+' is now '+(m.role==='Admin'?'an Admin':'a '+m.role));
+  });
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    var id;
+    if((id=b.getAttribute('data-remove'))){
+      var m=members.filter(function(x){return x.id===id})[0];
+      confirmDlg('Remove '+m.name+'?',m.name+' will lose access immediately and their seat will be freed.','Remove member',function(){
+        members=members.filter(function(x){return x.id!==id});
+        renderAll();toast(m.name+' was removed from the team');
+        $('invEmail').focus({preventScroll:true});
+      });
+    } else if((id=b.getAttribute('data-revoke'))){
+      var p=pending.filter(function(x){return x.id===id})[0];
+      confirmDlg('Revoke invitation?','The invitation sent to '+p.email+' will no longer work and the seat will be freed.','Revoke',function(){
+        pending=pending.filter(function(x){return x.id!==id});
+        renderAll();toast('Invitation to '+p.email+' revoked');
+      });
+    } else if((id=b.getAttribute('data-resend'))){
+      var q=pending.filter(function(x){return x.id===id})[0];
+      q.sent=Date.now();renderPending();
+      var nb=document.querySelector('[data-resend="'+id+'"]');if(nb)nb.focus();
+      toast('Invitation resent to '+q.email);
+    }
+  });
+  $('search').oninput=function(){query=this.value;renderMembers()};
+
+  renderAll();
+})();
+</script>
+</body>
+</html>

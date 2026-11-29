@@ -1,0 +1,62 @@
+{
+  "briefId": "event-signup",
+  "model": "sonnet",
+  "modelIds": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "condition": "ux-laws",
+  "skillFingerprint": "3f63f438",
+  "startedAt": "2026-11-28T14:24:44.322Z",
+  "wallMs": 249675,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 0.3407858,
+  "durationMs": 248679,
+  "numTurns": 8,
+  "usage": {
+    "input_tokens": 14,
+    "cache_creation_input_tokens": 32864,
+    "cache_read_input_tokens": 184818,
+    "output_tokens": 19082,
+    "output_tokens_details": {
+      "thinking_tokens": 3795
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 32864,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 798,
+        "cache_read_input_tokens": 38398,
+        "cache_creation_input_tokens": 430,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 430
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [
+    "ux-laws"
+  ],
+  "auditRuns": 4,
+  "toolCallCount": 6,
+  "outputFiles": [
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

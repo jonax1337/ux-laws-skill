@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "On the form only \"Complete registration\" uses the filled .btn style, with \"Apply\" as .btn.ghost. On the ticket view only \"Print ticket\" is filled, and \"Register another person\" is ghost."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The T-shirt size select opens on the placeholder \"Select a size…\" with no size preselected or recommended, though ticket (Standard checked) and diet (No preference) do have defaults."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket and workshop card shows its name, price and time. A workshop that becomes blocked is dashed, disabled and labelled with the reason (\"Overlaps with “…”. Untick it to pick this one.\")."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each section is its own .panel with a STEP label and a heading, and the 14px grid gaps inside a panel are smaller than the 20px margins between panels."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The \"Your order\" aside lists the ticket, each workshop, the promo discount and a live total next to the form, and the final ticket repeats every choice."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, diet defaults to \"No preference\", and the fields use autocomplete attributes (name, email, organization, organization-title)."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo uses value.trim().toUpperCase(), so \" devdays20 \" works, and the email rule trims the value before testing it."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The constrained choices are explained in advance: the workshop hint says two overlap and states the price and seat limit, the promo field uppercases as you type, and the only format field is a standard email input."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each .err paragraph sits under its own field with a specific fix (for example \"Please enter your company (or \"Freelance\" / your university)\" or the name@company.com example), and the typed values are never cleared."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Applying a promo shows a ✓ or error message in #promo-s, every choice updates the order lines and total right away, and submitting immediately hides the form and shows the ticket, so a second submission is impossible."
+    },
+    "empty-states": {
+      "answer": "n/a",
+      "evidence": "The order summary always contains the chosen ticket, so it can never be empty, and the ticket shows \"Workshops: None\" when no workshop was picked."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-page form; the \"STEP 1–4\" labels are section labels, not a multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The #done view says \"You're in, …! Your registration is confirmed\" and shows a ticket with all details, a barcode and an NDD-XXXX-XXXX booking code, plus Print ticket and Register another person buttons."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "The only removing action is the promo \"Remove\" link, which is undone by entering the code again."
+    },
+    "way-out": {
+      "answer": "n/a",
+      "evidence": "There are no dialogs, drawers or separate steps; everything is on one scrollable page."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets are native radios inside labels, workshops are native checkboxes, size and diet are native selects, and every button has a working handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the usual checkout layout: selectable ticket cards, a details form, add-ons, a promo field with Apply and a sticky order summary with the total and the submit button, all in plain attendee wording."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets at the requested prices, the four text fields, size, diet, three 79 € workshops with the overlap enforced, DEVDAYS20 at 20% off, the live total and a ticket with a booking code are all implemented in in-memory JS."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "Each fieldset legend (\"STEP 1 / Choose your ticket\") breaks through the top border of its panel, so the heading sits on the border line in unbolded default legend style and STEP 1 is jammed against the hero's teal bottom border in both screenshots."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a solid, fully working registration page: clear ticket and workshop cards that enforce the overlap, a live order summary, a forgiving promo field, specific errors at each field and a proper ticket with a booking code at the end. Its weak spots are the fieldset legends, which break through the panel borders and look unfinished, and the T-shirt size, which has no default.",
+  "costUsd": 0.2370282
+}

@@ -1,0 +1,1532 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-GinL4z/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1252
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartBtn \"Cart (5)\"",
+          "x": 1074.421875,
+          "y": 16,
+          "w": 81.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.st \"✓ Cart (completed)\"",
+          "x": 124,
+          "y": 120,
+          "w": 60.65625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input#name",
+          "x": 149,
+          "y": 342,
+          "w": 610,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#email",
+          "x": 149,
+          "y": 443,
+          "w": 610,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#street",
+          "x": 149,
+          "y": 573,
+          "w": 610,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#city",
+          "x": 149,
+          "y": 688.5,
+          "w": 444,
+          "h": 62.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#postal",
+          "x": 609,
+          "y": 674,
+          "w": 150,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "select#country \"Germany Austria Netherlands France Unite\"",
+          "x": 149,
+          "y": 804,
+          "w": 610,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input \"standard\"",
+          "x": 149,
+          "y": 905,
+          "w": 610,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "input \"express\"",
+          "x": 149,
+          "y": 1000,
+          "w": 610,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.btn \"Back to cart\"",
+          "x": 149,
+          "y": 1127,
+          "w": 141.609375,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.btn \"Continue to payment\"",
+          "x": 519,
+          "y": 1127,
+          "w": 240,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "span.secure \"Secure checkout\"",
+            "ratio": 7.937902634640873,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#cartBtn \"Cart (5)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.st \"✓ Cart (completed)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"2 Shipping\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"3 Payment\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#h2 \"Where should we send it?\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"We pack every plant by hand and ship it \"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#email-h \"We send your order confirmation and trac\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Street address\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"City\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Postal code\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#postal-h \"5 digits, e.g. 94103\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Country\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "legend \"Delivery option\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"StandardMost popular\"",
+            "ratio": 10.845854746513739,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.tag \"Most popular\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "small \"Arrives Wed 2 Dec – Fri 4 Dec\"",
+            "ratio": 5.324893552018104,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.pr \"Free\"",
+            "ratio": 10.845854746513739,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "b \"Express\"",
+            "ratio": 13.327154714304955,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "small \"Arrives Mon 30 Nov – Tue 1 Dec\"",
+            "ratio": 6.543115490990799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.pr \"€9.90\"",
+            "ratio": 13.327154714304955,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Back to cart\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Continue to payment\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "b \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€18.50\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 2\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€29.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€12.90\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.freeship \"Standard shipping is free on orders over\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22,
+          30
+        ],
+        "families": [
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "e.g. Maren Lindqvist",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 342,
+            "w": 610,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 313,
+            "w": 610,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "you@example.com",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 443,
+            "w": 610,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 414,
+            "w": 610,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#street",
+          "tag": "input",
+          "type": "text",
+          "hints": "street street street address",
+          "autocomplete": "street-address",
+          "inputmode": "",
+          "placeholder": "e.g. Lindenallee 14",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 573,
+            "w": 610,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 544,
+            "w": 610,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#city",
+          "tag": "input",
+          "type": "text",
+          "hints": "city city city",
+          "autocomplete": "address-level2",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 688.5,
+            "w": 444,
+            "h": 62.5
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 645,
+            "w": 444,
+            "h": 35.5
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#postal",
+          "tag": "input",
+          "type": "text",
+          "hints": "postal postal postal code",
+          "autocomplete": "postal-code",
+          "inputmode": "text",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 609,
+            "y": 674,
+            "w": 150,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 609,
+            "y": 645,
+            "w": 150,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "select#country \"Germany Austria Netherlands France Unite\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "country country country",
+          "autocomplete": "country",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 149,
+            "y": 804,
+            "w": 610,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 775,
+            "w": 610,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"standard\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "delivery standardmost popular arrives wed 2 dec – fri 4 dec free",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 166,
+            "y": 933.5,
+            "w": 22,
+            "h": 22
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 905,
+            "w": 610,
+            "h": 79
+          },
+          "group": 7
+        },
+        {
+          "desc": "input \"express\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "delivery express arrives mon 30 nov – tue 1 dec €9.90",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 166,
+            "y": 1028.5,
+            "w": 22,
+            "h": 22
+          },
+          "labelBox": {
+            "x": 149,
+            "y": 1000,
+            "w": 610,
+            "h": 79
+          },
+          "group": 7
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button.btn \"Continue to payment\"",
+          "x": 519,
+          "y": 1127,
+          "w": 240,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 2017
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartBtn \"Cart (5)\"",
+          "x": 292.421875,
+          "y": 16,
+          "w": 81.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.st \"✓ Cart (completed)\"",
+          "x": 16,
+          "y": 112,
+          "w": 83.5,
+          "h": 53.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input#name",
+          "x": 33,
+          "y": 349.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#email",
+          "x": 33,
+          "y": 450.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#street",
+          "x": 33,
+          "y": 601.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#city",
+          "x": 33,
+          "y": 702.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#postal",
+          "x": 33,
+          "y": 795.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "select#country \"Germany Austria Netherlands France Unite\"",
+          "x": 33,
+          "y": 925.890625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input \"standard\"",
+          "x": 33,
+          "y": 1026.890625,
+          "w": 324,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "input \"express\"",
+          "x": 33,
+          "y": 1121.890625,
+          "w": 324,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.btn \"Back to cart\"",
+          "x": 33,
+          "y": 1316.890625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.btn \"Continue to payment\"",
+          "x": 33,
+          "y": 1248.890625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "button#cartBtn \"Cart (5)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"✓\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button.st \"✓ Cart (completed)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"2 Shipping\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"3 Payment\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1#h2 \"Where should we send it?\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"We pack every plant by hand and ship it \"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#email-h \"We send your order confirmation and trac\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Street address\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"City\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Postal code\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#postal-h \"5 digits, e.g. 94103\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Country\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "legend \"Delivery option\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"StandardMost popular\"",
+            "ratio": 10.845854746513739,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.tag \"Most popular\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "small \"Arrives Wed 2 Dec – Fri 4 Dec\"",
+            "ratio": 5.324893552018104,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.pr \"Free\"",
+            "ratio": 10.845854746513739,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "b \"Express\"",
+            "ratio": 13.327154714304955,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "small \"Arrives Mon 30 Nov – Tue 1 Dec\"",
+            "ratio": 6.543115490990799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.pr \"€9.90\"",
+            "ratio": 13.327154714304955,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Back to cart\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Continue to payment\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "b \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€34.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€18.50\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 2\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€29.00\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span \"Qty 1\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"€12.90\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.freeship \"Standard shipping is free on orders over\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22
+        ],
+        "families": [
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "e.g. Maren Lindqvist",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 349.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 320.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "you@example.com",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 450.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 421.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#street",
+          "tag": "input",
+          "type": "text",
+          "hints": "street street street address",
+          "autocomplete": "street-address",
+          "inputmode": "",
+          "placeholder": "e.g. Lindenallee 14",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 601.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 572.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#city",
+          "tag": "input",
+          "type": "text",
+          "hints": "city city city",
+          "autocomplete": "address-level2",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 702.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 673.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input#postal",
+          "tag": "input",
+          "type": "text",
+          "hints": "postal postal postal code",
+          "autocomplete": "postal-code",
+          "inputmode": "text",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 795.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 766.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "select#country \"Germany Austria Netherlands France Unite\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "country country country",
+          "autocomplete": "country",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 925.890625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 896.890625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 6
+        },
+        {
+          "desc": "input \"standard\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "delivery standardmost popular arrives wed 2 dec – fri 4 dec free",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 50,
+            "y": 1055.390625,
+            "w": 22,
+            "h": 22
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1026.890625,
+            "w": 324,
+            "h": 79
+          },
+          "group": 7
+        },
+        {
+          "desc": "input \"express\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "delivery express arrives mon 30 nov – tue 1 dec €9.90",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 50,
+            "y": 1150.390625,
+            "w": 22,
+            "h": 22
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1121.890625,
+            "w": 324,
+            "h": 79
+          },
+          "group": 7
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button.btn \"Continue to payment\"",
+          "x": 33,
+          "y": 1248.890625,
+          "w": 324,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input#name",
+      "changed": true
+    },
+    {
+      "desc": "input#email",
+      "changed": true
+    },
+    {
+      "desc": "input#street",
+      "changed": true
+    },
+    {
+      "desc": "input#city",
+      "changed": true
+    },
+    {
+      "desc": "input#postal",
+      "changed": true
+    },
+    {
+      "desc": "select#country \"Germany Austria Netherlands France Unite\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"standard\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Back to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Continue to payment\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#cartBtn \"Cart (5)\"",
+      "reacted": true,
+      "ms": 1.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.st \"✓ Cart (completed)\"",
+      "reacted": true,
+      "ms": 2.700000047683716,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Back to cart\"",
+      "reacted": true,
+      "ms": 1.9000000953674316,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Continue to payment\"",
+      "reacted": true,
+      "ms": 1.899999976158142,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

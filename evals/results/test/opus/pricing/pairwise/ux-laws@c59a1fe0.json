@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "Both pages work fully: the monthly/yearly switch, the Most popular Team card, the comparison table, validated signup and a welcome screen naming the plan and billing period. B is ahead because its mobile comparison stacks into readable per-feature cards while A's table is cut to only the Starter column on mobile, and B's signup page shows a plan summary with an in-place plan picker and also lists the billed price per plan in the comparison header.",
+      "costUsd": 0.27740339999999997,
+      "replCalls": 6
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "On mobile, A turns the comparison table into stacked rows that name each plan, while B's table scrolls sideways and only the Starter column shows. A's signup page also has a plan summary where you can change the plan and billing period, clear inline errors, and a detailed welcome screen. B looks a bit more polished on desktop, with its nav bar and FAQ accordion, but A is cleaner and more confident across screen sizes and covers the request more fully, including a price for each plan in the comparison table that follows the monthly/yearly switch.",
+      "costUsd": 0.39397079999999995,
+      "replCalls": 6
+    }
+  ]
+}

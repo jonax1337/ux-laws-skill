@@ -1,0 +1,1667 @@
+{
+  "url": "file:///<repo>/evals/results/test/sonnet/checkout/ux-laws@c59a1fe0/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1077
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartBtn \"Cart (5)\"",
+          "x": 1074.421875,
+          "y": 16,
+          "w": 81.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 538,
+          "y": 339,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input#q-monstera \"Quantity of Monstera deliciosa\"",
+          "x": 582,
+          "y": 339,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 626,
+          "y": 339,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+          "x": 454.015625,
+          "y": 413,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 538,
+          "y": 516,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#q-snake \"Quantity of Snake plant ‘Laurentii’\"",
+          "x": 582,
+          "y": 516,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 626,
+          "y": 516,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+          "x": 454.015625,
+          "y": 590,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 538,
+          "y": 693,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input#q-pilea \"Quantity of Chinese money plant\"",
+          "x": 582,
+          "y": 693,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 626,
+          "y": 693,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button.linkbtn \"Remove Chinese money plant\"",
+          "x": 454.015625,
+          "y": 767,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 538,
+          "y": 870,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input#q-pot \"Quantity of Terracotta pot with saucer\"",
+          "x": 582,
+          "y": 870,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 626,
+          "y": 870,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "button.linkbtn \"Remove Terracotta pot with saucer\"",
+          "x": 454.015625,
+          "y": 944,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.btn \"Continue to shipping\"",
+          "x": 841,
+          "y": 504.78125,
+          "w": 290,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "span.secure \"Secure checkout\"",
+            "ratio": 7.937902634640873,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#cartBtn \"Cart (5)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"1\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"1 Cart\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"2 Shipping\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"3 Payment\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#h1 \"Your cart\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "p#cartLead \"5 items · change quantities or remove wh\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"Medium · 60 cm in a 17 cm nursery pot\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€34.00 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-monstera \"Max 6 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€34.00\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"Small · 35 cm in a 12 cm pot\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€18.50 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-snake \"Max 10 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€18.50\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"Small · 20 cm in a 10 cm pot\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€14.50 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-pilea \"Max 10 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€29.00\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Chinese money plant\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"18 cm diameter · unglazed\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€12.90 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-pot \"Max 10 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€12.90\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Terracotta pot with saucer\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.freeship \"Standard shipping is free on orders over\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Continue to shipping\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22,
+          30
+        ],
+        "families": [
+          "arial",
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q-monstera \"Quantity of Monstera deliciosa\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-monstera quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 582,
+            "y": 339,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 537,
+            "y": 313,
+            "w": 134,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#q-snake \"Quantity of Snake plant ‘Laurentii’\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-snake quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 582,
+            "y": 516,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 537,
+            "y": 490,
+            "w": 134,
+            "h": 21
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#q-pilea \"Quantity of Chinese money plant\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-pilea quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 582,
+            "y": 693,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 537,
+            "y": 667,
+            "w": 134,
+            "h": 21
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#q-pot \"Quantity of Terracotta pot with saucer\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-pot quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 582,
+            "y": 870,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 537,
+            "y": 844,
+            "w": 134,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button.btn \"Continue to shipping\"",
+          "x": 841,
+          "y": 504.78125,
+          "w": 290,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1795
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartBtn \"Cart (5)\"",
+          "x": 292.421875,
+          "y": 16,
+          "w": 81.578125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 34,
+          "y": 436.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input#q-monstera \"Quantity of Monstera deliciosa\"",
+          "x": 78,
+          "y": 436.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 122,
+          "y": 436.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+          "x": 290.015625,
+          "y": 510.390625,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 34,
+          "y": 689.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#q-snake \"Quantity of Snake plant ‘Laurentii’\"",
+          "x": 78,
+          "y": 689.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 122,
+          "y": 689.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+          "x": 290.015625,
+          "y": 763.390625,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 34,
+          "y": 942.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input#q-pilea \"Quantity of Chinese money plant\"",
+          "x": 78,
+          "y": 942.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 122,
+          "y": 942.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button.linkbtn \"Remove Chinese money plant\"",
+          "x": 290.015625,
+          "y": 1016.390625,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 34,
+          "y": 1210.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input#q-pot \"Quantity of Terracotta pot with saucer\"",
+          "x": 78,
+          "y": 1210.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 122,
+          "y": 1210.390625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "button.linkbtn \"Remove Terracotta pot with saucer\"",
+          "x": 290.015625,
+          "y": 1284.390625,
+          "w": 66.984375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.btn \"Continue to shipping\"",
+          "x": 33,
+          "y": 1694.171875,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.brand \"Fernwick\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "button#cartBtn \"Cart (5)\"",
+            "ratio": 8.926438252185182,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"1\"",
+            "ratio": 4.90527366648411,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"1 Cart\"",
+            "ratio": 11.833345922168984,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"2 Shipping\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"3 Payment\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"4 Done\"",
+            "ratio": 5.809713376441034,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1#h1 \"Your cart\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p#cartLead \"5 items · change quantities or remove wh\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Monstera deliciosa\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"Medium · 60 cm in a 17 cm nursery pot\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€34.00 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-monstera \"Max 6 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€34.00\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Snake plant ‘Laurentii’\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"Small · 35 cm in a 12 cm pot\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€18.50 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-snake \"Max 10 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€18.50\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Chinese money plant\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"Small · 20 cm in a 10 cm pot\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€14.50 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-pilea \"Max 10 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€29.00\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Chinese money plant\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.iname \"Terracotta pot with saucer\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "div.imeta \"18 cm diameter · unglazed\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.imeta \"€12.90 each\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 10.053287076792934,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "span#qh-pot \"Max 10 per order\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line \"€12.90\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.linkbtn \"Remove Terracotta pot with saucer\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 9.883430544929164,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€94.40\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"Free\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 6.432565489146194,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dd \"€7.55\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt.grand \"Total\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "dd.grand \"€101.95\"",
+            "ratio": 13.10198415445799,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.freeship \"Standard shipping is free on orders over\"",
+            "ratio": 8.181528142902362,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Continue to shipping\"",
+            "ratio": 7.642740439162645,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          16,
+          18,
+          22
+        ],
+        "families": [
+          "arial",
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#q-monstera \"Quantity of Monstera deliciosa\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-monstera quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 78,
+            "y": 436.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 410.390625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#q-snake \"Quantity of Snake plant ‘Laurentii’\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-snake quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 78,
+            "y": 689.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 663.390625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#q-pilea \"Quantity of Chinese money plant\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-pilea quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 78,
+            "y": 942.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 916.390625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#q-pot \"Quantity of Terracotta pot with saucer\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-pot quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 78,
+            "y": 1210.390625,
+            "w": 44,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 1184.390625,
+            "w": 324,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button.btn \"Continue to shipping\"",
+          "x": 33,
+          "y": 1694.171875,
+          "w": 324,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "button#cartBtn \"Cart (5)\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-monstera \"Quantity of Monstera deliciosa\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-snake \"Quantity of Snake plant ‘Laurentii’\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-pilea \"Quantity of Chinese money plant\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.linkbtn \"Remove Chinese money plant\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#q-pot \"Quantity of Terracotta pot with saucer\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.linkbtn \"Remove Terracotta pot with saucer\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Continue to shipping\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#cartBtn \"Cart (5)\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"−\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"+\"",
+      "reacted": true,
+      "ms": 1.100000023841858,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+      "reacted": true,
+      "ms": 2.200000047683716,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+      "reacted": true,
+      "ms": 2.299999952316284,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.linkbtn \"Remove Chinese money plant\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.linkbtn \"Remove Terracotta pot with saucer\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Continue to shipping\"",
+      "reacted": true,
+      "ms": 13.099999904632568,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [
+    {
+      "desc": "button.linkbtn \"Remove Monstera deliciosa\"",
+      "guarded": true
+    },
+    {
+      "desc": "button.linkbtn \"Remove Snake plant ‘Laurentii’\"",
+      "guarded": true
+    },
+    {
+      "desc": "button.linkbtn \"Remove Chinese money plant\"",
+      "guarded": true
+    }
+  ],
+  "reducedMotion": []
+}

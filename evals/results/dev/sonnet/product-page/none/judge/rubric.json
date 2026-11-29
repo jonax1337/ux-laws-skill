@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The orange filled `.btn` \"Add to cart · 189,00 €\" is the only high-emphasis control on the page, the related-product \"Add to cart\" buttons are outlined `.rel button`, and the drawer has a single filled \"Checkout\" button."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "`state={color:'pine',size:'M',qty:1}` preselects Pine Green, size M (an in-stock combination) and quantity 1, and both legends show the current choice."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Size tiles show \"Sold out\" with a hatched, struck-through style, and colour pills show \"(M sold out)\" with a slash on the dot (e.g. Ember Orange) before they are clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size each sit in a fieldset with an uppercase legend, quantity and add-to-cart share the `.buy` row, and every section (Description, Specifications, Shipping & returns, Customer reviews, You might also need) has its own h2 and a double-rule separator."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends show the chosen \"– Pine Green\" and \"– Medium (46–50 cm)\", and each cart line shows the variant \"Pine Green · Size M\"; remove labels and toasts name the specific item."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, and colour, size and quantity all start with defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed field is quantity, and `parseInt` accepts surrounding whitespace, while out-of-range values are clamped rather than rejected outright."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "For Pine Green M (12 in stock) the stock line only says \"In stock – ready to ship\", so the maximum quantity first appears in the error \"Only 12 available for this combination.\""
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "The qty change handler replaces what was typed (e.g. \"0\" or \"abc\" becomes 1 and an over-limit value becomes the maximum) instead of leaving the input in place, and in the cart an invalid quantity silently removes the line through `removeLine`."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart shows the toast \"Added 1 × Ridge 38 (Pine Green, M)\" and updates the badge and the in-cart hint, cart changes re-render line totals and the subtotal, and the in-memory submit is instant, with the button disabled once the stock limit is reached."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart drawer shows a cart icon and the text \"Your cart is empty. The trail is calling – add some gear.\""
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "Checkout was not requested and only shows a demo toast, so there is no completion flow to end."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "The Undo button for \"Remove\" and \"Empty cart\" lives in `#toast`, outside the modal `dialog.drawer` opened with `showModal()`, so it sits inert under the backdrop and cannot be clicked while the cart is open."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart drawer is a native modal dialog with a \"Close\" button and backdrop-click close, and Escape closes it natively."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The main nav links (Packs, Tents, Apparel, Footwear, Sale) and the breadcrumb links all point to `#top` and lead nowhere, and \"Checkout\" only shows a \"not connected\" toast."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the standard e-commerce product page (gallery with thumbnails on the left, title, price, variants and buy row on the right, then details, reviews with a distribution and sorting, and related products), plus a cart drawer from the header."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The CSS uses many one-off font sizes (.7, .74, .75, .78, .8, .82, .84, .85, .86, .88, .9, .92, .94rem), and prices mix formats: \"€189\" in the header but \"189,00 €\" in the button and cards."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is product-specific (AirFrame panel, torso ranges, Kungsleden and Besseggen reviews, a Bergen warehouse), and the colour placeholders are drawn pack illustrations that change with colour and view."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Four colours, three sizes with sold-out combinations, €189, quantity, a mini cart with editable quantities, removal and subtotal, description, specs, shipping/returns, 8 rated reviews and 4 related products are all present and working."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both the desktop and the mobile captures show a finished, aligned layout with no overlap, clipping or unstyled elements; the mobile header wraps the logo cleanly and the grids collapse to one column."
+    }
+  },
+  "overall": 7,
+  "summary": "This is a polished, convincingly outdoorsy product page with clear variant states, sensible defaults and a working mini cart with undo. However, the Undo in the toast can't be reached while the modal cart is open, quantity errors overwrite what was typed, the nav and breadcrumb links are dead, and type sizes and price formats are inconsistent.",
+  "costUsd": 0.3185156
+}

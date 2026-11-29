@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orders · Harbor &amp; Co Admin</title>
+<style>
+:root{
+  --bg:#f4f5f7; --surface:#fff; --line:#e1e4e8; --line-strong:#c9ced6;
+  --text:#1c2430; --muted:#566070; --accent:#1f5f8b; --accent-hover:#174a6d; --accent-soft:#e7f0f7;
+  --danger:#b4232a; --danger-soft:#fbeaea;
+  --ok:#1d6b3a; --ok-soft:#e5f3ea; --warn:#8a5a00; --warn-soft:#fdf2dc; --grey-soft:#eceef1;
+  --info:#24548a; --info-soft:#e6eef8;
+  --r:6px; --fs-xs:12px; --fs-s:13px; --fs-m:14px; --fs-l:16px; --fs-xl:20px;
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono: ui-monospace,"Cascadia Mono","Consolas",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-size:var(--fs-m);line-height:1.4}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* app shell */
+.top{display:flex;align-items:center;gap:16px;height:48px;padding:0 20px;background:#14202c;color:#fff}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;color:#fff;text-decoration:none}
+.brand svg{flex:none}
+.brand small{font-weight:400;color:#b9c4cf;font-size:var(--fs-s)}
+.top nav{display:flex;gap:4px;margin-left:16px}
+.top nav span{padding:6px 10px;border-radius:var(--r);color:#c9d3dc;font-size:var(--fs-s)}
+.top nav span[aria-current]{background:#253545;color:#fff}
+.top .who{margin-left:auto;font-size:var(--fs-s);color:#c9d3dc}
+main{max-width:1440px;margin:0 auto;padding:20px}
+.head{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+h1{font-size:var(--fs-xl);margin:0}
+.head p{margin:2px 0 0;color:var(--muted);font-size:var(--fs-s)}
+.head .stats{margin-left:auto;display:flex;gap:20px;font-size:var(--fs-s);color:var(--muted)}
+.head .stats b{display:block;color:var(--text);font-size:var(--fs-l)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:0 12px;border:1px solid var(--line-strong);border-radius:var(--r);background:var(--surface);cursor:pointer;font-size:var(--fs-s);font-weight:500;white-space:nowrap}
+.btn:hover{background:#f0f2f5}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{background:var(--accent-hover)}
+.btn.danger{background:var(--danger);border-color:var(--danger);color:#fff}
+.btn.danger:hover{background:#951c22}
+.btn.danger-outline{color:var(--danger);border-color:#e3b4b6}
+.btn.danger-outline:hover{background:var(--danger-soft)}
+.btn[aria-busy="true"]{opacity:.7;cursor:progress}
+.link{background:none;border:0;padding:4px 6px;min-height:28px;border-radius:4px;cursor:pointer;color:var(--accent);font-size:var(--fs-s);font-weight:500}
+.link:hover{background:var(--accent-soft);text-decoration:underline}
+.link.del{color:var(--danger)}
+.link.del:hover{background:var(--danger-soft)}
+
+/* panel + toolbar */
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;padding:12px 14px;border-bottom:1px solid var(--line)}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-size:var(--fs-xs);font-weight:600;color:var(--muted)}
+.field input,.field select{height:32px;border:1px solid var(--line-strong);border-radius:var(--r);padding:0 8px;background:#fff;font-size:var(--fs-s)}
+.field.search{flex:1 1 260px;min-width:200px}
+.field.search .wrap{position:relative}
+.field.search input{width:100%;padding-left:30px}
+.field.search svg{position:absolute;left:9px;top:9px;color:var(--muted)}
+.range{display:flex;gap:8px;align-items:flex-end}
+.range span{color:var(--muted);font-size:var(--fs-s)}
+.range-err{color:var(--danger);font-size:var(--fs-xs);margin-top:2px}
+.toolbar .btn{align-self:flex-end}
+
+.bulk{display:none;align-items:center;gap:10px;padding:8px 14px;background:var(--accent-soft);border-bottom:1px solid #c7dbea;font-size:var(--fs-s);flex-wrap:wrap}
+.bulk.on{display:flex}
+.bulk strong{margin-right:6px}
+.bulk .sep{flex:1}
+
+/* table */
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:var(--fs-s)}
+thead th{position:sticky;top:0;background:#f8f9fb;text-align:left;font-weight:600;color:var(--muted);font-size:var(--fs-xs);border-bottom:1px solid var(--line);padding:0 8px;height:36px;white-space:nowrap}
+th.num,td.num{text-align:right}
+th .sort{display:inline-flex;align-items:center;gap:4px;border:0;background:none;padding:4px 2px;min-height:28px;cursor:pointer;font:inherit;color:inherit;font-weight:600;text-transform:none}
+th .sort:hover{color:var(--text)}
+th .sort .ind{width:10px;display:inline-block;color:var(--accent)}
+th[aria-sort="none"] .ind{color:var(--muted)}
+tbody td{padding:0 8px;height:42px;border-bottom:1px solid #eef0f3;white-space:nowrap}
+#rows tr{cursor:pointer}
+#rows tr:hover td{background:#f7f9fc}
+tbody tr.sel td{background:#eef5fb}
+tbody tr.flash td{animation:flash 1.2s ease-out}
+@keyframes flash{from{background:#fff6cc}to{background:transparent}}
+@media (prefers-reduced-motion:reduce){tbody tr.flash td{animation:none}}
+.cb{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;cursor:pointer}
+.cb input{width:16px;height:16px;margin:0;cursor:pointer;accent-color:var(--accent)}
+td.ck,th.ck{width:40px;padding:0 4px 0 10px}
+.ord{font-family:var(--mono);font-weight:600;color:var(--accent);background:none;border:0;padding:4px 0;min-height:28px;cursor:pointer;font-size:var(--fs-s)}
+.ord:hover{text-decoration:underline}
+.cust{font-weight:500}
+.cust{max-width:190px;overflow:hidden;text-overflow:ellipsis}
+.email{color:var(--muted);max-width:210px;overflow:hidden;text-overflow:ellipsis}
+.muted{color:var(--muted)}
+.tabnum{font-variant-numeric:tabular-nums}
+.acts{display:grid;grid-template-columns:46px 100px 58px 54px;gap:2px;justify-content:end;justify-items:start}
+.acts .ph{display:block}
+
+.badge{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border-radius:10px;font-size:var(--fs-xs);font-weight:600}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.b-paid{background:var(--ok-soft);color:var(--ok)}
+.b-pending{background:var(--warn-soft);color:var(--warn)}
+.b-refunded{background:var(--grey-soft);color:#4a5360}
+.b-unfulfilled{background:var(--warn-soft);color:var(--warn)}
+.b-shipped{background:var(--info-soft);color:var(--info)}
+.b-delivered{background:var(--ok-soft);color:var(--ok)}
+.b-cancelled{background:var(--grey-soft);color:#4a5360}
+.b-cancelled::before,.b-refunded::before{background:transparent;border:1.5px solid currentColor;width:4px;height:4px}
+
+.empty{padding:48px 20px;text-align:center}
+.empty h2{font-size:var(--fs-l);margin:0 0 4px}
+.empty p{color:var(--muted);margin:0 0 14px}
+
+.pager{display:flex;align-items:center;gap:12px;padding:10px 14px;font-size:var(--fs-s);flex-wrap:wrap}
+.pager .info{color:var(--muted)}
+.pager .pages{margin-left:auto;display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.pager .pg{min-width:32px;padding:0 8px}
+.pager .pg[aria-current="page"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.pager .size{display:flex;align-items:center;gap:6px}
+.pager .size select{height:32px;border:1px solid var(--line-strong);border-radius:var(--r);padding:0 6px;background:#fff;font-size:var(--fs-s)}
+
+/* dialog */
+dialog{border:0;border-radius:8px;padding:0;box-shadow:0 12px 40px rgba(16,24,40,.25);max-width:calc(100vw - 24px);color:var(--text)}
+dialog::backdrop{background:rgba(20,32,44,.45)}
+.dlg{width:440px;max-width:100%;padding:20px}
+.dlg h2{font-size:var(--fs-l);margin:0 0 8px}
+.dlg p{margin:0 0 6px;color:var(--text)}
+.dlg .note{color:var(--muted);font-size:var(--fs-s)}
+.dlg .foot{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+.detail{width:720px;max-width:100%}
+.detail header{display:flex;align-items:flex-start;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.detail header h2{margin:0;font-size:var(--fs-l);font-family:var(--mono)}
+.detail header .sub{color:var(--muted);font-size:var(--fs-s);margin-top:2px}
+.detail header .x{margin-left:auto;width:32px;height:32px;border:0;background:none;border-radius:var(--r);cursor:pointer;font-size:20px;line-height:1;color:var(--muted)}
+.detail header .x:hover{background:var(--grey-soft)}
+.detail .body{padding:16px 20px;display:grid;grid-template-columns:1fr 220px;gap:20px;max-height:62vh;overflow:auto}
+.detail h3{font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
+.detail section+section{margin-top:18px}
+.items{width:100%;border-collapse:collapse;font-size:var(--fs-s)}
+.items td{padding:7px 0;border-bottom:1px solid #eef0f3;white-space:normal}
+.items td.num{white-space:nowrap;padding-left:12px}
+.items tfoot td{border:0;padding:4px 0}
+.items tfoot tr.grand td{font-weight:700;padding-top:8px;border-top:1px solid var(--line)}
+.kv{font-size:var(--fs-s);line-height:1.5}
+.kv .badges{display:flex;flex-wrap:wrap;gap:6px}
+.timeline{list-style:none;margin:0;padding:0;font-size:var(--fs-s)}
+.timeline li{padding:0 0 10px 14px;border-left:2px solid var(--line);position:relative}
+.timeline li::before{content:"";position:absolute;left:-5px;top:4px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.timeline time{display:block;color:var(--muted);font-size:var(--fs-xs)}
+.detail footer{display:flex;gap:8px;padding:12px 20px;border-top:1px solid var(--line);background:#f8f9fb;border-radius:0 0 8px 8px}
+.detail footer .spacer{flex:1}
+
+/* toast */
+.toasts{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);display:flex;flex-direction:column;gap:8px;z-index:50;width:max-content;max-width:calc(100vw - 24px)}
+.toast{display:flex;align-items:center;gap:14px;background:#14202c;color:#fff;padding:10px 12px 10px 16px;border-radius:var(--r);font-size:var(--fs-s);box-shadow:0 6px 20px rgba(0,0,0,.2)}
+.toast button{background:none;border:1px solid #5d6e80;color:#fff;border-radius:4px;min-height:28px;padding:0 10px;cursor:pointer;font-weight:600}
+.toast button:hover{background:#253545}
+
+@media (max-width:900px){
+  .top nav{display:none}
+  .head .stats{margin-left:0;width:100%}
+  .detail .body{grid-template-columns:1fr}
+}
+@media (max-width:640px), (pointer:coarse){
+  main{padding:12px}
+  .btn,.field input,.field select,.pager .size select{min-height:44px;height:44px}
+  .link,.ord,th .sort{min-height:44px;padding-left:10px;padding-right:10px}
+  .cb{width:44px;height:44px}
+  .pager .pg{min-width:44px}
+  .pager .pages{margin-left:0}
+  .brand{min-height:44px}
+  .range .field{flex:1;min-width:0}
+  .field.dates{min-width:0}
+  tbody td{height:52px}
+  .toast button,.detail header .x{min-height:44px;min-width:44px}
+  .top .who{display:none}
+  .field.search{flex-basis:100%}
+  .range input{width:100%;min-width:0}
+  .range{width:100%}
+  .field.dates{flex:1 1 100%}
+  .detail footer{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" aria-label="Harbor &amp; Co Admin home">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#9fc3dd" stroke-width="2" d="M12 3v15M8 6h8M5 13a7 7 0 0 0 14 0M3 13h4M17 13h4"/></svg>
+    Harbor &amp; Co <small>Admin</small>
+  </a>
+  <nav aria-label="Sections">
+    <span>Dashboard</span><span aria-current="page">Orders</span><span>Products</span><span>Customers</span>
+  </nav>
+  <span class="who">Signed in as Store Ops</span>
+</header>
+
+<main>
+  <div class="head">
+    <div>
+      <h1>Orders</h1>
+      <p>Search, filter and act on customer orders. Click a row to see its details.</p>
+    </div>
+    <div class="stats" aria-live="polite" id="stats"></div>
+  </div>
+
+  <div class="panel">
+    <form class="toolbar" id="filters" role="search" onsubmit="return false">
+      <div class="field search">
+        <label for="q">Search</label>
+        <div class="wrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4"/></svg>
+          <input id="q" type="search" placeholder="e.g. HC-10432, Maya, @gmail.com" autocomplete="off">
+        </div>
+      </div>
+      <div class="field">
+        <label for="fPay">Payment</label>
+        <select id="fPay"><option value="">All payments</option><option value="paid">Paid</option><option value="pending">Pending</option><option value="refunded">Refunded</option></select>
+      </div>
+      <div class="field">
+        <label for="fFul">Fulfillment</label>
+        <select id="fFul"><option value="">All fulfillment</option><option value="unfulfilled">Unfulfilled</option><option value="shipped">Shipped</option><option value="delivered">Delivered</option><option value="cancelled">Cancelled</option></select>
+      </div>
+      <div class="field dates">
+        <div class="range">
+          <div class="field"><label for="dFrom">Ordered from</label><input id="dFrom" type="date" aria-describedby="dErr"></div>
+          <div class="field"><label for="dTo">Ordered to</label><input id="dTo" type="date" aria-describedby="dErr"></div>
+        </div>
+        <div class="range-err" id="dErr" role="alert"></div>
+      </div>
+      <button type="button" class="btn" id="clear">Clear filters</button>
+    </form>
+
+    <div class="bulk" id="bulk" role="region" aria-label="Bulk actions">
+      <strong id="bulkCount">0 selected</strong>
+      <button type="button" class="link" id="selAll" hidden></button>
+      <button type="button" class="btn" id="bShip">Mark shipped</button>
+      <button type="button" class="btn" id="bExport">Export selected (CSV)</button>
+      <span class="sep"></span>
+      <button type="button" class="link" id="bClear">Clear selection</button>
+      <button type="button" class="btn danger-outline" id="bDelete">Delete selected</button>
+    </div>
+
+    <div class="tablewrap">
+      <table id="tbl" aria-describedby="pinfo">
+        <thead><tr>
+          <th class="ck" scope="col"><label class="cb"><input type="checkbox" id="ckAll" aria-label="Select all orders on this page"></label></th>
+          <th scope="col" data-k="id" aria-sort="none"><button class="sort" type="button">Order<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" data-k="name" aria-sort="none"><button class="sort" type="button">Customer<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" data-k="email" aria-sort="none"><button class="sort" type="button">Email<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" data-k="date" aria-sort="descending"><button class="sort" type="button">Date<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" class="num" data-k="count" aria-sort="none"><button class="sort" type="button">Items<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" class="num" data-k="total" aria-sort="none"><button class="sort" type="button">Total<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" data-k="pay" aria-sort="none"><button class="sort" type="button">Payment<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" data-k="ful" aria-sort="none"><button class="sort" type="button">Fulfillment<span class="ind" aria-hidden="true"></span></button></th>
+          <th scope="col" class="num"><span class="sr">Actions</span></th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <div class="empty" id="empty" hidden>
+      <h2 id="emptyTitle">No orders match these filters</h2>
+      <p id="emptyText">Try a different search term or widen the date range.</p>
+      <button type="button" class="btn" id="emptyClear">Clear filters</button>
+    </div>
+    <div class="pager">
+      <span class="info" id="pinfo" aria-live="polite"></span>
+      <div class="size"><label for="psize">Rows per page</label>
+        <select id="psize"><option>10</option><option selected>15</option><option>25</option><option>50</option></select></div>
+      <nav class="pages" id="pages" aria-label="Pagination"></nav>
+    </div>
+  </div>
+</main>
+
+<dialog id="dConfirm" aria-labelledby="cTitle">
+  <form method="dialog" class="dlg">
+    <h2 id="cTitle"></h2>
+    <p id="cText"></p>
+    <p class="note" id="cNote"></p>
+    <div class="foot">
+      <button class="btn" value="cancel" id="cCancel" autofocus></button>
+      <button class="btn danger" value="ok" id="cOk"></button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dDetail" aria-labelledby="dTitle"><div class="detail" id="detail"></div></dialog>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script>
+(() => {
+"use strict";
+// ---------- deterministic fake data ----------
+let seed = 20261128;
+const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296;
+const pick = a => a[Math.floor(rnd() * a.length)];
+const first = ["Maya","Liam","Sofia","Noah","Ava","Ethan","Isla","Lucas","Chloe","Mateo","Hannah","Oliver","Priya","Daniel","Grace","Samuel","Elena","Theo","Amara","Jonah","Zoe","Felix","Leah","Marcus","Nora","Rafael","Ines","Caleb","Yuki","Owen","Freya","Diego","Aisha","Henry","Clara","Tomás","Lena","Kofi","Mira","Arjun"];
+const last = ["Thompson","Okafor","Lindqvist","Nakamura","Rossi","Fitzgerald","Moreau","Patel","Hughes","Kowalski","Brennan","Alvarez","Schmidt","Haddad","Whitaker","O'Connell","Delacroix","Mensah","Sørensen","Castillo","Abernathy-Wells","Chen","Ivanova","Murphy","Bauer"];
+const domains = ["gmail.com","outlook.com","icloud.com","yahoo.com","proton.me","hey.com","fastmail.com"];
+const products = [
+  ["Linen Duvet Cover, Queen · Sand",129],["Stoneware Dinner Plate Set (4)",64],["Hand-thrown Ceramic Mug · Fog",22],["Waffle Knit Bath Towel",34],
+  ["Oak Serving Board, Large",58],["Wool Throw Blanket · Harbor Blue",98],["Beeswax Taper Candles (6)",18],["Rattan Storage Basket",46],
+  ["Cast Iron Dutch Oven, 5.5 qt",149],["Washed Cotton Pillowcases (2)",39],["Glass Carafe with Cup",28],["Jute Doormat 60×90",42],
+  ["Brass Table Lamp",189],["Linen Napkins (4) · Olive",32],["Marble Mortar & Pestle",36],["Terracotta Planter, Medium",27],
+  ["Enamel Kettle · Cream",74],["Cotton Bath Mat",29],["Walnut Salad Servers",24],["Recycled Glass Tumblers (6)",44]
+];
+const streets = ["Maple Ave","Harbor Rd","Elm St","Quay Lane","Birch Way","Mill St","Ocean Dr","Linden Ct"];
+const cities = [["Portland","ME","04101"],["Seattle","WA","98101"],["Austin","TX","73301"],["Boston","MA","02108"],["Denver","CO","80202"],["Savannah","GA","31401"],["Madison","WI","53703"],["San Diego","CA","92101"]];
+const carriers = ["UPS","USPS","FedEx"];
+const TODAY = new Date(2026,10,28,17,0);
+const DAY = 864e5;
+
+function makeOrder(i){
+  const fn = pick(first), ln = pick(last);
+  const name = (i === 17) ? "Alexandria Montgomery-Vanderbilt" : fn + " " + ln;
+  const handle = (fn + "." + ln).toLowerCase().normalize("NFD").replace(/[^a-z.]/g,"");
+  const email = (i === 17) ? "alexandria.montgomery-vanderbilt@fastmail.com" : (rnd() < .5 ? handle : handle.replace(".","") + Math.floor(rnd()*90+10)) + "@" + pick(domains);
+  const date = new Date(TODAY - Math.floor(rnd()*95*DAY) - Math.floor(rnd()*DAY*.6));
+  const lines = []; const n = 1 + Math.floor(rnd()*rnd()*5);
+  const used = new Set();
+  for (let k=0;k<n;k++){ let p; do p = pick(products); while(used.has(p[0])); used.add(p[0]); lines.push({name:p[0], price:p[1], qty: rnd()<.8?1:2+Math.floor(rnd()*2)}); }
+  const sub = lines.reduce((s,l)=>s+l.price*l.qty,0);
+  const ship = sub >= 150 ? 0 : 9.95;
+  const tax = Math.round(sub*0.0725*100)/100;
+  const age = (TODAY - date)/DAY;
+  let pay, ful, r = rnd();
+  if (age < 3) { pay = r<.35?"pending":"paid"; ful = pay==="paid" && r>.7 ? "shipped":"unfulfilled"; }
+  else if (age < 10) { pay = r<.12?"pending":r<.18?"refunded":"paid"; ful = pay==="refunded"?"cancelled":pay==="pending"?"unfulfilled":r<.45?"unfulfilled":r<.8?"shipped":"delivered"; }
+  else { pay = r<.06?"pending":r<.16?"refunded":"paid"; ful = pay==="refunded"?(r<.1?"cancelled":"delivered"):pay==="pending"?(r<.03?"cancelled":"unfulfilled"):r<.25?"shipped":"delivered"; }
+  const c = pick(cities);
+  const o = { id: "HC-" + (10380 + i), name, email, date, lines, sub, ship, tax, total: Math.round((sub+ship+tax)*100)/100,
+    count: lines.reduce((s,l)=>s+l.qty,0), pay, ful,
+    address: [name, (100+Math.floor(rnd()*8800)) + " " + pick(streets), c[0] + ", " + c[1] + " " + c[2]],
+    carrier: pick(carriers), tracking: "", events: [] };
+  o.events.push({t: date, msg: "Order placed"});
+  if (pay !== "pending") o.events.push({t: new Date(+date + 6e4*3), msg: "Payment captured · Visa ending " + (1000+Math.floor(rnd()*9000))});
+  if (ful === "shipped" || ful === "delivered") { o.tracking = trackingNo(); o.events.push({t:new Date(+date + DAY*(1+rnd())), msg:"Shipped via " + o.carrier + " · " + o.tracking}); }
+  if (ful === "delivered") o.events.push({t:new Date(+date + DAY*(4+rnd()*3)), msg:"Delivered"});
+  if (pay === "refunded") o.events.push({t:new Date(+date + DAY*(ful==="cancelled"?1:12)), msg:"Refunded " + money(o.total)});
+  if (ful === "cancelled") o.events.push({t:new Date(+date + DAY*1.01), msg:"Order cancelled"});
+  return o;
+}
+function trackingNo(){ let s="1Z"; for(let i=0;i<14;i++) s += "0123456789ABCDEFGHJKLMNPRSTUVWXY"[Math.floor(rnd()*32)]; return s; }
+const fmtMoney = new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"});
+const money = v => fmtMoney.format(v);
+const fmtDate = new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric"});
+const fmtDT = new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"});
+const iso = d => d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+
+let orders = Array.from({length:62}, (_,i) => makeOrder(i));
+
+// ---------- state ----------
+const st = { q:"", pay:"", ful:"", from:"", to:"", sortK:"date", sortDir:-1, page:1, size:15, sel:new Set() };
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const label = s => s[0].toUpperCase() + s.slice(1);
+const badge = s => '<span class="badge b-' + s + '">' + label(s) + '</span>';
+const canShip = o => o.pay === "paid" && o.ful === "unfulfilled";
+const canRefund = o => o.pay === "paid";
+
+function filtered(){
+  const q = st.q.trim().toLowerCase().replace(/^#/,"");
+  const from = st.from ? new Date(st.from + "T00:00") : null;
+  const to = st.to ? new Date(st.to + "T23:59:59") : null;
+  return orders.filter(o =>
+    (!q || o.id.toLowerCase().includes(q) || o.id.slice(3).includes(q) || o.name.toLowerCase().includes(q) || o.email.toLowerCase().includes(q)) &&
+    (!st.pay || o.pay === st.pay) && (!st.ful || o.ful === st.ful) &&
+    (!from || o.date >= from) && (!to || o.date <= to));
+}
+function sorted(list){
+  const k = st.sortK, d = st.sortDir;
+  return list.slice().sort((a,b) => {
+    let x = a[k], y = b[k];
+    if (x instanceof Date) { x = +x; y = +y; }
+    if (typeof x === "string") return x.localeCompare(y) * d || (b.date - a.date);
+    return (x - y) * d || (b.date - a.date);
+  });
+}
+
+// ---------- render ----------
+let lastList = [];
+function render(){
+  const all = sorted(filtered());
+  lastList = all;
+  const pages = Math.max(1, Math.ceil(all.length / st.size));
+  if (st.page > pages) st.page = pages;
+  const start = (st.page - 1) * st.size;
+  const view = all.slice(start, start + st.size);
+
+  $("#rows").innerHTML = view.map(o => {
+    const sel = st.sel.has(o.id);
+    return '<tr data-id="' + o.id + '"' + (sel ? ' class="sel"' : '') + '>' +
+      '<td class="ck"><label class="cb"><input type="checkbox" data-act="sel"' + (sel?" checked":"") + ' aria-label="Select order ' + o.id + '"></label></td>' +
+      '<td><button type="button" class="ord" data-act="view">' + o.id + '</button></td>' +
+      '<td class="cust" title="' + esc(o.name) + '">' + esc(o.name) + '</td>' +
+      '<td class="email" title="' + esc(o.email) + '">' + esc(o.email) + '</td>' +
+      '<td class="tabnum"><time datetime="' + o.date.toISOString() + '" title="' + fmtDT.format(o.date) + '">' + fmtDate.format(o.date) + '</time></td>' +
+      '<td class="num tabnum">' + o.count + '</td>' +
+      '<td class="num tabnum">' + money(o.total) + '</td>' +
+      '<td>' + badge(o.pay) + '</td>' +
+      '<td>' + badge(o.ful) + '</td>' +
+      '<td class="num"><div class="acts">' +
+        '<button type="button" class="link" data-act="view" aria-label="View details of ' + o.id + '">View</button>' +
+        (canShip(o) ? '<button type="button" class="link" data-act="ship" aria-label="Mark ' + o.id + ' as shipped">Mark shipped</button>' : '<span class="ph"></span>') +
+        (canRefund(o) ? '<button type="button" class="link" data-act="refund" aria-label="Refund ' + o.id + '">Refund</button>' : '<span class="ph"></span>') +
+        '<button type="button" class="link del" data-act="delete" aria-label="Delete ' + o.id + '">Delete</button>' +
+      '</div></td></tr>';
+  }).join("");
+
+  const none = all.length === 0;
+  $("#tbl").hidden = none; $("#empty").hidden = !none;
+  if (none) {
+    const noData = orders.length === 0;
+    $("#emptyTitle").textContent = noData ? "No orders yet" : "No orders match these filters";
+    $("#emptyText").textContent = noData ? "New orders from the shop will appear here as soon as they are placed." : "Try a different search term or widen the date range.";
+    $("#emptyClear").hidden = noData;
+  }
+
+  // header sort indicators
+  document.querySelectorAll("thead th[data-k]").forEach(th => {
+    const on = th.dataset.k === st.sortK;
+    th.setAttribute("aria-sort", on ? (st.sortDir > 0 ? "ascending" : "descending") : "none");
+    th.querySelector(".ind").textContent = on ? (st.sortDir > 0 ? "▲" : "▼") : "↕";
+  });
+
+  // header checkbox
+  const ids = view.map(o => o.id), selOnPage = ids.filter(id => st.sel.has(id)).length;
+  const ck = $("#ckAll"); ck.checked = ids.length > 0 && selOnPage === ids.length; ck.indeterminate = selOnPage > 0 && selOnPage < ids.length;
+
+  // pager
+  $("#pinfo").textContent = none ? "0 orders" : "Showing " + (start+1) + "–" + (start+view.length) + " of " + all.length + " orders" + (all.length !== orders.length ? " (filtered from " + orders.length + ")" : "");
+  let ph = '<button type="button" class="btn pg" data-pg="' + (st.page-1) + '"' + (st.page===1?' disabled':'') + ' aria-label="Previous page">‹ Prev</button>';
+  for (let p=1;p<=pages;p++){
+    if (pages > 7 && p !== 1 && p !== pages && Math.abs(p - st.page) > 1) { if (p === 2 || p === pages-1) ph += '<span class="muted" aria-hidden="true">…</span>'; continue; }
+    ph += '<button type="button" class="btn pg" data-pg="' + p + '"' + (p===st.page?' aria-current="page"':'') + ' aria-label="Page ' + p + '">' + p + '</button>';
+  }
+  ph += '<button type="button" class="btn pg" data-pg="' + (st.page+1) + '"' + (st.page===pages?' disabled':'') + ' aria-label="Next page">Next ›</button>';
+  $("#pages").innerHTML = ph;
+
+  renderBulk(all);
+  renderStats();
+}
+function renderBulk(all){
+  // drop selections for orders that no longer exist
+  for (const id of st.sel) if (!orders.some(o => o.id === id)) st.sel.delete(id);
+  const n = st.sel.size;
+  $("#bulk").classList.toggle("on", n > 0);
+  $("#bulkCount").textContent = n + (n === 1 ? " order selected" : " orders selected");
+  const sa = $("#selAll");
+  const notSel = all.filter(o => !st.sel.has(o.id)).length;
+  if (n > 0 && notSel > 0) { sa.hidden = false; sa.textContent = "Select all " + all.length + " matching orders"; }
+  else sa.hidden = true;
+}
+function renderStats(){
+  const unf = orders.filter(canShip).length, pend = orders.filter(o=>o.pay==="pending").length;
+  const rev = orders.filter(o=>o.pay==="paid" && (TODAY-o.date) < 30*DAY).reduce((s,o)=>s+o.total,0);
+  $("#stats").innerHTML = '<div><b>' + unf + '</b>ready to ship</div><div><b>' + pend + '</b>awaiting payment</div><div><b>' + money(rev) + '</b>paid, last 30 days</div>';
+}
+
+// ---------- toasts ----------
+function toast(msg, undo){
+  const t = document.createElement("div"); t.className = "toast"; t.setAttribute("role","status");
+  const s = document.createElement("span"); s.textContent = msg; t.appendChild(s);
+  if (undo) { const b = document.createElement("button"); b.type="button"; b.textContent = "Undo"; b.onclick = () => { undo(); t.remove(); }; t.appendChild(b); }
+  $("#toasts").appendChild(t);
+  setTimeout(() => t.remove(), undo ? 8000 : 4500);
+}
+function flash(ids){ requestAnimationFrame(() => ids.forEach(id => { const tr = document.querySelector('tr[data-id="' + id + '"]'); if (tr) tr.classList.add("flash"); })); }
+
+// ---------- confirm dialog ----------
+function confirmDlg({title, text, note, ok, cancel}){
+  return new Promise(res => {
+    const d = $("#dConfirm");
+    $("#cTitle").textContent = title; $("#cText").textContent = text; $("#cNote").textContent = note || "";
+    $("#cOk").textContent = ok; $("#cCancel").textContent = cancel;
+    d.returnValue = "";
+    d.addEventListener("close", () => res(d.returnValue === "ok"), {once:true});
+    d.showModal(); $("#cCancel").focus();
+  });
+}
+
+// ---------- actions ----------
+const byId = id => orders.find(o => o.id === id);
+function ship(o){
+  o.ful = "shipped"; o.tracking = trackingNo();
+  o.events.push({t:new Date(), msg:"Marked as shipped via " + o.carrier + " · " + o.tracking});
+}
+function shipOne(id){
+  const o = byId(id); if (!o || !canShip(o)) return;
+  const snap = {ful:o.ful, tracking:o.tracking, ev:o.events.length};
+  ship(o); render(); flash([id]); refreshDetail(id);
+  toast(id + " marked as shipped. The customer gets a tracking email.", () => { Object.assign(o,{ful:snap.ful,tracking:snap.tracking}); o.events.length = snap.ev; render(); refreshDetail(id); toast("Shipping of " + id + " undone."); });
+}
+async function refundOne(id){
+  const o = byId(id); if (!o || !canRefund(o)) return;
+  const ok = await confirmDlg({title:"Refund " + money(o.total) + " for " + id + "?",
+    text: o.name + " will get " + money(o.total) + " back on the original payment method within 5–10 business days.",
+    note: (o.ful === "unfulfilled" ? "The order has not shipped yet, so it will also be cancelled. " : "") + "A refund cannot be reversed.",
+    ok:"Refund " + money(o.total), cancel:"Keep order"});
+  if (!ok) return;
+  o.pay = "refunded"; o.events.push({t:new Date(), msg:"Refunded " + money(o.total)});
+  if (o.ful === "unfulfilled") { o.ful = "cancelled"; o.events.push({t:new Date(), msg:"Order cancelled"}); }
+  render(); flash([id]); refreshDetail(id);
+  toast("Refunded " + money(o.total) + " for " + id + ".");
+}
+function removeOrders(ids){
+  const removed = [];
+  orders = orders.filter((o, idx) => { if (ids.includes(o.id)) { removed.push([idx, o]); return false; } return true; });
+  ids.forEach(id => st.sel.delete(id));
+  if ($("#dDetail").open && ids.includes(detailId)) $("#dDetail").close();
+  render();
+  const label = removed.length === 1 ? "Order " + removed[0][1].id + " deleted." : removed.length + " orders deleted.";
+  toast(label, () => { removed.forEach(([idx,o]) => orders.splice(idx, 0, o)); render(); flash(removed.map(r=>r[1].id)); toast(removed.length === 1 ? "Order restored." : removed.length + " orders restored."); });
+}
+async function deleteOne(id){
+  const o = byId(id); if (!o) return;
+  removeOrders([id]);
+}
+
+// ---------- bulk ----------
+$("#bShip").onclick = () => {
+  const sel = [...st.sel].map(byId).filter(Boolean);
+  const ok = sel.filter(canShip), skip = sel.length - ok.length;
+  if (!ok.length) { toast("None of the selected orders can be shipped: they are unpaid, already shipped, or cancelled."); return; }
+  const snaps = ok.map(o => ({o, ful:o.ful, tracking:o.tracking, ev:o.events.length}));
+  ok.forEach(ship); render(); flash(ok.map(o=>o.id));
+  toast(ok.length + (ok.length===1?" order":" orders") + " marked as shipped" + (skip ? "; " + skip + " skipped (unpaid, already shipped or cancelled)." : "."),
+    () => { snaps.forEach(s => { s.o.ful = s.ful; s.o.tracking = s.tracking; s.o.events.length = s.ev; }); render(); toast("Shipping undone for " + ok.length + " orders."); });
+};
+$("#bExport").onclick = () => {
+  const sel = orders.filter(o => st.sel.has(o.id));
+  const q = v => '"' + String(v).replace(/"/g,'""') + '"';
+  const rows = [["Order","Customer","Email","Date","Items","Subtotal","Shipping","Tax","Total","Payment","Fulfillment","Tracking"]]
+    .concat(sel.map(o => [o.id,o.name,o.email,iso(o.date),o.count,o.sub.toFixed(2),o.ship.toFixed(2),o.tax.toFixed(2),o.total.toFixed(2),o.pay,o.ful,o.tracking]));
+  const blob = new Blob([rows.map(r => r.map(q).join(",")).join("\r\n")], {type:"text/csv"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "harbor-orders-" + iso(new Date()) + ".csv";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  toast("Exported " + sel.length + (sel.length===1?" order":" orders") + " to " + a.download + ".");
+};
+$("#bDelete").onclick = () => removeOrders([...st.sel]);
+$("#bClear").onclick = () => { st.sel.clear(); render(); };
+$("#selAll").onclick = () => { lastList.forEach(o => st.sel.add(o.id)); render(); };
+
+// ---------- table events ----------
+$("#rows").addEventListener("click", e => {
+  const tr = e.target.closest("tr"); if (!tr) return;
+  const id = tr.dataset.id;
+  const act = e.target.closest("[data-act]")?.dataset.act;
+  if (act === "sel") { e.target.checked ? st.sel.add(id) : st.sel.delete(id); render(); return; }
+  if (e.target.closest("label.cb")) return;
+  if (act === "ship") return shipOne(id);
+  if (act === "refund") return refundOne(id);
+  if (act === "delete") return deleteOne(id);
+  if (window.getSelection().toString()) return; // allow copying text from rows
+  openDetail(id, e.target.closest("button") || tr.querySelector(".ord"));
+});
+$("#ckAll").onchange = e => {
+  const start = (st.page - 1) * st.size;
+  lastList.slice(start, start + st.size).forEach(o => e.target.checked ? st.sel.add(o.id) : st.sel.delete(o.id));
+  render();
+};
+document.querySelectorAll("thead th[data-k] .sort").forEach(b => b.onclick = () => {
+  const k = b.closest("th").dataset.k;
+  if (st.sortK === k) st.sortDir *= -1; else { st.sortK = k; st.sortDir = (k === "date" || k === "total" || k === "count") ? -1 : 1; }
+  st.page = 1; render();
+});
+$("#pages").addEventListener("click", e => { const b = e.target.closest("[data-pg]"); if (!b || b.disabled) return; st.page = +b.dataset.pg; render(); $("#pinfo").scrollIntoView({block:"nearest"}); });
+$("#psize").onchange = e => { st.size = +e.target.value; st.page = 1; render(); };
+
+// ---------- filters ----------
+let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { st.q = e.target.value; st.page = 1; render(); }, 120); });
+$("#fPay").onchange = e => { st.pay = e.target.value; st.page = 1; render(); };
+$("#fFul").onchange = e => { st.ful = e.target.value; st.page = 1; render(); };
+function dates(){
+  const f = $("#dFrom").value, t = $("#dTo").value, err = $("#dErr");
+  if (f && t && f > t) { err.textContent = "“From” date is after “to” date. Pick a start date on or before " + fmtDate.format(new Date(t + "T00:00")) + ".";
+    $("#dFrom").setAttribute("aria-invalid","true"); return; }
+  err.textContent = ""; $("#dFrom").removeAttribute("aria-invalid");
+  $("#dTo").min = f || ""; $("#dFrom").max = t || iso(TODAY);
+  st.from = f; st.to = t; st.page = 1; render();
+}
+$("#dFrom").max = $("#dTo").max = iso(TODAY);
+$("#dFrom").onchange = dates; $("#dTo").onchange = dates;
+function clearFilters(){
+  $("#filters").reset(); Object.assign(st, {q:"",pay:"",ful:"",from:"",to:"",page:1});
+  $("#dErr").textContent = ""; $("#dFrom").removeAttribute("aria-invalid"); $("#dTo").min = "";
+  render(); $("#q").focus();
+}
+$("#clear").onclick = clearFilters; $("#emptyClear").onclick = clearFilters;
+document.addEventListener("keydown", e => { if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName) && !document.querySelector("dialog[open]")) { e.preventDefault(); $("#q").focus(); } });
+
+// ---------- detail dialog ----------
+let detailId = null, detailReturn = null;
+function openDetail(id, from){ detailId = id; detailReturn = from; refreshDetail(id, true); }
+function refreshDetail(id, open){
+  const d = $("#dDetail"); if (!open && (!d.open || id !== detailId)) return;
+  const o = byId(id); if (!o) return;
+  $("#detail").innerHTML =
+    '<header><div><h2 id="dTitle">' + o.id + '</h2><div class="sub">Placed ' + fmtDT.format(o.date) + ' · ' + o.count + (o.count===1?' item':' items') + '</div></div>' +
+    '<button type="button" class="x" data-d="close" aria-label="Close details">×</button></header>' +
+    '<div class="body"><div>' +
+      '<section><h3>Items</h3><table class="items"><tbody>' +
+        o.lines.map(l => '<tr><td>' + esc(l.name) + ' <span class="muted">× ' + l.qty + '</span></td><td class="num tabnum">' + money(l.price*l.qty) + '</td></tr>').join("") +
+      '</tbody><tfoot><tr><td class="muted">Subtotal</td><td class="num tabnum">' + money(o.sub) + '</td></tr>' +
+      '<tr><td class="muted">Shipping' + (o.ship===0?' (free over $150)':'') + '</td><td class="num tabnum">' + money(o.ship) + '</td></tr>' +
+      '<tr><td class="muted">Sales tax</td><td class="num tabnum">' + money(o.tax) + '</td></tr>' +
+      '<tr class="grand"><td>Total</td><td class="num tabnum">' + money(o.total) + '</td></tr></tfoot></table></section>' +
+      '<section><h3>History</h3><ol class="timeline">' + o.events.slice().reverse().map(ev => '<li>' + esc(ev.msg) + '<time>' + fmtDT.format(ev.t) + '</time></li>').join("") + '</ol></section>' +
+    '</div><div class="kv">' +
+      '<section><h3>Status</h3><div class="badges">' + badge(o.pay) + badge(o.ful) + '</div>' + (o.tracking ? '<div class="muted" style="margin-top:6px">' + o.carrier + ' · <span style="font-family:var(--mono)">' + o.tracking + '</span></div>' : '') + '</section>' +
+      '<section><h3>Customer</h3>' + esc(o.name) + '<br><span class="muted" style="word-break:break-all">' + esc(o.email) + '</span></section>' +
+      '<section><h3>Ship to</h3>' + o.address.map(esc).join("<br>") + '</section>' +
+    '</div></div>' +
+    '<footer>' +
+      '<button type="button" class="btn danger-outline" data-d="delete">Delete order</button><span class="spacer"></span>' +
+      (canRefund(o) ? '<button type="button" class="btn" data-d="refund">Refund ' + money(o.total) + '</button>' : '') +
+      (canShip(o) ? '<button type="button" class="btn primary" data-d="ship">Mark as shipped</button>' : '') +
+      '<button type="button" class="btn" data-d="close">Close</button>' +
+    '</footer>';
+  if (open) { d.showModal(); (d.querySelector('[data-d="ship"]') || d.querySelector('.x')).focus(); }
+}
+$("#dDetail").addEventListener("click", e => {
+  if (e.target === $("#dDetail")) return $("#dDetail").close(); // backdrop
+  const a = e.target.closest("[data-d]")?.dataset.d; if (!a) return;
+  if (a === "close") $("#dDetail").close();
+  if (a === "ship") shipOne(detailId);
+  if (a === "refund") refundOne(detailId);
+  if (a === "delete") removeOrders([detailId]);
+});
+$("#dDetail").addEventListener("close", () => { const r = detailReturn; detailReturn = null;
+  const sameRow = r && document.contains(r) ? r : document.querySelector('tr[data-id="' + detailId + '"] .ord');
+  (sameRow || $("#q")).focus(); });
+
+render();
+})();
+</script>
+</body>
+</html>

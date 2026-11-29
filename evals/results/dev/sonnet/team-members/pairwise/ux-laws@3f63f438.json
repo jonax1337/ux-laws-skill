@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@3f63f438",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B lets people undo a role change or a revoked invitation, explains why the Owner row and your own row can't be edited, adds a role filter next to search, gives more specific error messages, and shows a 'Sending…' state while an invitation goes out, so admins make fewer mistakes and recover from them faster. Both pages cover the request and look calm, but B's top bar, seat-usage card and clearer section layout feel more finished on desktop and mobile, while A's one advantage (disabling the invite form when all seats are taken) does not make up the difference.",
+      "costUsd": 0.2844276
+    },
+    {
+      "A": "ux-laws@3f63f438",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A makes mistakes cheap to fix: it has Undo for role changes and revoked invitations, a role filter as well as search, a description under each role in the invite form, and error messages that say how to fix the problem. It also explains why the Owner and your own row can't be edited, while B gives no undo for role changes and puts its role hint far from the Role field. B looks slightly more refined, with card headers, role badges, an 'Active now' indicator and pending invitations laid out as a table, but A covers the request more fully and is the safer one to ship.",
+      "costUsd": 0.2878348
+    }
+  ]
+}

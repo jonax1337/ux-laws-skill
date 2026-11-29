@@ -1,0 +1,108 @@
+{
+  "briefId": "checkout",
+  "model": "sonnet",
+  "modelIds": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "condition": "ux-laws",
+  "skillFingerprint": "c59a1fe0",
+  "startedAt": "2026-11-28T16:33:34.090Z",
+  "wallMs": 537462,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 0.5710497000000001,
+  "durationMs": 536051,
+  "numTurns": 11,
+  "usage": {
+    "input_tokens": 20,
+    "cache_creation_input_tokens": 56394,
+    "cache_read_input_tokens": 410537,
+    "output_tokens": 30438,
+    "output_tokens_details": {
+      "thinking_tokens": 6866
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 56394,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 598,
+        "cache_read_input_tokens": 60854,
+        "cache_creation_input_tokens": 3256,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3256
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [
+    "ux-laws"
+  ],
+  "auditRuns": 15,
+  "codeMode": true,
+  "replCalls": 9,
+  "toolCallCount": 43,
+  "outputFiles": [
+    "a1\\audit.json",
+    "a1\\desktop.png",
+    "a1\\measurements.json",
+    "a1\\mobile.png",
+    "a2\\audit.json",
+    "a2\\desktop.png",
+    "a2\\measurements.json",
+    "a2\\mobile.png",
+    "a3\\audit.json",
+    "a3\\desktop.png",
+    "a3\\measurements.json",
+    "a3\\mobile.png",
+    "audit1\\audit.json",
+    "audit1\\desktop.png",
+    "audit1\\measurements.json",
+    "audit1\\mobile.png",
+    "b1\\audit.json",
+    "b1\\desktop.png",
+    "b1\\measurements.json",
+    "b1\\mobile.png",
+    "b2\\audit.json",
+    "b2\\desktop.png",
+    "b2\\measurements.json",
+    "b2\\mobile.png",
+    "b3\\audit.json",
+    "b3\\desktop.png",
+    "b3\\measurements.json",
+    "b3\\mobile.png",
+    "b4\\audit.json",
+    "b4\\desktop.png",
+    "b4\\measurements.json",
+    "b4\\mobile.png",
+    "c1\\audit.json",
+    "c1\\desktop.png",
+    "c1\\measurements.json",
+    "c1\\mobile.png",
+    "c2\\audit.json",
+    "c2\\desktop.png",
+    "c2\\measurements.json",
+    "c2\\mobile.png",
+    "d1\\audit.json",
+    "d1\\desktop.png",
+    "d1\\measurements.json",
+    "d1\\mobile.png",
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

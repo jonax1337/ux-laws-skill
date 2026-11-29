@@ -1,0 +1,505 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-cAwqlk/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 4563
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#close-cart \"Close\"",
+          "x": 1189.984375,
+          "y": 65,
+          "w": 72.015625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q-ridge-moss-M \"Quantity of Ridge 38 Backpack, Moss, siz\"",
+          "x": 1057.359375,
+          "y": 200.40625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 1113.359375,
+          "y": 200.40625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.link \"Remove\"",
+          "x": 944,
+          "y": 254.40625,
+          "w": 76.65625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button#checkout \"CHECK OUT\"",
+          "x": 858,
+          "y": 791,
+          "w": 404,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2#cart-h \"YOUR CART\"",
+            "ratio": 12.570714881757103,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "button#close-cart \"Close\"",
+            "ratio": 12.570714881757103,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"RIDGE 38 BACKPACK\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.v \"Moss, size M · €189.00 each\"",
+            "ratio": 8.008042898322225,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "label.ql \"Qty\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 14.4,
+            "bold": true
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 19.79898132701492,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "span.lp \"€189.00\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.link \"Remove\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.ship \"Your order ships free.\"",
+            "ratio": 12.646848275969388,
+            "sizePx": 14.72,
+            "bold": false
+          },
+          {
+            "desc": "span \"Subtotal\"",
+            "ratio": 12.646848275969388,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "span.amt \"€189.00\"",
+            "ratio": 12.646848275969388,
+            "sizePx": 25.6,
+            "bold": true
+          },
+          {
+            "desc": "button#checkout \"CHECK OUT\"",
+            "ratio": 5.558017445633358,
+            "sizePx": 16.8,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "fields": [
+        {
+          "desc": "input#q-ridge-moss-M \"Quantity of Ridge 38 Backpack, Moss, siz\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-ridge-moss-m qty",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 1057.359375,
+            "y": 200.40625,
+            "w": 56,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 944,
+            "y": 211.234375,
+            "w": 24.28125,
+            "h": 22.328125
+          },
+          "group": -1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#checkout \"CHECK OUT\"",
+          "x": 858,
+          "y": 791,
+          "w": 404,
+          "h": 44
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 9622
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#close-cart \"Close\"",
+          "x": 299.984375,
+          "y": 515,
+          "w": 72.015625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#q-ridge-moss-M \"Quantity of Ridge 38 Backpack, Moss, siz\"",
+          "x": 192.359375,
+          "y": 650.40625,
+          "w": 56,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 248.359375,
+          "y": 650.40625,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.link \"Remove\"",
+          "x": 104,
+          "y": 704.40625,
+          "w": 76.65625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button#checkout \"CHECK OUT\"",
+          "x": 18,
+          "y": 1285,
+          "w": 354,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2#cart-h \"YOUR CART\"",
+            "ratio": 12.570714881757103,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "button#close-cart \"Close\"",
+            "ratio": 12.570714881757103,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"RIDGE 38 BACKPACK\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.v \"Moss, size M · €189.00 each\"",
+            "ratio": 8.008042898322225,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "label.ql \"Qty\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 14.4,
+            "bold": true
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 19.79898132701492,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "span.lp \"€189.00\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.link \"Remove\"",
+            "ratio": 14.046928957133645,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.ship \"Your order ships free.\"",
+            "ratio": 12.646848275969388,
+            "sizePx": 14.72,
+            "bold": false
+          },
+          {
+            "desc": "span \"Subtotal\"",
+            "ratio": 12.646848275969388,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "span.amt \"€189.00\"",
+            "ratio": 12.646848275969388,
+            "sizePx": 25.6,
+            "bold": true
+          },
+          {
+            "desc": "button#checkout \"CHECK OUT\"",
+            "ratio": 5.558017445633358,
+            "sizePx": 16.8,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "fields": [
+        {
+          "desc": "input#q-ridge-moss-M \"Quantity of Ridge 38 Backpack, Moss, siz\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "q-ridge-moss-m qty",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 192.359375,
+            "y": 650.40625,
+            "w": 56,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 104,
+            "y": 661.234375,
+            "w": 24.28125,
+            "h": 22.328125
+          },
+          "group": -1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#checkout \"CHECK OUT\"",
+          "x": 18,
+          "y": 1285,
+          "w": 354,
+          "h": 44
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        3,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input#q-ridge-moss-M \"Quantity of Ridge 38 Backpack, Moss, siz\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link \"Remove\"",
+      "changed": true
+    },
+    {
+      "desc": "button#checkout \"CHECK OUT\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#close-cart \"Close\"",
+      "reacted": true,
+      "ms": 1.2000000476837158,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"+\"",
+      "reacted": true,
+      "ms": 1.7000000476837158,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.link \"Remove\"",
+      "reacted": true,
+      "ms": 1.2000000476837158,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#checkout \"CHECK OUT\"",
+      "reacted": true,
+      "ms": 1.7000000476837158,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

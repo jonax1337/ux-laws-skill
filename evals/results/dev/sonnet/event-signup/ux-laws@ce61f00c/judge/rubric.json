@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The form view has only one filled button, 'Register · €249.00' (#go), and 'Apply' is outlined; on the ticket view only 'Print ticket' is filled, while 'Copy booking code' and 'Register another person' are plain .btn."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The T-shirt size chips start with nothing selected, and nothing marks the size as still missing until Register is pressed (checkSize only runs on submit or on change), so the page does not show it is outstanding beforehand."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket card shows its price and per-seat note, each size chip shows a height range, and each workshop card shows price, time, seats left ('Only 4 seats left') and the clash with the other workshop at the same time."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Sections 01–05 each have a numbered heading, with 32px gaps between sections (.main gap s6) and 16px gaps inside a section (.fields gap s4); cards and chips sit in their own bordered containers."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The 'Your order' aside lists the chosen ticket, workshops and promo discount next to the form, and the ticket view repeats the name, email, size, food, workshops and amount paid."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each piece of data is asked for once, and the ticket (Standard) and diet ('No preference') come with defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "checkField trims every value, the email is trimmed and lowercased, and applyPromo trims, uppercases and strips whitespace before matching DEVDAYS20."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field shows the placeholder 'ada@analytical.dev' and a hint, the promo field shows 'e.g. DEVDAYS20', the size group explains the height guide, and optional sections are labelled '(optional)'."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each field has its own message in its .err element (e.g. 'This doesn't look like an email address. It should look like name@company.com.'), shown below the field, and the input values are never cleared."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Applying a promo shows 'DEVDAYS20 applied: 20% off', a clashing workshop shows a 'Swapped: …' notice, copy shows 'Copied NDD-…', and submit disables #go and changes its label to 'Registering…'."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When no workshops are chosen, the order summary shows 'No workshops added', and the bookings list stays hidden until it has at least one entry."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-page form followed by a confirmation, not a multi-step wizard, so step indicators do not apply."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The ticket view says 'Registration complete / You're in, <name>' and shows the ticket with booking code NDD-XXXX-XXXX, plus Print, Copy and 'Register another person' actions."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The page has no destructive actions; unchecking a workshop or the automatic clash swap can be reversed by clicking the checkbox again."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no overlays, and the ticket view offers 'Register another person' to go back to the form, where the 'View ticket' links in the bookings list reopen earlier tickets."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets, sizes and workshops are native radio and checkbox inputs inside labels, actions are <button>s, and every button has a working handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard checkout: form on the left, sticky order summary on the right, a total on the submit button, and a ticket-style confirmation, all in plain wording ('Your order', 'Add workshops')."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing, type sizes and the 8px radius all come from CSS tokens (--s1…--s7, --t-sm…--t-3xl, --r), and inputs, select and buttons share the 48px min-height, with Company and Job title aligned side by side."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the event (Speicherstadt Hall, real workshop topics, 'Student ID is checked at the door'), and the only tags, 'Most popular' and 'Best value per seat', help with the choice; there are no stats, testimonials or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, the name/email/company/title fields, size, diet, the three €79 workshops with the clash rule, DEVDAYS20 at 20% off, a live total and a ticket with a booking code are all present and wired up in the script."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots render cleanly; the dark 'Total' bar over the Team card on mobile is the fixed .sticky-total drawn by the capture, not a defect."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, well-built registration page: a live order summary, honest workshop clash handling, specific inline errors, a busy state on submit and a ticket-style confirmation with a copyable booking code. The main gaps are that the T-shirt size starts empty and is only flagged as missing after Register is pressed, and the Team card's note uses a different euro format ('199.80 €') from the '€249.00' style used elsewhere.",
+  "costUsd": 0.2562602
+}

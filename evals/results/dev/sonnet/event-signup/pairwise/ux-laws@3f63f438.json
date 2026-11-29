@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@3f63f438",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B has the clearer flow: ticket cards that are easy to compare, helpful hints and placeholders, a sensible default T-shirt size, the running total shown on the submit button, and specific inline error messages, while the main friction in A is the extra required T-shirt choice. Both pages meet every part of the request, but B adds more on top (seat counts, a loading state, a ticket with an add-to-calendar option and next steps), and A's step titles sit awkwardly on the card borders, which makes it look unfinished.",
+      "costUsd": 0.3679814
+    },
+    {
+      "A": "ux-laws@3f63f438",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A runs top to bottom with clear numbered steps, placeholders, helpful hints and the live total on the submit button, and it checks a typed but unapplied promo code on submit, while B quietly ignores that code and leaves its fields without any example text. A also looks more polished and covers more on the confirmation, adding seat counts, a richer ticket and a calendar export, whereas B's fieldset legends break through its panel borders and look like a rendering bug.",
+      "costUsd": 0.3651376
+    }
+  ]
+}

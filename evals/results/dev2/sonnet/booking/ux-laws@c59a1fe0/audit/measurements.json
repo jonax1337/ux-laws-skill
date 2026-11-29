@@ -1,0 +1,791 @@
+{
+  "url": "file:///<repo>/evals/results/test/sonnet/booking/ux-laws@c59a1fe0/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 948
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input \"womens\"",
+          "x": 349,
+          "y": 303.390625,
+          "w": 582,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"mens\"",
+          "x": 349,
+          "y": 390.390625,
+          "w": 582,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"colour\"",
+          "x": 349,
+          "y": 477.390625,
+          "w": 582,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input \"blow\"",
+          "x": 349,
+          "y": 564.390625,
+          "w": 582,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input \"mani\"",
+          "x": 349,
+          "y": 651.390625,
+          "w": 582,
+          "h": 79,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button#go1 \"Choose a service\"",
+          "x": 759.8125,
+          "y": 762.390625,
+          "w": 171.1875,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.logo \"Salon Mireille Hair & beauty studio · op\"",
+            "ratio": 6.711635441753652,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · open Mon–Fri 9–6,\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 12.379037338301018,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Date & time\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Your details\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Confirmed\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#t1 \"What would you like done?\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 32,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Choose a service. Prices are paid at the\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Women's cut\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"60 min · Consultation, wash, cut and fin\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Men's cut\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"30 min · Cut, neck shave and style\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Colour and tone\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"120 min · Full colour or toner with glos\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Blow-dry\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"45 min · Wash and styled blow-dry\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Manicure\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"45 min · Shape, cuticle care and polish\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button#go1 \"Choose a service\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Salon Mireille · 14 Linden Row · Sample \"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          18,
+          24,
+          32
+        ],
+        "families": [
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"womens\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service women's cut 60 min · consultation, wash, cut and finish $65",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 349,
+            "y": 303.390625,
+            "w": 582,
+            "h": 79
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"mens\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service men's cut 30 min · cut, neck shave and style $38",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 349,
+            "y": 390.390625,
+            "w": 582,
+            "h": 79
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"colour\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service colour and tone 120 min · full colour or toner with gloss and finish $140",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 349,
+            "y": 477.390625,
+            "w": 582,
+            "h": 79
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"blow\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service blow-dry 45 min · wash and styled blow-dry $45",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 349,
+            "y": 564.390625,
+            "w": 582,
+            "h": 79
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"mani\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service manicure 45 min · shape, cuticle care and polish $40",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 349,
+            "y": 651.390625,
+            "w": 582,
+            "h": 79
+          },
+          "group": 2
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#go1 \"Choose a service\"",
+          "x": 759.8125,
+          "y": 762.390625,
+          "w": 171.1875,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1126
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "input \"womens\"",
+          "x": 33,
+          "y": 354.78125,
+          "w": 324,
+          "h": 100,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"mens\"",
+          "x": 33,
+          "y": 462.78125,
+          "w": 324,
+          "h": 100,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"colour\"",
+          "x": 33,
+          "y": 570.78125,
+          "w": 324,
+          "h": 100,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input \"blow\"",
+          "x": 33,
+          "y": 678.78125,
+          "w": 324,
+          "h": 100,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input \"mani\"",
+          "x": 33,
+          "y": 786.78125,
+          "w": 324,
+          "h": 100,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button#go1 \"Choose a service\"",
+          "x": 33,
+          "y": 918.78125,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.logo \"Salon Mireille Hair & beauty studio · op\"",
+            "ratio": 6.711635441753652,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · open Mon–Fri 9–6,\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 12.379037338301018,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Date & time\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Your details\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Confirmed\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#t1 \"What would you like done?\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 32,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Choose a service. Prices are paid at the\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Women's cut\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"60 min · Consultation, wash, cut and fin\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Men's cut\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"30 min · Cut, neck shave and style\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Colour and tone\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"120 min · Full colour or toner with glos\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Blow-dry\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"45 min · Wash and styled blow-dry\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Manicure\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.sub \"45 min · Shape, cuticle care and polish\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button#go1 \"Choose a service\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Salon Mireille · 14 Linden Row · Sample \"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          18,
+          24,
+          32
+        ],
+        "families": [
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"womens\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service women's cut 60 min · consultation, wash, cut and finish $65",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 354.78125,
+            "w": 324,
+            "h": 100
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"mens\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service men's cut 30 min · cut, neck shave and style $38",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 462.78125,
+            "w": 324,
+            "h": 100
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"colour\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service colour and tone 120 min · full colour or toner with gloss and finish $140",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 570.78125,
+            "w": 324,
+            "h": 100
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"blow\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service blow-dry 45 min · wash and styled blow-dry $45",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 678.78125,
+            "w": 324,
+            "h": 100
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"mani\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "service manicure 45 min · shape, cuticle care and polish $40",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 33,
+            "y": 786.78125,
+            "w": 324,
+            "h": 100
+          },
+          "group": 2
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#go1 \"Choose a service\"",
+          "x": 33,
+          "y": 918.78125,
+          "w": 324,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input \"womens\"",
+      "changed": true
+    },
+    {
+      "desc": "button#go1 \"Choose a service\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#go1 \"Choose a service\"",
+      "reacted": true,
+      "ms": 1.100000023841858,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

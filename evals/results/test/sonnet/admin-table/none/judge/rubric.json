@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The drawer's 'Mark as shipped' is the only filled .btn.primary, and the confirm dialog has one solid danger button; the repeated row actions (View/Ship/Refund/Delete) are small outlined buttons, and the filled current-page button in the pager only marks the page you are on."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The Payment and Fulfillment filters start on 'All', rows per page starts on 10, and the table starts sorted by date, newest first (S.sort='date', dir=-1)."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Row actions that don't apply, such as Ship on shipped orders and Refund on pending or refunded ones, are drawn disabled before you click them, and the filter selects list each status by name."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The filters sit together in a bordered .filters bar inside the card, bulk actions get their own tinted .bulk bar, and the drawer splits into Customer, Items and Activity sections with h3 headings."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "Confirm dialogs name the object, for example 'Refund HC-10598?' with the amount and customer name, and the bulk dialog says 'Delete 3 orders?'; the drawer header shows the order number and status badges."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the bulk bar offers 'Select all N matching' instead of making you select again page by page, and the date filters use native date inputs."
+    },
+    "tolerant-input": {
+      "answer": "no",
+      "evidence": "filtered() trims and lowercases the query but does a plain substring includes() match, so 'HC 10598' or 'hc10598' finds nothing for order HC-10598."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The search placeholder reads 'Customer, email or order number', and the From/To fields are native date pickers that show mm/dd/yyyy."
+    },
+    "specific-errors": {
+      "answer": "n/a",
+      "evidence": "The page has no validated form fields; there are only free-text search and filters."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "toast() confirms every change: 'HC-… marked as shipped', '… refunded', 'Order … deleted' with Undo, 'Exported N orders to ….csv', and the bulk ship toast reports how many were skipped."
+    },
+    "empty-states": {
+      "answer": "no",
+      "evidence": "The only empty state is a bare 'No orders match your filters.' with no next step, and it shows the same wrong message when every order has been deleted and no filter is set."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-screen admin table, not a multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow that ends on a confirmation."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Delete and refund open a confirmation that names the order and customer, with buttons labeled 'Delete order' and 'Refund $X', and deletions also get an Undo toast."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The drawer has a '✕ Close' button and closes on a backdrop click, the confirm dialog has Cancel, and the keydown handler closes either one on Escape."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The header nav links Dashboard, Products, Customers and Reports all point to href=\"#\" and do nothing."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the usual shop-admin pattern: a filter bar, a sortable table with status badges, a bulk-selection bar, a detail drawer and a pager."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Controls share one 28px height and 4px radius, the 24px row buttons are a consistent dense variant, and the filter fields line up along their bottom edges on desktop."
+    },
+    "specific-not-generic": {
+      "answer": "no",
+      "evidence": "The #stats strip of KPI cards (Total orders, Paid revenue, Refunded $) was not part of the request."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All requested parts work in the code: 60 generated orders with every column, search, status and date filters, column sorting, View/Ship/Refund/Delete per row, bulk ship/export/delete, and paging."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png the header overflows: 'Harbor & Co Admin' wraps and is clipped at the top, and 'Reports' and 'Signed in as…' spill past the header background onto the page."
+    }
+  },
+  "overall": 7,
+  "summary": "A dense, working orders admin: filtering, sorting, paging, the detail drawer, confirm dialogs that name the order and delete with Undo are all done well. It is held back by a broken mobile header, dead nav links, KPI cards nobody asked for, a thin and sometimes wrong empty state, and search that doesn't tolerate small format differences in order numbers.",
+  "costUsd": 0.2651246,
+  "replCalls": 3
+}

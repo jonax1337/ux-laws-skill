@@ -1,0 +1,311 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-hkoygm/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 5630
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartClose \"×\"",
+          "x": 1220,
+          "y": 494,
+          "w": 48,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.btn-text \"Undo\"",
+          "x": 1198.203125,
+          "y": 578,
+          "w": 49.796875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.btn \"Continue shopping\"",
+          "x": 860,
+          "y": 1214,
+          "w": 400,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2#cartTitle \"YOUR CART\"",
+            "ratio": 12.621916053758845,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "button#cartClose \"×\"",
+            "ratio": 12.621916053758845,
+            "sizePx": 27.2,
+            "bold": false
+          },
+          {
+            "desc": "span \"Removed 1 × Ridge 38 (Moss · M/L).\"",
+            "ratio": 12.748193190639928,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Undo\"",
+            "ratio": 6.9635272547703355,
+            "sizePx": 15.2,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Your cart is empty\"",
+            "ratio": 13.929101192668535,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Pick a colour and size for the Ridge 38,\"",
+            "ratio": 6.571113125187359,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Continue shopping\"",
+            "ratio": 11.907255694699124,
+            "sizePx": 16,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 10032
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#cartClose \"×\"",
+          "x": 330,
+          "y": 825,
+          "w": 48,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.btn-text \"Undo\"",
+          "x": 308.203125,
+          "y": 909,
+          "w": 49.796875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.btn \"Continue shopping\"",
+          "x": 20,
+          "y": 1589,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2#cartTitle \"YOUR CART\"",
+            "ratio": 12.621916053758845,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "button#cartClose \"×\"",
+            "ratio": 12.621916053758845,
+            "sizePx": 27.2,
+            "bold": false
+          },
+          {
+            "desc": "span \"Removed 1 × Ridge 38 (Moss · M/L).\"",
+            "ratio": 12.748193190639928,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "button.btn-text \"Undo\"",
+            "ratio": 6.9635272547703355,
+            "sizePx": 15.2,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Your cart is empty\"",
+            "ratio": 13.929101192668535,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Pick a colour and size for the Ridge 38,\"",
+            "ratio": 6.571113125187359,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Continue shopping\"",
+            "ratio": 11.907255694699124,
+            "sizePx": 16,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": [
+      "li \"Shipping & returns\"",
+      "a \"Shipping & returns\"",
+      "li \"Reviews (8)\"",
+      "a \"Reviews (8)\"",
+      "li \"Goes well with\""
+    ]
+  },
+  "focus": [
+    {
+      "desc": "button.btn \"Continue shopping\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#cartClose \"×\"",
+      "reacted": true,
+      "ms": 1.7000000476837158,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn-text \"Undo\"",
+      "reacted": true,
+      "ms": 1.399999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Continue shopping\"",
+      "reacted": true,
+      "ms": 1.5,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

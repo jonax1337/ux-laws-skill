@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the Team card's 'Start with Team' uses btn-primary while Starter and Business use outlined buttons, the signup view has just the filled 'Start free trial', and the welcome view has only the outlined 'Back to pricing'."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The billing switch starts on Monthly ('checked'), and the signup plan picker preselects the clicked plan (state.plan, defaulting to Team)."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The Yearly option carries a '2 months free' tag, and each plan-pick radio label shows its name and price ('$39/mo' or '$390/yr')."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Plan cards, the comparison table with its BILLING, EXPENSES AND TIME, TEAM and SUPPORT row groups, the FAQ and the signup summary aside are each in their own container with headings, and gaps inside a field (6px) are smaller than gaps between fields (24px)."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The signup 'Your plan' aside shows the chosen plan, price, billing period and first-charge date, and the welcome receipt repeats the plan, billing period and email."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The billing period and plan chosen on the pricing page carry into the signup summary through shared state, and nothing is asked twice: there is no confirm-password field."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "validate() and the submit handler trim the name and email and lowercase the email, and collapse repeated spaces in the name before using it."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The hint #h-email gives the example 'maya@northwindstudio.com', and #h-pass says 'At least 8 characters, with one number or symbol.' before the user types."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each field has its own .err element with specific text (e.g. 'Use at least 8 characters — you have 5 so far.', or that an account with a given email already exists), sets aria-invalid and never clears the inputs."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Changing billing re-renders prices and updates the #billing-note aria-live text, and submitting sets aria-busy, shows a spinner with 'Creating your account…' and returns early while busy is true."
+    },
+    "empty-states": {
+      "answer": "n/a",
+      "evidence": "No list or container on the page can become empty; plans and comparison rows are fixed data."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The .steps list names 'Choose plan', 'Create account' and 'Start invoicing', marks finished steps with a filled check dot and the current one with aria-current and bold styling."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The welcome view names the plan and billing period, shows a receipt with workspace ID, trial end date and email, lists the first steps and offers a 'Back to pricing' button, though it has no 'Go to dashboard'-style forward action."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "There are no delete, cancel-subscription or other destructive actions."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The signup step has a 'Back to plans' button and an Escape handler that returns to pricing, and the welcome step has 'Back to pricing'."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Plan CTAs, the password toggle and the back controls are <button>s, the billing toggle and plan picker are native radios in fieldsets, and the logo link is wired to show the pricing view, so nothing is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the standard SaaS pricing layout (segmented monthly/yearly toggle, three cards with the middle one featured, a comparison table, an FAQ) and a checkout layout with an order summary on the side, all in user language."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Sizes come from the --fs-*, --s-* and --r tokens, buttons and inputs share a 48px minimum height, and the plan cards align across the grid, with only minor inline-style exceptions in the comparison header."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to invoicing (active-client definition, Stripe fees, QuickBooks/Xero sync, per-seat overage), with no testimonials, statistics, emoji icons or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are three plans at $12/$39/$99 with six features each, Team marked 'Most popular', a working monthly/yearly toggle using yearlyTotal = monthly*10, a comparison table, and a name/email/password signup leading to a welcome screen that names the plan and billing period."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "desktop.png shows aligned cards and a clean table, and mobile.png stacks the cards and reflows the comparison table into labelled three-column rows with no clipping or overlap."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, complete pricing and signup flow: a carried-forward plan summary, specific inline validation, a busy state and a stepper, all with product-specific copy. The weakest point is the ending, which offers only 'Back to pricing' rather than a forward action such as opening the workspace or creating a first invoice.",
+  "costUsd": 0.3167272,
+  "replCalls": 4
+}

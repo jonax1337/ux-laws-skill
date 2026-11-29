@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has a single filled orange `.btn.primary`: \"Choose a size / Add to cart\" on the page, \"Checkout\" in the cart drawer, and \"Continue shopping\" on the confirmation; the related-product \"Add to cart\" buttons are outlined `.btn.small`."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Colour starts on Moss Green and quantity on 1; size (a personal fit choice) starts empty, but the main button already reads \"Choose a size\" before it is pressed, and M is marked \"most popular\"."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Colour cards show their sold-out sizes (\"L sold out\"), and size cards show torso range plus \"In stock\", \"Only 3 left\" or a struck-through, dashed \"Sold out\" state before any click."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size are separate fieldsets with legends and 8px gaps inside them, the buy column uses 24px gaps between groups, and each section below (Description, Specs, Shipping & returns, Customer reviews, Pairs well with) has an h2 and 48px padding."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The chosen colour is shown in the legend and image caption, the add status reads \"1 × Ridge 38, Moss Green, M added\", cart lines show the variant, and the confirmation lists every line."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice; colour and quantity are defaulted, and the remaining stock and the amount already in the cart are worked out automatically in `remainingAdd()`."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The quantity handler strips non-digits (`replace(/[^\\d-]/g,'')`) before parsing, so spaces or stray characters are accepted, and out-of-range values are clamped instead of rejected."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The quantity field has a visible hint beside it (\"Max. 10 per order\" / \"Only 3 in stock in this size\"), and the size legend says to match your torso length, with a measuring guide."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "The empty-size error appears under the size fieldset (\"Please choose a size before adding to cart…\"), and quantity errors appear under the stepper explaining the change (\"Only 3 available in this size, so we set it to 3.\")."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart turns green with \"Added to cart\" plus a status line, the badge bumps, related buttons read \"Added (n in cart)\", and Checkout hides the footer so it can't be pressed twice."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows \"Your cart is empty\" with guidance on what to add and a \"Continue shopping\" button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; Checkout goes straight from the cart drawer to a confirmation."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The `done-box` shows \"Thanks, your order is placed\", an order number (FJ-xxxxx), the line items and total, and a \"Continue shopping\" button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove in the cart shows \"Removed Ridge 38 Backpack, Moss Green · M.\" with an Undo button that stays for 12 seconds."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native `<dialog>` opened with `showModal`, so Escape closes it; it also has a Close button and closes on a backdrop click."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Colour and size are native radios, thumbnails and steppers are buttons, section navigation uses anchor links, and every visible button has a working handler; the breadcrumbs are plain text, not dead links."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard shop product page (gallery left, buy box right, tabs-like section nav, reviews summary with distribution, related grid, slide-in mini cart), with shopper wording like \"Pick the one that matches your torso length\"."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Type, spacing and radii come from CSS tokens (--t-*, --s1–s7, --r:4px), and the option cards share one min-height of 56px while the stepper buttons share 48px."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "Copy is concrete to the Ridge 38 (Jotunheimen traverse, 100D recycled ripstop, Bergen warehouse), and the topographic contour lines support the outdoorsy look rather than being random gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Everything requested is present and working: four colours, three sizes with sold-out combinations in `STOCK`, €189, quantity, a mini cart with change/remove and subtotal, description, specs, shipping/returns, eight rated reviews with sorting, and four related products with working add buttons."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Desktop and mobile captures show a clean, aligned layout; option cards, tables and the review list reflow to a single column on mobile without clipping or overlap."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, coherent product page: options show their availability up front, the size requirement is signalled before submission, and the mini cart supports changing quantities, removing with undo, a free-shipping meter and a confirmation. Small weaknesses: some inline one-off styles (the 56px rating number), and quantity corrections overwrite what was typed instead of leaving it in place.",
+  "costUsd": 0.3217
+}

@@ -1,0 +1,62 @@
+{
+  "briefId": "pricing",
+  "model": "sonnet",
+  "modelIds": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "condition": "none",
+  "skillFingerprint": null,
+  "startedAt": "2026-11-28T16:37:55.162Z",
+  "wallMs": 44798,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 0.11450489999999999,
+  "durationMs": 43806,
+  "numTurns": 2,
+  "usage": {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 9863,
+    "cache_read_input_tokens": 18249,
+    "output_tokens": 7322,
+    "output_tokens_details": {
+      "thinking_tokens": 180
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 9863,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 515,
+        "cache_read_input_tokens": 10613,
+        "cache_creation_input_tokens": 6886,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6886
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [],
+  "auditRuns": 0,
+  "codeMode": true,
+  "replCalls": 1,
+  "toolCallCount": 1,
+  "outputFiles": [
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

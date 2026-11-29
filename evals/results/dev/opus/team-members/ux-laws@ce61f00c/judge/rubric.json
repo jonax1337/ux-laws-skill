@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "\"Send invitation\" is the only filled accent button, and the row actions are quieter: Remove and Revoke are ghost buttons, Resend is outlined; in the remove dialog only \"Remove from team\" is filled, and \"Keep member\" is outlined."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The invite Role select starts on Member, the hint says \"Most people are Members\", and the member filter starts on \"All roles\"."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The role options show plain names (Member, Admin, Guest), Owner is left out of the choosable roles, and a hint under the select describes the chosen role."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Invite people, Members and Pending invitations each have an h2 heading and their own panel, with 48px between sections and 16px or less inside them, and the search and filter sit together in a toolbar."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The remove dialog names the person (\"Remove Priya Raman?\") and shows their email, and the toasts and invite status message repeat the email and role that were acted on."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the role defaults to Member, and the inviter and sent date are filled in automatically from the current user."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "normalize() trims the email, removes spaces, a mailto: prefix and angle brackets, and lowercases it before checking it."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field has the placeholder name@company.com and the hint \"One address per invitation. Guests can use any domain.\" before anything is typed."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "validate() returns a separate message for an empty field, a list of addresses, a malformed address, an existing member, a duplicate invitation and a full plan; each appears under the email field and the typed value stays in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Invite and Resend change to a spinner and \"Sending…\" and ignore clicks while aria-busy is set, and role change, removal, revoke and invite each end with a toast or status line saying what happened, plus a highlighted row."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "#pending-empty explains \"No pending invitations\", and an empty member search shows \"No members match …\" with a \"Clear search and filter\" button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single management screen with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; each action is confirmed inline (for example \"✓ Invitation sent to … It’s listed under Pending invitations.\")."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove opens a dialog naming the person with \"Remove from team\" and \"Keep member\" buttons and then offers Undo, and revoke and role changes also offer an Undo toast."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The remove dialog is a native <dialog> opened with showModal, so Escape closes it, and it has a \"Keep member\" cancel button."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Every action is a <button>, roles use native <select>s with visually hidden labels, and every visible button has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the usual SaaS team-settings layout: a seat meter, an invite form, a member table with inline role selects and Remove, and a pending-invitations list with Resend and Revoke, all in plain user wording."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Sizes come from the --s and --t tokens, controls are 44px tall (36px for the btn-sm/role-select row size, which switches to 44px on mobile), and the email field, role select and Send button line up."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to Loomly and Fernhill Studio (seat holding, invitation expiry, role descriptions), and there is no marketing filler or decorative glow."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are 12 sample members with name, email, role and last active, a working invite with role choice, role change, remove, resend and revoke on pending invitations, and a 15-seat meter that updates live, all on in-memory data."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and after-submit captures are clean and aligned, and on mobile the tables turn into labeled cards with no clipping or overlap."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, calm team-management screen that covers everything requested: role changes, removal and invitations work, errors are specific, actions give clear feedback and can be undone. Minor nitpicks are that role changes apply without any confirmation step (Undo is the only safeguard) and that the full-plan message appears as an error on the email field instead of blocking the invite up front.",
+  "costUsd": 0.287913
+}

@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has one filled .btn-primary (Continue to shipping, Continue to payment, Pay, Start a new order), while Back, Print receipt, Remove and Change use the outlined or underlined styles."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Country starts as Germany (sel.value='DE'), and the delivery radio starts on Standard (state.method='standard') with a 'Most chosen' tag."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each delivery option card in renderShipOptions shows its name, carrier, arrival date, price, and 'Free from €150,00' or 'Free' before it is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The shipping form is split into Contact, Delivery address and Delivery option fieldsets, each with a legend, and the cart items and summary sit in separate .panel containers with dividers."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The Order summary aside stays beside the shipping and payment steps, and the payment step opens with a #pay-recap of contact, ship-to and delivery, each with a Change link."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Name on card is prefilled from Full name (f-name change handler), City is filled from the postal code by suggestCity, and country and delivery have defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "Email is trimmed and lowercased, postal codes are trimmed, uppercased and normalised (NL '1012AB', LU 'L-1009'), and card, expiry and CVC strip non-digits before checking."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Hints are shown before typing: postal code ('5 digits, e.g. 10115', changes with country), expiry ('MM / YY'), CVC ('3 digits on the back', switches for Amex), accepted card brands, and a sample email."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each field's messages in shipRules and payRules name the problem and the fix (e.g. 'Visa numbers have 13 or 16 or 19 digits — this one has 12.'), appear in the field's own .err element, and leave the typed value in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Quantity changes update the line and summary totals and announce them in #cart-live, Remove shows a 'Removed … Undo' row, and Pay switches to a spinner with 'Processing payment…' and aria-busy, which blocks a second submit."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An emptied cart shows 'Your cart is empty — Nothing is growing here yet' with a pot illustration and a button to refill the cart, and the Continue button is hidden."
+    },
+    "progress": {
+      "answer": "no",
+      "evidence": "Under 560px, `.step-btn .lbl-txt{display:none}` hides the names of every step except the current one, so mobile.png shows only the numbers 2, 3 and 4."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "showDone shows 'Thank you, … your order is placed', the order number FW-…, the items with totals, delivery, payment and contact details, plus 'Start a new order' and 'Print receipt'."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove puts an inline 'Removed <strong>name</strong> from your cart. Undo' row in the item's place, and Undo restores the item at its old position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Shipping and payment have '← Back to …' buttons, completed steps in the stepper can be clicked, the browser Back button is handled through popstate, and the page has no overlays."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Quantity, Remove, Change and the step controls are real <button>s, choices use native radios and a select, locked steps are marked aria-disabled, and the brand link's click is handled."
+    },
+    "familiar-patterns": {
+      "answer": "no",
+      "evidence": "In a German shop the cart lists net prices and then adds 'VAT 19%' on top in totals(), so €111,90 of goods becomes €138,99, which is not how EU consumer prices are normally shown."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Colours, radii (10/12px) and type sizes (12–28px) come from a small set of CSS variables, and the side-by-side postal and city fields stay aligned because the city field has a placeholder &nbsp; hint."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the shop (DHL GoGreen, packed in Leipzig, winter heat packs, the 30-day plant guarantee), and the illustrations are custom SVGs of each plant rather than emoji or stock filler."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All four steps work: four realistic items with size, unit price and quantity, editable quantities and removal with live subtotal, shipping, tax and total, every requested shipping and payment field, standard and express with different prices, and an order number with a summary at the end."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots show a polished, aligned layout with no overlap or clipping; the only rough spot is the 'Standard shipping (to Germany)' label wrapping onto two lines in the desktop summary."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a carefully built checkout: the validation is forgiving and specific, the address is autofilled from the postal code, removal can be undone, payment shows a busy state with a declined-card path, and the confirmation screen is complete. The weak spots are VAT added on top of net prices in a German shop, step names that disappear on mobile, and a cart-step item list in the summary that was meant to be hidden but shows because a CSS display rule overrides the `hidden` attribute.",
+  "costUsd": 0.380286,
+  "replCalls": 4
+}

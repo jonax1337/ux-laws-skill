@@ -1,0 +1,27 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@45b119c5",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B is easier to buy from and less error-prone: each colour tile is named and lists the sizes in stock, sold-out sizes are struck through with a note saying which colours still have them, the button reads \"Choose a size\" until one is picked, and the mini cart can change a line's colour and size as well as its quantity, covering \"items can be changed\" more fully. A looks more rugged and outdoorsy, with heavy outlined cards, better illustrations and a full footer, but its bare colour circles and cart lines that only change quantity make it the weaker one to ship, even though both handle stock, subtotal, removal with undo, reviews and related products well.",
+      "costUsd": 0.36321760000000003,
+      "replCalls": 6
+    },
+    {
+      "A": "ux-laws@45b119c5",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "costUsd": 0.31706259999999997,
+      "replCalls": 8
+    }
+  ]
+}

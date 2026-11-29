@@ -1,0 +1,831 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-HEaG2P/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1148
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button.btn \"Change\"",
+          "x": 840.796875,
+          "y": 263.890625,
+          "w": 82.203125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#name",
+          "x": 349,
+          "y": 368.390625,
+          "w": 582,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input#phone",
+          "x": 349,
+          "y": 497.390625,
+          "w": 582,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#email",
+          "x": 349,
+          "y": 655.390625,
+          "w": 582,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "textarea#note",
+          "x": 349,
+          "y": 813.390625,
+          "w": 582,
+          "h": 96,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.btn \"Back\"",
+          "x": 349,
+          "y": 962.390625,
+          "w": 83.9375,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button#go3 \"Confirm booking\"",
+          "x": 757.671875,
+          "y": 962.390625,
+          "w": 173.328125,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.logo \"Salon Mireille Hair & beauty studio · op\"",
+            "ratio": 6.711635441753652,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · open Mon–Fri 9–6,\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Date & time\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Your details\"",
+            "ratio": 12.379037338301018,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Confirmed\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#t3 \"Your details\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 32,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Women's cut · $65\"",
+            "ratio": 11.123108281912918,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"Mon, Nov 30, 9:00 am with Noor Haddad (f\"",
+            "ratio": 11.123108281912918,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Change\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#e-name \"Enter your full name so we know who to e\"",
+            "ratio": 7.302827495114762,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Mobile phone\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#h-phone \"We only call if something changes. Space\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p#e-phone \"Enter a phone number with 7 to 15 digits\"",
+            "ratio": 7.302827495114762,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#h-email \"Your confirmation is sent here.\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p#e-email \"Enter an email like name@example.com so \"",
+            "ratio": 7.302827495114762,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Note for your stylist (optional)\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt \"(optional)\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#h-note \"Allergies, inspiration, anything we shou\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Back\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#go3 \"Confirm booking\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Salon Mireille · 14 Linden Row · Sample \"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          24,
+          32
+        ],
+        "families": [
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 349,
+            "y": 368.390625,
+            "w": 582,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 349,
+            "y": 340.390625,
+            "w": 582,
+            "h": 24
+          },
+          "group": 13
+        },
+        {
+          "desc": "input#phone",
+          "tag": "input",
+          "type": "tel",
+          "hints": "phone phone mobile phone",
+          "autocomplete": "tel",
+          "inputmode": "tel",
+          "placeholder": "e.g. 555 014 2290",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 349,
+            "y": 497.390625,
+            "w": 582,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 349,
+            "y": 469.390625,
+            "w": 582,
+            "h": 24
+          },
+          "group": 13
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "name@example.com",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 349,
+            "y": 655.390625,
+            "w": 582,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 349,
+            "y": 627.390625,
+            "w": 582,
+            "h": 24
+          },
+          "group": 13
+        },
+        {
+          "desc": "textarea#note",
+          "tag": "textarea",
+          "type": "textarea",
+          "hints": "note note note for your stylist (optional)",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 349,
+            "y": 813.390625,
+            "w": 582,
+            "h": 96
+          },
+          "labelBox": {
+            "x": 349,
+            "y": 785.390625,
+            "w": 582,
+            "h": 24
+          },
+          "group": 13
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#go3 \"Confirm booking\"",
+          "x": 757.671875,
+          "y": 962.390625,
+          "w": 173.328125,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1381
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button.btn \"Change\"",
+          "x": 266.796875,
+          "y": 308.390625,
+          "w": 82.203125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input#name",
+          "x": 33,
+          "y": 423.390625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input#phone",
+          "x": 33,
+          "y": 573.390625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input#email",
+          "x": 33,
+          "y": 773.390625,
+          "w": 324,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "textarea#note",
+          "x": 33,
+          "y": 952.390625,
+          "w": 324,
+          "h": 96,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.btn \"Back\"",
+          "x": 33,
+          "y": 1182.390625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button#go3 \"Confirm booking\"",
+          "x": 33,
+          "y": 1122.390625,
+          "w": 324,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.logo \"Salon Mireille Hair & beauty studio · op\"",
+            "ratio": 6.711635441753652,
+            "sizePx": 24,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio · open Mon–Fri 9–6,\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Date & time\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Your details\"",
+            "ratio": 12.379037338301018,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Confirmed\"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1#t3 \"Your details\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 32,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Women's cut · $65\"",
+            "ratio": 11.123108281912918,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"Mon, Nov 30, 9:00 am with Noor Haddad (f\"",
+            "ratio": 11.123108281912918,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Change\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#e-name \"Enter your full name so we know who to e\"",
+            "ratio": 7.302827495114762,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Mobile phone\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#h-phone \"We only call if something changes. Space\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p#e-phone \"Enter a phone number with 7 to 15 digits\"",
+            "ratio": 7.302827495114762,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#h-email \"Your confirmation is sent here.\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "p#e-email \"Enter an email like name@example.com so \"",
+            "ratio": 7.302827495114762,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Note for your stylist (optional)\"",
+            "ratio": 13.294232879206756,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.opt \"(optional)\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p#h-note \"Allergies, inspiration, anything we shou\"",
+            "ratio": 6.653231923892622,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Back\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#go3 \"Confirm booking\"",
+            "ratio": 7.207833866607978,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "footer \"Salon Mireille · 14 Linden Row · Sample \"",
+            "ratio": 6.195213154048298,
+            "sizePx": 14,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          14,
+          16,
+          24,
+          32
+        ],
+        "families": [
+          "georgia",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 423.390625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 395.390625,
+            "w": 324,
+            "h": 24
+          },
+          "group": 13
+        },
+        {
+          "desc": "input#phone",
+          "tag": "input",
+          "type": "tel",
+          "hints": "phone phone mobile phone",
+          "autocomplete": "tel",
+          "inputmode": "tel",
+          "placeholder": "e.g. 555 014 2290",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 573.390625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 545.390625,
+            "w": 324,
+            "h": 24
+          },
+          "group": 13
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "name@example.com",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 773.390625,
+            "w": 324,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 745.390625,
+            "w": 324,
+            "h": 24
+          },
+          "group": 13
+        },
+        {
+          "desc": "textarea#note",
+          "tag": "textarea",
+          "type": "textarea",
+          "hints": "note note note for your stylist (optional)",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 33,
+            "y": 952.390625,
+            "w": 324,
+            "h": 96
+          },
+          "labelBox": {
+            "x": 33,
+            "y": 924.390625,
+            "w": 324,
+            "h": 24
+          },
+          "group": 13
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#go3 \"Confirm booking\"",
+          "x": 33,
+          "y": 1122.390625,
+          "w": 324,
+          "h": 52
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "input#phone",
+      "changed": true
+    },
+    {
+      "desc": "input#email",
+      "changed": true
+    },
+    {
+      "desc": "textarea#note",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Back\"",
+      "changed": true
+    },
+    {
+      "desc": "button#go3 \"Confirm booking\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button.btn \"Change\"",
+      "reacted": true,
+      "ms": 4.600000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Back\"",
+      "reacted": true,
+      "ms": 4.699999928474426,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#go3 \"Confirm booking\"",
+      "reacted": true,
+      "ms": 0.2999999523162842,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

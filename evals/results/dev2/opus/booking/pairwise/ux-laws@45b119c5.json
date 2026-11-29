@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@45b119c5",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "Both pages are solid four-step booking flows with in-memory availability, taken slots, closed Sundays, inline validation and a confirmation with a booking reference. B gets people through faster and with fewer dead ends: it picks the next free day for them, shows each stylist's next free time, marks days with only a few times left and days that are fully booked, explains why a day or slot can't be chosen, and keeps a running summary and the salon's contact details in view. Both look warm and polished, but B's layout uses the desktop width better and has a more finished brand header.",
+      "costUsd": 0.44526380000000004,
+      "replCalls": 8
+    },
+    {
+      "A": "ux-laws@45b119c5",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A gets people to a booking with fewer stalls: 'Any available' is chosen by default, each stylist card shows their next free time, the calendar marks days with only a few times left, fully booked days offer a jump to the next free day, and the form gives specific messages about each field. B's centred single column with a sticky summary bar looks softer and more app-like on a phone, but it adds a required stylist tap and less guidance about availability, so A is the safer one to ship.",
+      "costUsd": 0.388436,
+      "replCalls": 6
+    }
+  ]
+}

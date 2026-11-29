@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled control in the details drawer is the 'Mark shipped'/'Mark delivered' button; the row actions are quiet ghost icon buttons and the bulk bar uses plain outlined `.btn sm` buttons."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The Payment and Fulfillment filters start on 'All', rows per page starts at 25, and the confirm dialogs put Cancel next to a confirm button labeled with the action."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Row-menu items that can't be used are disabled and say why on the item itself, e.g. 'Mark as shipped · Awaiting payment' or 'Refund… · Already refunded'; the bulk button reads 'Mark shipped (2 of 5)'."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The stat cards, the toolbar card with its filter chips and bulk bar, the table and the pager footer are separate containers, and the drawer has headed sections (Customer, Items, Activity)."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The confirm dialogs name the object ('Refund order #HC-10562?', with the customer, card and amount), and the chips show which filters are active."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is typed twice: filters persist in state, quick ranges fill both date fields, and a 'From' date later than 'To' is corrected automatically."
+    },
+    "tolerant-input": {
+      "answer": "no",
+      "evidence": "filtered() trims the search, ignores letter case and strips a leading '#', but it does not normalize spaces or dashes, so typing 'HC 10562' or 'hc10562' finds nothing for order HC-10562."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The search placeholder says what can be searched ('order #, customer or email') and the date fields are native pickers showing mm/dd/yyyy."
+    },
+    "specific-errors": {
+      "answer": "n/a",
+      "evidence": "The page has no validated form fields; there are only filters and native date pickers."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Every change triggers toast() (e.g. 'Order #HC-… marked as shipped · 2 skipped (not eligible)', 'Refunded $X for #…') and flashes the changed rows."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty filtered table shows 'No orders match these filters' with advice and a 'Clear all filters' button, and the bulk bar hides when nothing is selected."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-screen admin table with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow to end; each action ends with a toast."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Delete asks for confirmation naming the order, with a 'Delete order'/'Delete 3 orders' button, and offers an Undo toast; Refund confirms with a 'Refund $142.94' button."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The drawer has a close button and closes on a scrim click; the dialog has Cancel; and Escape closes the dialog, the menu and the drawer in turn."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The sidebar links (Dashboard, Products, Customers, Inventory, Sales, Returns) are `href=\"#\" onclick=\"return false\"` and do nothing when clicked."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout of sidebar, KPI cards, filter toolbar, selectable table, bulk bar and detail drawer matches common commerce admin tools, and the wording is merchant language ('Ready to ship', 'Awaiting payment')."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The CSS uses many one-off type sizes (10.5, 11, 11.5, 12, 13, 14, 15, 16, 18 and 19px) and control heights of 26, 28 and 30px for the iconbtn, pager and btn."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The data is home-goods specific (linen duvet, stoneware mug, SKUs, carriers with tracking numbers), and each stat card works as a filter shortcut instead of being decoration."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Search, payment and fulfillment filters, a date range, column sorting, row view/ship/refund/delete, bulk ship/export/delete and paging over 60 in-memory orders are all implemented in the script."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In desktop.png the 'Quick range…' select wraps onto a second toolbar row on its own, and on mobile the sidebar navigation is hidden with no replacement."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a dense, well-built orders admin: every requested interaction works, eligibility rules are explained in the menus, and confirmations, undo and toasts are thoughtful. The weak points are dead sidebar links, a search that doesn't forgive spacing or dashes in order numbers, a loose type scale and an awkwardly wrapping toolbar.",
+  "costUsd": 0.42970040000000004,
+  "replCalls": 4
+}

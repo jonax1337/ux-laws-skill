@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register · Northwind Dev Days 2027</title>
+<style>
+  :root {
+    --bg: #f3f6f7;
+    --paper: #ffffff;
+    --ink: #14202b;
+    --muted: #46566a;
+    --line: #d5dde2;
+    --field: #75869a;
+    --accent: #0b6b5c;
+    --accent-ink: #ffffff;
+    --tint: #e6f4f1;
+    --night: #0f1c26;
+    --mint: #6ee7d0;
+    --error: #b3261e;
+    --error-bg: #fdecea;
+    --focus: #0b57d0;
+    --mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.5 var(--sans); }
+  h1, h2, h3, p { margin: 0; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* header */
+  .site-head { background: var(--night); color: #fff; }
+  .site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 8px 20px; }
+  .logo { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: #fff; text-decoration: none; font: 700 1.1rem var(--mono); }
+  .logo span { color: var(--mint); }
+  .logo:focus-visible { outline-color: var(--mint); }
+  .meta { font: 0.9rem var(--mono); color: #cfe3e0; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+
+  .hero { padding: 32px 20px 8px; max-width: 1080px; margin: 0 auto; }
+  .hero h1 { font: 700 clamp(1.6rem, 4vw, 2.2rem)/1.2 var(--sans); letter-spacing: -0.01em; }
+  .hero p { margin-top: 8px; color: var(--muted); max-width: 60ch; }
+  .hero code { font-family: var(--mono); background: var(--tint); padding: 1px 6px; border-radius: 4px; color: var(--ink); }
+
+  main { max-width: 1080px; margin: 0 auto; padding: 16px 20px 64px; display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+  @media (min-width: 900px) { main { grid-template-columns: minmax(0, 1fr) 340px; } .summary { position: sticky; top: 16px; } }
+
+  /* sections */
+  form { display: grid; gap: 40px; }
+  .step h2 { font: 700 1.2rem/1.3 var(--sans); margin-bottom: 4px; }
+  .step h2 .n { font-family: var(--mono); color: var(--accent); margin-right: 8px; }
+  .step > .lead { color: var(--muted); margin-bottom: 16px; }
+  fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+
+  /* ticket cards */
+  .cards { display: grid; gap: 12px; }
+  @media (min-width: 640px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+  .card { position: relative; display: grid; align-content: start; gap: 4px; background: var(--paper); border: 2px solid var(--line); border-radius: 10px; padding: 16px 16px 16px 48px; cursor: pointer; min-height: 44px; }
+  .card input { position: absolute; left: 16px; top: 18px; width: 22px; height: 22px; margin: 0; accent-color: var(--accent); }
+  .card:has(input:checked) { border-color: var(--accent); background: var(--tint); }
+  .card:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .card .name { font-weight: 700; }
+  .card .price { font: 700 1.5rem/1.2 var(--mono); }
+  .card .per { color: var(--muted); font-size: 0.9rem; }
+  .card .inc { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+  .badge { justify-self: start; font: 700 0.75rem var(--mono); text-transform: uppercase; letter-spacing: .04em; background: var(--accent); color: #fff; border-radius: 999px; padding: 2px 10px; }
+  .badge-spacer { display: none; }
+  @media (min-width: 640px) { .badge-spacer { display: block; height: 22px; } .card { padding: 16px; padding-top: 16px; } .card input { position: static; margin-bottom: 4px; } }
+  .note { margin-top: 12px; color: var(--muted); font-size: 0.95rem; }
+
+  /* fields */
+  .fields { display: grid; gap: 20px; }
+  .field { display: grid; gap: 4px; }
+  .field label, .field .lbl { font-weight: 600; }
+  .opt { font-weight: 400; color: var(--muted); }
+  .hint { color: var(--muted); font-size: 0.9rem; }
+  input[type=text], input[type=email], select {
+    width: 100%; min-height: 48px; padding: 10px 12px; font: inherit; color: var(--ink);
+    background: var(--paper); border: 2px solid var(--field); border-radius: 8px;
+  }
+  select { appearance: auto; }
+  input[aria-invalid=true] { border-color: var(--error); background: var(--error-bg); }
+  .error { display: none; color: var(--error); font-size: 0.95rem; font-weight: 600; }
+  .error::before { content: "⚠ "; }
+  .error.show { display: block; }
+  .pair { display: grid; gap: 20px; }
+  @media (min-width: 640px) { .pair { grid-template-columns: 1fr 1fr; } }
+
+  /* workshops */
+  .ws-list { display: grid; gap: 12px; }
+  .ws { display: grid; grid-template-columns: 24px 1fr auto; gap: 4px 14px; align-items: start; background: var(--paper); border: 2px solid var(--line); border-radius: 10px; padding: 14px 16px; cursor: pointer; min-height: 56px; }
+  .ws input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--accent); }
+  .ws:has(input:checked) { border-color: var(--accent); background: var(--tint); }
+  .ws:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+  .ws:has(input:disabled) { background: #eceff1; cursor: not-allowed; }
+  .ws .t { font-weight: 700; }
+  .ws .when { grid-column: 2; font: 0.9rem var(--mono); color: var(--muted); }
+  .ws .desc { grid-column: 2; color: var(--muted); font-size: 0.95rem; }
+  .ws .p { grid-column: 3; grid-row: 1; font: 700 1rem var(--mono); }
+  .ws .flag { grid-column: 2; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+  .ws .flag.warn { color: #8a4b00; }
+  @media (max-width: 520px) { .ws { grid-template-columns: 24px 1fr; } .ws .p { grid-column: 2; grid-row: auto; } }
+
+  /* promo */
+  .promo-row { display: flex; gap: 8px; }
+  .promo-row input { flex: 1; min-width: 0; font-family: var(--mono); text-transform: uppercase; }
+  .promo-row input::placeholder { text-transform: none; font-family: var(--sans); color: #5d6b7a; }
+  .promo-ok { display: none; align-items: center; gap: 12px; flex-wrap: wrap; background: var(--tint); border: 2px solid var(--accent); border-radius: 8px; padding: 8px 12px; font-weight: 600; }
+  .promo-ok.show { display: flex; }
+
+  /* buttons */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 10px 20px; font: 700 1rem var(--sans); border-radius: 8px; border: 2px solid var(--accent); cursor: pointer; text-decoration: none; }
+  .btn-primary { background: var(--accent); color: var(--accent-ink); }
+  .btn-primary:hover { background: #09574b; border-color: #09574b; }
+  .btn-ghost { background: transparent; color: var(--accent); }
+  .btn-ghost:hover { background: var(--tint); }
+  .btn[disabled] { cursor: progress; opacity: .9; }
+  .btn-text { background: none; border: 0; color: var(--accent); font: 600 1rem var(--sans); text-decoration: underline; min-height: 44px; padding: 0 8px; cursor: pointer; }
+  .spin { width: 16px; height: 16px; border: 3px solid rgba(255,255,255,.4); border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .submit-wrap { display: grid; gap: 8px; }
+  .submit-wrap .btn { width: 100%; font-size: 1.1rem; min-height: 56px; }
+  @media (min-width: 640px) { .submit-wrap .btn { width: auto; justify-self: start; } }
+  .fine { color: var(--muted); font-size: 0.9rem; }
+
+  /* summary */
+  .summary { background: var(--paper); border: 2px solid var(--line); border-radius: 12px; padding: 20px; }
+  .summary h2 { font: 700 1.1rem var(--sans); margin-bottom: 12px; }
+  .lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  .lines li { display: flex; justify-content: space-between; gap: 12px; }
+  .lines .amt { font-family: var(--mono); white-space: nowrap; }
+  .lines .none { color: var(--muted); }
+  .lines .disc { color: var(--accent); font-weight: 600; }
+  .total { display: flex; justify-content: space-between; align-items: baseline; border-top: 2px solid var(--ink); margin-top: 16px; padding-top: 12px; font-weight: 700; }
+  .total .amt { font: 700 1.8rem var(--mono); }
+  .summary .fine { margin-top: 12px; }
+
+  /* confirmation */
+  .done { display: none; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  .done h1 { font: 700 clamp(1.6rem, 4vw, 2rem)/1.2 var(--sans); }
+  .done h1:focus { outline: none; }
+  .done .sub { color: var(--muted); margin: 8px 0 24px; }
+  .ticket { background: var(--paper); border: 2px solid var(--night); border-radius: 16px; overflow: hidden; }
+  .ticket-top { background: var(--night); color: #fff; padding: 20px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+  .ticket-top .ev { font: 700 1.2rem var(--mono); }
+  .ticket-top .ev span { color: var(--mint); }
+  .ticket-top .dt { font: 0.9rem var(--mono); color: #cfe3e0; }
+  .ticket-body { padding: 24px; display: grid; gap: 20px; }
+  .who { font-size: 1.6rem; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+  .who small { display: block; font-size: 1rem; font-weight: 400; color: var(--muted); margin-top: 4px; }
+  .kv { display: grid; gap: 14px 24px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 0; }
+  .kv dt { font: 0.8rem var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .kv dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere; }
+  .code-box { border-top: 2px dashed var(--field); padding-top: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+  .code-label { font: 0.8rem var(--mono); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .code { font: 700 clamp(1.5rem, 6vw, 2.2rem) var(--mono); letter-spacing: .06em; user-select: all; }
+  .bars { height: 56px; width: 180px; max-width: 100%; }
+  .done-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+  .next { margin-top: 32px; }
+  .next h2 { font-size: 1.05rem; margin-bottom: 8px; }
+  .next ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .next li { margin: 4px 0; }
+
+  body.is-done main, body.is-done .hero { display: none; }
+  body.is-done .done { display: block; }
+
+  @media (prefers-reduced-motion: reduce) { .spin { animation-duration: 2s; } * { scroll-behavior: auto !important; } }
+  @media print {
+    body { background: #fff; }
+    .site-head, .done-actions, .next, .sub, .done > h1 { display: none; }
+    .done { padding: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Northwind Dev Days, home"><span>&gt;_</span> northwind<span>.dev</span>days</a>
+    <p class="meta">20–21 May 2027 · Speicherstadt Hall, Hamburg</p>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <h1>Register for Northwind Dev Days</h1>
+  <p>Two days of talks on backend, web and tooling, plus hands-on workshops on day one. Takes about two minutes. Early-bird pricing ends once the first 300 seats are gone.</p>
+</div>
+
+<main>
+  <form id="reg" novalidate autocomplete="on">
+
+    <section class="step" aria-labelledby="h-ticket">
+      <h2 id="h-ticket"><span class="n">01</span>Choose your ticket</h2>
+      <p class="lead">Both days of talks, lunch, coffee and the Thursday evening party are included.</p>
+      <fieldset>
+        <legend class="sr-only">Ticket type</legend>
+        <div class="cards">
+          <label class="card">
+            <input type="radio" name="ticket" value="standard" checked>
+            <span class="badge">Most popular</span>
+            <span class="name">Standard</span>
+            <span class="price">€249</span>
+            <span class="per">per person</span>
+            <span class="inc">Full access to both days</span>
+          </label>
+          <label class="card">
+            <input type="radio" name="ticket" value="student">
+            <span class="badge-spacer"></span>
+            <span class="name">Student</span>
+            <span class="price">€99</span>
+            <span class="per">per person</span>
+            <span class="inc">Full access, valid student ID at check-in</span>
+          </label>
+          <label class="card">
+            <input type="radio" name="ticket" value="team">
+            <span class="badge-spacer"></span>
+            <span class="name">Team of five</span>
+            <span class="price">€999</span>
+            <span class="per">€199.80 per person</span>
+            <span class="inc">Five full tickets on one booking code</span>
+          </label>
+        </div>
+        <p class="note" id="ticket-note"></p>
+      </fieldset>
+    </section>
+
+    <section class="step" aria-labelledby="h-you">
+      <h2 id="h-you"><span class="n">02</span>Your details</h2>
+      <p class="lead">This is what goes on your badge and where we send your ticket.</p>
+      <div class="fields">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Ada Lovelace" required aria-describedby="name-err">
+          <p class="error" id="name-err"></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="you@company.com" required aria-describedby="email-hint email-err">
+          <p class="hint" id="email-hint">Your ticket and booking code are sent here.</p>
+          <p class="error" id="email-err"></p>
+        </div>
+        <div class="pair">
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization" placeholder="e.g. Analytical Engines GmbH" required aria-describedby="company-hint company-err">
+            <p class="hint" id="company-hint">Students: your university works.</p>
+            <p class="error" id="company-err"></p>
+          </div>
+          <div class="field">
+            <label for="title">Job title</label>
+            <input id="title" name="title" type="text" autocomplete="organization-title" placeholder="e.g. Staff Engineer" required aria-describedby="title-err">
+            <p class="error" id="title-err"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="h-extras">
+      <h2 id="h-extras"><span class="n">03</span>T-shirt and food</h2>
+      <p class="lead">Every attendee gets a conference T-shirt. Tell us your size and what you eat.</p>
+      <div class="pair">
+        <div class="field">
+          <label for="shirt">T-shirt size</label>
+          <select id="shirt" name="shirt" aria-describedby="shirt-hint">
+            <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>2XL</option><option>3XL</option>
+          </select>
+          <p class="hint" id="shirt-hint">Unisex cut. Between sizes? Go up one.</p>
+        </div>
+        <div class="field">
+          <label for="diet">Dietary preference</label>
+          <select id="diet" name="diet" aria-describedby="diet-hint">
+            <option>No preference</option><option>Vegetarian</option><option>Vegan</option><option>Gluten-free</option><option>Lactose-free</option><option>Halal</option><option>Kosher</option><option>Nut allergy</option>
+          </select>
+          <p class="hint" id="diet-hint">For allergies, the kitchen will contact you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" aria-labelledby="h-ws">
+      <h2 id="h-ws"><span class="n">04</span>Add workshops <span class="opt">(optional)</span></h2>
+      <p class="lead">Thursday 20 May, small groups, bring a laptop. €79 each. Two of them run at the same time, so you can pick one of those.</p>
+      <fieldset>
+        <legend class="sr-only">Workshops</legend>
+        <div class="ws-list" id="ws-list"></div>
+        <p class="note" id="ws-note"></p>
+      </fieldset>
+    </section>
+
+    <section class="step" aria-labelledby="h-promo">
+      <h2 id="h-promo"><span class="n">05</span>Promo code <span class="opt">(optional)</span></h2>
+      <div class="field" style="margin-top:12px">
+        <label for="promo">Have a code?</label>
+        <div class="promo-row" id="promo-row">
+          <input id="promo" name="promo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter code" aria-describedby="promo-err">
+          <button type="button" class="btn btn-ghost" id="promo-apply">Apply</button>
+        </div>
+        <div class="promo-ok" id="promo-ok" role="status">
+          <span id="promo-ok-text"></span>
+          <button type="button" class="btn-text" id="promo-remove">Remove code</button>
+        </div>
+        <p class="error" id="promo-err"></p>
+      </div>
+    </section>
+
+    <div class="submit-wrap">
+      <button type="submit" class="btn btn-primary" id="submit">Complete registration · <span class="submit-total">€249.00</span></button>
+      <p class="fine">No payment is taken in this demo. You will get your ticket and booking code straight away.</p>
+    </div>
+  </form>
+
+  <aside class="summary" aria-labelledby="h-sum">
+    <h2 id="h-sum">Your order</h2>
+    <ul class="lines" id="lines"></ul>
+    <div class="total"><span>Total</span><span class="amt" id="total" aria-live="polite">€249.00</span></div>
+    <p class="fine">Prices include 19% VAT. Free cancellation until 20 April 2027.</p>
+  </aside>
+</main>
+
+<section class="done" id="done" aria-live="off">
+  <h1 id="done-h" tabindex="-1"></h1>
+  <p class="sub" id="done-sub"></p>
+  <article class="ticket" aria-label="Your ticket">
+    <div class="ticket-top">
+      <div class="ev">northwind<span>.dev</span>days</div>
+      <div class="dt">20–21 May 2027 · Speicherstadt Hall, Hamburg</div>
+    </div>
+    <div class="ticket-body">
+      <div class="who"><span id="t-name"></span><small id="t-co"></small></div>
+      <dl class="kv">
+        <div><dt>Ticket</dt><dd id="t-ticket"></dd></div>
+        <div><dt>Workshops</dt><dd id="t-ws"></dd></div>
+        <div><dt>T-shirt</dt><dd id="t-shirt"></dd></div>
+        <div><dt>Food</dt><dd id="t-diet"></dd></div>
+        <div><dt>Total paid</dt><dd id="t-total"></dd></div>
+        <div><dt>Doors open</dt><dd>Thu 20 May, 08:30</dd></div>
+      </dl>
+      <div class="code-box">
+        <div>
+          <div class="code-label">Booking code</div>
+          <div class="code" id="t-code"></div>
+        </div>
+        <svg class="bars" id="bars" viewBox="0 0 180 56" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </div>
+    </div>
+  </article>
+  <div class="done-actions">
+    <button type="button" class="btn btn-primary" id="print">Print or save ticket</button>
+    <button type="button" class="btn btn-ghost" id="ics">Add to calendar</button>
+    <button type="button" class="btn btn-ghost" id="again">Register someone else</button>
+  </div>
+  <div class="next">
+    <h2>What happens next</h2>
+    <ul>
+      <li>A copy of this ticket is on its way to <strong id="n-email"></strong>.</li>
+      <li>Show the booking code at the desk on Thursday, from 08:30.</li>
+      <li id="n-extra"></li>
+    </ul>
+  </div>
+</section>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const eur = c => new Intl.NumberFormat('en-IE', { style: 'currency', currency: 'EUR' }).format(c / 100);
+
+  const TICKETS = {
+    standard: { label: 'Standard', price: 24900, note: '' },
+    student:  { label: 'Student', price: 9900, note: 'Student tickets are checked at the desk. Bring a valid student ID or enrolment certificate.' },
+    team:     { label: 'Team of five', price: 99900, note: 'One booking, five seats. You will get a single code to share with your team. Workshops below are added for you only.' }
+  };
+  const WS_PRICE = 7900;
+  const WORKSHOPS = [
+    { id: 'otel', title: 'Observability with OpenTelemetry', when: 'Thu 20 May · 09:30–12:30', desc: 'Instrument a real service, ship traces to a collector, and find the slow query in 20 minutes.', clash: 'rust', seats: 'Seats left: 14' },
+    { id: 'rust', title: 'Rust for TypeScript developers', when: 'Thu 20 May · 09:30–12:30', desc: 'Ownership, enums and async by porting a small CLI you already know how to write.', clash: 'otel', seats: 'Seats left: 9' },
+    { id: 'crdt', title: 'Local-first apps with CRDTs', when: 'Thu 20 May · 14:00–17:00', desc: 'Build a collaborative notes app that works offline and merges without a server deciding who wins.', clash: null, seats: 'Only 4 seats left', warn: true }
+  ];
+  const PROMOS = { DEVDAYS20: { pct: 20, text: 'DEVDAYS20 applied: 20% off your whole order' } };
+
+  const state = { ticket: 'standard', ws: new Set(), promo: null };
+
+  /* ---------- workshops ---------- */
+  const wsList = $('#ws-list');
+  WORKSHOPS.forEach(w => {
+    const l = document.createElement('label');
+    l.className = 'ws';
+    l.innerHTML = `<input type="checkbox" name="ws" value="${w.id}" aria-describedby="flag-${w.id}">
+      <span class="t">${w.title}</span><span class="p">${eur(WS_PRICE)}</span>
+      <span class="when">${w.when}</span>
+      <span class="desc">${w.desc}</span>
+      <span class="flag${w.warn ? ' warn' : ''}" id="flag-${w.id}">${w.seats}</span>`;
+    wsList.appendChild(l);
+  });
+
+  function syncWorkshops() {
+    WORKSHOPS.forEach(w => {
+      const input = $(`input[value="${w.id}"]`, wsList);
+      const flag = $(`#flag-${w.id}`);
+      const other = w.clash && WORKSHOPS.find(x => x.id === w.clash);
+      const blocked = other && state.ws.has(other.id);
+      input.disabled = !!blocked;
+      flag.textContent = blocked ? `Runs at the same time as “${other.title}”. Untick that one to switch.` : w.seats;
+    });
+    $('#ws-note').textContent = state.ws.size ? '' : 'Not sure yet? You can skip this, but workshop seats fill up first.';
+  }
+
+  /* ---------- pricing ---------- */
+  function calc() {
+    const items = [{ label: TICKETS[state.ticket].label + ' ticket', amt: TICKETS[state.ticket].price }];
+    WORKSHOPS.filter(w => state.ws.has(w.id)).forEach(w => items.push({ label: w.title, amt: WS_PRICE }));
+    const sub = items.reduce((s, i) => s + i.amt, 0);
+    const disc = state.promo ? Math.round(sub * PROMOS[state.promo].pct / 100) : 0;
+    return { items, sub, disc, total: sub - disc };
+  }
+  function render() {
+    const c = calc();
+    const ul = $('#lines');
+    ul.innerHTML = '';
+    c.items.forEach(i => ul.insertAdjacentHTML('beforeend', `<li><span>${i.label}</span><span class="amt">${eur(i.amt)}</span></li>`));
+    if (!state.ws.size) ul.insertAdjacentHTML('beforeend', '<li class="none"><span>No workshops added</span></li>');
+    if (state.promo) ul.insertAdjacentHTML('beforeend', `<li class="disc"><span>Promo ${state.promo} (−${PROMOS[state.promo].pct}%)</span><span class="amt">−${eur(c.disc)}</span></li>`);
+    $('#total').textContent = eur(c.total);
+    $('.submit-total').textContent = eur(c.total);
+    $('#ticket-note').textContent = TICKETS[state.ticket].note;
+  }
+
+  document.querySelectorAll('input[name=ticket]').forEach(r => r.addEventListener('change', () => { state.ticket = r.value; render(); }));
+  wsList.addEventListener('change', e => {
+    if (e.target.name !== 'ws') return;
+    e.target.checked ? state.ws.add(e.target.value) : state.ws.delete(e.target.value);
+    syncWorkshops(); render();
+  });
+
+  /* ---------- promo ---------- */
+  const promoIn = $('#promo');
+  function promoError(msg) {
+    const e = $('#promo-err');
+    e.textContent = msg; e.classList.toggle('show', !!msg);
+    promoIn.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    if (!msg) promoIn.removeAttribute('aria-invalid');
+  }
+  function applyPromo() {
+    const code = promoIn.value.trim().toUpperCase();
+    if (!code) { promoError('Type a code first, for example DEVDAYS20.'); return false; }
+    if (!PROMOS[code]) { promoError(`“${code}” is not a valid code. Check the spelling, or leave the field empty to continue without one.`); return false; }
+    state.promo = code; promoError('');
+    $('#promo-row').style.display = 'none';
+    $('#promo-ok-text').textContent = PROMOS[code].text;
+    $('#promo-ok').classList.add('show');
+    render(); return true;
+  }
+  $('#promo-apply').addEventListener('click', applyPromo);
+  promoIn.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); applyPromo(); } });
+  promoIn.addEventListener('input', () => promoError(''));
+  $('#promo-remove').addEventListener('click', () => {
+    state.promo = null; promoIn.value = '';
+    $('#promo-ok').classList.remove('show');
+    $('#promo-row').style.display = '';
+    render(); promoIn.focus();
+  });
+
+  /* ---------- validation ---------- */
+  const rules = {
+    name: v => v.trim().length < 2 ? 'Enter your full name, as it should appear on your badge.' : '',
+    email: v => {
+      v = v.trim();
+      if (!v) return 'Enter your email so we can send your ticket.';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return 'That does not look like an email address. Check for a missing @ or domain, e.g. ada@example.com.';
+      return '';
+    },
+    company: v => v.trim() ? '' : 'Enter your company, or your university if you are a student.',
+    title: v => v.trim() ? '' : 'Enter your job title, for example Backend Engineer.'
+  };
+  function check(id) {
+    const input = $('#' + id), msg = rules[id](input.value), err = $('#' + id + '-err');
+    err.textContent = msg; err.classList.toggle('show', !!msg);
+    msg ? input.setAttribute('aria-invalid', 'true') : input.removeAttribute('aria-invalid');
+    return !msg;
+  }
+  Object.keys(rules).forEach(id => {
+    const el = $('#' + id);
+    el.addEventListener('blur', () => { if (el.value || el.hasAttribute('aria-invalid')) check(id); });
+    el.addEventListener('input', () => { if (el.hasAttribute('aria-invalid')) check(id); });
+  });
+
+  /* ---------- submit ---------- */
+  const form = $('#reg');
+  let booked = null;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const btn = $('#submit');
+    if (btn.disabled) return;
+    let firstBad = null;
+    Object.keys(rules).forEach(id => { if (!check(id) && !firstBad) firstBad = $('#' + id); });
+    if (promoIn.value.trim() && !state.promo && !applyPromo() && !firstBad) firstBad = promoIn;
+    if (firstBad) { firstBad.focus(); firstBad.scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
+
+    btn.disabled = true; btn.setAttribute('aria-busy', 'true');
+    btn.innerHTML = '<span class="spin" aria-hidden="true"></span> Registering…';
+    setTimeout(() => {
+      const c = calc();
+      booked = {
+        name: $('#name').value.trim().replace(/\s+/g, ' '),
+        email: $('#email').value.trim().toLowerCase(),
+        company: $('#company').value.trim(),
+        title: $('#title').value.trim(),
+        shirt: $('#shirt').value, diet: $('#diet').value,
+        ticket: state.ticket, ws: WORKSHOPS.filter(w => state.ws.has(w.id)),
+        total: c.total, code: makeCode()
+      };
+      showDone();
+      btn.disabled = false; btn.removeAttribute('aria-busy');
+      btn.innerHTML = 'Complete registration · <span class="submit-total"></span>';
+      render();
+    }, 900);
+  });
+
+  function makeCode() {
+    const A = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', b = new Uint8Array(8);
+    crypto.getRandomValues(b);
+    const s = Array.from(b, x => A[x % A.length]).join('');
+    return `NDD-${s.slice(0, 4)}-${s.slice(4)}`;
+  }
+
+  function showDone() {
+    const b = booked, first = b.name.split(' ')[0];
+    $('#done-h').textContent = `You’re in, ${first}!`;
+    $('#done-sub').textContent = b.ticket === 'team' ? 'Your team of five is booked. Here is the ticket to share.' : 'Your registration is confirmed. Here is your ticket.';
+    $('#t-name').textContent = b.name;
+    $('#t-co').textContent = `${b.title} · ${b.company}`;
+    $('#t-ticket').textContent = TICKETS[b.ticket].label;
+    $('#t-ws').textContent = b.ws.length ? b.ws.map(w => w.title).join(', ') : 'None';
+    $('#t-shirt').textContent = b.shirt;
+    $('#t-diet').textContent = b.diet;
+    $('#t-total').textContent = eur(b.total);
+    $('#t-code').textContent = b.code;
+    $('#n-email').textContent = b.email;
+    $('#n-extra').textContent = b.ws.length
+      ? 'Workshops start Thursday: ' + b.ws.map(w => w.when.split('· ')[1].split('–')[0]).join(' and ') + '. Bring a laptop.'
+      : 'Changed your mind about a workshop? Reply to your confirmation email and we will add one while seats last.';
+    drawBars(b.code);
+    document.body.classList.add('is-done');
+    window.scrollTo(0, 0);
+    $('#done-h').focus();
+  }
+
+  function drawBars(code) {
+    let h = 7, x = 0, out = '';
+    for (const ch of code.replace(/-/g, '')) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    for (let i = 0; x < 178; i++) {
+      h = (h * 1103515245 + 12345) >>> 0;
+      const w = 1 + (h >> 16) % 3, gap = 1 + (h >> 20) % 3;
+      out += `<rect x="${x}" y="0" width="${w}" height="56" fill="#14202b"/>`;
+      x += w + gap;
+    }
+    $('#bars').innerHTML = out;
+  }
+
+  $('#print').addEventListener('click', () => window.print());
+  $('#ics').addEventListener('click', () => {
+    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Northwind Dev Days//EN', 'BEGIN:VEVENT',
+      `UID:${booked.code}@northwinddevdays.example`, 'DTSTAMP:20261128T090000Z',
+      'DTSTART;VALUE=DATE:20270520', 'DTEND;VALUE=DATE:20270522',
+      'SUMMARY:Northwind Dev Days 2027', 'LOCATION:Speicherstadt Hall\\, Hamburg',
+      `DESCRIPTION:Booking code ${booked.code}`, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+    a.download = 'northwind-dev-days-2027.ics';
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  $('#again').addEventListener('click', () => {
+    form.reset(); state.ticket = 'standard'; state.ws.clear(); state.promo = null; booked = null;
+    $('#promo-ok').classList.remove('show'); $('#promo-row').style.display = '';
+    Object.keys(rules).forEach(id => { $('#' + id).removeAttribute('aria-invalid'); $('#' + id + '-err').classList.remove('show'); });
+    promoError('');
+    document.body.classList.remove('is-done');
+    syncWorkshops(); render();
+    window.scrollTo(0, 0);
+    $('#name').focus();
+  });
+
+  syncWorkshops(); render();
+})();
+</script>
+</body>
+</html>

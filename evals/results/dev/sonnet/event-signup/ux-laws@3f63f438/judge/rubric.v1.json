@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The form has a single filled button, 'Complete registration · €249.00', while 'Apply' is outlined; on the confirmation page only 'Print or save ticket' is filled and 'Add to calendar' and 'Register someone else' use the outlined .btn-ghost style."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The Standard ticket is preselected (radio `checked`) and badged 'Most popular', T-shirt defaults to M, diet defaults to 'No preference', and workshops and promo are marked optional."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Ticket cards show name, price and per-person cost, and workshop cards show price, time and 'Seats left'; syncWorkshops() disables a clashing workshop and puts 'Runs at the same time as …' on that card."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Numbered headings (01–05) separate the sections with a 40px form gap, while fields inside a section sit 20px apart and ticket and workshop options sit in bordered cards 12px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "A sticky 'Your order' sidebar lists the ticket, workshops, promo and total next to the form on desktop, the submit button repeats the live total, and the confirmation ticket repeats every choice."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each value is asked once, the fields have autocomplete attributes (name, email, organization, organization-title), and the selects have sensible defaults."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo() trims and upper-cases the code, the email check trims before testing and the email is lower-cased when saved, and the name check trims and collapses spaces."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Email has the placeholder 'you@company.com' and a hint below it, Company has the hint 'Students: your university works.', and no field has a hidden format rule."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each rule in `rules` gives a field-specific message shown under its own input (for example 'That does not look like an email address. Check for a missing @…'), and typed values are never cleared."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Applying a promo shows a status box ('DEVDAYS20 applied: 20% off…') and a discount line in the summary, workshop changes update the summary, and submit disables the button and shows a 'Registering…' spinner."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "With no workshops, the summary shows 'No workshops added', the workshop section shows 'Not sure yet? You can skip this…', and the ticket shows 'None'."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-page form with numbered sections followed by one confirmation view, not a multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The done view says 'You’re in, …!', shows a ticket with the booking code NDD-XXXX-XXXX and every choice, and offers print, add to calendar and 'What happens next'."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "'Register someone else' immediately resets the form and hides the confirmed ticket and booking code with no confirmation and no way back to it."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no dialogs or drawers, the applied promo has a 'Remove code' control, and every section stays editable on one page until submit."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Tickets are native radios, workshops native checkboxes, and size and diet native selects; all buttons have working handlers, including the .ics download and window.print()."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the usual event-checkout pattern of ticket cards, attendee details, add-ons, promo field and sticky order summary, and the wording is plain ('Your order', 'Have a code?')."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three ticket types, the four details fields, T-shirt and diet, three workshops at €79 with a working time-clash rule, DEVDAYS20 at 20% off, a live total and a ticket with a booking code are present and wired up."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In desktop.png and after-submit.png the Job title input sits lower and is taller than the Company input next to it, because the stretched grid row in the .pair without a hint pushes it out of line."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, complete registration flow with clear ticket and workshop cards, a live order summary, specific inline errors, a busy state on submit and a strong ticket confirmation. The weak points are a misaligned Job title field beside Company on desktop and a 'Register someone else' button that discards the shown booking without confirmation.",
+  "costUsd": 0.2710522
+}

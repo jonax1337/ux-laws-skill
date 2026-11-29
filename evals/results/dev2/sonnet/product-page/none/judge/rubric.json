@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the rust filled `.btn` \"Add to cart – €189.00\" is high-emphasis on the page; the related-product \"Add to cart\" buttons are outlined and quieter, and in the drawer only \"Checkout\" is filled while \"Continue shopping\" is a plain text link."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "`sel={color:'pine',size:'M',qty:1}` starts on an in-stock colour and size with quantity 1, and `setColor`/`setSize` move the selection to an available combination when needed."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each colour option shows a swatch and name, and sold-out options (e.g. \"Ember Rust SOLD OUT\", \"L SOLD OUT\") are struck through, dashed, hatched and labelled before any click."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size each sit in a fieldset with a legend, quantity and add-to-cart share a `.buy` row, and the description/specs, shipping, reviews and related sections have headings and are separated by double rules with larger gaps."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends repeat the chosen values (\"– Pine Green\", \"– M\"), the stock line adds \"· N in your cart\", and each cart line names the variant (\"Pine Green · M · €189.00\") with a matching colour thumbnail."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: the variant and quantity go straight into the cart line, and adding the same variant again increases that line instead of asking again."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed inputs are the quantity fields; `parseInt` ignores stray whitespace, falls back to 1 when the value can't be read, and clamps the result to the stock range instead of rejecting it."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The product quantity field shows no limit when stock is above 3 (e.g. Pine Green M shows only \"In stock\" with 12 available), so the user learns the maximum only from the \"Only 12 available\" notice after typing too many."
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "When a cart line quantity is over stock, the only message is a toast at the bottom of the screen (\"Only N in stock for …\"), not one at the field, and the typed value is silently replaced."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart opens the drawer with the updated line and subtotal, related-product adds and removals show a toast, and the stock line and button label (\"Maximum in cart\") update. The actions are instant in-memory changes, so there is no busy state to show."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty cart renders a mountain icon with \"Your cart is empty. The trail is calling – add some gear.\", Checkout is disabled, and the shipping bar shows the free-shipping threshold."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with a cart drawer and no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "The request stops at the mini cart; checkout is explicitly a demo toast, not a flow."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "`removeLine` shows a \"Ridge 38 Backpack removed.\" toast with an Undo button that puts the line back at its original position, and the minus button cannot go below 1."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart drawer closes with the ✕ button, \"Continue shopping\", a click on the scrim, or Escape, and focus returns to the control that opened it."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The main nav links (Packs, Tents, Apparel, Footwear, Sale) and the breadcrumb links all point to `#top`, so they are dead navigation."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows a standard product page: gallery on the left, buy box on the right with breadcrumbs, rating link, price incl. VAT, a cart drawer with a free-shipping bar, and then reviews and \"Pairs well with\"."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The CSS uses a sprawl of one-off font sizes (.7, .72, .74, .78, .8, .82, .85, .88, .9, .92, .93, .95rem…), not a small type scale."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the product (Rondane ridgelines, 420D recycled nylon, torso ranges per size, reviews naming Hardangervidda and the Alta Via), and the contour-line background pattern supports the outdoor theme instead of being a meaningless glow."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has 4 colours × 3 sizes with sold-out combinations in `STOCK`, €189, a quantity stepper, and a mini cart with line quantity changes, removal and subtotal, plus description, specs, shipping/returns, 8 reviews with sorting and 4 related products that can be added."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Neither screenshot shows overlap or clipping: on desktop the two columns line up, and on mobile everything stacks cleanly in one column with the related cards as full-width tiles."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, coherent product page: variant availability is clearly marked, the cart drawer has undo, empty state, Escape and focus handling, and the content is specific and believable. It loses points for dead nav and breadcrumb links, cart quantity errors shown only as a distant toast, no stated quantity limit before typing, and a scattered type scale.",
+  "costUsd": 0.3679234,
+  "replCalls": 5
+}

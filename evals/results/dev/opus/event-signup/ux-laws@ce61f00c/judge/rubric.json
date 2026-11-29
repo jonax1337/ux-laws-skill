@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the teal \"Register and pay 249.00 EUR\" button is filled; Apply and the confirmation actions (Copy booking code, Print ticket, Register another person) use the outlined btn-secondary style."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Standard is preselected and tagged \"Most people choose this\", diet defaults to \"No restrictions\" and workshops default to \"No morning workshop\"; the T-shirt size starts empty, but the \"Still needed: your name, email, T-shirt size\" line above the main button lists it before submit."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Ticket cards show their name, price and what is included, workshop cards show \"+79 EUR\" and \"3 of 24 seats left\" (highlighted when 5 or fewer are left), and size tiles show the chest width."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each part is a bordered section.step with a numbered heading (01 Ticket to 04 Workshops), the workshops are grouped under time-slot headings, and gaps between fields (12–20px) are smaller than the 24px between sections."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The sticky \"Your order\" summary lists the ticket, workshops, discount and total next to the form, and the confirmation ticket repeats name, role, ticket, workshops, size, food and amount paid."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, \"Register another person\" keeps the earlier ticket type, and teammates of a team ticket are named later through an emailed link instead of on this form."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "applyPromo removes all whitespace and uppercases the code, email is trimmed and lowercased, and the name is trimmed with repeated spaces collapsed."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field has the hint \"e.g. ada@northwind-labs.io\" below it, the promo field shows the placeholder \"e.g. DEVDAYS20\", and the size hint explains the chest measurements."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "after-submit.png shows field-level messages such as \"Enter your full name as it should appear on your badge\" and \"Choose a T-shirt size, or \\\"No shirt\\\"…\"; invalid promo and duplicate-email errors name the value, and typed input is never cleared."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Applying a promo shows \"✓ DEVDAYS20 applied\", removing it offers Undo, copying shows \"Copied … to the clipboard\", and submit sets aria-busy with a \"Registering…\" spinner while the busy flag blocks a second submit."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "With no workshops the summary shows a \"No workshops\" line, the ticket shows \"None\", and the session-history block stays hidden until there is an earlier booking."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Registration is a single page with numbered sections and one submit, not a flow of several steps."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The confirmation says \"You're registered, [first name]\", shows a ticket with the booking code NWD27-XXX-XXX and the full order details, and offers copy, print, register another person and a \"What happens next\" list."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "\"Remove code\" is the only removal, and it shows \"DEVDAYS20 removed. Full price applies.\" with an Undo button."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no overlays, and the confirmation view offers \"Register another person\", which returns to the form while earlier bookings stay reachable under \"Already booked in this session\"."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are <button>s, choices are native radios/checkboxes inside labels with a focus-visible outline, and every button has a working handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the usual checkout pattern of form sections on the left and a sticky order summary with promo field and pay button on the right, and labels use plain words like \"No morning workshop\" and \"Still needed\"."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Type sizes come from a small set (13/15/17/20/26/34), all inputs share a 44px minimum height and the 8px radius variable, and the Company and Job title fields line up side by side."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the event (venue Kesselhaus am Hafen, named workshop speakers, invoice and cancellation terms), with no filler statistics or testimonials, and the mono labels support the technical feel."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, name/email/company/job, size, diet, three workshops at 79 EUR with the two morning ones mutually exclusive, DEVDAYS20 at 20% off, a live total and a ticket with booking code are all implemented with an in-memory registrations array."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Desktop and mobile both render cleanly with no overlap or clipping, and the summary card sitting lower in after-submit.png is only the sticky element in the capture."
+    }
+  },
+  "overall": 9,
+  "summary": "The registration page is polished and complete: the order summary and total update as you go, the promo code accepts case and space variations, errors are specific and shown at each field, and the confirmation shows a full ticket with a booking code. The issues are minor: the T-shirt size starts unselected (it is listed under \"Still needed\" before submit), and the QR-like pattern on the ticket is only decorative.",
+  "costUsd": 0.30502419999999997
+}

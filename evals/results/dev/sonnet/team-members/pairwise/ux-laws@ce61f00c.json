@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@ce61f00c",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A stops admins from changing their own role (only the Owner's and their own rows are locked), shows the seat bar with pending invitations split out, and stays clean and correct on mobile. B adds nice touches like Undo toasts, but it lets the signed-in admin demote themselves without confirmation, its '(you)' tag breaks the name layout, and on mobile pending invitations are mislabeled as 'Last active: Member' and 'Last active: 2 days ago', a visible bug I wouldn't ship.",
+      "costUsd": 0.2929026
+    },
+    {
+      "A": "ux-laws@ce61f00c",
+      "B": "none",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B's screen is cleaner and has no visible bugs: role badges, the signed-in admin can't change their own role, and the seat bar shows members and pending invites in two shades. A has polished touches like undo toasts and detailed error messages, but its mobile pending list wrongly labels the role as 'Last active: Member' and the '(you)' tag wraps awkwardly on desktop.",
+      "costUsd": 0.28493559999999996
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@a3106cc3",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "B",
+      "reason": "B is safer and easier to use for real admins: it has Undo on role changes and revokes, 44px touch targets, an inline error with aria-invalid styling and a clear full-seat message, while A's small text-link actions are fiddly on mobile and an accidental role change can't be undone. A looks calmer and covers a little more (search, role-specific hints, days until each invite expires, and an invite form that locks when all seats are taken), but B's wall of outlined red Remove buttons is a visual cost worth accepting for its error prevention and accessibility.",
+      "costUsd": 0.29076640000000004
+    },
+    {
+      "A": "ux-laws@a3106cc3",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "A is the most forgiving to use, with 44px controls, an Undo option after role changes and revokes, and invite errors shown right under the email field, while B relies on small text-link actions and puts its error below the whole form. B still wins overall because it is calmer and tidier and covers the request more fully: it adds member search, a role hint that changes with the chosen role, a seat bar that shows pending invites separately, an expiry date on each invitation, a sensible permission model for the signed-in admin, confirmation before revoking, and an invite form that is disabled when all seats are taken.",
+      "costUsd": 0.2883864
+    }
+  ]
+}

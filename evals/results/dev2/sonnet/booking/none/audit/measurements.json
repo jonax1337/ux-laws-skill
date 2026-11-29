@@ -1,0 +1,501 @@
+{
+  "url": "file:///<repo>/evals/results/test/sonnet/booking/none/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 929
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button.opt \"Women's cut 60 min · Consultation, wash,\"",
+          "x": 387,
+          "y": 286,
+          "w": 506,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.opt \"Men's cut 30 min · Precision cut & style\"",
+          "x": 387,
+          "y": 374,
+          "w": 506,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.opt \"Colour and tone 120 min · Full colour wi\"",
+          "x": 387,
+          "y": 462,
+          "w": 506,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.opt \"Blow-dry 45 min · Wash and styled blow-d\"",
+          "x": 387,
+          "y": 550,
+          "w": 506,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.opt \"Manicure 45 min · Shape, cuticle care & \"",
+          "x": 387,
+          "y": 638,
+          "w": 506,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2 \"What would you like done?\"",
+            "ratio": 12.704675368280627,
+            "sizePx": 25,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Pick a treatment and we'll find the righ\"",
+            "ratio": 4.805720261647707,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"Women's cut\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"60 min · Consultation, wash, cut & finis\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Men's cut\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"30 min · Precision cut & style\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Colour and tone\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"120 min · Full colour with gloss toner\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Blow-dry\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min · Wash and styled blow-dry\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Manicure\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min · Shape, cuticle care & polish\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 9
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          19,
+          25,
+          30
+        ],
+        "families": [
+          "-apple-system",
+          "georgia"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 913
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button.opt \"Women's cut 60 min · Consultation, wash,\"",
+          "x": 35,
+          "y": 278,
+          "w": 320,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.opt \"Men's cut 30 min · Precision cut & style\"",
+          "x": 35,
+          "y": 366,
+          "w": 320,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.opt \"Colour and tone 120 min · Full colour wi\"",
+          "x": 35,
+          "y": 454,
+          "w": 320,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.opt \"Blow-dry 45 min · Wash and styled blow-d\"",
+          "x": 35,
+          "y": 542,
+          "w": 320,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.opt \"Manicure 45 min · Shape, cuticle care & \"",
+          "x": 35,
+          "y": 630,
+          "w": 320,
+          "h": 78,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2 \"What would you like done?\"",
+            "ratio": 12.704675368280627,
+            "sizePx": 25,
+            "bold": false
+          },
+          {
+            "desc": "p.lead \"Pick a treatment and we'll find the righ\"",
+            "ratio": 4.805720261647707,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"Women's cut\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"60 min · Consultation, wash, cut & finis\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$65\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Men's cut\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"30 min · Precision cut & style\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$38\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Colour and tone\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"120 min · Full colour with gloss toner\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$140\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Blow-dry\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min · Wash and styled blow-dry\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$45\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          },
+          {
+            "desc": "b \"Manicure\"",
+            "ratio": 12.891841072899789,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "small \"45 min · Shape, cuticle care & polish\"",
+            "ratio": 4.876518294096418,
+            "sizePx": 13.5,
+            "bold": false
+          },
+          {
+            "desc": "span.price \"$40\"",
+            "ratio": 6.358422608355737,
+            "sizePx": 19,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 9
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          19,
+          25,
+          30
+        ],
+        "families": [
+          "-apple-system",
+          "georgia"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "button.opt \"Women's cut 60 min · Consultation, wash,\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Men's cut 30 min · Precision cut & style\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Colour and tone 120 min · Full colour wi\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Blow-dry 45 min · Wash and styled blow-d\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Manicure 45 min · Shape, cuticle care & \"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button.opt \"Women's cut 60 min · Consultation, wash,\"",
+      "reacted": true,
+      "ms": 0.19999992847442627,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.opt \"Men's cut 30 min · Precision cut & style\"",
+      "reacted": true,
+      "ms": 0.30000007152557373,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.opt \"Colour and tone 120 min · Full colour wi\"",
+      "reacted": true,
+      "ms": 0.19999992847442627,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.opt \"Blow-dry 45 min · Wash and styled blow-d\"",
+      "reacted": true,
+      "ms": 0.19999992847442627,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.opt \"Manicure 45 min · Shape, cuticle care & \"",
+      "reacted": true,
+      "ms": 0.2999999523162842,
+      "kind": "dom"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

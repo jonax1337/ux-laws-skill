@@ -1,0 +1,332 @@
+{
+  "url": "file:///<home>/AppData/Local/Temp/ux-eval-25yoBg/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 4662
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#close-cart \"Close\"",
+          "x": 1187.984375,
+          "y": 43,
+          "w": 76.015625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.link \"Undo\"",
+          "x": 1182.703125,
+          "y": 124.25,
+          "w": 61.296875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.btn \"Back to the Ridge 38\"",
+          "x": 958.25,
+          "y": 438.578125,
+          "w": 207.484375,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2#cart-title \"YOUR CART (0)\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "button#close-cart \"Close\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"Removed Ridge 38 Backpack · Pine Green ·\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Undo\"",
+            "ratio": 11.339114115168028,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Your cart is empty\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Pick a colour and size for the Ridge 38 \"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Back to the Ridge 38\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          15,
+          16,
+          18
+        ],
+        "families": [
+          "rockwell",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 8480
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "button#close-cart \"Close\"",
+          "x": 297.984375,
+          "y": 1120,
+          "w": 76.015625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button.link \"Undo\"",
+          "x": 300.703125,
+          "y": 1201.25,
+          "w": 61.296875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.btn \"Back to the Ridge 38\"",
+          "x": 93.25,
+          "y": 1515.578125,
+          "w": 207.484375,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h2#cart-title \"YOUR CART (0)\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "button#close-cart \"Close\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"Removed Ridge 38 Backpack · Pine Green ·\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button.link \"Undo\"",
+            "ratio": 11.339114115168028,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Your cart is empty\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Pick a colour and size for the Ridge 38 \"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Back to the Ridge 38\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          15,
+          16,
+          18
+        ],
+        "families": [
+          "rockwell",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": [
+      "ellipse",
+      "ellipse"
+    ]
+  },
+  "focus": [
+    {
+      "desc": "button.btn \"Back to the Ridge 38\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#close-cart \"Close\"",
+      "reacted": true,
+      "ms": 1.5,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.link \"Undo\"",
+      "reacted": true,
+      "ms": 1,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Back to the Ridge 38\"",
+      "reacted": true,
+      "ms": 1.3000000715255737,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

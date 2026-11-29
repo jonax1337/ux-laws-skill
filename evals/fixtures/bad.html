@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad fixture</title>
+<style>
+  body { font: 14px/1.4 system-ui, sans-serif; color: #333; background: #fff; margin: 0; padding: 16px; }
+  * { outline: none !important; }
+  .toolbar { width: 900px; }
+  .icon { width: 16px; height: 16px; padding: 0; border: 0; background: #ddd; font-size: 10px; }
+  .hint { color: #b5b5b5; }
+  p a { color: #3a3a3a; text-decoration: none; }
+  label { display: block; margin-top: 2px; }
+  input { display: block; margin-bottom: 22px; height: 22px; }
+  .card { cursor: pointer; padding: 8px; border: 1px solid #ccc; width: 200px; }
+  button { font-size: 12px; }
+  .s1 { font: 11px Georgia; } .s2 { font: 13px Verdana; } .s3 { font: 15px Tahoma; } .s4 { font: 17px Courier New; }
+  .s5 { font-size: 19px; } .s6 { font-size: 21px; } .s7 { font-size: 23px; }
+  .cut { width: 60px; overflow: hidden; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="toolbar"><button class="icon" id="a">a</button><button class="icon" id="b">b</button><button class="icon" id="c">c</button></div>
+<h3>Sign up</h3>
+<p class="hint">Fields are required.</p>
+<p>By signing up you accept the <a href="#terms">terms of service</a> of this site, all of them.</p>
+<form id="signup" novalidate>
+  <input name="company" placeholder="Company">
+  <input name="fullname" id="fullname" required>
+  <label for="fullname">Full name</label>
+  <input name="email" id="email" type="text" required>
+  <label for="email">Email</label>
+  <button type="submit">Go</button>
+</form>
+<p id="top-message"></p>
+<div class="card" onclick="this.style.background='#eee'">Open project</div>
+<button id="share">Share</button>
+<button id="save">Save</button>
+<button id="delete">Delete project</button>
+<ul id="projects"><li>Project</li></ul>
+<h4>🚀 Launch faster</h4>
+<p class="s1">one</p><p class="s2">two</p><p class="s3">three</p><p class="s4">four</p><p class="s5">five</p><p class="s6">six</p><p class="s7">seven</p>
+<p class="cut">maya.lindqvist@northwind.studio</p>
+<div style="height: 1600px"></div>
+<button id="below-the-fold">Archive</button>
+<script>
+  document.getElementById('signup').addEventListener('submit', event => {
+    event.preventDefault();
+    document.getElementById('top-message').textContent = 'Something is wrong.';
+  });
+  document.getElementById('save').addEventListener('click', () => {
+    setTimeout(() => { document.getElementById('top-message').textContent = 'Saved.'; }, 900);
+  });
+  document.getElementById('delete').addEventListener('click', () => {
+    document.getElementById('projects').innerHTML = '';
+  });
+</script>
+</body>
+</html>

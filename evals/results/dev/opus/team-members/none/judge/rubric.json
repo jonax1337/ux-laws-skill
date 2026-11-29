@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the header's 'Invite people' button (.btn-primary) is filled; the row actions Remove, Resend and Revoke are quiet ghost buttons, and each dialog has a single filled 'Send invitation' or danger button next to an outlined Cancel."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "In the invite dialog the Role radio group starts with 'Member' checked, and every row's role select starts on that person's current role."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each invite role option (.role-opt) shows its name plus a description of what it allows, and the Owner role is shown as a locked static label with a tooltip instead of a selectable option."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Seats, Members and Pending invitations each sit in their own card with a heading, search and filter are grouped in .tools, and gaps inside cards are smaller than the 28px gaps between cards."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The confirm dialog is titled 'Remove Maya Lindqvist?', the self-demotion dialog names the new role, and the invite dialog shows 'This will use 1 of your N remaining seats'."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Inviting asks only for an email and a role, and 'Invited by' is filled in from the current user (me().name)."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The invite submit handler runs emailIn.value.trim().toLowerCase() before validating and before checking for duplicates."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field is labeled 'Email address' and shows the placeholder 'name@company.com'; it is the only typed field with a constraint."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setErr shows messages such as 'Enter an email address.', '<Name> is already on the team.' and 'already has a pending invitation… resend it from the list below' in #inviteErr under the field, marks it aria-invalid, and keeps the typed value."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Role changes, removals, invites, resends and revokes each show a toast naming the person or email and flash the affected row, and the synchronous submit closes the dialog right away so it cannot be sent twice."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "#memberEmpty says 'No members match your search.' or 'No members yet.', and #inviteEmpty says 'No pending invitations.'; both are terse but say what belongs there."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Every action is a single step on one screen or in a single dialog, so there is no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; inviting ends with a toast and the new row in Pending invitations."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove asks 'Remove <name>?' with a 'Remove member' button and then offers Undo, and Revoke and role changes also show an Undo toast."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Both native <dialog> elements have a Cancel button ([data-close]), and showModal() makes Escape close them."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The sidebar links Home, Projects, My tasks, General, Billing & plan and Integrations all use href=\"#\" and go nowhere."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The page follows the usual SaaS settings layout (sidebar, seat meter, members table with inline role selects, a pending invites table) and uses plain wording such as 'Invite people' and 'Last active'."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The CSS uses many one-off font sizes (11, 11.5, 12, 12.5, 13, 13.5, 14, 15, 17, 22px) and control heights of 30, 32, 34 and 38px for ghost buttons, selects, buttons and inputs."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about Fernhill Studio, seats and invitations, and the only decoration is the segmented seat meter, whose hatched segments stand for pending invitations."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are 12 realistic members with name, email, role and last active, and invite with role, role change, remove, resend, revoke and the 14 of 15 seats count all work in memory."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In the desktop screenshot the Resend and Revoke buttons in Pending invitations wrap onto two stacked lines because the 170px .col-actions column is too narrow, so they don't line up with the single-line Remove actions above."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a calm, well-built team screen with safe destructive actions (confirm plus undo), a useful seat meter and clear toasts after every change. It loses points for the dead sidebar links, too many one-off type sizes and control heights, and the Resend/Revoke buttons that wrap onto two lines on desktop.",
+  "costUsd": 0.2663446
+}

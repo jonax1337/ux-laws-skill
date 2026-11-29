@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment · Salon Mireille</title>
+<style>
+:root{
+  --cream:#fbf6f1;--card:#fffdfb;--blush:#f3dcd6;--blush-d:#e4b8ae;--rose:#b5645a;--rose-d:#95493f;
+  --sage:#8da38b;--sage-l:#e6ede4;--ink:#3b2f2c;--muted:#7d6e69;--line:#eadfd8;--shadow:0 10px 30px rgba(120,80,70,.10);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:linear-gradient(180deg,#f9ece7 0,var(--cream) 260px);color:var(--ink);
+  font:16px/1.5 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;min-height:100vh}
+h1,h2,.brand{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:.01em}
+button,input,textarea{font:inherit;color:inherit}
+.wrap{max-width:600px;margin:0 auto;padding:20px 16px 130px}
+header{text-align:center;padding:14px 0 18px}
+.brand{font-size:30px;margin:0;color:var(--rose-d)}
+.brand span{font-style:italic}
+.tag{margin:2px 0 0;color:var(--muted);font-size:14px}
+.progress{display:flex;gap:6px;margin:6px 0 18px;padding:0;list-style:none}
+.progress li{flex:1;text-align:center;font-size:12px;color:var(--muted)}
+.progress li:before{content:"";display:block;height:5px;border-radius:5px;background:var(--line);margin-bottom:6px}
+.progress li.done:before,.progress li.now:before{background:var(--blush-d)}
+.progress li.now{color:var(--rose-d);font-weight:600}
+.progress li.now:before{background:var(--rose)}
+.card{background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:22px 18px;border:1px solid var(--line)}
+h2{font-size:25px;margin:0 0 4px}
+.lead{margin:0 0 18px;color:var(--muted);font-size:15px}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin:24px 0 10px;font-weight:600}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);
+  border-radius:16px;padding:14px 16px;margin-bottom:10px;cursor:pointer;transition:.15s;min-height:64px}
+.opt:hover{border-color:var(--blush-d);background:#fffaf8}
+.opt[aria-pressed=true]{border-color:var(--rose);background:#fdf1ee;box-shadow:0 0 0 3px rgba(181,100,90,.12)}
+.opt .grow{flex:1}
+.opt b{display:block;font-weight:600}
+.opt small{color:var(--muted);font-size:13.5px}
+.price{font-family:Georgia,serif;font-size:19px;color:var(--rose-d)}
+.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:18px;color:#fff;flex:none}
+.dates{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity;margin:0 -2px}
+.date{flex:none;width:62px;padding:10px 0;text-align:center;background:#fff;border:1.5px solid var(--line);border-radius:16px;cursor:pointer;scroll-snap-align:start}
+.date .w{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.date .d{font-family:Georgia,serif;font-size:23px;line-height:1.2}
+.date .m{font-size:11.5px;color:var(--muted)}
+.date[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff}
+.date[aria-pressed=true] .w,.date[aria-pressed=true] .m{color:#fde9e4}
+.date:disabled{background:#f6f0ec;color:#b3a69f;cursor:not-allowed;border-style:dashed}
+.date:disabled .w,.date:disabled .m{color:#b3a69f}
+.date:disabled .d{text-decoration:line-through}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
+.slot{padding:12px 4px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;text-align:center;min-height:46px}
+.slot:hover{border-color:var(--sage)}
+.slot[aria-pressed=true]{background:var(--sage);border-color:var(--sage);color:#fff;font-weight:600}
+.slot:disabled{background:#f6f0ec;color:#b3a69f;text-decoration:line-through;cursor:not-allowed;border-color:transparent}
+.hint{font-size:13.5px;color:var(--muted);margin:10px 0 0}
+.empty{background:var(--sage-l);border-radius:14px;padding:14px;color:#4c5f4b;font-size:14.5px}
+label{display:block;font-weight:600;font-size:14.5px;margin:16px 0 6px}
+label .opt-t{font-weight:400;color:var(--muted)}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font-size:16px}
+textarea{min-height:90px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--rose);box-shadow:0 0 0 3px rgba(181,100,90,.15)}
+.err{color:#a8382c;font-size:13.5px;margin-top:5px;min-height:0}
+input[aria-invalid=true]{border-color:#c9574a}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,253,251,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.bar-in{max-width:600px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.sum{flex:1;min-width:0;font-size:13.5px;color:var(--muted);line-height:1.35}
+.sum b{color:var(--ink);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.btn{border:0;border-radius:999px;padding:14px 26px;background:var(--rose);color:#fff;font-weight:600;cursor:pointer;min-height:50px;transition:.15s}
+.btn:hover{background:var(--rose-d)}
+.btn:disabled{background:#dccdc7;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--rose-d);border:1.5px solid var(--blush-d)}
+.btn.ghost:hover{background:var(--blush)}
+.back{background:none;border:0;color:var(--rose-d);cursor:pointer;padding:8px 0;margin:-6px 0 8px;font-size:14.5px}
+:focus-visible{outline:3px solid #7a9b78;outline-offset:2px}
+.done-head{text-align:center}
+.check{width:64px;height:64px;border-radius:50%;background:var(--sage-l);color:#4c7a4a;display:grid;place-items:center;margin:0 auto 12px;font-size:30px}
+.ref{display:inline-block;margin:10px 0 4px;padding:10px 20px;border:1.5px dashed var(--blush-d);border-radius:14px;background:#fdf1ee;font-family:"Courier New",monospace;font-size:22px;letter-spacing:.12em;color:var(--rose-d)}
+dl{margin:20px 0 0;border-top:1px solid var(--line)}
+dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--muted)}dd{margin:0;text-align:right;font-weight:600;overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--muted);text-align:center;margin-top:16px}
+.actions{display:flex;justify-content:center;margin-top:18px}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+.step{animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.step{animation:none}*{transition:none!important}}
+@media (min-width:640px){.card{padding:30px 30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="brand">Salon <span>Mireille</span></p>
+    <p class="tag">Hair &amp; beauty studio · Book in under a minute</p>
+  </header>
+  <ol class="progress" id="progress" aria-label="Booking progress"></ol>
+  <main class="card" id="main" aria-live="polite"></main>
+  <footer>Mon–Fri 9:00–18:00 · Sat 9:00–16:00 · Closed Sundays</footer>
+</div>
+<div class="bar" id="bar"><div class="bar-in">
+  <div class="sum" id="sum"></div>
+  <button class="btn" id="next"></button>
+</div></div>
+
+<script>
+"use strict";
+const SERVICES=[
+ {id:"wc",name:"Women's cut",min:60,price:65,desc:"Consultation, wash, cut & finish"},
+ {id:"mc",name:"Men's cut",min:30,price:38,desc:"Precision cut & style"},
+ {id:"ct",name:"Colour and tone",min:120,price:140,desc:"Full colour with gloss toner"},
+ {id:"bd",name:"Blow-dry",min:45,price:45,desc:"Wash and styled blow-dry"},
+ {id:"mn",name:"Manicure",min:45,price:40,desc:"Shape, cuticle care & polish"}
+];
+const STYLISTS=[
+ {id:"am",name:"Amélie",role:"Senior stylist & colourist",color:"#c98b80",services:["wc","mc","ct","bd"],off:[0]},
+ {id:"th",name:"Theo",role:"Barber & stylist",color:"#8da38b",services:["mc","wc","bd"],off:[0,1]},
+ {id:"no",name:"Noor",role:"Colour specialist",color:"#b49a82",services:["ct","bd","wc"],off:[0,3]},
+ {id:"le",name:"Léa",role:"Nail artist",color:"#a58ab0",services:["mn"],off:[0,2]}
+];
+const ANY={id:"any",name:"Any available",role:"We'll match you with the first free stylist"};
+const DAYS=21, STEP=30;
+const WD=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const WDL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+
+const pad=n=>String(n).padStart(2,"0");
+const key=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const fmtT=m=>{const h=Math.floor(m/60),mm=m%60;return (h%12||12)+":"+pad(mm)+" "+(h<12?"AM":"PM")};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const svc=id=>SERVICES.find(s=>s.id===id);
+const sty=id=>STYLISTS.find(s=>s.id===id);
+function hours(d){const w=d.getDay();return w===0?null:[540,w===6?960:1080]}
+function rng(str){let h=1779033703^str.length;for(let i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),3432918353);h=h<<13|h>>>19}
+  let a=h>>>0;return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+// ---- fake in-memory availability ----
+const busy={}; // "styId|date" -> [[start,end],...]
+function busyFor(s,d){
+  const k=s.id+"|"+key(d);
+  if(busy[k])return busy[k];
+  const list=[],h=hours(d);
+  if(h&&!s.off.includes(d.getDay())){
+    const r=rng(k),n=(d.getDay()===6?4:2)+Math.floor(r()*3);
+    const durs=s.id==="le"?[45,45,30,60]:[30,45,60,60,90,120];
+    for(let i=0;i<n;i++){
+      const dur=durs[Math.floor(r()*durs.length)];
+      const slots=Math.floor((h[1]-h[0]-dur)/STEP);
+      const st=h[0]+Math.floor(r()*(slots+1))*STEP;
+      if(!list.some(b=>st<b[1]&&st+dur>b[0]))list.push([st,st+dur]);
+    }
+  }
+  return busy[k]=list;
+}
+const free=(s,d,st,dur)=>!busyFor(s,d).some(b=>st<b[1]&&st+dur>b[0]);
+function eligible(sv,stId){return STYLISTS.filter(s=>s.services.includes(sv)&&(stId==="any"||s.id===stId))}
+function slotsFor(d,sv,stId){
+  const h=hours(d),dur=svc(sv).min,out=[];
+  if(!h||!eligible(sv,stId).length)return out;
+  const now=new Date(),isToday=key(d)===key(now),nowM=now.getHours()*60+now.getMinutes()+60;
+  for(let t=h[0];t+dur<=h[1];t+=STEP){
+    const past=isToday&&t<nowM;
+    const who=past?null:eligible(sv,stId).find(s=>!s.off.includes(d.getDay())&&free(s,d,t,dur));
+    out.push({t,ok:!!who});
+  }
+  return out;
+}
+
+// ---- state ----
+const today=new Date(new Date().getFullYear(),new Date().getMonth(),new Date().getDate());
+const dateList=Array.from({length:DAYS},(_,i)=>new Date(today.getFullYear(),today.getMonth(),today.getDate()+i));
+let S={step:1,svc:null,sty:"any",date:null,time:null,name:"",phone:"",email:"",note:"",booking:null,errors:{}};
+const STEPS=["Service","Time","Details","Done"];
+const $=id=>document.getElementById(id);
+
+function dateOpen(d){return S.svc&&slotsFor(d,S.svc,S.sty).some(s=>s.ok)}
+function longDate(d){return WDL[d.getDay()]+", "+d.getDate()+" "+MONTHS[d.getMonth()]}
+
+function render(){
+  $("progress").innerHTML=STEPS.map((n,i)=>'<li class="'+(i+1<S.step?"done":i+1===S.step?"now":"")+'"'+(i+1===S.step?' aria-current="step"':"")+">"+n+"</li>").join("");
+  const m=$("main");
+  m.innerHTML='<div class="step">'+[null,vService,vTime,vDetails,vDone][S.step]()+"</div>";
+  const bar=$("bar");bar.style.display=S.step===4?"none":"";
+  updateBar();
+  document.querySelector(".wrap").scrollIntoView();window.scrollTo(0,0);
+  const h=m.querySelector("h2");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}
+}
+function updateBar(){
+  const nx=$("next");let ok=false,label="Continue",sum="";
+  const sv=S.svc&&svc(S.svc);
+  if(sv)sum="<b>"+esc(sv.name)+" · $"+sv.price+"</b>"+sv.min+" min";
+  if(S.step===1)ok=!!sv,sum=sum||"Choose a service to begin";
+  if(S.step===2){ok=!!(S.date&&S.time!=null);
+    if(S.date)sum="<b>"+esc(sv.name)+" · $"+sv.price+"</b>"+longDate(S.date)+(S.time!=null?" · "+fmtT(S.time):"");}
+  if(S.step===3){ok=true;label="Confirm booking"}
+  nx.textContent=label;nx.disabled=!ok;$("sum").innerHTML=sum;
+}
+
+function vService(){
+  return '<h2>What would you like done?</h2><p class="lead">Pick a treatment and we\'ll find the right time.</p>'+
+  SERVICES.map(s=>'<button class="opt" data-svc="'+s.id+'" aria-pressed="'+(S.svc===s.id)+'"><span class="grow"><b>'+esc(s.name)+'</b><small>'+s.min+' min · '+esc(s.desc)+'</small></span><span class="price">$'+s.price+"</span></button>").join("");
+}
+function vTime(){
+  const list=[ANY].concat(eligible(S.svc,"any"));
+  let h='<button class="back" data-back>← Change service</button><h2>Choose your stylist &amp; time</h2><p class="lead">Dates are shown for the next three weeks.</p><h3>Stylist</h3>';
+  h+=list.map(s=>'<button class="opt" data-sty="'+s.id+'" aria-pressed="'+(S.sty===s.id)+'">'+
+    '<span class="avatar" style="background:'+(s.color||"#d9a79d")+'" aria-hidden="true">'+(s.id==="any"?"✦":esc(s.name[0]))+'</span><span class="grow"><b>'+esc(s.name)+"</b><small>"+esc(s.role)+"</small></span></button>").join("");
+  h+='<h3>Date</h3><div class="dates" role="group" aria-label="Date">'+dateList.map(d=>{
+    const closed=d.getDay()===0,open=dateOpen(d),k=key(d);
+    return '<button class="date" data-date="'+k+'" aria-pressed="'+(S.date&&key(S.date)===k)+'"'+(open?"":" disabled")+
+     ' aria-label="'+longDate(d)+(closed?", closed":open?"":", fully booked")+'"><div class="w">'+WD[d.getDay()]+'</div><div class="d">'+d.getDate()+'</div><div class="m">'+(closed?"Closed":open?MO[d.getMonth()]:"Full")+"</div></button>";
+  }).join("")+'</div><p class="hint">Sundays are closed. Crossed-out dates are fully booked.</p>';
+  h+='<h3>Time</h3><div id="slots">'+slotsHtml()+"</div>";
+  return h;
+}
+function slotsHtml(){
+  if(!S.date)return '<div class="empty">Pick a date to see available times.</div>';
+  const sl=slotsFor(S.date,S.svc,S.sty);
+  const grp=[["Morning",s=>s.t<720],["Afternoon",s=>s.t>=720&&s.t<1020],["Evening",s=>s.t>=1020]];
+  return grp.map(([n,f])=>{const x=sl.filter(f);if(!x.length)return"";
+    return '<p class="hint" style="margin:12px 0 8px">'+n+'</p><div class="slots">'+x.map(s=>'<button class="slot" data-time="'+s.t+'" aria-pressed="'+(S.time===s.t)+'"'+(s.ok?"":" disabled")+">"+fmtT(s.t)+"</button>").join("")+"</div>"}).join("")+
+    '<p class="hint">Struck-through times are already taken.</p>';
+}
+function vDetails(){
+  const e=S.errors;
+  const f=(id,lbl,type,ac,extra)=>'<label for="'+id+'">'+lbl+'</label><input id="'+id+'" type="'+type+'" autocomplete="'+ac+'" value="'+esc(S[id])+'"'+(e[id]?' aria-invalid="true" aria-describedby="e-'+id+'"':"")+(extra||"")+'><div class="err" id="e-'+id+'">'+(e[id]||"")+"</div>";
+  return '<button class="back" data-back>← Change time</button><h2>Almost there</h2><p class="lead">'+esc(svc(S.svc).name)+" on "+longDate(S.date)+" at "+fmtT(S.time)+'.</p>'+
+   f("name","Full name","text","name")+f("phone","Phone number","tel","tel",' inputmode="tel"')+f("email","Email","email","email",' inputmode="email"')+
+   '<label for="note">Note <span class="opt-t">(optional)</span></label><textarea id="note" placeholder="Anything we should know? Allergies, inspiration, etc.">'+esc(S.note)+"</textarea>";
+}
+function vDone(){
+  const b=S.booking,sv=svc(b.svc),st=sty(b.sty);
+  const row=(a,c)=>"<div><dt>"+a+"</dt><dd>"+c+"</dd></div>";
+  return '<div class="done-head"><div class="check" aria-hidden="true">✓</div><h2>You\'re booked, '+esc(b.name.split(" ")[0])+'!</h2><p class="lead" style="margin-bottom:0">We can\'t wait to see you. Your booking reference:</p><div class="ref">'+b.ref+"</div></div>"+
+   "<dl>"+row("Service",esc(sv.name)+" ("+sv.min+" min)")+row("Stylist",esc(st.name)+(b.any?" (first available)":""))+row("When",longDate(b.date)+"<br>"+fmtT(b.time)+" – "+fmtT(b.time+sv.min))+
+   row("Price","$"+sv.price+" · pay at the salon")+row("Name",esc(b.name))+row("Phone",esc(b.phone))+row("Email",esc(b.email))+(b.note?row("Note",esc(b.note)):"")+"</dl>"+
+   '<p class="note">A confirmation will be sent to '+esc(b.email)+'. Need to change something? Call us and quote your reference.</p>'+
+   '<div class="actions"><button class="btn ghost" data-restart>Book another appointment</button></div>';
+}
+
+function validate(){
+  const e={};
+  if(S.name.trim().length<2)e.name="Please enter your full name.";
+  if(S.phone.replace(/\D/g,"").length<7||!/^[+\d\s().-]+$/.test(S.phone.trim()))e.phone="Please enter a valid phone number.";
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(S.email.trim()))e.email="Please enter a valid email address.";
+  S.errors=e;return!Object.keys(e).length;
+}
+function makeRef(){const c="ABCDEFGHJKMNPQRSTUVWXYZ23456789";let r="";for(let i=0;i<6;i++)r+=c[Math.floor(Math.random()*c.length)];return"MIR-"+r}
+function confirmBooking(){
+  const sv=svc(S.svc),dur=sv.min,d=S.date;
+  const who=eligible(S.svc,S.sty).find(s=>!s.off.includes(d.getDay())&&free(s,d,S.time,dur));
+  if(!who){S.time=null;S.step=2;render();$("slots").insertAdjacentHTML("afterbegin",'<div class="empty" role="alert" style="margin-bottom:10px">Sorry, that time was just taken. Please choose another.</div>');return}
+  busyFor(who,d).push([S.time,S.time+dur]);
+  S.booking={svc:S.svc,sty:who.id,any:S.sty==="any",date:d,time:S.time,name:S.name.trim(),phone:S.phone.trim(),email:S.email.trim(),note:S.note.trim(),ref:makeRef()};
+  S.step=4;render();
+}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.svc){S.svc=t.dataset.svc;if(!eligible(S.svc,S.sty).length)S.sty="any";S.date=null;S.time=null;
+    document.querySelectorAll("[data-svc]").forEach(b=>b.setAttribute("aria-pressed",b===t));updateBar();return}
+  if(t.dataset.sty){S.sty=t.dataset.sty;S.time=null;if(S.date&&!dateOpen(S.date))S.date=null;render();return}
+  if(t.dataset.date){S.date=dateList.find(d=>key(d)===t.dataset.date);S.time=null;
+    document.querySelectorAll("[data-date]").forEach(b=>b.setAttribute("aria-pressed",b===t));
+    $("slots").innerHTML=slotsHtml();updateBar();return}
+  if(t.dataset.time){S.time=+t.dataset.time;document.querySelectorAll("[data-time]").forEach(b=>b.setAttribute("aria-pressed",b===t));updateBar();return}
+  if(t.hasAttribute("data-back")){S.step--;render();return}
+  if(t.hasAttribute("data-restart")){S={step:1,svc:null,sty:"any",date:null,time:null,name:"",phone:"",email:"",note:"",booking:null,errors:{}};render();return}
+  if(t.id==="next"){
+    if(S.step===1||S.step===2){S.step++;render()}
+    else if(S.step===3){if(validate())confirmBooking();else{render();const f=document.querySelector("[aria-invalid=true]");if(f)f.focus()}}
+  }
+});
+document.addEventListener("input",e=>{
+  const i=e.target.id;
+  if(["name","phone","email","note"].includes(i)){S[i]=e.target.value;
+    if(S.errors[i]){delete S.errors[i];e.target.removeAttribute("aria-invalid");const er=$("e-"+i);if(er)er.textContent=""}}
+});
+render();
+</script>
+</body>
+</html>

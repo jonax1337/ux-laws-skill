@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "Both run all four steps against in-memory data with working quantities, remove with undo, live totals, delivery options and order confirmation, but A is more careful: it checks postal codes per country, detects the card brand to set the CVC length, does money math in cents, and offers autofill and an edit recap on the payment step. A also looks warmer and more finished, with detailed plant illustrations, a free-shipping progress meter and a tidy mobile cart, while B is cleaner but plainer and its stock hint and Remove link wrap awkwardly on mobile.",
+      "costUsd": 0.39877759999999995,
+      "replCalls": 9
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "Both flows work end to end, with live totals, undo on remove, validation that points to the problem and a declined-card path, but B gives more help while typing. It formats the card number and expiry as you type, detects the card brand, checks postal codes against the chosen country, shows a shipping recap you can edit on the payment step, and lets you click back to earlier steps in the stepper. B also looks warmer and more polished, with richer plant illustrations and a free-shipping progress bar; A is clean and accessible but plainer, and its postal-code check accepts almost anything.",
+      "costUsd": 0.3780192,
+      "replCalls": 6
+    }
+  ]
+}

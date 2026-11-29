@@ -1,0 +1,2024 @@
+{
+  "url": "file:///<repo>/evals/results/dev/sonnet/event-signup/ux-laws@a3106cc3/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1710
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home \"northwind / devdays\"",
+          "x": 120,
+          "y": 4,
+          "w": 153.953125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"standard\"",
+          "x": 120,
+          "y": 289,
+          "w": 214.65625,
+          "h": 199.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"student\"",
+          "x": 346.65625,
+          "y": 289,
+          "w": 214.671875,
+          "h": 199.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input \"team\"",
+          "x": 573.328125,
+          "y": 289,
+          "w": 214.671875,
+          "h": 199.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#name",
+          "x": 120,
+          "y": 602.828125,
+          "w": 668,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#email",
+          "x": 120,
+          "y": 725.828125,
+          "w": 668,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#company",
+          "x": 120,
+          "y": 848.828125,
+          "w": 326,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#title",
+          "x": 462,
+          "y": 848.828125,
+          "w": 326,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "select#shirt \"Choose a size XS S M L XL 2XL 3XL\"",
+          "x": 120,
+          "y": 971.828125,
+          "w": 326,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "select#diet \"No preference Vegetarian Vegan Gluten-fr\"",
+          "x": 462,
+          "y": 971.828125,
+          "w": 326,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input \"w1\"",
+          "x": 120,
+          "y": 1165.828125,
+          "w": 668,
+          "h": 130.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"w2\"",
+          "x": 120,
+          "y": 1308.21875,
+          "w": 668,
+          "h": 130.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input \"w3\"",
+          "x": 120,
+          "y": 1450.609375,
+          "w": 668,
+          "h": 106,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input#promo",
+          "x": 842,
+          "y": 389,
+          "w": 199.75,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#promo-btn \"Apply\"",
+          "x": 1049.75,
+          "y": 389,
+          "w": 88.25,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button#submit \"Register and get my ticket\"",
+          "x": 842,
+          "y": 551.15625,
+          "w": 296,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a#home \"northwind / devdays\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"/\"",
+            "ratio": 7.713281623575012,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.meta \"18–19 Mar 2027 · Pier 7, Hamburg\"",
+            "ratio": 11.817394552249045,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Two days of practical talks and hands-on\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 40,
+            "bold": true
+          },
+          {
+            "desc": "p \"Pick a ticket, tell us who's coming, and\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "code \"DEVDAYS20\"",
+            "ratio": 13.720852448840125,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.num \"01\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ticket \"01 Choose your ticket\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span.badge \"Most popular\"",
+            "ratio": 6.596786028522227,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span.name \"Standard\"",
+            "ratio": 13.720852448840125,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.price \"€249\"",
+            "ratio": 13.720852448840125,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "span.desc \"Both days, lunch, evening social and the\"",
+            "ratio": 6.46430535659772,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Student\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.price \"€99\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "span.desc \"Everything in Standard. Bring a valid st\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Team of five\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.price \"€999\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "span.desc \"Five Standard seats, one invoice. You sa\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.num \"02\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-you \"02 About you\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#name-h \"As it should appear on your badge.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#email-h \"Your ticket and booking code go here.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Company\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#company-h \"Students: your university.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Job title\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#title-h \"Students: your course.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"T-shirt size\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#shirt-h \"Unisex fit, every attendee gets one.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Dietary preference\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#diet-h \"Lunch and coffee breaks.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.num \"03\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ws \"03 Add workshops (optional)\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span \"(optional)\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.hint \"Small groups, bring a laptop. €79 each. \"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Rust for backend teams\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.cost \"€79\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.when \"Thu 18 Mar · 14:00–17:00 · Ines Vogel, 3\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Port a Node service to Axum without losi\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.clash \"Same time as “Observability with OpenTel\"",
+            "ratio": 7.410162827755142,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Observability with OpenTelemetry\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.cost \"€79\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.when \"Thu 18 Mar · 14:00–17:00 · Dev Patel, 3 \"",
+            "ratio": 15.973572602316318,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Traces, metrics and logs that answer rea\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.clash \"Same time as “Rust for backend teams”: p\"",
+            "ratio": 7.410162827755142,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Local-first apps with CRDTs\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.cost \"€79\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.when \"Fri 19 Mar · 09:30–12:30 · Marta Lindqvi\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Build a offline-capable notes app that s\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-sum \"Your order\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span \"Standard ticket\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"€249\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.lbl \"Promo code\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#promo-btn \"Apply\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"Total\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span#total \"€249\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 28,
+            "bold": true
+          },
+          {
+            "desc": "span#submit-label \"Register and get my ticket\"",
+            "ratio": 5.128063549459489,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.fine \"Prices include VAT. This is a demo: noth\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 13.6,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          14,
+          16,
+          18,
+          20,
+          24,
+          28,
+          40
+        ],
+        "families": [
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"standard\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket most popular standard €249 both days, lunch, evening social and the after-talk recordings.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 294.65625,
+            "y": 305,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 289,
+            "w": 214.65625,
+            "h": 199.828125
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"student\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket student €99 everything in standard. bring a valid student id to check-in.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 521.328125,
+            "y": 305,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 346.65625,
+            "y": 289,
+            "w": 214.671875,
+            "h": 199.828125
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"team\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket team of five €999 five standard seats, one invoice. you save €246 against five single tickets.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 748,
+            "y": 305,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 573.328125,
+            "y": 289,
+            "w": 214.671875,
+            "h": 199.828125
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 120,
+            "y": 602.828125,
+            "w": 668,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 574.828125,
+            "w": 668,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 120,
+            "y": 725.828125,
+            "w": 668,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 697.828125,
+            "w": 668,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#company",
+          "tag": "input",
+          "type": "text",
+          "hints": "company company company",
+          "autocomplete": "organization",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 120,
+            "y": 848.828125,
+            "w": 326,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 820.828125,
+            "w": 326,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#title",
+          "tag": "input",
+          "type": "text",
+          "hints": "title title job title",
+          "autocomplete": "organization-title",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 462,
+            "y": 848.828125,
+            "w": 326,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 462,
+            "y": 820.828125,
+            "w": 326,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "select#shirt \"Choose a size XS S M L XL 2XL 3XL\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "shirt shirt t-shirt size",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 120,
+            "y": 971.828125,
+            "w": 326,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 943.828125,
+            "w": 326,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "select#diet \"No preference Vegetarian Vegan Gluten-fr\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "diet diet dietary preference",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 462,
+            "y": 971.828125,
+            "w": 326,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 462,
+            "y": 943.828125,
+            "w": 326,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input \"w1\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop rust for backend teams €79 thu 18 mar · 14:00–17:00 · ines vogel, 3 h port a node service to axum without losing your weekend. same time as “observability with opentelemetry”: pick one of the two.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 748,
+            "y": 1181.828125,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 1165.828125,
+            "w": 668,
+            "h": 130.390625
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"w2\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop observability with opentelemetry €79 thu 18 mar · 14:00–17:00 · dev patel, 3 h traces, metrics and logs that answer real on-call questions. same time as “rust for backend teams”: pick one of the two.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 748,
+            "y": 1324.21875,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 1308.21875,
+            "w": 668,
+            "h": 130.390625
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"w3\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop local-first apps with crdts €79 fri 19 mar · 09:30–12:30 · marta lindqvist, 3 h build a offline-capable notes app that syncs without a server.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 748,
+            "y": 1466.609375,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 120,
+            "y": 1450.609375,
+            "w": 668,
+            "h": 106
+          },
+          "group": 5
+        },
+        {
+          "desc": "input#promo",
+          "tag": "input",
+          "type": "text",
+          "hints": "promo promo promo code",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "e.g. DEVDAYS20",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 842,
+            "y": 389,
+            "w": 199.75,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 842,
+            "y": 361,
+            "w": 296,
+            "h": 24
+          },
+          "group": 0
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#submit \"Register and get my ticket\"",
+          "x": 842,
+          "y": 551.15625,
+          "w": 296,
+          "h": 48
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 3189
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home \"northwind / devdays\"",
+          "x": 20,
+          "y": 4,
+          "w": 153.953125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"standard\"",
+          "x": 20,
+          "y": 368.375,
+          "w": 350,
+          "h": 178.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"student\"",
+          "x": 20,
+          "y": 558.59375,
+          "w": 350,
+          "h": 178.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "input \"team\"",
+          "x": 20,
+          "y": 748.8125,
+          "w": 350,
+          "h": 178.21875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input#name",
+          "x": 20,
+          "y": 1041.03125,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#email",
+          "x": 20,
+          "y": 1164.03125,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#company",
+          "x": 20,
+          "y": 1287.03125,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#title",
+          "x": 20,
+          "y": 1406.03125,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "select#shirt \"Choose a size XS S M L XL 2XL 3XL\"",
+          "x": 20,
+          "y": 1529.03125,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "select#diet \"No preference Vegetarian Vegan Gluten-fr\"",
+          "x": 20,
+          "y": 1648.03125,
+          "w": 350,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input \"w1\"",
+          "x": 20,
+          "y": 1863.03125,
+          "w": 350,
+          "h": 192.78125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"w2\"",
+          "x": 20,
+          "y": 2067.8125,
+          "w": 350,
+          "h": 252.78125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input \"w3\"",
+          "x": 20,
+          "y": 2332.59375,
+          "w": 350,
+          "h": 184,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input#promo",
+          "x": 42,
+          "y": 2728.1875,
+          "w": 306,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#promo-btn \"Apply\"",
+          "x": 42,
+          "y": 2784.1875,
+          "w": 306,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button#submit \"Register and get my ticket\"",
+          "x": 42,
+          "y": 2946.34375,
+          "w": 306,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "a \"Review order\"",
+          "x": 259.234375,
+          "y": 792,
+          "w": 114.765625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a#home \"northwind / devdays\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"/\"",
+            "ratio": 7.713281623575012,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.meta \"18–19 Mar 2027 · Pier 7, Hamburg\"",
+            "ratio": 11.817394552249045,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Two days of practical talks and hands-on\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 28,
+            "bold": true
+          },
+          {
+            "desc": "p \"Pick a ticket, tell us who's coming, and\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "code \"DEVDAYS20\"",
+            "ratio": 13.720852448840125,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.num \"01\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ticket \"01 Choose your ticket\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span.badge \"Most popular\"",
+            "ratio": 6.596786028522227,
+            "sizePx": 12,
+            "bold": true
+          },
+          {
+            "desc": "span.name \"Standard\"",
+            "ratio": 13.720852448840125,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.price \"€249\"",
+            "ratio": 13.720852448840125,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "span.desc \"Both days, lunch, evening social and the\"",
+            "ratio": 6.46430535659772,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Student\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.price \"€99\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "span.desc \"Everything in Standard. Bring a valid st\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Team of five\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.price \"€999\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 24,
+            "bold": true
+          },
+          {
+            "desc": "span.desc \"Five Standard seats, one invoice. You sa\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.num \"02\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-you \"02 About you\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "label \"Full name\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#name-h \"As it should appear on your badge.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#email-h \"Your ticket and booking code go here.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Company\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#company-h \"Students: your university.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Job title\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#title-h \"Students: your course.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"T-shirt size\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#shirt-h \"Unisex fit, every attendee gets one.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Dietary preference\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#diet-h \"Lunch and coffee breaks.\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.num \"03\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h2#h-ws \"03 Add workshops (optional)\"",
+            "ratio": 14.763651841349173,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "span \"(optional)\"",
+            "ratio": 6.95559944521121,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.hint \"Small groups, bring a laptop. €79 each. \"",
+            "ratio": 6.95559944521121,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Rust for backend teams\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.cost \"€79\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.when \"Thu 18 Mar · 14:00–17:00 · Ines Vogel, 3\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Port a Node service to Axum without losi\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.clash \"Same time as “Observability with OpenTel\"",
+            "ratio": 7.410162827755142,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Observability with OpenTelemetry\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.cost \"€79\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.when \"Thu 18 Mar · 14:00–17:00 · Dev Patel, 3 \"",
+            "ratio": 15.973572602316318,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Traces, metrics and logs that answer rea\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "span.clash \"Same time as “Rust for backend teams”: p\"",
+            "ratio": 7.410162827755142,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.name \"Local-first apps with CRDTs\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.cost \"€79\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.when \"Fri 19 Mar · 09:30–12:30 · Marta Lindqvi\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.desc \"Build a offline-capable notes app that s\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 14.4,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-sum \"Your order\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span \"Standard ticket\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"€249\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "label.lbl \"Promo code\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#promo-btn \"Apply\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"Total\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span#total \"€249\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 28,
+            "bold": true
+          },
+          {
+            "desc": "span#submit-label \"Register and get my ticket\"",
+            "ratio": 5.128063549459489,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.fine \"Prices include VAT. This is a demo: noth\"",
+            "ratio": 7.525629425880513,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"Total €249\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span#total-m \"€249\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "a \"Review order\"",
+            "ratio": 15.973572602316318,
+            "sizePx": 16,
+            "bold": true
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          14,
+          16,
+          18,
+          20,
+          24,
+          28
+        ],
+        "families": [
+          "system-ui",
+          "ui-monospace"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"standard\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket most popular standard €249 both days, lunch, evening social and the after-talk recordings.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 330,
+            "y": 384.375,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 368.375,
+            "w": 350,
+            "h": 178.21875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"student\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket student €99 everything in standard. bring a valid student id to check-in.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 330,
+            "y": 574.59375,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 558.59375,
+            "w": 350,
+            "h": 178.21875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"team\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "ticket team of five €999 five standard seats, one invoice. you save €246 against five single tickets.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 330,
+            "y": 764.8125,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 748.8125,
+            "w": 350,
+            "h": 178.21875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#name",
+          "tag": "input",
+          "type": "text",
+          "hints": "name name full name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 20,
+            "y": 1041.03125,
+            "w": 350,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1013.03125,
+            "w": 350,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#email",
+          "tag": "input",
+          "type": "email",
+          "hints": "email email email",
+          "autocomplete": "email",
+          "inputmode": "email",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 20,
+            "y": 1164.03125,
+            "w": 350,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1136.03125,
+            "w": 350,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#company",
+          "tag": "input",
+          "type": "text",
+          "hints": "company company company",
+          "autocomplete": "organization",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 20,
+            "y": 1287.03125,
+            "w": 350,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1259.03125,
+            "w": 350,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#title",
+          "tag": "input",
+          "type": "text",
+          "hints": "title title job title",
+          "autocomplete": "organization-title",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 20,
+            "y": 1406.03125,
+            "w": 350,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1378.03125,
+            "w": 350,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "select#shirt \"Choose a size XS S M L XL 2XL 3XL\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "shirt shirt t-shirt size",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 20,
+            "y": 1529.03125,
+            "w": 350,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1501.03125,
+            "w": 350,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "select#diet \"No preference Vegetarian Vegan Gluten-fr\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "diet diet dietary preference",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 20,
+            "y": 1648.03125,
+            "w": 350,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1620.03125,
+            "w": 350,
+            "h": 24
+          },
+          "group": 3
+        },
+        {
+          "desc": "input \"w1\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop rust for backend teams €79 thu 18 mar · 14:00–17:00 · ines vogel, 3 h port a node service to axum without losing your weekend. same time as “observability with opentelemetry”: pick one of the two.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 330,
+            "y": 1879.03125,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 1863.03125,
+            "w": 350,
+            "h": 192.78125
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"w2\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop observability with opentelemetry €79 thu 18 mar · 14:00–17:00 · dev patel, 3 h traces, metrics and logs that answer real on-call questions. same time as “rust for backend teams”: pick one of the two.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 330,
+            "y": 2083.8125,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 2067.8125,
+            "w": 350,
+            "h": 252.78125
+          },
+          "group": 5
+        },
+        {
+          "desc": "input \"w3\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "workshop local-first apps with crdts €79 fri 19 mar · 09:30–12:30 · marta lindqvist, 3 h build a offline-capable notes app that syncs without a server.",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 330,
+            "y": 2348.59375,
+            "w": 24,
+            "h": 24
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 2332.59375,
+            "w": 350,
+            "h": 184
+          },
+          "group": 5
+        },
+        {
+          "desc": "input#promo",
+          "tag": "input",
+          "type": "text",
+          "hints": "promo promo promo code",
+          "autocomplete": "off",
+          "inputmode": "",
+          "placeholder": "e.g. DEVDAYS20",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 42,
+            "y": 2728.1875,
+            "w": 306,
+            "h": 48
+          },
+          "labelBox": {
+            "x": 42,
+            "y": 2700.1875,
+            "w": 306,
+            "h": 24
+          },
+          "group": 0
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#submit \"Register and get my ticket\"",
+          "x": 42,
+          "y": 2946.34375,
+          "w": 306,
+          "h": 48
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a#home \"northwind / devdays\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"standard\"",
+      "changed": true
+    },
+    {
+      "desc": "input#name",
+      "changed": true
+    },
+    {
+      "desc": "input#email",
+      "changed": true
+    },
+    {
+      "desc": "input#company",
+      "changed": true
+    },
+    {
+      "desc": "input#title",
+      "changed": true
+    },
+    {
+      "desc": "select#shirt \"Choose a size XS S M L XL 2XL 3XL\"",
+      "changed": true
+    },
+    {
+      "desc": "select#diet \"No preference Vegetarian Vegan Gluten-fr\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"w1\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"w2\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"w3\"",
+      "changed": true
+    },
+    {
+      "desc": "input#promo",
+      "changed": true
+    },
+    {
+      "desc": "button#promo-btn \"Apply\"",
+      "changed": true
+    },
+    {
+      "desc": "button#submit \"Register and get my ticket\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#promo-btn \"Apply\"",
+      "reacted": true,
+      "ms": 0.10000002384185791,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#submit \"Register and get my ticket\"",
+      "reacted": true,
+      "ms": 11.5,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [
+    {
+      "desc": "form#form \"01 Choose your ticket Ticket type Most p\"",
+      "trigger": "button#submit \"Register and get my ticket\"",
+      "required": 5,
+      "withMessage": 5,
+      "withoutMessage": [],
+      "markedInvalid": 5,
+      "focusOnInvalid": true,
+      "newTexts": 5,
+      "nativeOnly": false
+    }
+  ],
+  "destructive": [],
+  "reducedMotion": []
+}

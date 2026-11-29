@@ -1,0 +1,1474 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/checkout/none/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1211
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.brand \"Fernwick\"",
+          "x": 104,
+          "y": 22,
+          "w": 157.640625,
+          "h": 34,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 272,
+          "y": 433.5,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 312,
+          "y": 433.5,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+          "x": 363,
+          "y": 437,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 272,
+          "y": 599.5,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 312,
+          "y": 599.5,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+          "x": 363,
+          "y": 603,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 272,
+          "y": 785,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 312,
+          "y": 785,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+          "x": 363,
+          "y": 788.5,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 236,
+          "y": 951,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 272,
+          "y": 951,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 312,
+          "y": 951,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.link-btn \"Remove Hand-thrown Terracotta Pot\"",
+          "x": 363,
+          "y": 954.5,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 526.171875,
+          "y": 1038,
+          "w": 232.828125,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button#toast-undo \"Undo\"",
+          "x": 618.3515625,
+          "y": 1222.4000244140625,
+          "w": 61.296875,
+          "h": 34.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 15
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h1#h-cart \"Your cart\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 30,
+            "bold": false
+          },
+          {
+            "desc": "p#cart-sub \"5 items ready to find a new home.\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div#ship-meter \"🌿 Nice — your order qualifies for free \"",
+            "ratio": 9.991740018719549,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"free standard shipping\"",
+            "ratio": 9.991740018719549,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Monstera Deliciosa\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Medium · 60 cm tall · 17 cm nursery pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$42.00 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$42.00\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Calathea Orbifolia\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Small · 30 cm tall · 12 cm nursery pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$28.50 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.stock \"Only 3 left — they go fast\"",
+            "ratio": 4.300623624062238,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$28.50\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Snake Plant ‘Laurentii’\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Large · 80 cm tall · 21 cm nursery pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$54.00 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$54.00\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Hand-thrown Terracotta Pot\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Ø 18 cm · with saucer\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$16.00 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Hand-thrown Terracotta Pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$32.00\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "button#to-shipping \"Continue to shipping\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$156.50\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"(standard)\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.free-tag \"Free\"",
+            "ratio": 7.413759257138895,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$12.52\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Total\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$169.02\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "li \"30-day happy plant guarantee\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "li \"Free standard shipping over $120.00\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.thr \"$120.00\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "li \"Plastic-free, recyclable packaging\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button#toast-undo \"Undo\"",
+            "ratio": 7.397798760962991,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 3
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22,
+          26,
+          30
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 272,
+            "y": 433.5,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 272,
+            "y": 599.5,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 2
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 272,
+            "y": 785,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 3
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 272,
+            "y": 951,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 526.171875,
+          "y": 1038,
+          "w": 232.828125,
+          "h": 52
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav.steps \"1 Cart 2 Shipping 3 Payment 4 Done\"",
+          "choices": 4
+        }
+      ],
+      "headings": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1866
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.brand \"Fernwick\"",
+          "x": 24,
+          "y": 22,
+          "w": 157.640625,
+          "h": 34,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 160,
+          "y": 461.75,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 200,
+          "y": 461.75,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+          "x": 251,
+          "y": 465.25,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 160,
+          "y": 688.25,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 200,
+          "y": 688.25,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+          "x": 251,
+          "y": 691.75,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 160,
+          "y": 934.25,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 200,
+          "y": 934.25,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+          "x": 251,
+          "y": 937.75,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button \"−\"",
+          "x": 124,
+          "y": 1166.75,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "x": 160,
+          "y": 1166.75,
+          "w": 40,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"+\"",
+          "x": 200,
+          "y": 1166.75,
+          "w": 36,
+          "h": 36,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.link-btn \"Remove Hand-thrown Terracotta Pot\"",
+          "x": 251,
+          "y": 1170.25,
+          "w": 53.578125,
+          "h": 29,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 45,
+          "y": 1293.25,
+          "w": 300,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button#toast-undo \"Undo\"",
+          "x": 173.3515625,
+          "y": 1618.4000244140625,
+          "w": 61.296875,
+          "h": 34.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 15
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h1#h-cart \"Your cart\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 25,
+            "bold": false
+          },
+          {
+            "desc": "p#cart-sub \"5 items ready to find a new home.\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "div#ship-meter \"🌿 Nice — your order qualifies for free \"",
+            "ratio": 9.991740018719549,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "b \"free standard shipping\"",
+            "ratio": 9.991740018719549,
+            "sizePx": 14,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Monstera Deliciosa\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Medium · 60 cm tall · 17 cm nursery pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$42.00 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$42.00\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Calathea Orbifolia\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Small · 30 cm tall · 12 cm nursery pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$28.50 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.stock \"Only 3 left — they go fast\"",
+            "ratio": 4.300623624062238,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$28.50\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Snake Plant ‘Laurentii’\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Large · 80 cm tall · 21 cm nursery pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$54.00 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$54.00\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Hand-thrown Terracotta Pot\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Ø 18 cm · with saucer\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.unit \"$16.00 each\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"each\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button \"−\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button \"+\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 18,
+            "bold": false
+          },
+          {
+            "desc": "button.link-btn \"Remove Hand-thrown Terracotta Pot\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.line-total \"$32.00\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "button#to-shipping \"Continue to shipping\"",
+            "ratio": 11.354916647188361,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"Order summary\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Subtotal\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$156.50\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Shipping (standard)\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"(standard)\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.free-tag \"Free\"",
+            "ratio": 7.413759257138895,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Tax (8%)\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$12.52\"",
+            "ratio": 14.196583392145158,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Total\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "dd \"$169.02\"",
+            "ratio": 11.169763410868041,
+            "sizePx": 22,
+            "bold": false
+          },
+          {
+            "desc": "li \"30-day happy plant guarantee\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "li \"Free standard shipping over $120.00\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.thr \"$120.00\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "li \"Plastic-free, recyclable packaging\"",
+            "ratio": 5.350492889291154,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button#toast-undo \"Undo\"",
+            "ratio": 7.397798760962991,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 3
+      },
+      "typography": {
+        "sizes": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          20,
+          22,
+          25,
+          26
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 160,
+            "y": 461.75,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 1
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 160,
+            "y": 688.25,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 2
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 160,
+            "y": 934.25,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 3
+        },
+        {
+          "desc": "input \"Quantity\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 160,
+            "y": 1166.75,
+            "w": 40,
+            "h": 36
+          },
+          "labelBox": null,
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#to-shipping \"Continue to shipping\"",
+          "x": 45,
+          "y": 1293.25,
+          "w": 300,
+          "h": 52
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav.steps \"1 Cart 2 3 4\"",
+          "choices": 4
+        }
+      ],
+      "headings": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a.brand \"Fernwick\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"Quantity\"",
+      "changed": false
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"Quantity\"",
+      "changed": false
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"Quantity\"",
+      "changed": false
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"Quantity\"",
+      "changed": false
+    },
+    {
+      "desc": "button \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button.link-btn \"Remove Hand-thrown Terracotta Pot\"",
+      "changed": true
+    },
+    {
+      "desc": "button#to-shipping \"Continue to shipping\"",
+      "changed": true
+    },
+    {
+      "desc": "button#toast-undo \"Undo\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button \"+\"",
+      "reacted": true,
+      "ms": 1.7999999523162842,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+      "reacted": true,
+      "ms": 2.5,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+      "reacted": true,
+      "ms": 2.1999999284744263,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+      "reacted": true,
+      "ms": 3.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"−\"",
+      "reacted": true,
+      "ms": 1.399999976158142,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.link-btn \"Remove Hand-thrown Terracotta Pot\"",
+      "reacted": true,
+      "ms": 2.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#to-shipping \"Continue to shipping\"",
+      "reacted": true,
+      "ms": 22.600000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#toast-undo \"Undo\"",
+      "reacted": false,
+      "ms": null,
+      "kind": null
+    }
+  ],
+  "forms": [],
+  "destructive": [
+    {
+      "desc": "button.link-btn \"Remove Monstera Deliciosa\"",
+      "guarded": false
+    },
+    {
+      "desc": "button.link-btn \"Remove Calathea Orbifolia\"",
+      "guarded": false
+    },
+    {
+      "desc": "button.link-btn \"Remove Snake Plant ‘Laurentii’\"",
+      "guarded": false
+    }
+  ],
+  "reducedMotion": []
+}

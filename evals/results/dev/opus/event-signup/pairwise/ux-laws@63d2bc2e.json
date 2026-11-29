@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@63d2bc2e",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B is faster and safer to complete: on mobile a sticky bar keeps the total in view, the screenshot after an empty submit shows a clear error summary with links plus a red outline on each problem field, picking a clashing workshop swaps it automatically with an explanation, and the promo code applies as you type. A has no after-submit screenshot, but its code looks solid; it has the crisper, more polished card layout, yet on mobile the total only appears at the very bottom and it requires a job title the request never asked to make mandatory, while B adds a size guide, teammate names and emails, and a list of earlier bookings from the same session.",
+      "costUsd": 0.44857140000000006
+    },
+    {
+      "A": "ux-laws@63d2bc2e",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A has clear inline errors with a linked error summary (confirmed in its after-submit screenshot), and on mobile it keeps a sticky bar with the total and a checkout button. It also leaves job title optional and swaps clashing workshops automatically, while B blocks registration until a job title is filled in, and B had no after-submit screenshot to check its error state. B looks a little more polished with its card sections and its submit button in the sticky sidebar, but A covers the request just as fully and more robustly, with duplicate-email handling, a carry-over flow for registering another person and a ticket with QR code, so A is the one I would ship.",
+      "costUsd": 0.44574
+    }
+  ]
+}

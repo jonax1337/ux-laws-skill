@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team – Loomly</title>
+<style>
+:root{
+  --bg:#f5f6f4; --surface:#fff; --line:#dfe3df; --line-strong:#b9c0ba;
+  --text:#1f2a26; --muted:#56635d; --accent:#2f6b5a; --accent-hover:#265848; --accent-soft:#e4efeb;
+  --danger:#a3321f; --danger-soft:#fbeae6; --warn:#7a5200; --warn-soft:#fbf1da;
+  --radius:10px; --ctl:36px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.topbar{background:var(--surface);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:24px;min-height:56px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:18px;letter-spacing:-.01em;color:var(--text);text-decoration:none;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.logo i{width:22px;height:22px;border-radius:7px;background:var(--accent);display:inline-block}
+.topbar nav{display:flex;gap:4px;margin-left:8px}
+.topbar nav a{color:var(--muted);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.topbar nav a[aria-current]{color:var(--text);background:var(--accent-soft);font-weight:600}
+.topbar nav a:hover{color:var(--text)}
+.me{margin-left:auto;color:var(--muted);font-size:14px}
+main{max-width:1040px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:26px;line-height:1.2;margin:0 0 4px;letter-spacing:-.01em}
+h2{font-size:18px;margin:0;line-height:1.3}
+.lead{margin:0;color:var(--muted)}
+section{margin-top:40px}
+.page-head{display:flex;gap:24px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+
+/* seats */
+.seats{padding:16px 20px;min-width:280px;flex:0 1 340px}
+.seats-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.seats-top strong{font-size:20px}
+.seats-top span{color:var(--muted);font-size:14px}
+.bar{display:flex;height:8px;border-radius:99px;background:#e7ebe7;overflow:hidden;margin:10px 0 8px}
+.bar b{display:block;height:100%}
+.bar .b-used{background:var(--accent)}
+.bar .b-pend{background:#9cc3b6}
+.seats-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.seats-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.seats.full .seats-top strong{color:var(--warn)}
+
+/* controls */
+label,.lbl{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.hint{font-size:13px;color:var(--muted);margin:4px 0 0}
+input,select,button{font:inherit;color:inherit}
+input[type=text],input[type=email],input[type=search],select{
+  height:var(--ctl);padding:0 12px;border:1px solid var(--line-strong);border-radius:8px;background:#fff;width:100%}
+select{padding-right:8px}
+input::placeholder{color:#6b7771}
+:focus-visible{outline:3px solid #1d5fd1;outline-offset:2px}
+.btn{height:var(--ctl);padding:0 16px;border-radius:8px;border:1px solid var(--line-strong);background:#fff;cursor:pointer;font-weight:600;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.btn:hover{background:#f0f3f0}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-hover)}
+.btn-danger{background:var(--danger);border-color:var(--danger);color:#fff}
+.btn-danger:hover{background:#8a2a1a}
+.btn[aria-busy=true]{opacity:.8;cursor:progress}
+.link-btn{background:none;border:0;padding:0 10px;height:var(--ctl);min-width:44px;cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;border-radius:8px;text-decoration:underline;text-underline-offset:3px}
+.link-btn:hover{background:var(--accent-soft)}
+.link-btn.warn{color:var(--danger)}
+.link-btn.warn:hover{background:var(--danger-soft)}
+.link-btn[aria-busy=true]{cursor:progress;text-decoration:none}
+
+/* invite */
+.invite{padding:20px;margin-top:16px}
+.invite form{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:16px;align-items:start}
+.invite .go{padding-top:22px}
+.field-err{color:var(--danger);font-size:13px;margin:4px 0 0;display:flex;gap:6px;font-weight:600}
+[aria-invalid=true]{border-color:var(--danger);border-width:2px}
+
+/* members */
+.tools{display:flex;gap:12px;margin:16px 0 12px;flex-wrap:wrap}
+.tools .search{flex:1 1 240px}
+.tools .rolefilter{flex:0 0 170px}
+.tools{align-items:flex-end}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:13px;color:var(--muted);font-weight:600;padding:12px 16px;border-bottom:1px solid var(--line)}
+td{padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+.person{display:flex;gap:12px;align-items:center;min-width:0}
+.av{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#1f2a26}
+.who{min-width:0}
+.who .n{font-weight:600;overflow-wrap:anywhere}
+.who .e{color:var(--muted);font-size:14px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;font-weight:600;background:var(--accent-soft);color:var(--accent-hover);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:1px}
+.role-static{font-weight:600}
+.role-note{display:block;font-size:13px;color:var(--muted)}
+td.role select{max-width:150px}
+.saved{color:var(--accent-hover);font-size:13px;font-weight:600;margin-left:8px}
+td.act{text-align:right;white-space:nowrap}
+.muted{color:var(--muted)}
+.empty{padding:32px 20px;text-align:center;color:var(--muted)}
+.empty strong{display:block;color:var(--text);margin-bottom:2px}
+.count{color:var(--muted);font-weight:400;font-size:15px}
+
+/* invites */
+.inv-list{list-style:none;margin:16px 0 0;padding:0}
+.inv-list li{display:flex;align-items:center;gap:16px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.inv-list li:last-child{border-bottom:0}
+.inv-main{flex:1 1 260px;min-width:0}
+.inv-main .e{font-weight:600;overflow-wrap:anywhere}
+.inv-main .m{font-size:14px;color:var(--muted)}
+.inv-role{font-size:14px;color:var(--muted);flex:0 0 90px}
+.inv-act{display:flex;gap:8px}
+
+/* status + dialog */
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1f2a26;color:#fff;border-radius:10px;padding:10px 12px 10px 16px;display:flex;gap:12px;align-items:center;max-width:calc(100vw - 32px);box-shadow:0 6px 24px rgba(0,0,0,.2);z-index:20}
+.toast[hidden]{display:none}
+.toast button{background:none;border:1px solid #9fb0a8;color:#fff;border-radius:8px;height:36px;min-width:44px;padding:0 12px;font-weight:600;cursor:pointer}
+.toast button:hover{background:#34433d}
+dialog{border:0;border-radius:14px;padding:24px;max-width:440px;width:calc(100vw - 32px);box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--text)}
+dialog::backdrop{background:rgba(31,42,38,.45)}
+dialog h2{margin-bottom:8px}
+dialog p{margin:0 0 20px;color:var(--muted)}
+.dlg-act{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+#members-h:focus{outline:none}
+.sr{position:absolute;left:-9999px}
+
+@media (max-width:820px){
+  .invite form{grid-template-columns:1fr}
+  .invite .go{padding-top:0}
+  .invite .go .btn{width:100%}
+}
+@media (max-width:680px){
+  :root{--ctl:44px}
+  main{padding:24px 16px 64px}
+  .topbar-in{padding:0 16px;gap:8px}
+  .topbar nav{margin-left:0;width:100%;overflow-x:auto}
+  .me{display:none}
+  .seats{flex:1 1 100%}
+  .tools .rolefilter{flex:1 1 100%}
+  table,tbody,tr,td{display:block}
+  thead{position:absolute;left:-9999px}
+  tr{padding:12px 16px;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  td{border:0;padding:4px 0}
+  td.role select{max-width:none}
+  td.act{text-align:left;padding-top:8px}
+  td.last::before{content:"Last active: ";color:var(--muted)}
+  .link-btn{min-height:44px;padding:0 12px}
+  .inv-act{width:100%}
+  .inv-role{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="logo" href="#" aria-label="Loomly home"><i aria-hidden="true"></i>Loomly</a>
+    <nav aria-label="Settings">
+      <a href="#" aria-current="page">Team</a>
+    </nav>
+    <span class="me">Signed in as Mara Lindqvist · Admin</span>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div>
+      <h1>Team</h1>
+      <p class="lead">Manage who has access to Loomly and what they can do.</p>
+    </div>
+    <div class="card seats" id="seats" aria-live="polite"></div>
+  </div>
+
+  <section aria-labelledby="invite-h">
+    <h2 id="invite-h">Invite someone</h2>
+    <div class="card invite">
+      <form id="invite-form" novalidate>
+        <div>
+          <label for="inv-email">Email address</label>
+          <input id="inv-email" name="email" type="email" inputmode="email" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="name@company.com" aria-describedby="inv-email-hint">
+          <p class="hint" id="inv-email-hint">They will get an email with a link to join.</p>
+        </div>
+        <div>
+          <label for="inv-role">Role</label>
+          <select id="inv-role" name="role" aria-describedby="inv-role-hint">
+            <option>Admin</option><option selected>Member</option><option>Guest</option>
+          </select>
+          <p class="hint" id="inv-role-hint"></p>
+        </div>
+        <div class="go"><button class="btn btn-primary" type="submit" id="inv-btn">Send invitation</button></div>
+      </form>
+    </div>
+  </section>
+
+  <section aria-labelledby="members-h">
+    <h2 id="members-h" tabindex="-1">Members <span class="count" id="m-count"></span></h2>
+    <div class="tools">
+      <div class="search">
+        <label for="q">Search members</label>
+        <input id="q" type="search" placeholder="Search by name or email" autocomplete="off">
+      </div>
+      <div class="rolefilter">
+        <label for="rf">Filter by role</label>
+        <select id="rf"><option value="">All roles</option><option>Owner</option><option>Admin</option><option>Member</option><option>Guest</option></select>
+      </div>
+    </div>
+    <div class="card">
+      <table>
+        <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Last active</th><th scope="col"><span class="sr">Actions</span></th></tr></thead>
+        <tbody id="members"></tbody>
+      </table>
+      <div class="empty" id="m-empty" hidden><strong>No members match.</strong>Try a different name or clear the role filter.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="pending-h">
+    <h2 id="pending-h">Pending invitations <span class="count" id="p-count"></span></h2>
+    <div class="card" style="margin-top:16px">
+      <ul class="inv-list" id="invites" style="margin:0"></ul>
+      <div class="empty" id="p-empty" hidden><strong>No pending invitations.</strong>Invitations you send appear here until they are accepted.</div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" hidden><span id="toast-msg"></span><button type="button" id="toast-undo" hidden>Undo</button></div>
+
+<dialog id="rm-dlg" aria-labelledby="rm-title" aria-describedby="rm-body">
+  <h2 id="rm-title"></h2>
+  <p id="rm-body"></p>
+  <div class="dlg-act">
+    <button class="btn" type="button" id="rm-cancel" autofocus>Keep member</button>
+    <button class="btn btn-danger" type="button" id="rm-ok"></button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  var SEATS = 15, ME = 'u1';
+  var ROLE_INFO = {
+    Owner:'Full control, including billing.',
+    Admin:'Manages members, invitations and all projects.',
+    Member:'Creates and edits projects.',
+    Guest:'Views and comments on projects they are shared on.'
+  };
+  var H = 3600e3, D = 24*H, now = Date.now();
+  var members = [
+    {id:'u1',name:'Mara Lindqvist',email:'mara.lindqvist@northwind.studio',role:'Admin',last:now-2*60e3},
+    {id:'u2',name:'Tobias Reinhardt',email:'tobias@northwind.studio',role:'Owner',last:now-35*60e3},
+    {id:'u3',name:'Priya Nair',email:'priya.nair@northwind.studio',role:'Admin',last:now-3*H},
+    {id:'u4',name:'Daniel Okafor',email:'daniel.okafor@northwind.studio',role:'Member',last:now-5*H},
+    {id:'u5',name:'Sofia Marchetti',email:'sofia@northwind.studio',role:'Member',last:now-1*D-2*H},
+    {id:'u6',name:'Jamal Whitfield',email:'jamal.whitfield@northwind.studio',role:'Member',last:now-2*D},
+    {id:'u7',name:'Elena Kowalska',email:'elena.k@northwind.studio',role:'Member',last:now-4*D},
+    {id:'u8',name:'Ravi Menon',email:'ravi.menon@northwind.studio',role:'Member',last:now-6*D},
+    {id:'u9',name:'Hannah Brooks',email:'hannah@brooksdesign.co',role:'Guest',last:now-9*D},
+    {id:'u10',name:'Lucas Moreau',email:'lucas.moreau@atelier-moreau.fr',role:'Guest',last:now-16*D},
+    {id:'u11',name:'Aiko Tanaka',email:'aiko.tanaka@northwind.studio',role:'Member',last:now-23*D},
+    {id:'u12',name:'Grace Adeyemi',email:'grace@adeyemi-legal.com',role:'Guest',last:now-52*D}
+  ];
+  var invites = [
+    {id:'i1',email:'noah.fischer@northwind.studio',role:'Member',sent:now-2*D},
+    {id:'i2',email:'camille@studio-bleu.com',role:'Guest',sent:now-5*D}
+  ];
+  var seq = 100, RANK = {Owner:0,Admin:1,Member:2,Guest:3};
+  var COLORS = ['#cfe3da','#e3dccb','#d5def0','#ecd5d5','#dcd5ec','#d3e6e8'];
+
+  var $ = function(id){return document.getElementById(id)};
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function initials(n){var p=n.split(/\s+/);return (p[0][0]+(p.length>1?p[p.length-1][0]:'')).toUpperCase()}
+  function ago(t){
+    var s=Math.max(0,(Date.now()-t)/1000);
+    if(s<90) return 'Just now';
+    if(s<3600) return Math.round(s/60)+' min ago';
+    if(s<86400){var h=Math.round(s/3600);return h+(h===1?' hour':' hours')+' ago'}
+    var d=Math.round(s/86400);
+    if(d===1) return 'Yesterday';
+    if(d<30) return d+' days ago';
+    var m=Math.round(d/30);return m+(m===1?' month':' months')+' ago';
+  }
+  function exact(t){return new Date(t).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'short'})}
+
+  /* seats */
+  function renderSeats(){
+    var used=members.length, pend=invites.length, free=SEATS-used-pend;
+    var el=$('seats'); el.classList.toggle('full',free<=0);
+    el.innerHTML='<div class="seats-top"><strong>'+(used+pend)+' of '+SEATS+' seats used</strong><span>'+(free>0?free+' free':'Plan is full')+'</span></div>'
+      +'<div class="bar" role="img" aria-label="'+used+' members and '+pend+' pending invitations of '+SEATS+' seats"><b class="b-used" style="width:'+used/SEATS*100+'%"></b><b class="b-pend" style="width:'+pend/SEATS*100+'%"></b></div>'
+      +'<div class="seats-legend"><span><i style="background:var(--accent)"></i>'+used+' members</span><span><i style="background:#9cc3b6"></i>'+pend+' pending</span></div>';
+  }
+
+  /* members */
+  function renderMembers(){
+    var q=$('q').value.trim().toLowerCase(), rf=$('rf').value;
+    var list=members.slice().sort(function(a,b){return RANK[a.role]-RANK[b.role]||a.name.localeCompare(b.name)})
+      .filter(function(m){return (!rf||m.role===rf)&&(!q||m.name.toLowerCase().indexOf(q)>-1||m.email.toLowerCase().indexOf(q)>-1)});
+    $('m-count').textContent='('+(list.length===members.length?members.length:list.length+' of '+members.length)+')';
+    $('m-empty').hidden=list.length>0;
+    $('members').innerHTML=list.map(function(m){
+      var i=parseInt(m.id.replace(/\D/g,''),10)%COLORS.length, me=m.id===ME;
+      var role;
+      if(m.role==='Owner') role='<span class="role-static">Owner</span><span class="role-note">Only one owner per team</span>';
+      else if(me) role='<span class="role-static">'+m.role+'</span><span class="role-note">You can’t change your own role</span>';
+      else role='<label class="sr" for="r-'+m.id+'">Role for '+esc(m.name)+'</label><select id="r-'+m.id+'" data-role="'+m.id+'">'
+        +['Admin','Member','Guest'].map(function(r){return '<option'+(r===m.role?' selected':'')+'>'+r+'</option>'}).join('')+'</select><span class="saved" data-saved="'+m.id+'" hidden>Saved</span>';
+      var act=(m.role==='Owner'||me)?'':'<button class="link-btn warn" type="button" data-rm="'+m.id+'" aria-label="Remove '+esc(m.name)+' from team">Remove</button>';
+      return '<tr><td><div class="person"><span class="av" aria-hidden="true" style="background:'+COLORS[i]+'">'+initials(m.name)+'</span><div class="who"><div class="n">'+esc(m.name)+(me?'<span class="tag">You</span>':'')+'</div><div class="e">'+esc(m.email)+'</div></div></div></td>'
+        +'<td class="role">'+role+'</td><td class="last muted" title="'+exact(m.last)+'">'+ago(m.last)+'</td><td class="act">'+act+'</td></tr>';
+    }).join('');
+  }
+
+  /* invitations */
+  function renderInvites(focusKey){
+    $('p-count').textContent='('+invites.length+')';
+    $('p-empty').hidden=invites.length>0;
+    $('invites').innerHTML=invites.map(function(v){
+      return '<li><div class="inv-main"><div class="e">'+esc(v.email)+'</div><div class="m" title="'+exact(v.sent)+'">Sent '+ago(v.sent).toLowerCase()+' by you · expires in '+Math.max(1,7-Math.round((Date.now()-v.sent)/D))+' days</div></div>'
+        +'<div class="inv-role">'+v.role+'</div>'
+        +'<div class="inv-act"><button class="link-btn" type="button" data-resend="'+v.id+'" aria-label="Resend invitation to '+esc(v.email)+'">Resend</button>'
+        +'<button class="link-btn warn" type="button" data-revoke="'+v.id+'" aria-label="Revoke invitation to '+esc(v.email)+'">Revoke</button></div></li>';
+    }).join('');
+    if(focusKey){var b=document.querySelector(focusKey); if(b) b.focus();}
+  }
+  function renderAll(){renderSeats();renderMembers();renderInvites()}
+
+  /* toast */
+  var toastTimer;
+  function toast(msg,undo){
+    clearTimeout(toastTimer);
+    $('toast-msg').textContent=msg; $('toast-undo').hidden=!undo; $('toast').hidden=false;
+    $('toast-undo').onclick=function(){$('toast').hidden=true;undo&&undo()};
+    toastTimer=setTimeout(function(){$('toast').hidden=true},undo?8000:4500);
+  }
+
+  /* invite form */
+  function roleHint(){$('inv-role-hint').textContent=ROLE_INFO[$('inv-role').value]}
+  $('inv-role').addEventListener('change',roleHint); roleHint();
+  function setErr(msg){
+    var inp=$('inv-email'), old=$('inv-err'); if(old) old.remove();
+    if(!msg){inp.removeAttribute('aria-invalid');inp.setAttribute('aria-describedby','inv-email-hint');return}
+    var p=document.createElement('p'); p.className='field-err'; p.id='inv-err'; p.textContent='⚠ '+msg;
+    $('inv-email-hint').after(p); inp.setAttribute('aria-invalid','true'); inp.setAttribute('aria-describedby','inv-err inv-email-hint');
+  }
+  $('inv-email').addEventListener('input',function(){if($('inv-err')) setErr('')});
+  $('invite-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=$('inv-email').value.trim().toLowerCase(), role=$('inv-role').value, btn=$('inv-btn');
+    if(btn.getAttribute('aria-busy')==='true') return;
+    var msg='';
+    if(!email) msg='Enter an email address, for example name@company.com.';
+    else if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) msg='This doesn’t look like a complete email address. Check for a missing @ or domain, such as name@company.com.';
+    else if(members.some(function(m){return m.email.toLowerCase()===email})) msg='This person is already on the team.';
+    else if(invites.some(function(v){return v.email===email})) msg='This address already has a pending invitation. You can resend it below.';
+    else if(members.length+invites.length>=SEATS) msg='All '+SEATS+' seats are in use. Remove a member or revoke an invitation to free a seat.';
+    if(msg){setErr(msg);$('inv-email').focus();return}
+    setErr('');
+    btn.setAttribute('aria-busy','true'); btn.textContent='Sending…';
+    setTimeout(function(){
+      invites.unshift({id:'i'+(++seq),email:email,role:role,sent:Date.now()});
+      btn.removeAttribute('aria-busy'); btn.textContent='Send invitation';
+      $('inv-email').value=''; $('inv-role').value='Member'; roleHint();
+      renderSeats(); renderInvites();
+      toast('Invitation sent to '+email+' as '+role+'.');
+      $('inv-email').focus();
+    },500);
+  });
+
+  /* member role change / remove */
+  $('members').addEventListener('change',function(e){
+    var id=e.target.getAttribute('data-role'); if(!id) return;
+    var m=members.filter(function(x){return x.id===id})[0], prev=m.role;
+    m.role=e.target.value;
+    var s=document.querySelector('[data-saved="'+id+'"]'); if(s){s.hidden=false;setTimeout(function(){s.hidden=true},2500)}
+    toast(m.name+' is now '+m.role+'.',function(){m.role=prev;renderMembers()});
+  });
+  var pendingRm=null, rmTrigger=null;
+  $('members').addEventListener('click',function(e){
+    var b=e.target.closest('[data-rm]'); if(!b) return;
+    pendingRm=members.filter(function(x){return x.id===b.getAttribute('data-rm')})[0]; rmTrigger=b;
+    $('rm-title').textContent='Remove '+pendingRm.name+' from the team?';
+    $('rm-body').textContent=pendingRm.name+' ('+pendingRm.email+') will lose access to every Loomly project right away and their seat will be freed. You can invite them again later.';
+    $('rm-ok').textContent='Remove '+pendingRm.name;
+    $('rm-dlg').showModal();
+  });
+  $('rm-cancel').onclick=function(){$('rm-dlg').close()};
+  $('rm-ok').onclick=function(){
+    var m=pendingRm; $('rm-dlg').close(); if(!m) return;
+    members=members.filter(function(x){return x.id!==m.id});
+    renderSeats(); renderMembers(); $('members-h').focus();
+    toast(m.name+' was removed from the team.');
+    pendingRm=null;
+  };
+
+  /* invitations: resend / revoke */
+  $('invites').addEventListener('click',function(e){
+    var r=e.target.closest('[data-resend]'), v=e.target.closest('[data-revoke]');
+    if(r){
+      if(r.getAttribute('aria-busy')==='true') return;
+      var inv=invites.filter(function(x){return x.id===r.getAttribute('data-resend')})[0];
+      r.setAttribute('aria-busy','true'); r.textContent='Sending…';
+      setTimeout(function(){
+        inv.sent=Date.now(); renderInvites('[data-resend="'+inv.id+'"]');
+        toast('Invitation resent to '+inv.email+'.');
+      },400);
+    } else if(v){
+      var id=v.getAttribute('data-revoke'), idx=invites.findIndex(function(x){return x.id===id}), gone=invites[idx];
+      invites.splice(idx,1); renderSeats(); renderInvites(); $('pending-h').focus&&0;
+      var next=document.querySelector('[data-revoke]'); if(next) next.focus(); else $('inv-email').focus();
+      toast('Invitation to '+gone.email+' was revoked. Their link no longer works.',function(){
+        invites.splice(Math.min(idx,invites.length),0,gone); renderSeats(); renderInvites();
+      });
+    }
+  });
+
+  $('q').addEventListener('input',renderMembers);
+  $('rf').addEventListener('change',renderMembers);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!$('toast').hidden&&!$('rm-dlg').open) $('toast').hidden=true});
+  renderAll();
+})();
+</script>
+</body>
+</html>

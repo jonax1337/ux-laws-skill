@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "B",
+      "reason": "B shows View, Mark shipped, Refund and Delete as visible links on each row, puts sort arrows on every column header, and has a clean mobile layout with 44px touch targets; A hides its row actions behind a \"…\" menu, and on mobile its page spills sideways, leaving a narrow strip of content in a wide, empty capture. A looks more polished and dense on desktop (sidebar, stat cards, quick date ranges, per-row export and mark-delivered), but B covers every requested feature with working confirmations and bulk actions and works better for real users, so B is the one to ship.",
+      "costUsd": 0.2190724,
+      "replCalls": 4
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "tie",
+      "ship": "A",
+      "reason": "A puts View, Mark shipped, Refund and Delete right in each row, shows only the actions that apply to that order, and gives undo toasts. B hides everything except View behind a \"…\" menu, so routine shipping and refunds take extra clicks, and its mobile capture renders at only part of the screen width with a large empty area. B's desktop looks more refined, with a sidebar, clickable stat cards and timestamps, but both builds cover the request equally well, and A is cleaner to operate and holds up on small screens, so A is the one to ship.",
+      "costUsd": 0.44548940000000004,
+      "replCalls": 6
+    }
+  ]
+}

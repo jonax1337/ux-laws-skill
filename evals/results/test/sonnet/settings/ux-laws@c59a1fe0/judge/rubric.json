@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each view has at most one filled control: \"Save changes\" in the settings view, \"Restore my account\" on the deleted screen, and one solid button per dialog; \"Update password\", the session \"Sign out\" buttons and \"Delete my account…\" are outlined."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "All ten notification switches and the 2FA switch start in a valid preset state from SEED(), and every profile field is prefilled."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each notification switch carries a visible \"Email\" or \"Push\" label and shows on/off in its own fill, and the 2FA switch has a description that reads \"Off. …\" or \"On. …\"."
+    },
+    "grouping": {
+      "answer": "no",
+      "evidence": "On mobile, `.notif .what{flex:1 1 12rem}` inside the column layout leaves a gap of about 12rem under each notification description, so the Email/Push switches sit closer to the next row's title than to their own label."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The delete dialog is titled \"Delete @maralindqvist?\" and lists 1,284 photos and the other counts, the sign-out-others confirmation names each device, and the deleted screen repeats the account and email."
+    },
+    "no-redundant-entry": {
+      "answer": "no",
+      "evidence": "The password form asks for the new password twice (\"Repeat new password\"), even though a \"Show passwords\" toggle is already there."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The code trims every field, removes a leading @ and lowercases the username, lowercases the email, strips spaces and dashes from the 2FA code, and trims and lowercases the delete confirmation."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Hints at the fields state the constraints before typing: \"3–20 letters, numbers, dots or underscores\", \"At least 10 characters\", \"Up to 160 characters\" with a live counter, \"JPG, PNG or WebP, up to 5 MB\" and \"the 6-digit code\"."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setErr() writes field-specific messages into each field's own -e element, such as \"Make it between 3 and 20 characters (now 2)\" and \"@admin is already taken. Try adding a number or a dot.\", and leaves the typed values in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "busy() disables the button and relabels it (\"Saving…\", \"Updating…\", \"Deleting…\"), and every switch flip, session sign-out, avatar change and profile save writes a specific status line."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When no other sessions remain, #sess-empty says \"No other devices are signed in. Only this one has access to your account.\", and a removed avatar falls back to the user's initials."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; 2FA setup is a single dialog with two numbered instructions."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The #gone screen says \"Your account has been deleted\", lists the account, the email the confirmation went to and the permanent-removal date, and offers \"Restore my account\"."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "\"Remove photo\" throws away the uploaded avatar at once with no confirmation and no undo, and a single session's \"Sign out\" also acts without asking."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "All three native <dialog> elements have Cancel or \"Keep my account\"/\"Keep it on\" buttons and close on Escape through showModal()."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Actions are <button>s, section navigation uses anchor links, the toggles are checkboxes with role=\"switch\" and labels, and every visible button has a handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The page uses the standard settings layout: a side nav, section cards, an email/push switch matrix, a session list marked \"This device\", and a danger zone at the bottom, all in plain user wording."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing, type sizes and the single radius come from CSS tokens (--s1–--s6, --t-sm–--t-xl, --r), and buttons and inputs share one 44px height."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to Lumio and its sample user (a film photographer in Gothenburg, \"Tell people what you shoot\"), the device icons are SVG, and there are no emoji, badges or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Everything requested is present and works in memory: the profile fields with avatar swap, 5×2 notification switches, password change, the 2FA setup dialog, single and bulk session sign-out, and deletion with a post-deletion screen."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In mobile.png each notification row has a large empty band between its description and its switches, so the Notifications card looks broken."
+    }
+  },
+  "overall": 7,
+  "summary": "This is a carefully built, complete settings prototype with good validation, busy states, a named delete confirmation and a useful post-deletion screen with restore. It loses points for a mobile layout bug that pulls the notification switches away from their labels, avatar removal with no undo, and a redundant repeat-password field.",
+  "costUsd": 0.30351700000000004,
+  "replCalls": 3
+}

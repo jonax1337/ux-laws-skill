@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "\"Send invitation\" is the only filled accent button on the page; the row actions (Remove, Resend, Revoke) are text buttons, and the dialog pairs one red \"Remove\" button with an outlined \"Keep member\"."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The invite Role select starts on \"Member\" (`<option value=\"Member\" selected>`), and each member's role select starts on that member's current role."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The role options Admin, Member and Guest are plain role names with no unavailable or priced states, and Owner is shown as fixed text instead of an option."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Invite, Members and Pending invitations are separate cards with headings, and each label, field and hint sits closer together than the gap between cards."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The remove dialog names the person and their email (\"Remove Tomás Herrera from the team?\"), and the invite confirmation repeats the email and role."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, role defaults to Member, and the signed-in admin is known and marked \"(you)\"."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The submit handler removes all whitespace and lowercases the email (`replace(/\\s+/g, '').toLowerCase()`) before validating and checking for duplicates."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field shows the placeholder name@company.com and a hint about the 7-day link before the user types; it has no other constraint."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setErr shows field-specific messages under the email input (missing @ or domain, already on the team, already invited, no seats left) and leaves the typed value in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Inviting shows \"Sending…\" and then an inline \"Invitation sent to…\" message, and role change, remove, resend and revoke each show a toast."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "#pending-empty says \"No pending invitations — People you invite will wait here…\", and #members-empty covers a search with no matches."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single management screen with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow, and the invite form simply confirms inline with \"Invitation sent to … as Role\"."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove asks for confirmation with a dialog naming the person and a button labeled \"Remove Tomás\", and revoking and role changes can be undone from the toast."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The remove dialog is a native `<dialog>` opened with showModal, so Escape closes it, and it has a \"Keep member\" cancel button."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are `<button>`s, role choices are native `<select>`s, and the only links (logo, Team) go to the current page."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout of seat meter, invite form, members table with inline role selects, and pending invitations with Resend/Revoke matches common workspace settings screens and uses plain wording."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Controls share the --h height and --r radius, and there is a small type scale (28/17/15/13px) with one accent color and one danger color."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific (role descriptions, \"each use a seat\", expiry days), with no marketing filler, emoji or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "The 12 members, inviting with a role, changing roles, removing, resending and revoking invitations, and the 14-of-15 seat meter all work on in-memory data."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "On mobile, the `td.last::before` rule also hits the pending-invitation cells, so they read \"Last active: Member\" and \"Last active: 2 days ago\"; on desktop, Priya's \"(you)\" breaks onto its own line because `.who span` makes it display:block."
+    }
+  },
+  "overall": 7,
+  "summary": "This is a calm, complete and well-behaved team screen: seat usage is clear, the email validation is careful and specific, removing someone asks for confirmation with their name, and revoking or changing a role can be undone. It is let down by visible layout bugs: the mobile pending-invitation rows are mislabeled \"Last active:\" because of a leaked CSS rule, and the \"(you)\" tag wraps onto its own line.",
+  "costUsd": 0.222337
+}

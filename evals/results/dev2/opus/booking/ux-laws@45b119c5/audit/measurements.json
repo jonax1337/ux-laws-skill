@@ -1,0 +1,910 @@
+{
+  "url": "file:///<repo>/evals/results/dev2/opus/booking/ux-laws@45b119c5/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 1164
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home \"Salon Mireille Hair & beauty studio\"",
+          "x": 116,
+          "y": 12,
+          "w": 189.25,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "a \"(503) 555-0142\"",
+          "x": 1077.3125,
+          "y": 12.25,
+          "w": 86.6875,
+          "h": 43.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.opt \"Women's cut Most booked Consultation, wa\"",
+          "x": 116,
+          "y": 284.875,
+          "w": 696,
+          "h": 116.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+          "x": 116,
+          "y": 413.375,
+          "w": 696,
+          "h": 116.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.opt \"Colour and tone All-over colour or roots\"",
+          "x": 116,
+          "y": 541.875,
+          "w": 696,
+          "h": 144,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.opt \"Blow-dry Wash and a smooth or bouncy blo\"",
+          "x": 116,
+          "y": 697.875,
+          "w": 696,
+          "h": 116.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+          "x": 116,
+          "y": 864.5625,
+          "w": 696,
+          "h": 116.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button#primary \"Choose a service\"",
+          "x": 633.234375,
+          "y": 1013.0625,
+          "w": 178.765625,
+          "h": 51.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h1 \"Salon Mireille\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.contact-line \"218 Linden Street · (503) 555-0142\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "a \"(503) 555-0142\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"1\"",
+            "ratio": 12.945709841134958,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 12.945709841134958,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Stylist\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Time\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Details\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"Your appointment\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "p.sum-empty \"Choose a service to begin. Your choices \"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#step-title \"What would you like to book?\"",
+            "ratio": 12.945709841134958,
+            "sizePx": 26,
+            "bold": false
+          },
+          {
+            "desc": "p \"Prices include a consultation. You pay a\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3#g-Hair \"HAIR\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Women's cut Most booked\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"Most booked\"",
+            "ratio": 4.989003776332765,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Consultation, wash, cut and a finish sty\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 h\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$65\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Men's cut\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Scissor or clipper cut, wash and a hot-t\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"30 min\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$38\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Colour and tone\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"All-over colour or roots with a gloss to\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"2 h\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$140\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.hint-inline \"New to colour with us? We’ll do a quick \"",
+            "ratio": 6.723310065599038,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Blow-dry\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Wash and a smooth or bouncy blow-dry — l\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"45 min\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$45\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3#g-Nails \"NAILS\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Manicure\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Shaping, cuticle care, hand massage and \"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"45 min\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$40\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button#primary \"Choose a service\"",
+            "ratio": 6.632118619004191,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "footer.foot \"Open Mon–Wed 9 AM–6 PM · Thu–Fri 9 AM–8 \"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          17,
+          20,
+          26
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#primary \"Choose a service\"",
+          "x": 633.234375,
+          "y": 1013.0625,
+          "w": 178.765625,
+          "h": 51.5
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav#steps \"Step 1 Service (current) Step 2 Stylist \"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 1544
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a#home \"Salon Mireille Hair & beauty studio\"",
+          "x": 16,
+          "y": 12,
+          "w": 189.25,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "a \"(503) 555-0142\"",
+          "x": 125.9375,
+          "y": 72,
+          "w": 86.6875,
+          "h": 43.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.opt \"Women's cut Most booked Consultation, wa\"",
+          "x": 16,
+          "y": 422.0625,
+          "w": 358,
+          "h": 139,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+          "x": 16,
+          "y": 573.0625,
+          "w": 358,
+          "h": 139,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.opt \"Colour and tone All-over colour or roots\"",
+          "x": 16,
+          "y": 724.0625,
+          "w": 358,
+          "h": 208.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.opt \"Blow-dry Wash and a smooth or bouncy blo\"",
+          "x": 16,
+          "y": 944.5625,
+          "w": 358,
+          "h": 161.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+          "x": 16,
+          "y": 1156.25,
+          "w": 358,
+          "h": 161.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button#primary \"Choose a service\"",
+          "x": 16,
+          "y": 780.5,
+          "w": 358,
+          "h": 51.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "h1 \"Salon Mireille\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "small \"Hair & beauty studio\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.contact-line \"218 Linden Street · (503) 555-0142\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "a \"(503) 555-0142\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"1\"",
+            "ratio": 12.945709841134958,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Service\"",
+            "ratio": 12.945709841134958,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"2\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Stylist\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"3\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Time\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.n \"4\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.lbl \"Details\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#step-title \"What would you like to book?\"",
+            "ratio": 12.945709841134958,
+            "sizePx": 26,
+            "bold": false
+          },
+          {
+            "desc": "p \"Prices include a consultation. You pay a\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3#g-Hair \"HAIR\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Women's cut Most booked\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"Most booked\"",
+            "ratio": 4.989003776332765,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Consultation, wash, cut and a finish sty\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 h\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$65\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Men's cut\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Scissor or clipper cut, wash and a hot-t\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"30 min\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$38\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Colour and tone\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"All-over colour or roots with a gloss to\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"2 h\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$140\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.hint-inline \"New to colour with us? We’ll do a quick \"",
+            "ratio": 6.723310065599038,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Blow-dry\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Wash and a smooth or bouncy blow-dry — l\"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"45 min\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$45\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3#g-Nails \"NAILS\"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-title \"Manicure\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "span.opt-desc \"Shaping, cuticle care, hand massage and \"",
+            "ratio": 6.723310065599038,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"45 min\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "b \"$40\"",
+            "ratio": 13.692563980060608,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button#primary \"Choose a service\"",
+            "ratio": 6.632118619004191,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "footer.foot \"Open Mon–Wed 9 AM–6 PM · Thu–Fri 9 AM–8 \"",
+            "ratio": 6.356590439013009,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          17,
+          20,
+          26
+        ],
+        "families": [
+          "iowan old style",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav#steps \"Step 1 Service (current) Step 2 Stylist \"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a#home \"Salon Mireille Hair & beauty studio\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"(503) 555-0142\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Women's cut Most booked Consultation, wa\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Colour and tone All-over colour or roots\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Blow-dry Wash and a smooth or bouncy blo\"",
+      "changed": true
+    },
+    {
+      "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+      "changed": true
+    },
+    {
+      "desc": "button#primary \"Choose a service\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button.opt \"Women's cut Most booked Consultation, wa\"",
+      "reacted": true,
+      "ms": 4.699999928474426,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Men's cut Scissor or clipper cut, wash a\"",
+      "reacted": true,
+      "ms": 4.799999952316284,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Colour and tone All-over colour or roots\"",
+      "reacted": true,
+      "ms": 4,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Blow-dry Wash and a smooth or bouncy blo\"",
+      "reacted": true,
+      "ms": 4.399999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.opt \"Manicure Shaping, cuticle care, hand mas\"",
+      "reacted": true,
+      "ms": 4.300000071525574,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#primary \"Choose a service\"",
+      "reacted": true,
+      "ms": 1.600000023841858,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled ember button on the page is the main add-to-cart (\"Choose a size\" / \"Add to cart · …\"), and in the cart only \"Go to checkout\" is filled; the related-product \"Add to cart\" buttons and \"Keep shopping\" are outlined `.btn` buttons."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Colour starts on Granite Grey (`sel.color:\"granite\"`). Size starts empty, which is fine for a personal choice, because the main button says \"Choose a size\" and pressing it shows an error at the size fieldset."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each size card shows its name, litres, torso range and its stock (\"Only 4 left\", \"Sold out in this colour\" with a hatched, dashed disabled style), and colour cards say \"Size X sold out\" once a size is picked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size each sit in their own fieldset with a legend, quantity and add-to-cart share the `.buyrow`, and each lower section has an H2 and is separated by a 3px rule with 48px padding, more than the 8px gaps inside groups."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The colour legend shows the chosen name (\"Colour: Granite Grey\"), the added message names the variant (\"Added 1 × Ridge 38, Pine Green, size M\"), and every cart line shows \"Colour · Size X\" with a thumbnail in the right colour."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1, colour is preselected, and nothing is asked twice; adding the same variant again merges into the existing cart line."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed field is quantity (`type=number`), parsed with `parseInt`, and empty or out-of-range values are clamped with a note instead of being rejected."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The `qty-hint` under the stepper shows \"Max. 10 per order\" or the stock limit before the user types, and the size legend explains how to measure torso length."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "The `size-msg` error appears inside the size fieldset (\"Choose a size to add the Ridge 38 to your cart.\" / \"Size L is sold out in Glacier Blue. Choose another size or colour.\"), and quantity clamp messages appear right under the field they concern."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add-to-cart changes the button to \"Added to cart ✓\", writes a status message and opens the cart drawer; Remove shows a \"Removed … Undo\" bar; checkout shows a demo notice; adding is instant in memory, so no busy state is needed."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows a mountain illustration, \"Your cart is empty\", a hint to pick a colour and size, and a \"Back to the Ridge 38\" button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with a cart drawer, not a multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "The request ends at the mini cart; checkout was not requested and is openly marked as a demo with a status message."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "The cart's Remove action puts up an undo bar naming the item and variant (\"Removed Ridge 38 Backpack · Pine Green · Size M. Undo\"), and Undo puts the line back at its old position."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native `<dialog>` opened with `showModal`, so Escape closes it, and it also has a \"Close\" button in its header, a \"Keep shopping\" button and close on backdrop click."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Options are native radios inside labels, nav items are anchor links, the stepper, thumbnails and cart actions are buttons, and every button does something (checkout shows the demo notice)."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard shop page (gallery on the left, buy box on the right with price, variant pickers, quantity and add-to-cart, then tabs-style sections, reviews and a slide-in mini cart), and the wording is the shopper's (\"Pairs well with\", \"Keep shopping\")."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing, type sizes and the radius come from CSS custom properties (`--s1..s8`, `--t0..t5`, `--r`), option cards share one 56px minimum height, and buttons use the `.btn`/`.btn.small` sizes deliberately."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is about this pack (210D ripstop, AirFrame, Jotunheimen testing, Besseggen and Kungsleden reviews), the perks list states real shipping, returns and warranty terms, and the line-art SVG icons have a job."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All requested parts are present and work: four colours, three sizes with sold-out combinations in `STOCK`, 189 €, a quantity stepper, a mini cart with change and remove and a subtotal, description, specs, shipping and returns, 8 rated reviews with sorting, and 4 related products that can be added."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In desktop.png the rating distribution labels in the 36px `.barrow` column wrap to two lines (\"5 / stars\"), so the bars sit misaligned against broken labels."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a careful, well-built product page: stock-aware variant cards, clear sold-out states, a working mini cart with undo, an empty state, and specific rugged copy. The main flaw is visual: the rating distribution labels wrap in a column that is too narrow.",
+  "costUsd": 0.359579,
+  "replCalls": 4
+}

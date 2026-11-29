@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "no",
+      "evidence": "There are four related-product \"+ Add\" buttons using `.btn-dark`, which is a filled pine button with a drop shadow. They sit in the same filled, high-emphasis style as the orange \"Add to cart\" (`.btn-primary`) and are not outlined or text-style."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "Colour starts on Fjord Blue, but size starts as `state.size = null` with the legend \"Choose a size\", and no size is preselected or marked as recommended."
+    },
+    "options-readable": {
+      "answer": "no",
+      "evidence": "The colour swatches are bare coloured circles: their names and the \"limited sizes\" state exist only in `title`/sr-only text and an unlabeled orange dot, so you can't read them without hovering or clicking."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size each sit in their own fieldset with a legend, quantity and Add to cart share one `.buy-row`, and every content block is a `section.block` with an h2 heading and wide padding between sections."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends show the chosen colour and size, the gallery tag names the colour, each cart line shows its colour/size in a select, and the undo bar names the removed product."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: quantity defaults to 1, colour is preselected, and changing a variant in the cart reuses the existing line or merges into a matching one."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed fields are the quantity inputs; their values go through `parseInt`, get clamped to the allowed range, and fall back to the previous value instead of being rejected."
+    },
+    "format-hints": {
+      "answer": "no",
+      "evidence": "The quantity field has a hidden limit of 5 per order (`maxPerOrder`) that isn't shown next to it; the limit only appears in the stock text once it is reached, and higher typed values are silently clamped."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Submitting without a size shows \"Please choose a size to continue.\" right under the size buttons, outlines them in red and moves focus to the first available size."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Adding an item opens the cart drawer with the new line highlighted, changes the button to \"✓ Added\" and bumps the badge; removing shows an Undo bar, a helpful vote shows \"Thanks for your feedback!\", and the modal scrim blocks a second add."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows an icon, \"Your cart is empty. The trail is waiting.\" and a Continue shopping button, and a rating filter with no matches shows \"No reviews with this rating.\""
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with a cart drawer; there is no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "The request covered the product page and mini cart only; checkout is intentionally a demo note, so there is no flow that ends on a confirmation."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Removing a cart line shows \"Removed Ridge 38.\" with an Undo button for 8 seconds, and undo puts the line back where it was."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart drawer has a close (X) button, a Continue shopping button, and closes on a scrim click or Escape, with focus returned to the button that opened it."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The main nav (Tents, Clothing, Footwear, Trail Kit), the breadcrumbs and the logo are all `href=\"#\"` links that go nowhere."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It uses a standard shop layout (gallery left, buy box right, sticky section tabs, review summary with star filters, side cart with a free-shipping bar) and customer-facing wording like \"Only 2 left\" and \"Add €… more for free shipping\"."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "It has four colours, three sizes with sold-out combinations in the stock data, €189, quantity, and a working mini cart with subtotal, changeable variant/quantity and remove, plus the description, specs, shipping/returns, 8 rated reviews and 4 related products."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both the desktop and mobile screenshots look finished and consistently styled with no overlap or clipping; the only oddity is that the size-guide table rows stretch to match the taller spec table."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, rugged product page with a mini cart that really works: changing variants, stock caps, undo on remove, a free-shipping bar and good keyboard handling. Its weak points are colour swatches that show no visible name or availability, no preselected size, filled dark \"+ Add\" buttons competing with the main action, a quantity limit you only find out about when you hit it, and dead placeholder nav links.",
+  "costUsd": 0.4184454
+}

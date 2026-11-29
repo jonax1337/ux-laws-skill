@@ -1,0 +1,82 @@
+[
+  {
+    "id": "event-signup",
+    "title": "Conference registration page",
+    "prompt": "I organise a small conference called Northwind Dev Days and need the registration page. People choose a ticket (Standard 249 EUR, Student 99 EUR, Team of five 999 EUR), enter name, email, company and job title, pick a T-shirt size and dietary preference, and can add workshops (three of them, 79 EUR each, two run at the same time). There is a promo code field, DEVDAYS20 gives 20 percent off, and the total should update as they go. After registering they should see their ticket with a booking code. Use realistic sample content and make everything work in the browser with fake in-memory data. Friendly, technical feel.",
+    "split": "dev",
+    "author": "skill author"
+  },
+  {
+    "id": "team-members",
+    "title": "Team members management screen",
+    "prompt": "For our project tool Loomly I need the team management screen. It lists about twelve members with name, email, role (Owner, Admin, Member, Guest) and when they were last active. Admins can invite people by email and choose their role, change someone's role, and remove a member from the team. Below that there is a list of pending invitations that can be resent or revoked. Also show how many of the 15 seats on our plan are used. Fill it with realistic sample people and make all of it work in the browser with fake in-memory data. Calm, tidy feel.",
+    "split": "dev",
+    "author": "skill author"
+  },
+  {
+    "id": "product-page",
+    "title": "Product page with mini cart",
+    "prompt": "I need the product page for Fjell Outdoor, our hiking gear shop, for the Ridge 38 backpack. It has four colours and three sizes, some combinations are sold out, a price of 189 EUR, a quantity, and an add-to-cart that fills a mini cart showing the items and the subtotal, where items can be changed or taken out again. Below come the description, specs, shipping and returns info, about eight customer reviews with ratings, and four related products. Use coloured placeholders instead of photos, realistic sample content, and make everything work in the browser with fake in-memory data. Rugged, outdoorsy feel.",
+    "split": "dev",
+    "author": "skill author"
+  },
+  {
+    "id": "checkout",
+    "title": "Multi-step checkout for plant shop",
+    "prompt": "I run a small online shop called Fernwick that sells houseplants and pots, and I need a checkout flow built. It should go through four steps: cart review, shipping details, payment, and an order-done screen. The cart should show about four items with name, size, unit price and quantity, and I want to be able to change quantities or remove items and see the subtotal, shipping, tax and total update. Shipping asks for full name, email, street address, city, postal code, country and a delivery option (standard or express, with different prices). Payment takes card number, expiry, CVC and name on card. The final screen shows an order number and a summary. Use realistic sample data, with everything working in the browser against fake in-memory data. Warm, leafy feel.",
+    "split": "test",
+    "author": "separate agent that never saw the skill"
+  },
+  {
+    "id": "pricing",
+    "title": "SaaS pricing page with signup",
+    "prompt": "We're launching Tallybase, a lightweight invoicing and expense tool for freelancers and small agencies, and I need the pricing page. There are three plans: Starter at $12 a month, Team at $39 a month, and Business at $99 a month, with yearly billing giving two months free. Each plan should list around six features, such as number of clients, team seats, recurring invoices, and support level, and Team should be marked as most popular. I want a monthly/yearly switch that updates the prices, and a short comparison of features below the cards. Clicking a plan's button should start signup: ask for name, work email and password, then show a welcome screen that names the chosen plan and billing period. Use realistic copy and fake in-memory data throughout, everything working in the browser. Clean, confident feel.",
+    "split": "test",
+    "author": "separate agent that never saw the skill"
+  },
+  {
+    "id": "settings",
+    "title": "Account settings with account deletion",
+    "prompt": "I'm building the account area for Lumio, a photo-sharing app, and need a settings screen with three sections: Profile, Notifications and Security. Profile has display name, username, email, bio, and an avatar the user can swap. Notifications has toggles for new followers, comments, likes, weekly digest and product news, each for email and push. Security has change password, a two-factor authentication switch, and a list of active sessions (device, location, last active) where I can sign out a single session or all others. At the bottom there should be a way for people to delete their account entirely. Prefill it with a realistic sample user, and make everything work in the browser with fake in-memory data, including what happens after deletion.",
+    "split": "test",
+    "author": "separate agent that never saw the skill"
+  },
+  {
+    "id": "admin-table",
+    "title": "Orders admin table with bulk actions",
+    "prompt": "I need an internal admin screen for Harbor & Co, a home goods web shop, to manage orders. It should list around 60 sample orders in a table with order number, customer name, email, date, items count, total, payment status (paid, pending, refunded) and fulfillment status (unfulfilled, shipped, delivered, cancelled). I want to search by customer or order number, filter by status and date range, and sort by columns. Each row needs actions like view details, mark as shipped, refund and delete. I also want to select several rows and apply bulk actions: mark shipped, export selected, and delete. Add paging since there are many orders. Use realistic fake data held in memory, with all the interactions actually working in the browser. Dense, professional feel.",
+    "split": "test",
+    "author": "separate agent that never saw the skill"
+  },
+  {
+    "id": "booking",
+    "title": "Mobile salon appointment booking",
+    "prompt": "I own Salon Mireille, a small hair and beauty studio, and want customers to book appointments from their phones. First they pick a service: Women's cut 60 min $65, Men's cut 30 min $38, Colour and tone 120 min $140, Blow-dry 45 min $45, Manicure 45 min $40. Then they choose a stylist or any available, a date from the next few weeks, and a time slot, with some slots already taken and closed on Sundays. Then they enter name, phone, email and an optional note, and finally see a confirmation summary with a booking reference. Use realistic sample availability, with everything working in the browser against fake in-memory data. Soft, welcoming feel.",
+    "split": "test",
+    "author": "separate agent that never saw the skill"
+  },
+  {
+    "id": "checkout",
+    "title": "Multi-step checkout for plant shop",
+    "prompt": "I run a small online shop called Fernwick that sells houseplants and pots, and I need a checkout flow built. It should go through four steps: cart review, shipping details, payment, and an order-done screen. The cart should show about four items with name, size, unit price and quantity, and I want to be able to change quantities or remove items and see the subtotal, shipping, tax and total update. Shipping asks for full name, email, street address, city, postal code, country and a delivery option (standard or express, with different prices). Payment takes card number, expiry, CVC and name on card. The final screen shows an order number and a summary. Use realistic sample data, with everything working in the browser against fake in-memory data. Warm, leafy feel.",
+    "split": "dev2",
+    "author": "separate agent that never saw the skill",
+    "note": "Used for development after the held-out benchmark: the two test briefs on which the skill lost with Opus, and the dev brief with the same pattern. Their test results stay in results/test."
+  },
+  {
+    "id": "booking",
+    "title": "Mobile salon appointment booking",
+    "prompt": "I own Salon Mireille, a small hair and beauty studio, and want customers to book appointments from their phones. First they pick a service: Women's cut 60 min $65, Men's cut 30 min $38, Colour and tone 120 min $140, Blow-dry 45 min $45, Manicure 45 min $40. Then they choose a stylist or any available, a date from the next few weeks, and a time slot, with some slots already taken and closed on Sundays. Then they enter name, phone, email and an optional note, and finally see a confirmation summary with a booking reference. Use realistic sample availability, with everything working in the browser against fake in-memory data. Soft, welcoming feel.",
+    "split": "dev2",
+    "author": "separate agent that never saw the skill",
+    "note": "Used for development after the held-out benchmark: the two test briefs on which the skill lost with Opus, and the dev brief with the same pattern. Their test results stay in results/test."
+  },
+  {
+    "id": "product-page",
+    "title": "Product page with mini cart",
+    "prompt": "I need the product page for Fjell Outdoor, our hiking gear shop, for the Ridge 38 backpack. It has four colours and three sizes, some combinations are sold out, a price of 189 EUR, a quantity, and an add-to-cart that fills a mini cart showing the items and the subtotal, where items can be changed or taken out again. Below come the description, specs, shipping and returns info, about eight customer reviews with ratings, and four related products. Use coloured placeholders instead of photos, realistic sample content, and make everything work in the browser with fake in-memory data. Rugged, outdoorsy feel.",
+    "split": "dev2",
+    "author": "skill author",
+    "note": "Used for development after the held-out benchmark: the two test briefs on which the skill lost with Opus, and the dev brief with the same pattern. Their test results stay in results/test."
+  }
+]

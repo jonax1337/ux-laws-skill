@@ -1,0 +1,60 @@
+{
+  "briefId": "team-members",
+  "model": "opus",
+  "modelIds": [
+    "claude-opus-5-5"
+  ],
+  "effort": "medium",
+  "condition": "none",
+  "skillFingerprint": null,
+  "startedAt": "2026-11-28T14:28:54.074Z",
+  "wallMs": 157461,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 0.5597076,
+  "durationMs": 156547,
+  "numTurns": 4,
+  "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 21507,
+    "cache_read_input_tokens": 39438,
+    "output_tokens": 18987,
+    "output_tokens_details": {
+      "thinking_tokens": 1882
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 21507,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 890,
+        "cache_read_input_tokens": 25794,
+        "cache_creation_input_tokens": 1056,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1056
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [],
+  "auditRuns": 0,
+  "toolCallCount": 3,
+  "outputFiles": [
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

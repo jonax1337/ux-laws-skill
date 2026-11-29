@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@c59a1fe0",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B uses real radio controls and handles mistakes better: it shows clear inline error messages, keeps a recap on each step with a Change button, moves you to the next open day when your date isn't available, and marks days when a chosen stylist is off. A is a clean and soft flow with a useful bottom summary bar, but it shows a stray green focus box around the first heading as soon as the page loads, its sample availability is simpler, and it lacks B's extras such as the phone and email hints, the salon's change policy and the print option on the confirmation.",
+      "costUsd": 0.3326978,
+      "replCalls": 7
+    },
+    {
+      "A": "ux-laws@c59a1fe0",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A walks through every step with clear radio cards, a recap with a Change link on each screen, specific inline errors, dates that skip ahead to the next open day, and a full confirmation with reference and print option, all built on solid in-memory availability. B is also complete and has a handy sticky summary bar, but its Continue button is disabled without saying why, a heavy green focus ring sits on the heading when the page loads, and its stylist and error handling is thinner, so A is the safer one to ship.",
+      "costUsd": 0.3731758,
+      "replCalls": 6
+    }
+  ]
+}

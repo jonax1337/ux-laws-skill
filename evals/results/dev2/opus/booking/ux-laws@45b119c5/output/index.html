@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book an appointment · Salon Mireille</title>
+<meta name="theme-color" content="#fbf6f2">
+<style>
+:root{
+  --bg:#fbf6f2; --surface:#fffdfb; --ink:#3a2826; --muted:#6b5652; --line:#e8d8d1; --line-strong:#cdb5ac;
+  --accent:#9a3d53; --accent-ink:#ffffff; --accent-soft:#f7e5e8; --accent-hover:#84324610;
+  --sage:#4f6b5a; --sage-soft:#e6efe8; --danger:#a12b2b; --danger-soft:#fbeaea;
+  --r:14px; --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  /* type scale: 13 15 17 20 26 34 */
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.2;margin:0}
+p{margin:0}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top-in{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-height:44px}
+.brand h1{font-size:20px;letter-spacing:.02em}
+.brand small{display:block;font:400 13px/1.3 var(--sans);color:var(--muted)}
+.contact-line{font-size:13px;color:var(--muted);text-align:right}
+.contact-line a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:12px 0}
+
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px}
+.layout{display:grid;gap:24px;grid-template-columns:1fr;grid-template-areas:"steps" "summary" "main"}
+@media (min-width:900px){
+  .layout{grid-template-columns:minmax(0,1fr) 320px;grid-template-areas:"steps steps" "main summary";column-gap:32px}
+  .summary{position:sticky;top:24px;align-self:start}
+}
+.steps{grid-area:steps}.summary{grid-area:summary}.main{grid-area:main;min-width:0}
+
+/* stepper */
+.stepper{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stepper li{min-width:0}
+.step-btn{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:6px;width:100%;min-height:48px;padding:8px 0 0;border-top:3px solid var(--line);font-size:13px;color:var(--muted);cursor:default}
+.step-btn .n{font-weight:600}
+.step-btn.done{border-top-color:var(--sage);color:var(--ink);cursor:pointer}
+.step-btn.done .n::before{content:"✓ ";color:var(--sage)}
+.step-btn.current{border-top-color:var(--accent);color:var(--ink);font-weight:600}
+.step-btn.done:hover .lbl{text-decoration:underline}
+.step-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.step-btn .lbl{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* summary */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.summary{padding:16px 16px 8px}
+.summary h2{font-size:17px;margin-bottom:8px}
+.sum-row{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.sum-row:first-of-type{border-top:0}
+.sum-row .k{font-size:13px;color:var(--muted)}
+.sum-row .v{font-size:15px;font-weight:600;overflow-wrap:anywhere}
+.sum-row .txt{flex:1;min-width:0}
+.sum-empty{font-size:15px;color:var(--muted);padding:4px 0 12px}
+.sum-total{display:flex;justify-content:space-between;padding:12px 0 8px;border-top:1px solid var(--line);font-size:15px}
+.sum-total b{font-size:17px}
+@media (max-width:899px){
+  .summary{padding:12px 16px 4px}
+  .summary h2{font-size:15px;margin-bottom:0}
+  .summary.is-empty{display:none}
+}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;border:1.5px solid var(--line-strong);background:var(--surface);font-weight:600;font-size:17px;cursor:pointer;text-decoration:none;color:var(--ink);transition:background .15s,transform .05s}
+.btn:hover{background:#f6ece7}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:#86334a}
+.btn-primary[aria-busy="true"]{cursor:progress;opacity:.9}
+.btn-ghost{border-color:transparent;background:transparent;color:var(--accent);padding:8px 12px;min-height:44px;font-size:15px}
+.btn-ghost:hover{background:var(--accent-soft)}
+.spinner{width:18px;height:18px;border-radius:50%;border:2.5px solid #ffffff66;border-top-color:#fff;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* step content */
+.step-head{margin-bottom:24px}
+.step-head h2{font-size:26px}
+.step-head p{color:var(--muted);margin-top:8px;font-size:15px}
+.group-title{font:600 13px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:24px 0 8px}
+.group-title:first-child{margin-top:0}
+.options{display:grid;gap:12px}
+@media (min-width:640px){.options.two{grid-template-columns:1fr 1fr}}
+.opt{all:unset;box-sizing:border-box;position:relative;display:flex;gap:16px;align-items:flex-start;padding:16px;padding-right:48px;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--r);cursor:pointer;min-height:44px;transition:border-color .15s,background .15s}
+.opt:hover{border-color:var(--line-strong)}
+.opt:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.opt[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+.opt .check{position:absolute;right:16px;top:16px;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line-strong);display:grid;place-items:center;background:var(--surface)}
+.opt[aria-checked="true"] .check{background:var(--accent);border-color:var(--accent)}
+.opt .check svg{opacity:0}
+.opt[aria-checked="true"] .check svg{opacity:1}
+.ico{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:#f4e7e1;color:var(--accent)}
+.ico svg{width:28px;height:28px}
+.opt-body{min-width:0;flex:1}
+.opt-title{font-weight:600;font-size:17px;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.opt-desc{font-size:15px;color:var(--muted);margin-top:4px}
+.opt-meta{font-size:15px;margin-top:8px;display:flex;gap:16px;flex-wrap:wrap}
+.opt-meta b{font-weight:600}
+.tag{font:600 13px/1 var(--sans);color:var(--sage);background:var(--sage-soft);padding:4px 8px;border-radius:999px;white-space:nowrap}
+.hint-inline{font-size:13px;color:var(--muted);margin-top:8px}
+.avatar{flex:none;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:600 20px/1 var(--serif);color:var(--ink)}
+.next-free{font-size:15px;margin-top:8px;color:var(--sage);font-weight:600}
+.next-free.none{color:var(--muted);font-weight:400}
+
+/* actions */
+.actions{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:32px;flex-wrap:wrap}
+.actions .btn-primary{margin-left:auto}
+@media (max-width:640px){
+  .actions{position:sticky;bottom:0;margin:32px -16px 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 80%,#fbf6f200);flex-wrap:nowrap}
+  .actions .btn-primary{flex:1}
+}
+.step-error{display:flex;gap:8px;align-items:flex-start;color:var(--danger);background:var(--danger-soft);border-radius:10px;padding:12px 16px;font-size:15px;margin-top:16px;font-weight:600}
+.step-error[hidden]{display:none}
+
+/* calendar */
+.cal{padding:16px}
+.cal-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cal-head h3{font-size:20px}
+.cal-head span{font-size:13px;color:var(--muted)}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.dow{font-size:13px;color:var(--muted);text-align:center;padding-bottom:4px;font-weight:600}
+.day{all:unset;box-sizing:border-box;min-height:52px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:15px;font-weight:600;cursor:pointer;border:1.5px solid transparent;position:relative}
+.day:hover:not([aria-disabled="true"]){background:#f4e7e1}
+.day:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.day .mo{font-size:13px;font-weight:400;line-height:1}
+.day .dot{width:6px;height:6px;border-radius:50%;background:var(--sage)}
+.day.few .dot{background:transparent;border:1.5px solid #8a5a12}
+.day.full,.day.off{color:var(--muted);font-weight:400;cursor:not-allowed}
+.day.full .num,.day.off .num{text-decoration:line-through}
+.day.full .dot,.day.off .dot{background:transparent;width:8px;height:1.5px;border-radius:0;background:var(--muted)}
+.day.closed{color:var(--muted);font-weight:400;cursor:not-allowed;background:repeating-linear-gradient(135deg,#00000000 0 5px,#e9dcd5 5px 6px)}
+.day.closed .dot{visibility:hidden}
+.day.today .num{text-decoration:underline;text-underline-offset:3px}
+.day[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.day[aria-pressed="true"] .dot{background:#fff;border-color:#fff}
+.day.blank{cursor:default;background:none!important}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.lg{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sage)}
+.lg.few{background:transparent;border:1.5px solid #8a5a12}
+.lg.full{border-radius:0;height:1.5px;background:var(--muted)}
+.lg.closed{width:16px;height:12px;border-radius:3px;background:repeating-linear-gradient(135deg,#00000000 0 3px,#cdb5ac 3px 4px);border:1px solid var(--line)}
+
+.slots-wrap{margin-top:24px}
+.slots-wrap h3{font-size:20px}
+.slots-sub{font-size:15px;color:var(--muted);margin-top:4px}
+.slot-group{margin-top:16px}
+.slot-group h4{margin:0 0 8px;font:600 13px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.slot{all:unset;box-sizing:border-box;min-height:52px;border-radius:10px;border:1.5px solid var(--line-strong);background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:15px;font-weight:600;cursor:pointer;text-align:center;padding:4px}
+.slot:hover:not([aria-disabled="true"]){border-color:var(--accent)}
+.slot:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.slot[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.slot.taken{border-style:dashed;border-color:var(--line);background:transparent;color:var(--muted);font-weight:400;cursor:not-allowed}
+.slot.taken .t{text-decoration:line-through}
+.slot small{font-size:13px;font-weight:400}
+.empty{padding:24px;text-align:center;border:1.5px dashed var(--line-strong);border-radius:var(--r);color:var(--muted);font-size:15px;margin-top:16px}
+.empty p+p{margin-top:12px}
+.empty .btn{margin-top:12px}
+
+/* form */
+.form{display:grid;gap:24px;max-width:560px}
+.field{display:grid;gap:6px}
+.field label{font-weight:600;font-size:15px}
+.field label .opt-l{font-weight:400;color:var(--muted)}
+.hint{font-size:13px;color:var(--muted)}
+.input{width:100%;min-height:48px;padding:12px 16px;border:1.5px solid var(--line-strong);border-radius:10px;background:var(--surface);font-size:17px}
+textarea.input{min-height:104px;resize:vertical;line-height:1.5}
+.input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px #9a3d5333}
+.input[aria-invalid="true"]{border-color:var(--danger);background:#fffafa}
+.err{display:flex;gap:6px;align-items:flex-start;color:var(--danger);font-size:15px;font-weight:600}
+.err[hidden]{display:none}
+.err svg{flex:none;margin-top:3px}
+.counter{font-size:13px;color:var(--muted);text-align:right}
+.policy{font-size:15px;color:var(--muted);background:#f4ebe6;border-radius:10px;padding:12px 16px}
+.form-error{color:var(--danger);background:var(--danger-soft);border-radius:10px;padding:12px 16px;font-size:15px}
+
+/* confirmation */
+.confirm{padding:32px 24px;text-align:left}
+.confirm-hero{display:flex;gap:16px;align-items:center;margin-bottom:24px}
+.confirm-hero svg{flex:none}
+.confirm h2{font-size:34px}
+.confirm-hero p{color:var(--muted);font-size:15px;margin-top:4px}
+.ref{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--accent-soft);border-radius:12px;padding:12px 16px;margin-bottom:24px}
+.ref .k{font-size:13px;color:var(--muted)}
+.ref .code{font:600 26px/1.2 var(--mono);letter-spacing:.08em;color:var(--accent)}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0;font-size:15px}
+.dl dt{color:var(--muted)}
+.dl dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.dl dd.plain{font-weight:400}
+.confirm .policy{margin-top:24px}
+.confirm-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+@media (max-width:480px){.confirm-actions .btn{flex:1 1 100%}.confirm{padding:24px 16px}.dl{grid-template-columns:1fr;gap:2px}.dl dd{margin-bottom:8px}.confirm h2{font-size:26px}}
+.session{margin-top:32px}
+.session h3{font-size:17px;margin-bottom:8px}
+.session ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.session li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;font-size:15px}
+.session code{font:600 15px var(--mono);color:var(--accent)}
+.foot{max-width:1080px;margin:0 auto;padding:0 16px 32px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#" id="home" aria-label="Salon Mireille, start a new booking">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#f7e5e8" stroke="#9a3d53" stroke-width="1.5"/><path d="M13 27c0-9 3-14 7-14s7 5 7 14" fill="none" stroke="#9a3d53" stroke-width="1.8" stroke-linecap="round"/><path d="M15 21c3-2 7-2 10 0" fill="none" stroke="#4f6b5a" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="10" r="1.6" fill="#9a3d53"/></svg>
+      <span><h1>Salon Mireille</h1><small>Hair &amp; beauty studio</small></span>
+    </a>
+    <p class="contact-line">218 Linden Street · <a href="tel:+15035550142">(503) 555-0142</a></p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="layout">
+    <nav class="steps" aria-label="Booking steps" id="steps"></nav>
+    <aside class="summary card" id="summary" aria-label="Your appointment so far"></aside>
+    <main class="main" id="main"></main>
+  </div>
+</div>
+<footer class="foot">Open Mon–Wed 9 AM–6 PM · Thu–Fri 9 AM–8 PM · Sat 9 AM–4 PM · Closed Sundays</footer>
+
+<script>
+(function(){
+"use strict";
+/* ---------- data ---------- */
+const ICONS = {
+  womens:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>',
+  mens:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v4H3z"/><path d="M5 11v7M8 11v7M11 11v7M14 11v7M17 11v7M20 11v4"/></svg>',
+  colour:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 11a6 6 0 0 1-12 0c0-4.6 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg>',
+  blowdry:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="9" r="5"/><circle cx="8" cy="9" r="1.5"/><path d="M12.5 6.5 20 5v8l-7.5-1.5M7 14l-1 7h3l1.5-6.5"/></svg>',
+  manicure:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="10" width="11" height="11" rx="2.5"/><path d="M9.5 10V6.5h5V10M11 6.5V3h2v3.5M9 15h6"/></svg>',
+  any:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3.3 2.8-5 5.5-5s4.9 1.7 5.5 5M14.5 14.6c.6-.3 1.3-.4 2-.4 2.2 0 3.8 1.4 4.2 4.3"/></svg>'
+};
+const CHECK = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg>';
+const ALERT = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v6M12 16.5v.5"/></svg>';
+
+const SERVICES = [
+  {id:'womens', group:'Hair', name:"Women's cut", dur:60, price:65, tag:'Most booked', desc:'Consultation, wash, cut and a finish styled to suit you.'},
+  {id:'mens', group:'Hair', name:"Men's cut", dur:30, price:38, desc:'Scissor or clipper cut, wash and a hot-towel neck finish.'},
+  {id:'colour', group:'Hair', name:'Colour and tone', dur:120, price:140, desc:'All-over colour or roots with a gloss toner, finished with a blow-dry.', note:'New to colour with us? We\u2019ll do a quick patch test 48 hours before.'},
+  {id:'blowdry', group:'Hair', name:'Blow-dry', dur:45, price:45, desc:'Wash and a smooth or bouncy blow-dry \u2014 lovely before an event.'},
+  {id:'manicure', group:'Nails', name:'Manicure', dur:45, price:40, desc:'Shaping, cuticle care, hand massage and polish in your colour.'}
+];
+const STAFF = [
+  {id:'mireille', name:'Mireille', role:'Owner \u00b7 senior stylist, 18 years', does:['womens','mens','colour','blowdry'], off:[1], color:'#f2d6cc'},
+  {id:'ana', name:'Ana', role:'Colour specialist', does:['womens','colour','blowdry'], off:[2], color:'#e3d6ec'},
+  {id:'theo', name:'Th\u00e9o', role:'Stylist \u00b7 precision & short cuts', does:['womens','mens','blowdry'], off:[3], color:'#d6e6dc'},
+  {id:'lena', name:'Lena', role:'Nail technician', does:['manicure'], off:[1,4], color:'#f4e4c8'}
+];
+const DAYNAMES = ['Sundays','Mondays','Tuesdays','Wednesdays','Thursdays','Fridays','Saturdays'];
+const HOURS = {1:[540,1080],2:[540,1080],3:[540,1080],4:[540,1200],5:[540,1200],6:[540,960]}; // minutes from midnight
+const RANGE_DAYS = 35;
+const SALON_PHONE = '(503) 555-0142';
+
+const now = new Date();
+const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const nowMin = now.getHours()*60 + now.getMinutes();
+const lastDay = addDays(today, RANGE_DAYS - 1);
+
+function addDays(d,n){ const x=new Date(d); x.setDate(x.getDate()+n); return x; }
+function dk(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); }
+function fromKey(k){ const [y,m,d]=k.split('-').map(Number); return new Date(y,m-1,d); }
+function isToday(k){ return k===dk(today); }
+function fmtTime(m){ let h=Math.floor(m/60), mi=m%60; const ap=h>=12?'PM':'AM'; h=h%12||12; return h+':'+String(mi).padStart(2,'0')+' '+ap; }
+function fmtDateLong(k){ return fromKey(k).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}); }
+function fmtDateShort(k){ return fromKey(k).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}); }
+function relDay(k){ if(isToday(k)) return 'Today'; if(k===dk(addDays(today,1))) return 'Tomorrow'; return fmtDateShort(k); }
+function money(n){ return '$'+n; }
+function durTxt(m){ const h=Math.floor(m/60), r=m%60; return (h? h+' h':'') + (h&&r?' ':'') + (r? r+' min':''); }
+function esc(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function svc(){ return SERVICES.find(s=>s.id===state.service); }
+function staff(id){ return STAFF.find(s=>s.id===id); }
+function eligible(serviceId){ return STAFF.filter(s=>s.does.includes(serviceId)); }
+
+/* seeded availability */
+function hash(str){ let h=2166136261; for(const c of str){ h^=c.charCodeAt(0); h=Math.imul(h,16777619); } return h>>>0; }
+function rng(seed){ return function(){ seed|=0; seed=seed+0x6D2B79F5|0; let t=Math.imul(seed^seed>>>15,1|seed); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+const fullyBookedOffsets = [3, 10, 18]; // a few days the whole salon is booked out
+const busyCache = {};
+const sessionBusy = {}; // bookings made in this session: key staff|date -> [[s,e]]
+function busyFor(staffId, key){
+  const d = fromKey(key), wd = d.getDay(), st = staff(staffId);
+  if(!HOURS[wd] || st.off.includes(wd)) return null;
+  const ck = staffId+'|'+key;
+  if(!busyCache[ck]){
+    const r = rng(hash(ck)); const [open,close] = HOURS[wd];
+    const off = Math.round((d - today)/864e5);
+    let occ = 0.28 + r()*0.45 + (wd===6?0.2:0) + (wd===5?0.08:0);
+    if(off < 3) occ += 0.15; // near dates are busier
+    if(fullyBookedOffsets.includes(off)) occ = 1;
+    const out=[]; const lunch = [720,750,780][Math.floor(r()*3)];
+    let t=open;
+    while(t<close){
+      if(t===lunch && occ<1){ out.push([t,t+30]); t+=30; continue; }
+      if(r()<occ){ const len=[30,45,60,60,90,120][Math.floor(r()*6)]; out.push([t,Math.min(t+len,close)]); t+=len; t=Math.ceil(t/15)*15; }
+      else t+=30;
+    }
+    busyCache[ck]=out;
+  }
+  return busyCache[ck].concat(sessionBusy[ck]||[]);
+}
+function isFree(staffId, key, t, dur){
+  const b = busyFor(staffId,key); if(!b) return false;
+  return !b.some(([s,e])=> t < e && t+dur > s);
+}
+function slotsFor(key, serviceId, staffChoice){
+  const s = SERVICES.find(x=>x.id===serviceId), wd = fromKey(key).getDay(), h = HOURS[wd];
+  if(!h) return [];
+  const cands = staffChoice==='any' ? eligible(serviceId) : [staff(staffChoice)];
+  const out=[];
+  for(let t=h[0]; t+s.dur<=h[1]; t+=30){
+    if(isToday(key) && t < nowMin + 60) continue;
+    const who = cands.filter(c=>isFree(c.id,key,t,s.dur)).map(c=>c.id);
+    out.push({t, free: who.length>0, who});
+  }
+  return out;
+}
+function dayStatus(key, serviceId, staffChoice){
+  const d=fromKey(key), wd=d.getDay();
+  if(d<today || d>lastDay) return 'out';
+  if(!HOURS[wd]) return 'closed';
+  if(staffChoice!=='any' && staff(staffChoice).off.includes(wd)) return 'off';
+  const free = slotsFor(key, serviceId, staffChoice).filter(x=>x.free).length;
+  if(free===0) return 'full';
+  return free<=3 ? 'few' : 'open';
+}
+function nextFree(serviceId, staffChoice, fromKeyStr){
+  let d = fromKeyStr ? fromKey(fromKeyStr) : today;
+  for(; d<=lastDay; d=addDays(d,1)){
+    const k=dk(d); const sl=slotsFor(k,serviceId,staffChoice).find(x=>x.free);
+    if(sl) return {key:k, t:sl.t};
+  }
+  return null;
+}
+
+/* ---------- state ---------- */
+const state = {
+  step:1, maxStep:1, service:null, staff:'any', date:null, time:null,
+  contact:{name:'',phone:'',email:'',note:''}, touched:{}, booking:null, bookings:[], stepError:''
+};
+const STEPS = ['Service','Stylist','Time','Details'];
+
+/* ---------- rendering ---------- */
+const $steps=document.getElementById('steps'), $sum=document.getElementById('summary'), $main=document.getElementById('main');
+
+function renderSteps(){
+  if(state.step===5){ $steps.innerHTML=''; $steps.hidden=true; return; }
+  $steps.hidden=false;
+  $steps.innerHTML = '<ol class="stepper">'+STEPS.map((l,i)=>{
+    const n=i+1, cur=n===state.step, done=n<state.step || (n<=state.maxStep && !cur && n<state.maxStep);
+    const reach = done && !cur;
+    const cls = cur?'current':(n<=state.maxStep && n!==state.step?'done':'');
+    const inner = '<span class="n">'+n+'</span><span class="lbl">'+l+'</span>';
+    if(reach || (n<=state.maxStep && !cur)) return '<li><button type="button" class="step-btn '+cls+'" data-goto="'+n+'" data-fkey="step-'+n+'" aria-label="Step '+n+', '+l+', completed. Change">'+inner+'</button></li>';
+    return '<li><span class="step-btn '+cls+'" '+(cur?'aria-current="step"':'')+'><span class="sr">Step </span>'+inner+(cur?'<span class="sr"> (current)</span>':'')+'</span></li>';
+  }).join('')+'</ol>';
+}
+
+function renderSummary(){
+  if(state.step===5){ $sum.hidden=true; return; }
+  $sum.hidden=false;
+  const s=svc();
+  $sum.classList.toggle('is-empty', !s);
+  let h='<h2>Your appointment</h2>';
+  if(!s){ h+='<p class="sum-empty">Choose a service to begin. Your choices will appear here.</p>'; $sum.innerHTML=h; return; }
+  const row=(k,v,step)=>'<div class="sum-row"><div class="txt"><div class="k">'+k+'</div><div class="v">'+v+'</div></div>'+(state.step!==step?'<button type="button" class="btn btn-ghost" data-goto="'+step+'" data-fkey="chg-'+step+'" aria-label="Change '+k.toLowerCase()+'">Change</button>':'')+'</div>';
+  h+=row('Service', esc(s.name)+' \u00b7 '+durTxt(s.dur), 1);
+  if(state.step>=2 || state.maxStep>=2) h+=row('With', state.staff==='any'?'Any available':esc(staff(state.staff).name), 2);
+  if(state.time!=null && state.date) h+=row('When', esc(fmtDateShort(state.date))+', '+fmtTime(state.time), 3);
+  h+='<div class="sum-total"><span>Total, paid at the salon</span><b>'+money(s.price)+'</b></div>';
+  $sum.innerHTML=h;
+}
+
+function stepHead(title, sub){ return '<div class="step-head"><h2 tabindex="-1" id="step-title">'+title+'</h2>'+(sub?'<p>'+sub+'</p>':'')+'</div>'; }
+function actions(primaryLabel, opts={}){
+  return '<div class="step-error" id="step-error" role="alert" '+(state.stepError?'':'hidden')+'>'+ALERT+'<span>'+esc(state.stepError)+'</span></div>'+
+  '<div class="actions">'+(state.step>1?'<button type="button" class="btn" data-back data-fkey="back">Back</button>':'')+
+  '<button type="'+(opts.submit?'submit':'button')+'" class="btn btn-primary" id="primary" data-fkey="primary" '+(opts.submit?'':'data-next')+'>'+primaryLabel+'</button></div>';
+}
+
+function renderService(){
+  let h = stepHead('What would you like to book?', 'Prices include a consultation. You pay at the salon after your visit.');
+  if(state.bookings.length){
+    h+='<div class="session card" style="margin:0 0 24px;padding:16px"><h3>Booked this visit</h3><ul>'+state.bookings.map(b=>'<li class="card"><span>'+esc(b.service)+' \u00b7 '+esc(fmtDateShort(b.date))+', '+fmtTime(b.time)+' with '+esc(b.staff)+'</span><code>'+b.ref+'</code></li>').join('')+'</ul></div>';
+  }
+  ['Hair','Nails'].forEach(g=>{
+    h+='<h3 class="group-title" id="g-'+g+'">'+g+'</h3><div class="options" role="radiogroup" aria-labelledby="g-'+g+'">';
+    SERVICES.filter(s=>s.group===g).forEach(s=>{
+      const sel = state.service===s.id;
+      h+='<button type="button" role="radio" class="opt" aria-checked="'+sel+'" data-service="'+s.id+'" data-fkey="svc-'+s.id+'">'+
+        '<span class="ico">'+ICONS[s.id]+'</span><span class="opt-body"><span class="opt-title">'+esc(s.name)+(s.tag?' <span class="tag">'+s.tag+'</span>':'')+'</span>'+
+        '<span class="opt-desc" style="display:block">'+esc(s.desc)+'</span>'+
+        '<span class="opt-meta"><span>'+durTxt(s.dur)+'</span><b>'+money(s.price)+'</b></span>'+
+        (s.note?'<span class="hint-inline" style="display:block">'+esc(s.note)+'</span>':'')+
+        '</span><span class="check">'+CHECK+'</span></button>';
+    });
+    h+='</div>';
+  });
+  h+=actions(state.service?'Continue':'Choose a service');
+  return h;
+}
+
+function renderStaff(){
+  const s=svc(); const people = eligible(s.id);
+  const word = s.id==='manicure' ? 'nail technician' : 'stylist';
+  let h = stepHead('Who would you like to see?', 'Everyone here can do a '+esc(s.name.toLowerCase())+'. Not sure? Choose \u201cAny available\u201d for the widest choice of times.');
+  h+='<div class="options two" role="radiogroup" aria-label="Choose a '+word+'">';
+  const card=(id,name,role,avatar)=>{
+    const nf = nextFree(s.id,id);
+    const sel = state.staff===id;
+    return '<button type="button" role="radio" class="opt" aria-checked="'+sel+'" data-staff="'+id+'" data-fkey="st-'+id+'">'+avatar+
+      '<span class="opt-body"><span class="opt-title">'+name+'</span><span class="opt-desc" style="display:block">'+role+'</span>'+
+      (nf?'<span class="next-free" style="display:block">Next free: '+esc(relDay(nf.key))+', '+fmtTime(nf.t)+'</span>':'<span class="next-free none" style="display:block">Fully booked for the next 5 weeks</span>')+
+      '</span><span class="check">'+CHECK+'</span></button>';
+  };
+  h+=card('any','Any available', people.length>1?'Earliest times with whoever is free \u2014 we\u2019ll tell you who.':'Same as choosing '+esc(people[0].name)+' for this service.', '<span class="ico" style="border-radius:50%">'+ICONS.any+'</span>');
+  people.forEach(p=>{
+    const offTxt = p.off.length? ' \u00b7 not in on '+p.off.map(d=>DAYNAMES[d]).join(' or ') : '';
+    h+=card(p.id, esc(p.name), esc(p.role)+offTxt, '<span class="avatar" style="background:'+p.color+'" aria-hidden="true">'+esc(p.name[0])+'</span>');
+  });
+  h+='</div>'+actions('Continue');
+  return h;
+}
+
+function renderTime(){
+  const s=svc(); const who = state.staff==='any'?'any available '+(s.id==='manicure'?'technician':'stylist'):esc(staff(state.staff).name);
+  let h = stepHead('Pick a day and time', esc(s.name)+' takes '+durTxt(s.dur)+', with '+who+'.');
+  // calendar
+  const start = addDays(today, -((today.getDay()+6)%7)); // Monday of this week
+  const end = lastDay;
+  const sameYear = today.getFullYear()===end.getFullYear();
+  const m1 = today.toLocaleDateString('en-US',sameYear?{month:'long'}:{month:'short',year:'numeric'}), m2 = end.toLocaleDateString('en-US',sameYear?{month:'long',year:'numeric'}:{month:'short',year:'numeric'});
+  h+='<section class="card cal" aria-labelledby="cal-title"><div class="cal-head"><h3 id="cal-title">'+(today.getMonth()===end.getMonth()&&sameYear?m2:m1+' \u2013 '+m2)+'</h3><span>Next 5 weeks</span></div>';
+  h+='<div class="cal-grid" role="group" aria-label="Choose a day">'+['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d=>'<div class="dow" aria-hidden="true">'+d+'</div>').join('');
+  for(let d=start; d<=end || (d.getDay()!==1); d=addDays(d,1)){
+    const k=dk(d);
+    const st = dayStatus(k,s.id,state.staff);
+    if(st==='out'){ h+='<span class="day blank" aria-hidden="true"></span>'; if(d>end && d.getDay()===0) break; continue; }
+    const label = {open:'available',few:'only a few times left',full:'fully booked',off: (state.staff!=='any'?staff(state.staff).name+' is not in on '+DAYNAMES[d.getDay()]:''),closed:'closed on Sundays'}[st];
+    const disabled = st==='full'||st==='off'||st==='closed';
+    const sel = state.date===k;
+    const mo = d.getDate()===1 || k===dk(today) ? '<span class="mo">'+(k===dk(today)?'Today':d.toLocaleDateString('en-US',{month:'short'}))+'</span>' : '';
+    h+='<button type="button" class="day '+st+(isToday(k)?' today':'')+'" data-day="'+k+'" data-fkey="day-'+k+'" aria-pressed="'+sel+'" '+(disabled?'aria-disabled="true"':'')+' aria-label="'+esc(fmtDateLong(k))+', '+esc(label)+'">'+mo+'<span class="num">'+d.getDate()+'</span><span class="dot"></span></button>';
+  }
+  h+='</div><div class="legend" aria-hidden="true"><span><i class="lg"></i>Times available</span><span><i class="lg few"></i>A few left</span><span><i class="lg full"></i>Fully booked'+(state.staff!=='any'?' / not in':'')+'</span><span><i class="lg closed"></i>Closed</span></div></section>';
+
+  // slots
+  h+='<section class="slots-wrap" aria-labelledby="slots-title">';
+  if(!state.date){
+    h+='<h3 id="slots-title">Times</h3><div class="empty"><p>No free times in the next 5 weeks for this choice.</p><p>Try \u201cAny available\u201d or call us on '+SALON_PHONE+' \u2014 we often have cancellations.</p></div>';
+  } else {
+    const st = dayStatus(state.date,s.id,state.staff);
+    const slots = slotsFor(state.date,s.id,state.staff);
+    const freeN = slots.filter(x=>x.free).length;
+    h+='<h3 id="slots-title">'+esc(fmtDateLong(state.date))+'</h3>';
+    if(freeN===0){
+      const nf = nextFree(s.id,state.staff,state.date);
+      const why = st==='off' ? esc(staff(state.staff).name)+' isn\u2019t in on '+DAYNAMES[fromKey(state.date).getDay()]+'.' : 'This day is fully booked.';
+      h+='<div class="empty"><p>'+why+'</p>'+(nf?'<button type="button" class="btn" data-jump="'+nf.key+'" data-fkey="jump">Show '+esc(fmtDateShort(nf.key))+' \u2014 next free day</button>':'')+'</div>';
+    } else {
+      h+='<p class="slots-sub">'+freeN+' time'+(freeN>1?'s':'')+' free'+(isToday(state.date)?' \u00b7 same-day times start at least an hour from now':'')+'</p>';
+      [['Morning',0,720],['Afternoon',720,1020],['Evening',1020,1440]].forEach(([name,a,b])=>{
+        const g=slots.filter(x=>x.t>=a&&x.t<b); if(!g.length) return;
+        h+='<div class="slot-group"><h4>'+name+'</h4><div class="slots">'+g.map(x=>{
+          const sel = state.time===x.t;
+          return x.free
+            ? '<button type="button" class="slot" data-time="'+x.t+'" data-fkey="t-'+x.t+'" aria-pressed="'+sel+'"><span class="t">'+fmtTime(x.t)+'</span></button>'
+            : '<button type="button" class="slot taken" aria-disabled="true" data-taken="'+x.t+'" aria-label="'+fmtTime(x.t)+', taken"><span class="t">'+fmtTime(x.t)+'</span><small>Taken</small></button>';
+        }).join('')+'</div></div>';
+      });
+    }
+  }
+  h+='</section>';
+  h+=actions(state.time!=null?'Continue':'Choose a time');
+  return h;
+}
+
+function fieldHTML(id,label,attrs,hint,opt){
+  const c=state.contact[id]; const err = fieldError(id);
+  const show = state.touched[id] && err;
+  const desc = [hint?'h-'+id:null, 'e-'+id].filter(Boolean).join(' ');
+  const input = id==='note'
+    ? '<textarea class="input" id="f-'+id+'" name="'+id+'" '+attrs+' aria-describedby="'+desc+' c-note">'+esc(c)+'</textarea>'
+    : '<input class="input" id="f-'+id+'" name="'+id+'" '+attrs+' value="'+esc(c)+'" aria-describedby="'+desc+'" '+(opt?'':'aria-required="true"')+(show?' aria-invalid="true"':'')+'>';
+  return '<div class="field"><label for="f-'+id+'">'+label+(opt?' <span class="opt-l">(optional)</span>':'')+'</label>'+
+    input+
+    '<span class="err" id="e-'+id+'" '+(show?'':'hidden')+'>'+ALERT+'<span>'+(show?esc(err):'')+'</span></span>'+
+    (hint?'<span class="hint" id="h-'+id+'">'+hint+'</span>':'')+
+    (id==='note'?'<span class="counter" id="c-note">'+c.length+' / 300</span>':'')+'</div>';
+}
+function renderDetails(){
+  const s=svc();
+  let h = stepHead('Your details', 'So we can confirm your '+esc(s.name.toLowerCase())+' on '+esc(fmtDateShort(state.date))+' at '+fmtTime(state.time)+', and reach you if anything changes.');
+  h+='<form class="form" id="details" novalidate>'+
+    fieldHTML('name','Full name','type="text" autocomplete="name" autocapitalize="words" spellcheck="false"','',false)+
+    fieldHTML('phone','Mobile phone','type="tel" inputmode="tel" autocomplete="tel"','We\u2019ll only call if we need to move your appointment. E.g. (503) 555-0123',false)+
+    fieldHTML('email','Email','type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false"','For your booking details. E.g. name@example.com',false)+
+    fieldHTML('note','Note for '+(state.staff==='any'?'your stylist':esc(staff(state.staff).name)),'rows="4" maxlength="300"','Hair length, allergies, an inspiration photo you\u2019ll bring \u2014 anything that helps us prepare.',true)+
+    '<p class="policy">Free to change or cancel up to 24 hours before by calling '+SALON_PHONE+'. Pay at the salon after your visit.</p>'+
+    '<div class="form-error" id="submit-error" role="alert" hidden></div>'+
+    actions('Book appointment \u00b7 '+money(s.price), {submit:true})+'</form>';
+  return h;
+}
+
+function renderConfirm(){
+  const b=state.booking;
+  let h='<section class="card confirm" aria-labelledby="step-title"><div class="confirm-hero">'+
+    '<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#e6efe8"/><circle cx="32" cy="32" r="30" fill="none" stroke="#4f6b5a" stroke-width="2"/><path d="M20 33l8 8 16-17" fill="none" stroke="#4f6b5a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'+
+    '<div><h2 tabindex="-1" id="step-title">You\u2019re booked, '+esc(b.first)+'</h2><p>We\u2019ve reserved '+esc(b.staff)+'\u2019s chair for you. See you soon.</p></div></div>'+
+    '<div class="ref"><div><div class="k">Booking reference</div><div class="code" id="ref-code">'+b.ref+'</div></div><button type="button" class="btn btn-ghost" id="copy-ref" data-fkey="copy">Copy reference</button></div>'+
+    '<dl class="dl">'+
+      '<dt>Service</dt><dd>'+esc(b.service)+' \u00b7 '+durTxt(b.dur)+'</dd>'+
+      '<dt>With</dt><dd>'+esc(b.staff)+(b.assigned?' <span class="tag">matched for you</span>':'')+'</dd>'+
+      '<dt>When</dt><dd>'+esc(fmtDateLong(b.date))+'<br>'+fmtTime(b.time)+' \u2013 '+fmtTime(b.time+b.dur)+'</dd>'+
+      '<dt>Price</dt><dd>'+money(b.price)+' <span style="font-weight:400">\u00b7 pay at the salon</span></dd>'+
+      '<dt>Name</dt><dd class="plain">'+esc(b.name)+'</dd>'+
+      '<dt>Phone</dt><dd class="plain">'+esc(b.phone)+'</dd>'+
+      '<dt>Email</dt><dd class="plain">'+esc(b.email)+'</dd>'+
+      (b.note?'<dt>Note</dt><dd class="plain">'+esc(b.note)+'</dd>':'')+
+    '</dl>'+
+    '<p class="policy">Salon Mireille, 218 Linden Street. Please arrive 5 minutes early. To change or cancel, call '+SALON_PHONE+' and quote '+b.ref+' \u2014 free up to 24 hours before.</p>'+
+    '<div class="confirm-actions"><a class="btn btn-primary" id="ics" download="salon-mireille-'+b.ref+'.ics" href="#">Add to calendar</a><button type="button" class="btn" id="again" data-fkey="again">Book another appointment</button></div>'+
+    '</section>';
+  if(state.bookings.length>1){
+    h+='<div class="session"><h3>All bookings this visit</h3><ul>'+state.bookings.map(x=>'<li class="card"><span>'+esc(x.service)+' \u00b7 '+esc(fmtDateShort(x.date))+', '+fmtTime(x.time)+' with '+esc(x.staff)+'</span><code>'+x.ref+'</code></li>').join('')+'</ul></div>';
+  }
+  return h;
+}
+
+function render(focusHeading){
+  const active = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.fkey : null;
+  renderSteps(); renderSummary();
+  $main.innerHTML = [null,renderService,renderStaff,renderTime,renderDetails,renderConfirm][state.step]();
+  if(state.step===5) setupIcs();
+  if(focusHeading){
+    const t=document.getElementById('step-title'); if(t) t.focus({preventScroll:true});
+    window.scrollTo({top:0,behavior:'smooth'});
+  } else if(active){
+    const el=document.querySelector('[data-fkey="'+active+'"]'); if(el) el.focus({preventScroll:true});
+  }
+  document.title = (state.step===5?'Booked':STEPS[state.step-1])+' \u00b7 Salon Mireille';
+}
+
+/* ---------- navigation ---------- */
+function canEnter(n){
+  if(n>=2 && !state.service) return false;
+  if(n>=4 && (!state.date || state.time==null)) return false;
+  return true;
+}
+function go(n, push=true){
+  state.stepError='';
+  if(n===3 && !state.date) pickDefaultDate();
+  state.step=n; state.maxStep=Math.max(state.maxStep, Math.min(n,4));
+  if(push) history.pushState({step:n},'', '#'+(n===5?'booked':STEPS[n-1].toLowerCase()));
+  render(true);
+}
+function pickDefaultDate(){
+  const nf = nextFree(state.service, state.staff);
+  state.date = nf ? nf.key : null; state.time=null;
+}
+function revalidateTime(){
+  // keep date & time if still valid with the new service/stylist
+  if(!state.date) return;
+  const st = dayStatus(state.date, state.service, state.staff);
+  if(state.time!=null){
+    const ok = slotsFor(state.date,state.service,state.staff).some(x=>x.t===state.time && x.free);
+    if(!ok){ state.time=null; state.maxStep=Math.min(state.maxStep,3); }
+  }
+  if(st==='full'||st==='off'||st==='closed'){ if(state.time==null) pickDefaultDate(); }
+}
+function showStepError(msg){
+  state.stepError=msg;
+  const el=document.getElementById('step-error');
+  el.querySelector('span').textContent=msg; el.hidden=false;
+}
+function next(){
+  if(state.step===1){
+    if(!state.service){ showStepError('Choose a service to continue \u2014 tap any of the options above.'); document.querySelector('[data-service]').focus(); return; }
+    go(2);
+  } else if(state.step===2){ go(3); }
+  else if(state.step===3){
+    if(state.time==null){
+      showStepError(state.date?'Choose a time for '+fmtDateShort(state.date)+' to continue.':'Choose a day with free times to continue.');
+      const f=document.querySelector('.slot:not(.taken)')||document.querySelector('.day[aria-pressed="true"]'); if(f) f.focus(); return;
+    }
+    go(4);
+  }
+}
+window.addEventListener('popstate', e=>{
+  let n = (e.state && e.state.step) || 1;
+  if(state.step===5){ startOver(false); return; }
+  while(n>1 && !canEnter(n)) n--;
+  state.step=n; state.stepError=''; render(true);
+});
+
+/* ---------- events ---------- */
+document.addEventListener('click', e=>{
+  const t=e.target.closest('button,a'); if(!t) return;
+  if(t.id==='home'){ e.preventDefault(); if(state.step===5) startOver(); else go(1); return; }
+  if(t.dataset.goto){ const n=+t.dataset.goto; if(canEnter(n)) go(n); return; }
+  if(t.hasAttribute('data-back')){ history.back(); return; }
+  if(t.hasAttribute('data-next')){ next(); return; }
+  if(t.dataset.service){
+    const changed = state.service!==t.dataset.service;
+    state.service=t.dataset.service; state.stepError='';
+    if(changed){ if(state.staff!=='any' && !staff(state.staff).does.includes(state.service)) state.staff='any'; revalidateTime(); }
+    render(); return;
+  }
+  if(t.dataset.staff){
+    if(state.staff!==t.dataset.staff){ state.staff=t.dataset.staff; revalidateTime(); }
+    render(); return;
+  }
+  if(t.dataset.day){
+    if(t.getAttribute('aria-disabled')==='true'){
+      const st=dayStatus(t.dataset.day,state.service,state.staff);
+      showStepError(st==='closed'?'We\u2019re closed on Sundays \u2014 please pick another day.':st==='off'?staff(state.staff).name+' isn\u2019t in that day. Pick another day or choose \u201cAny available\u201d.':'That day is fully booked \u2014 days with a dot still have free times.');
+      return;
+    }
+    if(state.date!==t.dataset.day){ state.date=t.dataset.day; state.time=null; state.maxStep=Math.min(state.maxStep,3); }
+    state.stepError=''; render();
+    const sw=document.getElementById('slots-title'); if(sw && window.innerWidth<900) sw.scrollIntoView({behavior:'smooth',block:'start'});
+    return;
+  }
+  if(t.dataset.jump){ state.date=t.dataset.jump; state.time=null; render(); const d=document.querySelector('[data-day="'+state.date+'"]'); if(d) d.focus(); return; }
+  if(t.dataset.taken){ showStepError(fmtTime(+t.dataset.taken)+' is already taken \u2014 any time without a dashed border is free.'); return; }
+  if(t.dataset.time){ state.time=+t.dataset.time; state.stepError=''; render(); return; }
+  if(t.id==='copy-ref'){ copyRef(t); return; }
+  if(t.id==='again'){ startOver(); return; }
+});
+
+/* ---------- details form ---------- */
+function digits(v){ return v.replace(/\D/g,''); }
+function fieldError(id){
+  const v=(state.contact[id]||'').trim();
+  if(id==='name'){ if(!v) return 'Enter your name so we know who to expect.'; if(v.length<2) return 'Enter your full name (at least 2 letters).'; }
+  if(id==='phone'){
+    if(!v) return 'Enter a mobile number in case we need to move your appointment.';
+    if(/[a-z]/i.test(v)) return 'Use digits only \u2014 spaces, dashes and brackets are fine.';
+    const d=digits(v);
+    const ok = v.startsWith('+') ? (d.length>=8 && d.length<=15) : (d.length===10 || (d.length===11 && d[0]==='1'));
+    if(!ok) return 'That number looks incomplete. Enter 10 digits, e.g. (503) 555-0123, or start with + for international.';
+  }
+  if(id==='email'){
+    if(!v) return 'Enter your email for your booking details.';
+    if(!/^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[a-z]{2,}$/i.test(v)) return 'Check your email \u2014 it should look like name@example.com.';
+  }
+  return '';
+}
+function formatPhone(v){
+  const d=digits(v); if(v.trim().startsWith('+')) return v.trim();
+  const n = d.length===11&&d[0]==='1' ? d.slice(1) : d;
+  return n.length===10 ? '('+n.slice(0,3)+') '+n.slice(3,6)+'-'+n.slice(6) : v.trim();
+}
+function updateFieldError(id){
+  const inp=document.getElementById('f-'+id), e=document.getElementById('e-'+id); if(!inp||!e) return;
+  const err = state.touched[id] ? fieldError(id) : '';
+  e.hidden=!err; e.querySelector('span').textContent=err;
+  if(err) inp.setAttribute('aria-invalid','true'); else inp.removeAttribute('aria-invalid');
+}
+document.addEventListener('input', e=>{
+  const t=e.target; if(!t.name || !(t.name in state.contact)) return;
+  state.contact[t.name]=t.value;
+  if(t.name==='note') document.getElementById('c-note').textContent=t.value.length+' / 300';
+  if(state.touched[t.name] && !fieldError(t.name)) updateFieldError(t.name); // clear error as soon as it is fixed
+});
+document.addEventListener('focusout', e=>{
+  const t=e.target; if(!t.name || !(t.name in state.contact) || t.name==='note') return;
+  if(!t.value.trim() && !state.touched[t.name]) return; // don't nag on just tabbing through
+  if(t.name==='phone' && !fieldError('phone')){ t.value=state.contact.phone=formatPhone(t.value); }
+  if(t.name==='email' || t.name==='name'){ t.value=state.contact[t.name]=t.value.trim(); }
+  state.touched[t.name]=true; updateFieldError(t.name);
+});
+document.addEventListener('submit', async e=>{
+  if(e.target.id!=='details') return;
+  e.preventDefault();
+  const btn=document.getElementById('primary');
+  if(btn.getAttribute('aria-busy')==='true') return;
+  let first=null;
+  ['name','phone','email'].forEach(id=>{ state.touched[id]=true; updateFieldError(id); if(fieldError(id)&&!first) first=id; });
+  if(first){ document.getElementById('f-'+first).focus(); return; }
+  state.contact.phone=formatPhone(state.contact.phone);
+  const label=btn.innerHTML;
+  btn.setAttribute('aria-busy','true'); btn.innerHTML='<span class="spinner" aria-hidden="true"></span>Booking\u2026';
+  const errBox=document.getElementById('submit-error'); errBox.hidden=true;
+  try{
+    await new Promise(r=>setTimeout(r,900)); // simulated network
+    const b = createBooking();
+    if(!b){
+      btn.removeAttribute('aria-busy'); btn.innerHTML=label;
+      errBox.hidden=false; errBox.innerHTML='<b>Sorry \u2014 someone just took '+fmtTime(state.time)+'.</b> Your details are saved. <button type="button" class="btn btn-ghost" data-goto="3">Pick another time</button>';
+      state.time=null; state.maxStep=3; return;
+    }
+    state.booking=b; state.bookings.push(b);
+    state.step=5; history.pushState({step:5},'','#booked'); render(true);
+  }catch(err){
+    btn.removeAttribute('aria-busy'); btn.innerHTML=label;
+    errBox.hidden=false; errBox.textContent='We couldn\u2019t complete the booking just now. Nothing was charged and your details are still here \u2014 please try again, or call '+SALON_PHONE+'.';
+  }
+});
+
+function createBooking(){
+  const s=svc(); const slot=slotsFor(state.date,s.id,state.staff).find(x=>x.t===state.time && x.free);
+  if(!slot) return null;
+  let sid = state.staff;
+  if(sid==='any'){
+    // least busy free person that day
+    sid = slot.who.slice().sort((a,b)=>load(a)-load(b))[0];
+  }
+  const ck=sid+'|'+state.date; (sessionBusy[ck]=sessionBusy[ck]||[]).push([state.time,state.time+s.dur]);
+  const A='ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let ref='SM-'; for(let i=0;i<6;i++) ref+=A[Math.floor(Math.random()*A.length)];
+  const c=state.contact;
+  return {ref, service:s.name, dur:s.dur, price:s.price, staff:staff(sid).name, assigned:state.staff==='any', date:state.date, time:state.time,
+    name:c.name.trim(), first:c.name.trim().split(/\s+/)[0], phone:c.phone, email:c.email.trim(), note:c.note.trim()};
+  function load(id){ return (busyFor(id,state.date)||[]).reduce((n,[a,b])=>n+b-a,0); }
+}
+function startOver(push=true){
+  // previous bookings stay listed; contact details are kept so they aren't asked twice
+  state.service=null; state.staff='any'; state.date=null; state.time=null; state.maxStep=1; state.booking=null; state.stepError='';
+  state.step=1; if(push) history.pushState({step:1},'','#service'); render(true);
+}
+function copyRef(btn){
+  const ref=state.booking.ref;
+  const done=ok=>{ btn.textContent = ok?'Copied \u2713':'Select and copy it above'; setTimeout(()=>{ if(btn.isConnected) btn.textContent='Copy reference'; },2000); };
+  if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(ref).then(()=>done(true),()=>fallback()); } else fallback();
+  function fallback(){ const r=document.createRange(); r.selectNodeContents(document.getElementById('ref-code')); const s=getSelection(); s.removeAllRanges(); s.addRange(r); let ok=false; try{ ok=document.execCommand('copy'); }catch(_){} done(ok); }
+}
+function setupIcs(){
+  const b=state.booking; const d=fromKey(b.date);
+  const stamp=(m)=>{ const x=new Date(d); x.setMinutes(m); const p=n=>String(n).padStart(2,'0'); return x.getFullYear()+p(x.getMonth()+1)+p(x.getDate())+'T'+p(x.getHours())+p(x.getMinutes())+'00'; };
+  const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Salon Mireille//Booking//EN','BEGIN:VEVENT','UID:'+b.ref+'@salon-mireille','DTSTAMP:'+stamp(0),
+    'DTSTART:'+stamp(b.time),'DTEND:'+stamp(b.time+b.dur),'SUMMARY:'+b.service+' at Salon Mireille','LOCATION:218 Linden Street',
+    'DESCRIPTION:With '+b.staff+'. Reference '+b.ref+'. To change call '+SALON_PHONE+'.','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  document.getElementById('ics').href = URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));
+}
+
+history.replaceState({step:1},'','#service');
+render(false);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "\"Send invitation\" is the only filled button on the page; the Resend, Revoke and Remove row actions are quiet text buttons, and the confirm dialog has only one filled button, the danger action next to a plain Cancel."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The invite Role select starts with \"Member\" selected (`<option selected>Member</option>`), and each row's role select starts on that person's current role."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Role options show plain role names, a #roleHint line describes the selected role, and Owner is left out of the role selects instead of shown as an option that fails when picked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Invite, Members and Pending invitations each sit in their own card with an h2 heading, and controls are spaced more tightly inside a card than the 20px gap between cards."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The confirm dialogs name the object, e.g. \"Remove Tomás Herrera?\" and \"The invitation sent to carla@brightside.agency will no longer work…\"."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Only an email and a role are asked for, the role defaults to Member, and nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The submit handler trims the email (`.value.trim()`) and checks for duplicates case-insensitively against `toLowerCase()` versions of member and pending addresses."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field shows the placeholder \"name@company.com\", and the seat limit is shown up front in the seats meter and in the #fullNotice banner, which disables the form when seats run out."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "#invErr directly under the invite row gives a reason for each case (empty, invalid, already on the team, already invited, no seats), is linked to the field with aria-describedby, and leaves the typed email in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Invite, role change, remove, revoke and resend each show a toast naming the person or email, and a successful invite clears the field, so a second click hits the empty-field error instead of sending a duplicate."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "An empty search shows \"No members match your search.\" (#noMatch), an empty pending list replaces the table with \"No pending invitations.\" (#noPending), and the member list can never be fully empty because the Owner and you cannot be removed."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single management screen with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; inviting is a single inline action confirmed by a toast and a new pending row."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove and Revoke open a confirm dialog that names the member or email, with action buttons labeled \"Remove member\" and \"Revoke\" instead of OK."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The native `<dialog>` opened with showModal has a Cancel button and closes on Escape."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "All actions are `<button>` elements handled by delegated listeners, roles use native `<select>` with aria-labels, and no visible control is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the usual SaaS team-settings pattern (seat meter, invite row, members table with inline role select and Remove, pending invites with Resend/Revoke), and the wording is plain."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Twelve realistic members with all four roles, invite with role choice, role change, removal, pending resend/revoke, and a 15-seat usage meter are all present and work in memory."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots show a clean layout with the table collapsing into labeled stacked rows on mobile; the only flaw is the seat caption wrapping a lone \"seat)\" onto a second line."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a calm, complete and well-built team screen: seats count pending invitations, confirmations name their target, every action shows a toast, and the mobile layout adapts properly. Small weaknesses are that role changes, including demoting an Admin to Guest, apply instantly with no confirmation or undo, and the email error text could say more clearly how to fix the problem.",
+  "costUsd": 0.19306099999999998
+}

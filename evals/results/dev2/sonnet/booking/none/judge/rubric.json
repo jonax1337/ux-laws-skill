@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled control is the rose `.btn` Continue/Confirm button in the bottom bar; the service, stylist and slot options are outlined cards that fill only when selected, and on the confirmation page 'Book another appointment' is a quieter `.btn.ghost`."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "Stylist starts on 'Any available', but service, date and time all start empty (`S.svc:null, date:null, time:null`), and no first available date or slot is preselected or marked as recommended."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Service cards show duration and price, date pills read 'Closed' or 'Full' and are struck through and disabled, and taken time slots are disabled and struck through before anyone clicks them."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Step 2 splits into 'Stylist', 'Date' and 'Time' sections with `h3` headings and 24px gaps above them, while options inside a group sit 8–10px apart, all within one card."
+    },
+    "carried-forward": {
+      "answer": "no",
+      "evidence": "The details step's lead line and the bottom bar repeat the service, date and time, but the chosen stylist is not shown anywhere until the confirmation page."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each value is asked for once, stylist defaults to 'Any available', values survive Back navigation, and the fields carry `autocomplete` name/tel/email for autofill."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`validate()` trims name and email, and the phone check counts only digits and allows `+`, spaces, parentheses, dots and dashes."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The fields have only ordinary constraints, labelled 'Full name', 'Phone number' and 'Email', with `type` and `inputmode` set, and the note is marked '(optional)' with a placeholder; there is no hidden format beyond what the labels say."
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "The errors appear under the right field and keep what was typed, but the phone and email messages are generic ('Please enter a valid phone number.'); an empty field and a malformed one get the same text, which never says what is wrong or how to fix it."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Selections update `aria-pressed` styling and the bar summary right away, and Confirm switches synchronously to the confirmation view and hides the bar, so a second submission is impossible."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The time area shows 'Pick a date to see available times.' until a date is picked, and only dates that still have free slots can be selected, so the slot list is never empty."
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The `.progress` list names Service, Time, Details and Done, marks the current step with a rose bar, bold text and `aria-current`, and fills finished steps in blush."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`vDone()` shows 'You're booked', a MIR-XXXXXX reference, a full summary with service, stylist, time range, price and contact details, and a 'Book another appointment' button."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "There are no destructive actions; going back keeps all state, and starting over is offered only after the booking is complete."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Steps 2 and 3 have '← Change service' and '← Change time' back buttons, there are no overlays, and the final step offers a restart."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Every option, date, slot and action is a real `<button>` with `aria-pressed` or `disabled`, the inputs have labels, and every button is wired up in the click handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The flow follows the familiar salon-booking pattern (service, then stylist, date strip and slot grid, then contact form, then confirmation), worded in the customer's language ('What would you like done?', 'Change time')."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The CSS uses many one-off sizes (font sizes 11.5, 12, 13, 13.5, 14, 14.5, 15, 19, 22, 23, 25 and 30px; radii 5, 12, 14, 16, 22 and 999px) instead of a small scale."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to this salon (named stylists with roles, service descriptions, opening hours, 'pay at the salon'), and the soft blush palette matches the requested feel, with no stats, badges or testimonials."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All five services with their prices, stylist or any available, 21 days with Sundays closed, seeded taken slots, name, phone, email and optional note, and a confirmation with a reference all work against in-memory data."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In both the desktop and mobile screenshots, the programmatically focused `h2` 'What would you like done?' has a thick green `:focus-visible` box around it, which looks like a leftover artifact on page load."
+    }
+  },
+  "overall": 7,
+  "summary": "This is a polished, warm, mobile-first booking flow with readable availability, a sticky summary bar, a clear progress indicator and a complete confirmation with a reference. It falls short on preselecting a date or time, showing the chosen stylist on the details step, giving specific validation messages, keeping type and radius sizes consistent, and the stray focus outline on the heading at load.",
+  "costUsd": 0.2411374,
+  "replCalls": 4
+}

@@ -1,0 +1,216 @@
+---
+name: ux-laws
+description: "Load before you design, build, restyle or review any user interface: pages, forms, checkouts, dashboards, settings, dialogs, navigation, mobile screens, in any framework, even when the user never mentions UX. It turns the established laws of UX (Fitts, Hick, Miller, Jakob, Tesler, Postel, Doherty, the Gestalt laws, Nielsen's heuristics, the WCAG 2.2 size and contrast floors) into concrete decisions and then measures the rendered result with a bundled browser audit (target sizes, contrast, labels, focus, feedback time, error messages), so the numbers are checked instead of assumed. It decides structure and behavior, not visual style, and works next to any design skill. Also for /ux-laws [path or url]."
+license: MIT
+metadata:
+  version: "0.1.0"
+---
+
+# UX Laws for coding agents
+
+You already know these laws by name. What goes wrong is applying them: the page looks finished, and its buttons are 32 px high on a phone, its form answers a mistake with one red sentence at the top, its delete button deletes. The laws get mentioned in the summary and never show up in the pixels.
+
+This skill does two things about that. It turns each law into a decision you make while you build, and it gives you a script that measures the rendered page, because you cannot see what you wrote.
+
+The laws come from psychology and usability research, collected at lawsofux.com (Jon Yablonski) and by the Nielsen Norman Group; the numbers come from WCAG 2.2 and the platform guidelines. This skill is not affiliated with any of them. The full catalog is in [`references/laws.md`](references/laws.md), every number with its source in [`references/thresholds.md`](references/thresholds.md).
+
+## 0. Precedence
+
+When rules conflict, the higher one wins:
+
+1. **The task.** Every feature, field and piece of content that was asked for stays. A law decides how something is arranged, never whether a requested thing exists.
+2. **The project's design system and the platform's conventions.** Use the components and variants that are already there (shadcn, Material, the app's own) and fix UX problems through their props and tokens. A consistent product is itself Jakob's Law.
+3. **The accessibility floors** in section 3. They do not bend for looks.
+4. **The laws** below.
+
+The laws also pull against each other. How to settle the common cases:
+
+- **Hick against Tesler.** Fewer choices on screen does not mean fewer capabilities. Reduce by grouping, by good defaults and by showing rare options on request. Do not push something people need every time behind an extra click, and do not shrink a labeled button to a bare icon to save space.
+- **Miller is not "at most seven".** The source itself warns against that reading. Twelve navigation items in three named groups are fine; cutting five of them is not what the law asks for.
+- **Fitts against density.** A dense desktop table may use the 24 px floor with clearance. Primary actions, and everything on a touch layout, get 44 px.
+- **Von Restorff is a budget of one.** If three things stand out, none does.
+- **Aesthetic-Usability cuts both ways.** A polished page is forgiven its flaws by users and by you. That is the reason to measure it anyway.
+
+## 1. Workflow
+
+1. **Before you build,** write down for each screen the one thing its user came to do, and the states the screen can be in: empty, loading, partly filled, error, success, a hundred items, a very long name. Most UX failures are states nobody designed.
+2. **Build** with the decisions in section 2.
+3. **Measure** the rendered page with the audit in section 3. Fix what fails and run it again.
+4. **Walk the states** the script cannot reach, with the list in section 4.
+5. **Report** as in section 5.
+
+## 2. The decisions
+
+### 2.1 Choices and emphasis
+
+*Hick's Law, Choice Overload, Von Restorff Effect, Serial Position Effect, Pareto Principle, Occam's Razor*
+
+- **One primary action per view.** Give exactly one button the filled, high-emphasis style: the step that completes the user's task. Everything else is outlined, ghost or a link. In a row of plans or cards, the recommended one carries the filled button.
+- **Recommend.** Where the user has to pick (plans, shipping, templates), preselect or mark the option most people want and say why in a few words. A neutral list makes everyone do the comparison from zero.
+- **Make comparison cheap.** Options that will be compared sit side by side with the same attributes in the same order.
+- **Long lists get tools up front:** search, filter and sort above the list, not after it.
+- **Order by importance, then put the two most important items first and last.** People remember the ends of a row.
+- **The common path is the short one.** What most users do most of the time needs no detour; rare settings go under "Advanced" or one level down.
+- **Remove until it breaks.** Decorative statistics, a second button that does the same thing, a sentence that restates the heading: delete them. Stop when removing the next thing would cost a function.
+
+### 2.2 Targets
+
+*Fitts's Law*
+
+- **44×44 CSS px for every target on a touch layout,** 24×24 as the absolute floor anywhere, or 24 px of clearance around a smaller one. Inline links in a sentence are exempt.
+- **Grow the hit area, not the icon.** Padding counts. A checkbox or radio is wrapped in its label, so the whole row is the target.
+- **Keep at least 8 px between neighboring targets.**
+- **Put the action where the attention already is:** the submit button at the end of the form it submits, row actions in the row, the primary action of a phone screen within thumb reach at the bottom.
+- **Keep the destructive action away from the primary one,** so a near miss is harmless.
+- **When a row or card is the thing, the whole row or card opens it.**
+
+### 2.3 Grouping and layout
+
+*Law of Proximity, Common Region, Similarity, Uniform Connectedness, Prägnanz, Chunking*
+
+- **Spacing is the grouping.** Space inside a group is clearly smaller than space between groups, at every level: label to field about 4–8 px, field to field 16–24 px, section to section 32–48 px. Equal spacing everywhere says nothing belongs together.
+- **A label is nearer to its own field than to any other field.**
+- **Box only what needs a border.** A background or border makes a group; cards inside cards inside a panel make noise. If proximity already groups it, leave the box out.
+- **Same job, same look. Different job, different look.** Links look like links and buttons like buttons everywhere. Never tell things apart by color alone.
+- **Chunk what is long.** Card, phone and account numbers are shown in groups. A long form becomes titled sections or steps. One `h1`, then real heading levels without skipping.
+
+### 2.4 Memory and load
+
+*Miller's Law, Working Memory, Cognitive Load, Tesler's Law*
+
+- **Labels stay visible.** A placeholder is an example of the format, never the label: it vanishes at the moment the user needs it.
+- **Carry information forward.** The payment step shows what is being bought; the confirmation dialog names the thing it will delete. Do not make people hold a value in their head across screens.
+- **Recognition beats recall.** Offer the known options (select, radio cards, autocomplete, recently used) instead of an empty text field.
+- **Let the system carry the complexity.** Fill in what can be known or inferred: sensible defaults, today's date, the country from the locale, "billing address same as shipping" already checked. Never ask for the same thing twice in one flow.
+- **Show the required format before the mistake,** as a hint under the label, not as the error afterwards.
+
+### 2.5 Forms and input
+
+*Postel's Law, Parkinson's Law*
+
+- **Be liberal in what you accept.** Spaces and dashes in card and phone numbers, any letter case in an email, spaces around a value: accept them and normalize in code. Rejecting a correct number for its formatting is the system's mistake.
+- **Every personal-data field carries `type`, `inputmode` and `autocomplete`,** so the browser fills it and the phone shows the right keyboard. The table is in `references/thresholds.md`.
+- **Ask only for what the task needs.** Mark the rarer kind: "(optional)" when most fields are required.
+- **One column.** Side-by-side fields only for pairs that belong together (city and postal code).
+- **Errors appear next to the field,** stay until fixed, say what is wrong and how to fix it in plain words, and never rest on color alone. Keep everything the user typed. Move focus to the first invalid field. Mark it with `aria-invalid` and tie the message to it with `aria-describedby`. A summary at the top is an addition for long forms, not a replacement.
+- **Validate when the user has finished a field or submits,** not on the first keystroke.
+- **Do not disable the submit button to signal a problem.** A dead button explains nothing. Let them press it and show what is missing.
+- **Going back never loses what was entered.**
+
+### 2.6 Feedback and time
+
+*Doherty Threshold, Goal-Gradient Effect, Zeigarnik Effect, Peak-End Rule, Flow*
+
+- **Every action gets a visible reaction within 400 ms:** a pressed or loading state, an optimistic update, a message. A click that changes nothing reads as broken and gets clicked again.
+- **Match the indicator to the wait.** Under 1 s: none, a flashing spinner is worse than nothing. 1–10 s: a spinner for one module, a skeleton for a whole page. Over 10 s: a percent-done bar with an estimate, and a way to do something else.
+- **While something is sent, say so on the control** ("Saving…") and block the double submit.
+- **Show progress in anything with steps:** named steps, the current one marked, finished ones checked. People speed up near the end and return to what is visibly unfinished.
+- **Design the end.** The last screen confirms what happened, shows what the user will want to keep (order number, summary, date) and offers the next sensible action. A flow that ends in a toast or a blank form has no ending.
+- **A failure is a peak too.** The payment error and the lost connection get the most careful words on the site: what happened, that nothing was lost, what to do now.
+
+### 2.7 Conventions
+
+*Jakob's Law, Mental Models, Paradox of the Active User*
+
+- **Use the pattern people know from every other product of this kind.** Logo top left and linked to home, search at the top, cart top right, primary navigation at the top or left, account settings as a list of sections. A clever new layout costs every visitor time.
+- **Real controls.** `button` for actions, `a` for navigation, native inputs where they exist. A `div` with a click handler cannot be reached by keyboard and announces nothing.
+- **A switch acts at once; a checkbox waits for Save.** Do not mix the two on one screen without saying which applies.
+- **The user's words, not the system's.** "Sign in", not "Authenticate".
+- **Nobody reads the manual.** Put the help where the question arises: a hint under the field, an example in the empty state, one line next to the unusual option. Not an intro paragraph and not a tour.
+- **Icon-only buttons need a text label** unless the icon is universal (search, close, menu), and an accessible name in every case.
+
+### 2.8 Attention
+
+*Selective Attention, banner blindness, change blindness*
+
+- **Important things must not look like ads.** A full-width colored strip at the top, a box in the right rail: people have learned to skip those. Put what matters in the content flow.
+- **A change far from where the user is looking needs a cue where they are looking.** After "Add to cart", confirm at the button as well as in the badge. One change at a time.
+- **Motion explains a change or it goes.** Honor `prefers-reduced-motion`.
+
+### 2.9 Control and safety
+
+*Nielsen's heuristics 3, 5 and 9*
+
+- **Undo before confirm.** For anything that can be restored, do it and offer "Undo". For what cannot, ask first, name the object and the consequence ("Delete project Atlas? Its 14 files cannot be restored."), label the buttons with the verb ("Delete project", "Keep project") and make the safe one the default.
+- **Always a way out:** Cancel or Back on every step and dialog, Escape closes, the close button is where people look for it.
+- **Prevent instead of report.** Constrain the input (a date picker with a minimum, a stepper, a select) so the error cannot be made.
+
+## 3. Measure
+
+You cannot see the page. The 44 px you believe you wrote are regularly not what renders: padding collapses, a flex child shrinks, a token resolves to a lighter gray. So measure:
+
+```
+node <skill-dir>/scripts/ux-audit.mjs <file.html | http://localhost:3000/route> [--out <dir>]
+```
+
+`<skill-dir>` is the folder of this file. The script opens the page in a headless browser at a desktop and a phone size, clicks its buttons, tabs through it and submits its forms empty. It exits 0 when every measured check passes, 1 when one fails, 2 when it could not run. `--out` saves screenshots and the raw numbers. It needs Playwright; when that is missing it prints the install command.
+
+| Check | Passes when | From |
+|---|---|---|
+| `target-size` | every target is 24×24 px or has 24 px clearance | Fitts; WCAG 2.5.8 |
+| `touch-target-size` | at phone width, every target outside running text is 44×44 px | Fitts; WCAG 2.5.5, Apple HIG |
+| `text-contrast` | text reaches 4.5:1, large text 3:1 | WCAG 1.4.3 |
+| `mobile-reflow` | no sideways scrolling at 320 px | WCAG 1.4.10 |
+| `visible-labels` | every field has a label that stays visible | Working Memory; NN/g |
+| `label-proximity` | each label is nearest to its own field | Law of Proximity |
+| `input-assist` | personal-data fields have the right `type` and `autocomplete` | Postel, Parkinson |
+| `focus-visible` | every keyboard stop shows focus | WCAG 2.4.7 |
+| `keyboard-reachable` | nothing clickable is a bare `div`; no forced tab order | Jakob |
+| `link-distinguishable` | links in text differ from the text by more than hue | Law of Similarity |
+| `feedback-time` | every button reacts visibly within 400 ms | Doherty Threshold |
+| `error-messages` | an empty submit puts a message at each required field | NN/g, Nielsen 9 |
+| `destructive-guard` | delete and remove ask first or offer undo | Nielsen 3 and 5 |
+
+Five more checks are advisory (filled actions per screen, navigation size, form group size, heading order, looping motion). They mark where judgment is needed; a product grid with a button on every card is fine.
+
+How to work with it:
+
+- **Fix the element the report names, then run it again.** Repeat until the measured checks pass.
+- **Fix the cause, not the measurement.** Do not delete a requested control, hide an element or add an ARIA attribute that says something untrue to turn a check green. If a check is wrong for this product, leave it red and say why in the report.
+- **Run it on every page you built,** and on states that have their own URL.
+- **Without a browser** (no Playwright and no way to install it), read your CSS against the table above and say in the report that nothing was measured.
+
+## 4. What the script cannot see
+
+It measures the page as it loads. Go through the rest yourself, in the code or the browser:
+
+- [ ] **Empty state:** no data yet. Does the screen say what belongs here and offer the first action?
+- [ ] **Loading and failure** of every request: an indicator that fits the wait, an error that says what to do, the user's input still there.
+- [ ] **The end of each flow:** a confirmation worth landing on.
+- [ ] **Later steps, dialogs and menus:** the same target sizes, labels and focus rules. A dialog takes focus when it opens, keeps it inside, closes on Escape and returns focus to its trigger.
+- [ ] **Keyboard only:** the primary task can be finished without a mouse, in an order that follows the page.
+- [ ] **Stress content:** a 60-character name, a hundred rows, a price with six digits, a translated label twice as long.
+- [ ] **One primary action** on every view, not just the first.
+
+## 5. Reporting back
+
+Keep it short; the user wants the interface, not a lecture on psychology.
+
+- The audit result with its real numbers ("13 of 13 measured checks pass at desktop and phone width"), copied from the output. Say plainly if you did not run it.
+- The few decisions a reviewer would not expect, each with its reason in plain words ("shipping is preselected to Standard, the option most people take").
+- Anything you left failing or advisory, and why it is right here.
+- Which states from section 4 you checked.
+
+## 6. Reviewing an existing interface: `/ux-laws <path or url>`
+
+1. Run the audit on the page; read the code for the states behind it.
+2. Order findings by what they cost the user: blocks the task, causes errors, slows people down, polish.
+3. For each finding: where it is, what is wrong in plain words, the measured number, and the concrete fix. Name the law in parentheses for readers who know it.
+4. Say what works and should stay. Do not propose a redesign when the request was a review.
+
+## 7. Agent failure modes
+
+Check your own work for these before you report. They are what a reviewer finds most often in agent-built interfaces.
+
+1. Named a law in the summary without a decision in the code that follows from it.
+2. Reported sizes and contrast from the stylesheet instead of the rendered page.
+3. Several filled buttons competing on one screen.
+4. Buttons and inputs around 32–40 px high on a phone; icon buttons of 24–32 px in a tight row.
+5. Light gray secondary text below 4.5:1.
+6. Validation that shows one message, only color, or only the browser's bubble; input lost on error.
+7. Personal-data fields without `autocomplete`, an email field with `type="text"`.
+8. A delete that deletes at once, or a confirmation that says "Are you sure?" with OK and Cancel.
+9. Buttons that do nothing visible in a prototype, and requests without a loading or failure state.
+10. A flow that ends without a real confirmation screen.
+11. The first screen designed and the empty, error and later steps left as they fell.
+12. Removed or hid something that was asked for, in the name of simplicity.

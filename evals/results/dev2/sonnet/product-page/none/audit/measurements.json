@@ -1,0 +1,3216 @@
+{
+  "url": "file:///<repo>/evals/results/dev2/sonnet/product-page/none/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 4047
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"FJELL OUTDOOR\"",
+          "x": 70,
+          "y": 44.515625,
+          "w": 260.859375,
+          "h": 39.65625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "a \"PACKS\"",
+          "x": 366.859375,
+          "y": 46.8125,
+          "w": 45.53125,
+          "h": 35.0625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"TENTS\"",
+          "x": 434.390625,
+          "y": 46.8125,
+          "w": 45.078125,
+          "h": 35.0625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a \"APPAREL\"",
+          "x": 501.46875,
+          "y": 46.8125,
+          "w": 62.796875,
+          "h": 35.0625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "a \"FOOTWEAR\"",
+          "x": 586.265625,
+          "y": 46.8125,
+          "w": 81.328125,
+          "h": 35.0625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "a \"SALE\"",
+          "x": 689.59375,
+          "y": 46.8125,
+          "w": 34.71875,
+          "h": 35.0625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button#cartBtn \"CART 0\"",
+          "x": 1110.78125,
+          "y": 44.34375,
+          "w": 99.21875,
+          "h": 40,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "a \"Home\"",
+          "x": 70,
+          "y": 119.34375,
+          "w": 36.453125,
+          "h": 18,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "a \"Packs\"",
+          "x": 123.765625,
+          "y": 119.34375,
+          "w": 32.890625,
+          "h": 18,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "a \"Multi-day\"",
+          "x": 173.96875,
+          "y": 119.34375,
+          "w": 58.0625,
+          "h": 18,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button \"FRONT\"",
+          "x": 70,
+          "y": 743.5,
+          "w": 136.015625,
+          "h": 102,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button \"SIDE\"",
+          "x": 216.015625,
+          "y": 743.5,
+          "w": 136.03125,
+          "h": 102.015625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button \"BACK\"",
+          "x": 362.046875,
+          "y": 743.5,
+          "w": 136.015625,
+          "h": 102,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button \"DETAIL\"",
+          "x": 508.0625,
+          "y": 743.5,
+          "w": 136.03125,
+          "h": 102.015625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "a#topRate \"4.4 out of 5 · 8 reviews\"",
+          "x": 782.734375,
+          "y": 251.796875,
+          "w": 145.515625,
+          "h": 22.8125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input#color-pine \"pine\"",
+          "x": 688.09375,
+          "y": 477.59375,
+          "w": 142.046875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input#color-granite \"granite\"",
+          "x": 840.140625,
+          "y": 477.59375,
+          "w": 154.109375,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "input#color-navy \"navy\"",
+          "x": 913.375,
+          "y": 532.390625,
+          "w": 141.46875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "input#size-S \"S\"",
+          "x": 688.09375,
+          "y": 626.75,
+          "w": 40.71875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "input#size-M \"M\"",
+          "x": 738.8125,
+          "y": 626.75,
+          "w": 46.796875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "input#qty \"Quantity\"",
+          "x": 734.09375,
+          "y": 776.40625,
+          "w": 48,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button#qPlus \"+\"",
+          "x": 782.09375,
+          "y": 776.40625,
+          "w": 44,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button#addBtn \"ADD TO CART – €189.00\"",
+          "x": 840.09375,
+          "y": 774.40625,
+          "w": 369.90625,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "summary \"How do I start a return?\"",
+          "x": 72,
+          "y": 1881.859375,
+          "w": 1136,
+          "h": 52.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "summary \"Do you ship outside the EU?\"",
+          "x": 72,
+          "y": 1948.65625,
+          "w": 1136,
+          "h": 52.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "summary \"Which size should I choose?\"",
+          "x": 72,
+          "y": 2015.453125,
+          "w": 1136,
+          "h": 52.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "select#sort \"Newest Highest rated Lowest rated Most h\"",
+          "x": 1070,
+          "y": 2431.75,
+          "w": 140,
+          "h": 43,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.help \"Helpful (23)\"",
+          "x": 90,
+          "y": 2660.890625,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.help \"Helpful (17)\"",
+          "x": 668,
+          "y": 2660.890625,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button.help \"Helpful (9)\"",
+          "x": 90,
+          "y": 2875.8125,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.help \"Helpful (14)\"",
+          "x": 668,
+          "y": 2875.8125,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.help \"Helpful (6)\"",
+          "x": 90,
+          "y": 3090.734375,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 31
+        },
+        {
+          "desc": "button.help \"Helpful (5)\"",
+          "x": 668,
+          "y": 3090.734375,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 32
+        },
+        {
+          "desc": "button.help \"Helpful (19)\"",
+          "x": 90,
+          "y": 3305.65625,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 33
+        },
+        {
+          "desc": "button.help \"Helpful (3)\"",
+          "x": 668,
+          "y": 3305.65625,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 34
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 86,
+          "y": 3799.375,
+          "w": 239.5,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 35
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 375.5,
+          "y": 3799.375,
+          "w": 239.5,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 36
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 665,
+          "y": 3799.375,
+          "w": 239.5,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 37
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 954.5,
+          "y": 3799.375,
+          "w": 239.5,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 38
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.top \"Free shipping on orders over €250 · 30-d\"",
+            "ratio": 10.116198449895325,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "a.logo \"FJELL OUTDOOR\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 25.6,
+            "bold": true
+          },
+          {
+            "desc": "a \"PACKS\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "a \"TENTS\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "a \"APPAREL\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "a \"FOOTWEAR\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "a \"SALE\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "button#cartBtn \"CART 0\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "span#cartCount \"0\"",
+            "ratio": 4.485803134225182,
+            "sizePx": 12.48,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"NEW SEASON\"",
+            "ratio": 4.485803134225182,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span#viewLabel \"FRONT VIEW · PINE GREEN\"",
+            "ratio": 1.987303352084794,
+            "sizePx": 11.52,
+            "bold": false
+          },
+          {
+            "desc": "button \"FRONT\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "button \"SIDE\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "button \"BACK\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "button \"DETAIL\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "span.txt \"Pine Green\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"Granite Grey\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"Fjord Navy\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"S\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"M\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#qPlus \"+\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "button#addBtn \"ADD TO CART – €189.00\"",
+            "ratio": 4.485803134225182,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "th \"Volume\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"38 L (S: 36 L, L: 40 L)\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Weight\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"1,380 g (size M)\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Recommended load\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"8–16 kg\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Main fabric\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"420D recycled nylon, PFAS-free DWR\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Frame\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"6061 aluminium perimeter + HDPE sheet\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Back panel\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"3D mesh, ventilated channel\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Dimensions\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"68 × 30 × 24 cm\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Access\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"Top lid, front zip, bottom zip\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Origin\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"Designed in Norway, made in Vietnam\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"DELIVERY\"",
+            "ratio": 15.031466741914729,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "li \"Standard (2–4 working days): €4.90, free\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "li \"Express (next working day): €9.90\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "li \"Pick-up point: €3.90\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"RETURNS\"",
+            "ratio": 15.031466741914729,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "p \"Not right? Send it back within 30 days, \"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "p \"Return labels for EU addresses are free.\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"WARRANTY & REPAIR\"",
+            "ratio": 15.031466741914729,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "p \"10 years on the frame and stitching. Bro\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "summary \"How do I start a return?\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "summary \"Do you ship outside the EU?\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "summary \"Which size should I choose?\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div#avg \"4.4\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 57.6,
+            "bold": false
+          },
+          {
+            "desc": "div#avgCount \"Based on 8 reviews\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 14.72,
+            "bold": false
+          },
+          {
+            "desc": "span \"5 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"4\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"4 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"3\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"3 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"1\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"2 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"0\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"0\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"14 Oct 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"CARRIED IT ACROSS HARDANGERVIDDA\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Seven days, 14 kg at the start, and my s\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Mats Eriksen · Ridge 38 · Pine Green · M\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (23)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"30 Sept 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"FINALLY A PACK THAT FITS A SHORTER TORSO\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Size S fits like it was made for me. Sid\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Hanna Vogel · Ridge 38 · Ember Rust · S \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (17)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"12 Sept 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"GREAT PACK, WISH THE LID WAS BIGGER\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Comfortable and tough. I dragged it thro\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Tom Brennan · Ridge 38 · Granite Grey · \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (9)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"27 Aug 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"RAIN COVER SAVED MY TRIP\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Three days of non-stop drizzle in the Vo\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Lea Moreau · Ridge 38 · Fjord Navy · S ✓\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (14)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"5 Aug 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"GOOD, BUT A BIT HEAVY\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Carries well, but at 1.4 kg it is not an\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Jonas K. · Ridge 38 · Pine Green · L\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (6)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"19 Jul 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"SOLID ON THE ALTA VIA\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Zips are smooth, buckles feel burly. Too\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Sofia Marchetti · Ridge 38 · Fjord Navy \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (5)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"2 Jul 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"WORTH EVERY EURO\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Used my old pack for 12 years, so I am p\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Erik Lindqvist · Ridge 38 · Granite Grey\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (19)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"21 Jun 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"COMFORTABLE FROM DAY ONE\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"No break-in needed. The colour is slight\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Claire Dupont · Ridge 38 · Ember Rust · \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (3)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"TRAIL HIP POUCH\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.6 (212)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€39.00\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"CIRRUS 2 L RESERVOIR\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.4 (158)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€34.90\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"SUMMIT RAIN COVER 38 L\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.7 (341)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€24.00\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"ALPINE CARBON POLES\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.8 (97)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€79.00\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "strong \"Fjell Outdoor\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 14.08,
+            "bold": true
+          },
+          {
+            "desc": "div \"Fjell Outdoor Gear for people who go fur\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "div \"Demo shop – all data is fake and kept in\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 14.08,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 55
+      },
+      "typography": {
+        "sizes": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          26,
+          32,
+          37,
+          53,
+          58
+        ],
+        "families": [
+          "arial narrow",
+          "segoe ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#color-pine \"pine\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color color-pine pine green",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 688.09375,
+            "y": 477.59375,
+            "w": 142.046875,
+            "h": 44.796875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#color-granite \"granite\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color color-granite granite grey",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 840.140625,
+            "y": 477.59375,
+            "w": 154.109375,
+            "h": 44.796875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#color-navy \"navy\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color color-navy fjord navy",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 913.375,
+            "y": 532.390625,
+            "w": 141.46875,
+            "h": 44.796875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#size-S \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size size-s s",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 688.09375,
+            "y": 626.75,
+            "w": 40.71875,
+            "h": 44.796875
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#size-M \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size size-m m",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 738.8125,
+            "y": 626.75,
+            "w": 46.796875,
+            "h": 44.796875
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#qty \"Quantity\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "qty quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 734.09375,
+            "y": 776.40625,
+            "w": 48,
+            "h": 48
+          },
+          "labelBox": null,
+          "group": 4
+        },
+        {
+          "desc": "select#sort \"Newest Highest rated Lowest rated Most h\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "sort sort by newest highest rated lowest rated most helpful",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 1070,
+            "y": 2431.75,
+            "w": 140,
+            "h": 43
+          },
+          "labelBox": {
+            "x": 1015.21875,
+            "y": 2431.75,
+            "w": 194.78125,
+            "h": 43
+          },
+          "group": 7
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav.main \"PACKS TENTS APPAREL FOOTWEAR SALE\"",
+          "choices": 5
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 8537
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"FJELL OUTDOOR\"",
+          "x": 20,
+          "y": 24.6875,
+          "w": 226.78125,
+          "h": 79.3125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#cartBtn \"CART 0\"",
+          "x": 270.78125,
+          "y": 44.34375,
+          "w": 99.21875,
+          "h": 40,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"Home\"",
+          "x": 20,
+          "y": 119.34375,
+          "w": 36.453125,
+          "h": 18,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a \"Packs\"",
+          "x": 73.765625,
+          "y": 119.34375,
+          "w": 32.890625,
+          "h": 18,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "a \"Multi-day\"",
+          "x": 123.96875,
+          "y": 119.34375,
+          "w": 58.0625,
+          "h": 18,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button \"FRONT\"",
+          "x": 20,
+          "y": 519.40625,
+          "w": 80,
+          "h": 60,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button \"SIDE\"",
+          "x": 110,
+          "y": 519.40625,
+          "w": 80,
+          "h": 60,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button \"BACK\"",
+          "x": 200,
+          "y": 519.40625,
+          "w": 80,
+          "h": 60,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button \"DETAIL\"",
+          "x": 290,
+          "y": 519.40625,
+          "w": 80,
+          "h": 60,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "a#topRate \"4.4 out of 5 · 8 reviews\"",
+          "x": 114.640625,
+          "y": 680.453125,
+          "w": 145.515625,
+          "h": 22.8125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input#color-pine \"pine\"",
+          "x": 20,
+          "y": 931.046875,
+          "w": 142.046875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#color-granite \"granite\"",
+          "x": 172.046875,
+          "y": 931.046875,
+          "w": 154.109375,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input#color-navy \"navy\"",
+          "x": 20,
+          "y": 1040.640625,
+          "w": 141.46875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input#size-S \"S\"",
+          "x": 20,
+          "y": 1135,
+          "w": 40.71875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input#size-M \"M\"",
+          "x": 70.71875,
+          "y": 1135,
+          "w": 46.796875,
+          "h": 44.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input#qty \"Quantity\"",
+          "x": 66,
+          "y": 1284.65625,
+          "w": 48,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "button#qPlus \"+\"",
+          "x": 114,
+          "y": 1284.65625,
+          "w": 44,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button#addBtn \"ADD TO CART – €189.00\"",
+          "x": 172,
+          "y": 1282.65625,
+          "w": 198,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "summary \"How do I start a return?\"",
+          "x": 22,
+          "y": 3534.15625,
+          "w": 346,
+          "h": 52.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "summary \"Do you ship outside the EU?\"",
+          "x": 22,
+          "y": 3600.953125,
+          "w": 346,
+          "h": 52.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "summary \"Which size should I choose?\"",
+          "x": 22,
+          "y": 3667.75,
+          "w": 346,
+          "h": 52.796875,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "select#sort \"Newest Highest rated Lowest rated Most h\"",
+          "x": 74.78125,
+          "y": 4262.046875,
+          "w": 140,
+          "h": 43,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.help \"Helpful (23)\"",
+          "x": 40,
+          "y": 4534.0625,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.help \"Helpful (17)\"",
+          "x": 40,
+          "y": 4811.203125,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.help \"Helpful (9)\"",
+          "x": 40,
+          "y": 5111.390625,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "button.help \"Helpful (14)\"",
+          "x": 40,
+          "y": 5369.1875,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.help \"Helpful (6)\"",
+          "x": 40,
+          "y": 5607.15625,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.help \"Helpful (5)\"",
+          "x": 40,
+          "y": 5864.953125,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.help \"Helpful (19)\"",
+          "x": 40,
+          "y": 6145.796875,
+          "w": 91.796875,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button.help \"Helpful (3)\"",
+          "x": 40,
+          "y": 6403.59375,
+          "w": 84.890625,
+          "h": 29.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 36,
+          "y": 6956.1875,
+          "w": 318,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 36,
+          "y": 7386.59375,
+          "w": 318,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 31
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 36,
+          "y": 7817,
+          "w": 318,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 32
+        },
+        {
+          "desc": "button.add \"ADD TO CART\"",
+          "x": 36,
+          "y": 8247.40625,
+          "w": 318,
+          "h": 41.828125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 33
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "div.top \"Free shipping on orders over €250 · 30-d\"",
+            "ratio": 10.116198449895325,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "a.logo \"FJELL OUTDOOR\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 25.6,
+            "bold": true
+          },
+          {
+            "desc": "button#cartBtn \"CART 0\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "span#cartCount \"0\"",
+            "ratio": 4.485803134225182,
+            "sizePx": 12.48,
+            "bold": false
+          },
+          {
+            "desc": "span.tag \"NEW SEASON\"",
+            "ratio": 4.485803134225182,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span#viewLabel \"FRONT VIEW · PINE GREEN\"",
+            "ratio": 1.987303352084794,
+            "sizePx": 11.52,
+            "bold": false
+          },
+          {
+            "desc": "button \"FRONT\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "button \"SIDE\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "button \"BACK\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "button \"DETAIL\"",
+            "ratio": 2.420540461682398,
+            "sizePx": 11.84,
+            "bold": true
+          },
+          {
+            "desc": "span.txt \"Pine Green\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"Granite Grey\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"Fjord Navy\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"S\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.txt \"M\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "button#qPlus \"+\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 20.8,
+            "bold": true
+          },
+          {
+            "desc": "button#addBtn \"ADD TO CART – €189.00\"",
+            "ratio": 4.485803134225182,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "th \"Volume\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"38 L (S: 36 L, L: 40 L)\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Weight\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"1,380 g (size M)\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Recommended load\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"8–16 kg\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Main fabric\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"420D recycled nylon, PFAS-free DWR\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Frame\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"6061 aluminium perimeter + HDPE sheet\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Back panel\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"3D mesh, ventilated channel\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Dimensions\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"68 × 30 × 24 cm\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Access\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"Top lid, front zip, bottom zip\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "th \"Origin\"",
+            "ratio": 13.353836897614066,
+            "sizePx": 14.88,
+            "bold": true
+          },
+          {
+            "desc": "td \"Designed in Norway, made in Vietnam\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"DELIVERY\"",
+            "ratio": 15.031466741914729,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "li \"Standard (2–4 working days): €4.90, free\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "li \"Express (next working day): €9.90\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "li \"Pick-up point: €3.90\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"RETURNS\"",
+            "ratio": 15.031466741914729,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "p \"Not right? Send it back within 30 days, \"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "p \"Return labels for EU addresses are free.\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"WARRANTY & REPAIR\"",
+            "ratio": 15.031466741914729,
+            "sizePx": 19.2,
+            "bold": true
+          },
+          {
+            "desc": "p \"10 years on the frame and stitching. Bro\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "summary \"How do I start a return?\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "summary \"Do you ship outside the EU?\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "summary \"Which size should I choose?\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "div#avg \"4.4\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 57.6,
+            "bold": false
+          },
+          {
+            "desc": "div#avgCount \"Based on 8 reviews\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 14.72,
+            "bold": false
+          },
+          {
+            "desc": "span \"5 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"4\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"4 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"3\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"3 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"1\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"2 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"0\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 ★\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span \"0\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 13.6,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"14 Oct 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"CARRIED IT ACROSS HARDANGERVIDDA\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Seven days, 14 kg at the start, and my s\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Mats Eriksen · Ridge 38 · Pine Green · M\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (23)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"30 Sept 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"FINALLY A PACK THAT FITS A SHORTER TORSO\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Size S fits like it was made for me. Sid\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Hanna Vogel · Ridge 38 · Ember Rust · S \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (17)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"12 Sept 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"GREAT PACK, WISH THE LID WAS BIGGER\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Comfortable and tough. I dragged it thro\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Tom Brennan · Ridge 38 · Granite Grey · \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (9)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"27 Aug 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"RAIN COVER SAVED MY TRIP\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Three days of non-stop drizzle in the Vo\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Lea Moreau · Ridge 38 · Fjord Navy · S ✓\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (14)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"5 Aug 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"GOOD, BUT A BIT HEAVY\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Carries well, but at 1.4 kg it is not an\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Jonas K. · Ridge 38 · Pine Green · L\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (6)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"19 Jul 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"SOLID ON THE ALTA VIA\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Zips are smooth, buckles feel burly. Too\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Sofia Marchetti · Ridge 38 · Fjord Navy \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (5)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"2 Jul 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"WORTH EVERY EURO\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"Used my old pack for 12 years, so I am p\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Erik Lindqvist · Ridge 38 · Granite Grey\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (19)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.meta \"21 Jun 2026\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"COMFORTABLE FROM DAY ONE\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "p \"No break-in needed. The colour is slight\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 14.88,
+            "bold": false
+          },
+          {
+            "desc": "div.meta \"Claire Dupont · Ridge 38 · Ember Rust · \"",
+            "ratio": 6.058485080198394,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "span.ver \"✓ Verified buyer\"",
+            "ratio": 5.245327142794046,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "button.help \"Helpful (3)\"",
+            "ratio": 18.798317873836265,
+            "sizePx": 12.8,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"TRAIL HIP POUCH\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.6 (212)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€39.00\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"CIRRUS 2 L RESERVOIR\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.4 (158)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€34.90\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"SUMMIT RAIN COVER 38 L\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.7 (341)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€24.00\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"ALPINE CARBON POLES\"",
+            "ratio": 16.56461063048915,
+            "sizePx": 16.8,
+            "bold": true
+          },
+          {
+            "desc": "div.sm \"★★★★★ 4.8 (97)\"",
+            "ratio": 6.058485080198394,
+            "sizePx": 13.12,
+            "bold": false
+          },
+          {
+            "desc": "div.pr \"€79.00\"",
+            "ratio": 12.968712975386547,
+            "sizePx": 17.6,
+            "bold": true
+          },
+          {
+            "desc": "button.add \"ADD TO CART\"",
+            "ratio": 21,
+            "sizePx": 12.8,
+            "bold": true
+          },
+          {
+            "desc": "strong \"Fjell Outdoor\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 14.08,
+            "bold": true
+          },
+          {
+            "desc": "div \"Fjell Outdoor Gear for people who go fur\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 14.08,
+            "bold": false
+          },
+          {
+            "desc": "div \"Demo shop – all data is fake and kept in\"",
+            "ratio": 12.117867403051184,
+            "sizePx": 14.08,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 55
+      },
+      "typography": {
+        "sizes": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          21,
+          26,
+          32,
+          35,
+          37,
+          58
+        ],
+        "families": [
+          "arial narrow",
+          "segoe ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#color-pine \"pine\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color color-pine pine green",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 20,
+            "y": 931.046875,
+            "w": 142.046875,
+            "h": 44.796875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#color-granite \"granite\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color color-granite granite grey",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 172.046875,
+            "y": 931.046875,
+            "w": 154.109375,
+            "h": 44.796875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#color-navy \"navy\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color color-navy fjord navy",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 20,
+            "y": 1040.640625,
+            "w": 141.46875,
+            "h": 44.796875
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#size-S \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size size-s s",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 20,
+            "y": 1135,
+            "w": 40.71875,
+            "h": 44.796875
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#size-M \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size size-m m",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 70.71875,
+            "y": 1135,
+            "w": 46.796875,
+            "h": 44.796875
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#qty \"Quantity\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "qty quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": false,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 66,
+            "y": 1284.65625,
+            "w": 48,
+            "h": 48
+          },
+          "labelBox": null,
+          "group": 4
+        },
+        {
+          "desc": "select#sort \"Newest Highest rated Lowest rated Most h\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "sort sort by newest highest rated lowest rated most helpful",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 74.78125,
+            "y": 4262.046875,
+            "w": 140,
+            "h": 43
+          },
+          "labelBox": {
+            "x": 20,
+            "y": 4262.046875,
+            "w": 194.78125,
+            "h": 43
+          },
+          "group": 7
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a.skip \"Skip to content\"",
+      "changed": true
+    },
+    {
+      "desc": "a.logo \"FJELL OUTDOOR\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"PACKS\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"TENTS\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"APPAREL\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"FOOTWEAR\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"SALE\"",
+      "changed": true
+    },
+    {
+      "desc": "button#cartBtn \"CART 0\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Home\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Packs\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Multi-day\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"FRONT\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"SIDE\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"BACK\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"DETAIL\"",
+      "changed": true
+    },
+    {
+      "desc": "a#topRate \"4.4 out of 5 · 8 reviews\"",
+      "changed": true
+    },
+    {
+      "desc": "input#color-pine \"pine\"",
+      "changed": true
+    },
+    {
+      "desc": "input#size-M \"M\"",
+      "changed": true
+    },
+    {
+      "desc": "input#qty \"Quantity\"",
+      "changed": true
+    },
+    {
+      "desc": "button#qPlus \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button#addBtn \"ADD TO CART – €189.00\"",
+      "changed": true
+    },
+    {
+      "desc": "summary \"How do I start a return?\"",
+      "changed": true
+    },
+    {
+      "desc": "summary \"Do you ship outside the EU?\"",
+      "changed": true
+    },
+    {
+      "desc": "summary \"Which size should I choose?\"",
+      "changed": true
+    },
+    {
+      "desc": "select#sort \"Newest Highest rated Lowest rated Most h\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (23)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (17)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (9)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (14)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (6)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (5)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (19)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.help \"Helpful (3)\"",
+      "changed": true
+    },
+    {
+      "desc": "button.add \"ADD TO CART\"",
+      "changed": true
+    },
+    {
+      "desc": "button.add \"ADD TO CART\"",
+      "changed": true
+    },
+    {
+      "desc": "button.add \"ADD TO CART\"",
+      "changed": true
+    },
+    {
+      "desc": "button.add \"ADD TO CART\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#cartBtn \"CART 0\"",
+      "reacted": true,
+      "ms": 0.19999992847442627,
+      "kind": "dom"
+    },
+    {
+      "desc": "button \"SIDE\"",
+      "reacted": true,
+      "ms": 0.5999999046325684,
+      "kind": "dom"
+    },
+    {
+      "desc": "button \"BACK\"",
+      "reacted": true,
+      "ms": 0.6999999284744263,
+      "kind": "dom"
+    },
+    {
+      "desc": "button \"DETAIL\"",
+      "reacted": true,
+      "ms": 0.7999999523162842,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#qPlus \"+\"",
+      "reacted": true,
+      "ms": 0.20000004768371582,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#addBtn \"ADD TO CART – €189.00\"",
+      "reacted": true,
+      "ms": 0.7999999523162842,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.help \"Helpful (23)\"",
+      "reacted": true,
+      "ms": 1.7999999523162842,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.help \"Helpful (17)\"",
+      "reacted": true,
+      "ms": 2.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.help \"Helpful (9)\"",
+      "reacted": true,
+      "ms": 1.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.help \"Helpful (14)\"",
+      "reacted": true,
+      "ms": 1.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.help \"Helpful (6)\"",
+      "reacted": true,
+      "ms": 2.5,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.help \"Helpful (5)\"",
+      "reacted": true,
+      "ms": 2,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

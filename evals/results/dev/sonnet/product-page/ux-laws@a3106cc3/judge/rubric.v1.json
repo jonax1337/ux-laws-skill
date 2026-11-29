@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only 'Add to cart' uses the filled rust .btn-primary on the page; in the drawer only 'Checkout' is filled, while 'Continue shopping', 'Remove' and 'Undo' are outline or link-styled."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "Colour starts on Pine Green, but size starts empty (sel.size:null) with no recommended size marked, so the user only finds out after pressing Add to cart."
+    },
+    "options-readable": {
+      "answer": "no",
+      "evidence": "The colour swatches are plain dots that show their name only in a title tooltip or aria-label, so a colour's name is only visible once it is selected and appears in the legend; the size cards do show 'Sold out' or 'Only n left'."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour, size and quantity each sit in their own spaced fieldset or labelled block inside the dashed-border buy form, and every lower section has a double-ruled H2 (Description, Specs, Shipping & returns, Customer reviews, Pairs well with)."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The selected colour name shows in the 'Colour:' legend, each cart line reads 'Pine Green · Size M · €189.00 each', and the confirmation lists every item with its colour and size."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice: quantity defaults to 1, colour is preselected, and the cart reuses the chosen variant without asking again."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed fields are the quantity inputs, and both strip whitespace with replace(/\\s/g,'') before parseInt, then clamp the value instead of rejecting it."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The quantity limit is shown before typing: the size cards and stock line say 'Only n left', the + button disables at the maximum, and qty-hint says 'That is everything we have in this colour and size.'"
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Submitting with no size shows 'Choose a size to add the Ridge 38 to your cart.' in #size-error inside the size fieldset, focuses the first available size, and keeps the other choices."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Add to cart changes to 'Added ✓', sets a status line, bumps the badge and opens the drawer; Checkout switches to 'Placing order…' and is disabled while it runs."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows a mountain illustration, 'Your cart is empty', guidance to pick a colour and size, and a 'Back to the Ridge 38' button."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow: add to cart goes straight to a drawer whose checkout places the order in one click."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "The 'Order confirmed' view shows an FJ- order number, the items, the total, an estimated delivery date and a 'Continue shopping' button."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "'Remove' in the cart shows a 'Removed Pine Green, M.' bar with an Undo button that puts the line back."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart is a native <dialog> opened with showModal, so Escape closes it, and it also has a visible 'Close ×' button, a backdrop click and 'Continue shopping'."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The four related-product cards, the main nav and the breadcrumbs are links with data-demo that only show a toast saying 'this link goes nowhere'."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows a standard product page (gallery on the left, buy box on the right, in-page tabs, specs table, reviews with a rating distribution, a related grid and a slide-in mini cart), and the wording is plain shop language."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "The page has four colours, three sizes with sold-out combinations in the stock data, €189, a quantity stepper, a mini cart with editable lines, remove and subtotal, plus description, specs, shipping and returns, eight reviews, four related products and SVG placeholders."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots show a finished, consistently styled page with no overlap or clipping; the sold-out L card is hatched with the size struck through."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, rugged-looking product page with a working mini cart (undo, stock limits, a confirmation with an order number) and clear sold-out handling on the size cards. Its weak spots are that no size is preselected, the colour swatches don't show their names, and the related products and navigation are dead demo links.",
+  "costUsd": 0.315168
+}

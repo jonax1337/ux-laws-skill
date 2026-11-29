@@ -1,0 +1,1732 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/pricing/ux-laws@c59a1fe0/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 2794
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"Tallybase\"",
+          "x": 104,
+          "y": 12,
+          "w": 110.6875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"monthly\"",
+          "x": 488.203125,
+          "y": 347.875,
+          "w": 105.28125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"yearly\"",
+          "x": 597.484375,
+          "y": 347.875,
+          "w": 194.3125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.btn \"Start with Starter\"",
+          "x": 129,
+          "y": 758.34375,
+          "w": 291.328125,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.btn \"Start with Team\"",
+          "x": 495.328125,
+          "y": 759.34375,
+          "w": 289.328125,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.btn \"Start with Business\"",
+          "x": 859.65625,
+          "y": 758.34375,
+          "w": 291.34375,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "div.table-wrap \"Feature comparison of Starter, Team and \"",
+          "x": 104,
+          "y": 1382.78125,
+          "w": 1072,
+          "h": 940.0625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.logo \"Tallybase\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.top-note \"14-day free trial on every plan · No car\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h1#h-pricing \"Get paid faster. Pay only for what your \"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "p \"Send invoices, chase late payments and l\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "label \"Monthly\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "label \"Yearly 2 months free\"",
+            "ratio": 8.303317736756329,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.save-tag \"2 months free\"",
+            "ratio": 5.661655232005298,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p#billing-note \"Prices in USD, excluding tax. Switch to \"",
+            "ratio": 8.900597680145113,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h2#pn-starter \"Starter\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.for \"For solo freelancers sending a handful o\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"$12\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "span.per \"/ month\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.price-sub \"Billed monthly\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Start with Starter\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Up to 10 active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 user seat\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Unlimited invoices and quotes\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Expense tracking with receipt photos\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Card and bank-transfer payments\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Email support, reply within 2 business d\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Most popular\"",
+            "ratio": 6.501125057959219,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#pn-team \"Team\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.for \"For small studios that share clients and\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"$39\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "span.per \"/ month\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.price-sub \"Billed monthly\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Start with Team\"",
+            "ratio": 6.501125057959219,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Up to 50 active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"5 team seats\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Recurring invoices and auto-reminders\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Time tracking that flows into invoices\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Multi-currency billing in 135 currencies\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Priority chat and email support, same bu\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#pn-business \"Business\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.for \"For agencies with several teams, approva\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"$99\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "span.per \"/ month\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.price-sub \"Billed monthly\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Start with Business\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Unlimited active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"15 team seats, then $6 per extra seat\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Everything in Team, plus approval workfl\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Branded client portal on your own domain\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"QuickBooks and Xero sync\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Dedicated account manager and phone supp\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.fine \"All plans include unlimited invoices, St\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-compare \"Compare plans\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"The details that usually decide it: how \"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th.col-feat \"Feature\"",
+            "ratio": 5.4466021381164325,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Starter $12 / month\"",
+            "ratio": 16.22667279055382,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"$12 / month\"",
+            "ratio": 5.4466021381164325,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th.hl \"Team $39 / month\"",
+            "ratio": 6.096189850627647,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"$39 / month\"",
+            "ratio": 5.474735337002424,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Business $99 / month\"",
+            "ratio": 16.22667279055382,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"$99 / month\"",
+            "ratio": 5.4466021381164325,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"BILLING\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"10\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"50\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Invoices and quotes\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Unlimited\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Recurring invoices\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Automatic payment reminders\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Multi-currency\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"135 currencies\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"135 currencies\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"EXPENSES AND TIME\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Expense tracking and receipt capture\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Time tracking\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Accounting sync (QuickBooks, Xero)\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"CSV export\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"CSV export\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Live sync\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"TEAM\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Team seats\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"1\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"5\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"15 + $6/seat\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Roles and approval workflows\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Basic roles\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Branded client portal\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Logo and colors\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Custom domain\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"SUPPORT\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Support\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Email, 2 business days\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Chat and email, same day\"",
+            "ratio": 8.346206657844757,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Phone + account manager\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-faq \"Billing questions\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"What counts as an active client?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"Any client you’ve sent an invoice or quo\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Can I switch plans later?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"Yes, at any time. Upgrades apply immedia\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"What happens after the free trial?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"We’ll email you 3 days before it ends. I\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Do you take a cut of my payments?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"No. You pay standard Stripe processing f\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.wrap \"© 2026 Tallybase, Inc. · Prices in USD. \"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          17,
+          22,
+          32,
+          44
+        ],
+        "families": [
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"monthly\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "billing monthly",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 488.203125,
+            "y": 347.875,
+            "w": 105.28125,
+            "h": 44
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"yearly\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "billing yearly 2 months free",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 597.484375,
+            "y": 347.875,
+            "w": 194.3125,
+            "h": 44
+          },
+          "group": 1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button.btn \"Start with Team\"",
+          "x": 495.328125,
+          "y": 759.34375,
+          "w": 289.328125,
+          "h": 48
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 4924
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"Tallybase\"",
+          "x": 16,
+          "y": 12,
+          "w": 110.6875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "input \"monthly\"",
+          "x": 59.203125,
+          "y": 350.140625,
+          "w": 89.28125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "input \"yearly\"",
+          "x": 152.484375,
+          "y": 350.140625,
+          "w": 178.3125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.btn \"Start with Starter\"",
+          "x": 41,
+          "y": 772.765625,
+          "w": 308,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.btn \"Start with Team\"",
+          "x": 42,
+          "y": 1389.640625,
+          "w": 306,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.btn \"Start with Business\"",
+          "x": 41,
+          "y": 2006.515625,
+          "w": 308,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "div.table-wrap \"Feature comparison of Starter, Team and \"",
+          "x": 16,
+          "y": 2674.34375,
+          "w": 358,
+          "h": 1469.359375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.logo \"Tallybase\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "h1#h-pricing \"Get paid faster. Pay only for what your \"",
+            "ratio": 17.393900941155273,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "p \"Send invoices, chase late payments and l\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "label \"Monthly\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "label \"Yearly 2 months free\"",
+            "ratio": 8.303317736756329,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.save-tag \"2 months free\"",
+            "ratio": 5.661655232005298,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p#billing-note \"Prices in USD, excluding tax. Switch to \"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#pn-starter \"Starter\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.for \"For solo freelancers sending a handful o\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"$12\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "span.per \"/ month\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.price-sub \"Billed monthly\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Start with Starter\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Up to 10 active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 user seat\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Unlimited invoices and quotes\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Expense tracking with receipt photos\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Card and bank-transfer payments\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Email support, reply within 2 business d\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.badge \"Most popular\"",
+            "ratio": 6.501125057959219,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h2#pn-team \"Team\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.for \"For small studios that share clients and\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"$39\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "span.per \"/ month\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.price-sub \"Billed monthly\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Start with Team\"",
+            "ratio": 6.501125057959219,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Up to 50 active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"5 team seats\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Recurring invoices and auto-reminders\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Time tracking that flows into invoices\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Multi-currency billing in 135 currencies\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Priority chat and email support, same bu\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2#pn-business \"Business\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p.for \"For agencies with several teams, approva\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.amt \"$99\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "span.per \"/ month\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.price-sub \"Billed monthly\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Start with Business\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Unlimited active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"15 team seats, then $6 per extra seat\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Everything in Team, plus approval workfl\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Branded client portal on your own domain\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"QuickBooks and Xero sync\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Dedicated account manager and phone supp\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.fine \"All plans include unlimited invoices, St\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-compare \"Compare plans\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"The details that usually decide it: how \"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th.col-feat \"Feature\"",
+            "ratio": 5.4466021381164325,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Starter $12 / month\"",
+            "ratio": 16.22667279055382,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"$12 / month\"",
+            "ratio": 5.4466021381164325,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th.hl \"Team $39 / month\"",
+            "ratio": 6.096189850627647,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"$39 / month\"",
+            "ratio": 5.474735337002424,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Business $99 / month\"",
+            "ratio": 16.22667279055382,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"$99 / month\"",
+            "ratio": 5.4466021381164325,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"BILLING\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Active clients\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"10\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"50\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Invoices and quotes\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"Unlimited\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Recurring invoices\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Automatic payment reminders\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Multi-currency\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"135 currencies\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"135 currencies\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"EXPENSES AND TIME\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Expense tracking and receipt capture\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "th \"Time tracking\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Accounting sync (QuickBooks, Xero)\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"CSV export\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"CSV export\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"Live sync\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"TEAM\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Team seats\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"1\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"5\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"15 + $6/seat\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Roles and approval workflows\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Basic roles\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Branded client portal\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.no \"—\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Logo and colors\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"Custom domain\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"SUPPORT\"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "th \"Support\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Email, 2 business days\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td.hl \"Chat and email, same day\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "td \"Phone + account manager\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#h-faq \"Billing questions\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"What counts as an active client?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"Any client you’ve sent an invoice or quo\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Can I switch plans later?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"Yes, at any time. Upgrades apply immedia\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"What happens after the free trial?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"We’ll email you 3 days before it ends. I\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Do you take a cut of my payments?\"",
+            "ratio": 17.393900941155273,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "p \"No. You pay standard Stripe processing f\"",
+            "ratio": 8.900597680145113,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.wrap \"© 2026 Tallybase, Inc. · Prices in USD. \"",
+            "ratio": 5.838390856777011,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          17,
+          22,
+          32,
+          44
+        ],
+        "families": [
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"monthly\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "billing monthly",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 59.203125,
+            "y": 350.140625,
+            "w": 89.28125,
+            "h": 44
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"yearly\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "billing yearly 2 months free",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 152.484375,
+            "y": 350.140625,
+            "w": 178.3125,
+            "h": 44
+          },
+          "group": 1
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button.btn \"Start with Team\"",
+          "x": 42,
+          "y": 1389.640625,
+          "w": 306,
+          "h": 48
+        }
+      ],
+      "navigation": [],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": [
+      "tr \"Feature Starter $12 / month Team $39 / m\"",
+      "th \"Business $99 / month\""
+    ]
+  },
+  "focus": [
+    {
+      "desc": "a.logo \"Tallybase\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"monthly\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Start with Starter\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Start with Team\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Start with Business\"",
+      "changed": true
+    },
+    {
+      "desc": "div.table-wrap \"Feature comparison of Starter, Team and \"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button.btn \"Start with Starter\"",
+      "reacted": true,
+      "ms": 11.399999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Start with Team\"",
+      "reacted": true,
+      "ms": 10.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Start with Business\"",
+      "reacted": true,
+      "ms": 10.900000095367432,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

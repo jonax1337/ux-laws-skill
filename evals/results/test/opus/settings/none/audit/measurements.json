@@ -1,0 +1,2809 @@
+{
+  "url": "file:///<repo>/evals/results/test/opus/settings/none/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 2993
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a \"Profile\"",
+          "x": 120,
+          "y": 87,
+          "w": 200,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "a \"Notifications\"",
+          "x": 120,
+          "y": 127.5,
+          "w": 200,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"Security\"",
+          "x": 120,
+          "y": 168,
+          "w": 200,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a.danger-link \"Delete account\"",
+          "x": 120,
+          "y": 220.5,
+          "w": 200,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button#avatar-pick \"Upload photo\"",
+          "x": 481,
+          "y": 367.25,
+          "w": 114.015625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#f-name \"Maya Lindqvist\"",
+          "x": 377,
+          "y": 489.5,
+          "w": 371,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#f-user \"maya.lindqvist\"",
+          "x": 873.15625,
+          "y": 489.5,
+          "w": 261.84375,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#f-email \"maya.lindqvist@example.com\"",
+          "x": 377,
+          "y": 620,
+          "w": 758,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "textarea#f-bio \"Film & street photographer based in Goth\"",
+          "x": 377,
+          "y": 761.25,
+          "w": 758,
+          "h": 87.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.switch \"New followers by email\"",
+          "x": 999,
+          "y": 1124,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.switch \"New followers by push\"",
+          "x": 1075,
+          "y": 1124,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.switch \"Comments by email\"",
+          "x": 999,
+          "y": 1195,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button.switch \"Comments by push\"",
+          "x": 1075,
+          "y": 1195,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.switch \"Likes by email\"",
+          "x": 999,
+          "y": 1266,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button.switch \"Likes by push\"",
+          "x": 1075,
+          "y": 1266,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button.switch \"Weekly digest by email\"",
+          "x": 999,
+          "y": 1337,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "button.switch \"Weekly digest by push\"",
+          "x": 1075,
+          "y": 1337,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.switch \"Product news by email\"",
+          "x": 999,
+          "y": 1408,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button.switch \"Product news by push\"",
+          "x": 1075,
+          "y": 1408,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button.btn \"Turn off all email\"",
+          "x": 377,
+          "y": 1472.75,
+          "w": 132.5625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "button.btn \"Turn off all push\"",
+          "x": 519.5625,
+          "y": 1472.75,
+          "w": 128.890625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "input#pw-cur",
+          "x": 377,
+          "y": 1730.75,
+          "w": 758,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.btn \"Show\"",
+          "x": 1084.75,
+          "y": 1740.25,
+          "w": 44.25,
+          "h": 23.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "input#pw-new",
+          "x": 377,
+          "y": 1816.25,
+          "w": 371,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.btn \"Show\"",
+          "x": 697.75,
+          "y": 1825.75,
+          "w": 44.25,
+          "h": 23.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "input#pw-conf",
+          "x": 764,
+          "y": 1816.25,
+          "w": 371,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.btn \"Show\"",
+          "x": 1084.75,
+          "y": 1825.75,
+          "w": 44.25,
+          "h": 23.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "input#pw-signout \"on\"",
+          "x": 377,
+          "y": 1914.25,
+          "w": 758,
+          "h": 21,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button#pw-save \"Update password\"",
+          "x": 377,
+          "y": 1951.25,
+          "w": 152.21875,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button#tfa-switch \"Two-factor authentication\"",
+          "x": 1091,
+          "y": 2034.75,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 1055.671875,
+          "y": 2260,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 1055.671875,
+          "y": 2331,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 31
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 1055.671875,
+          "y": 2402,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 32
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 1055.671875,
+          "y": 2473,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 33
+        },
+        {
+          "desc": "button#signout-all \"Sign out all other sessions (4)\"",
+          "x": 377,
+          "y": 2533.5,
+          "w": 212.65625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 34
+        },
+        {
+          "desc": "button#export \"Download data\"",
+          "x": 1012.28125,
+          "y": 2711.75,
+          "w": 122.71875,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 35
+        },
+        {
+          "desc": "button#delete-open \"Delete account…\"",
+          "x": 986.9375,
+          "y": 2797,
+          "w": 148.0625,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 36
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "span \"Lumio\"",
+            "ratio": 16.914757504972492,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.uname \"@maya.lindqvist\"",
+            "ratio": 5.516182203805568,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"ML\"",
+            "ratio": 7.295142834595702,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "a \"Profile\"",
+            "ratio": 5.139541018218623,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Notifications\"",
+            "ratio": 15.618515682148832,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Security\"",
+            "ratio": 15.618515682148832,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a.danger-link \"Delete account\"",
+            "ratio": 5.0381343441511355,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Account settings\"",
+            "ratio": 15.618515682148832,
+            "sizePx": 26,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"Manage how you appear on Lumio, what we \"",
+            "ratio": 5.093456304673619,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Demo mode:\"",
+            "ratio": 6.937518216068293,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "div.demo-note \"Demo mode: all data is fake and lives in\"",
+            "ratio": 6.937518216068293,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "code \"sunset-harbor-42\"",
+            "ratio": 7.349957628410832,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#profile-h \"Profile\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"This is how others see you on Lumio.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"ML\"",
+            "ratio": 7.295142834595702,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "button#avatar-pick \"Upload photo\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"JPG, PNG, WebP or GIF, up to 5 MB.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Display name\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Username\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"lumio.app/@\"",
+            "ratio": 4.922697921289023,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#f-user-hint \"3–30 characters: lowercase letters, numb\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#f-email-hint \"Used for sign-in and notifications. Neve\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.pill \"✓ Verified\"",
+            "ratio": 4.688522928423217,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Bio\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#bio-count \"80 characters left\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#notif-h \"Notifications\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Choose what you hear about and where. Ch\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "th \"Activity\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Email\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Push\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"New followers\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"When someone starts following you\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Comments\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"Comments and replies on your photos\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Likes\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"When people like your photos\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Weekly digest\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"A Sunday summary of activity and photos \"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Product news\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"New features, tips and occasional announ\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Turn off all email\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Turn off all push\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2#sec-h \"Security\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Keep your account safe.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h3.h3 \"Change password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p#pw-last \"Last changed 5 months ago.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Current password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Show\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"New password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Show\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#pw-strength \"At least 8 characters. Longer is stronge\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Confirm new password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Show\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label.check \"Sign out of all other sessions after cha\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#pw-save \"Update password\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3#tfa-label \"Two-factor authentication Off\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.pill \"Off\"",
+            "ratio": 4.746351079128371,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "p#tfa-desc \"Add a second step at sign-in using an au\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Active sessions\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p.hint \"Devices currently signed in to your acco\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Chrome on Windows This device\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.pill \"This device\"",
+            "ratio": 5.139541018218623,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Gothenburg, Sweden · Active now · IP 81.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Lumio for iPhone\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Gothenburg, Sweden · Last active 38 minu\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Safari on iPad\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Stockholm, Sweden · Last active 2 days a\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Firefox on macOS\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Copenhagen, Denmark · Last active 9 days\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Lumio for Android\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Berlin, Germany · Last active 27 days ag\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#signout-all \"Sign out all other sessions (4)\"",
+            "ratio": 5.49281088010676,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2#del-h \"Delete account\"",
+            "ratio": 5.49281088010676,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Permanently remove your Lumio account an\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Download your data\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p \"Get a copy of your profile and settings \"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#export \"Download data\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Delete account\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p \"Your photos, albums, comments and follow\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#delete-open \"Delete account…\"",
+            "ratio": 5.49281088010676,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          18,
+          26,
+          32
+        ],
+        "families": [
+          "monospace",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#f-name \"Maya Lindqvist\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "f-name display name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 377,
+            "y": 489.5,
+            "w": 371,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 377,
+            "y": 462.5,
+            "w": 371,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#f-user \"maya.lindqvist\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "f-user username",
+          "autocomplete": "username",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 873.15625,
+            "y": 489.5,
+            "w": 261.84375,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 764,
+            "y": 462.5,
+            "w": 371,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#f-email \"maya.lindqvist@example.com\"",
+          "tag": "input",
+          "type": "email",
+          "hints": "f-email email",
+          "autocomplete": "email",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 377,
+            "y": 620,
+            "w": 758,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 377,
+            "y": 593,
+            "w": 758,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "textarea#f-bio \"Film & street photographer based in Goth\"",
+          "tag": "textarea",
+          "type": "textarea",
+          "hints": "f-bio bio",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 377,
+            "y": 761.25,
+            "w": 758,
+            "h": 87.5
+          },
+          "labelBox": {
+            "x": 377,
+            "y": 734.25,
+            "w": 20.484375,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#pw-cur",
+          "tag": "input",
+          "type": "password",
+          "hints": "pw-cur current password",
+          "autocomplete": "current-password",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 377,
+            "y": 1730.75,
+            "w": 758,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 377,
+            "y": 1703.75,
+            "w": 758,
+            "h": 21
+          },
+          "group": 4
+        },
+        {
+          "desc": "input#pw-new",
+          "tag": "input",
+          "type": "password",
+          "hints": "pw-new new password",
+          "autocomplete": "new-password",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 377,
+            "y": 1816.25,
+            "w": 371,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 377,
+            "y": 1789.25,
+            "w": 371,
+            "h": 21
+          },
+          "group": 4
+        },
+        {
+          "desc": "input#pw-conf",
+          "tag": "input",
+          "type": "password",
+          "hints": "pw-conf confirm new password",
+          "autocomplete": "new-password",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 764,
+            "y": 1816.25,
+            "w": 371,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 764,
+            "y": 1789.25,
+            "w": 371,
+            "h": 21
+          },
+          "group": 4
+        },
+        {
+          "desc": "input#pw-signout \"on\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "pw-signout sign out of all other sessions after changing",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 381,
+            "y": 1918.25,
+            "w": 13,
+            "h": 13
+          },
+          "labelBox": {
+            "x": 377,
+            "y": 1914.25,
+            "w": 758,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#pw-save \"Update password\"",
+          "x": 377,
+          "y": 1951.25,
+          "w": 152.21875,
+          "h": 42.5
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav.side \"Profile Notifications Security Delete ac\"",
+          "choices": 4
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 3880
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a \"Profile\"",
+          "x": 20,
+          "y": 69,
+          "w": 95.875,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "a \"Notifications\"",
+          "x": 119.875,
+          "y": 69,
+          "w": 139.296875,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"Security\"",
+          "x": 263.171875,
+          "y": 69,
+          "w": 106.46875,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a.danger-link \"Delete account\"",
+          "x": 252.640625,
+          "y": 69,
+          "w": 153.859375,
+          "h": 40.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button#avatar-pick \"Upload photo\"",
+          "x": 141,
+          "y": 465.75,
+          "w": 114.015625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "input#f-name \"Maya Lindqvist\"",
+          "x": 37,
+          "y": 588,
+          "w": 316,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "input#f-user \"maya.lindqvist\"",
+          "x": 146.15625,
+          "y": 673.5,
+          "w": 206.84375,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#f-email \"maya.lindqvist@example.com\"",
+          "x": 37,
+          "y": 804,
+          "w": 316,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "textarea#f-bio \"Film & street photographer based in Goth\"",
+          "x": 37,
+          "y": 964.75,
+          "w": 316,
+          "h": 87.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.switch \"New followers by email\"",
+          "x": 250,
+          "y": 1356.25,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "button.switch \"New followers by push\"",
+          "x": 304,
+          "y": 1356.25,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "button.switch \"Comments by email\"",
+          "x": 250,
+          "y": 1442.75,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "button.switch \"Comments by push\"",
+          "x": 304,
+          "y": 1442.75,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "button.switch \"Likes by email\"",
+          "x": 250,
+          "y": 1519.5,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button.switch \"Likes by push\"",
+          "x": 304,
+          "y": 1519.5,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "button.switch \"Weekly digest by email\"",
+          "x": 250,
+          "y": 1596.25,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "button.switch \"Weekly digest by push\"",
+          "x": 304,
+          "y": 1596.25,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button.switch \"Product news by email\"",
+          "x": 250,
+          "y": 1682.75,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button.switch \"Product news by push\"",
+          "x": 304,
+          "y": 1682.75,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button.btn \"Turn off all email\"",
+          "x": 37,
+          "y": 1755.25,
+          "w": 132.5625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "button.btn \"Turn off all push\"",
+          "x": 179.5625,
+          "y": 1755.25,
+          "w": 128.890625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "input#pw-cur",
+          "x": 37,
+          "y": 2013.25,
+          "w": 316,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.btn \"Show\"",
+          "x": 302.75,
+          "y": 2022.75,
+          "w": 44.25,
+          "h": 23.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "input#pw-new",
+          "x": 37,
+          "y": 2098.75,
+          "w": 316,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.btn \"Show\"",
+          "x": 302.75,
+          "y": 2108.25,
+          "w": 44.25,
+          "h": 23.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "input#pw-conf",
+          "x": 37,
+          "y": 2223.75,
+          "w": 316,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.btn \"Show\"",
+          "x": 302.75,
+          "y": 2233.25,
+          "w": 44.25,
+          "h": 23.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "input#pw-signout \"on\"",
+          "x": 37,
+          "y": 2282.25,
+          "w": 316,
+          "h": 21,
+          "inline": false,
+          "hitAtLeast": {
+            "24": false,
+            "44": false
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button#pw-save \"Update password\"",
+          "x": 37,
+          "y": 2319.25,
+          "w": 152.21875,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button#tfa-switch \"Two-factor authentication\"",
+          "x": 309,
+          "y": 2402.75,
+          "w": 44,
+          "h": 26,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 273.671875,
+          "y": 2727,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 273.671875,
+          "y": 2867.75,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 31
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 273.671875,
+          "y": 3008.5,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 32
+        },
+        {
+          "desc": "button.btn \"Sign out\"",
+          "x": 273.671875,
+          "y": 3160.5,
+          "w": 79.328125,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 33
+        },
+        {
+          "desc": "button#signout-all \"Sign out all other sessions (4)\"",
+          "x": 37,
+          "y": 3261.5,
+          "w": 212.65625,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 34
+        },
+        {
+          "desc": "button#export \"Download data\"",
+          "x": 37,
+          "y": 3542,
+          "w": 122.71875,
+          "h": 35,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 35
+        },
+        {
+          "desc": "button#delete-open \"Delete account…\"",
+          "x": 37,
+          "y": 3696.5,
+          "w": 148.0625,
+          "h": 42.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": false
+          },
+          "related": [],
+          "index": 36
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "span \"Lumio\"",
+            "ratio": 16.914757504972492,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span.avatar \"ML\"",
+            "ratio": 7.295142834595702,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "a \"Notifications\"",
+            "ratio": 15.618515682148832,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Security\"",
+            "ratio": 15.618515682148832,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a.danger-link \"Delete account\"",
+            "ratio": 5.0381343441511355,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h1 \"Account settings\"",
+            "ratio": 15.618515682148832,
+            "sizePx": 26,
+            "bold": true
+          },
+          {
+            "desc": "p.lead \"Manage how you appear on Lumio, what we \"",
+            "ratio": 5.093456304673619,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "strong \"Demo mode:\"",
+            "ratio": 6.937518216068293,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "div.demo-note \"Demo mode: all data is fake and lives in\"",
+            "ratio": 6.937518216068293,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "code \"sunset-harbor-42\"",
+            "ratio": 7.349957628410832,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#profile-h \"Profile\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"This is how others see you on Lumio.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.avatar \"ML\"",
+            "ratio": 7.295142834595702,
+            "sizePx": 32,
+            "bold": true
+          },
+          {
+            "desc": "button#avatar-pick \"Upload photo\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span.hint \"JPG, PNG, WebP or GIF, up to 5 MB.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Display name\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "label \"Username\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span \"lumio.app/@\"",
+            "ratio": 4.922697921289023,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#f-user-hint \"3–30 characters: lowercase letters, numb\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Email\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#f-email-hint \"Used for sign-in and notifications. Neve\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.pill \"✓ Verified\"",
+            "ratio": 4.688522928423217,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "label \"Bio\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "span#bio-count \"80 characters left\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2#notif-h \"Notifications\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Choose what you hear about and where. Ch\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "th \"Activity\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Email\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "th \"Push\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"New followers\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"When someone starts following you\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Comments\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"Comments and replies on your photos\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Likes\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"When people like your photos\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Weekly digest\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"A Sunday summary of activity and photos \"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.t \"Product news\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.d \"New features, tips and occasional announ\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Turn off all email\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Turn off all push\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2#sec-h \"Security\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Keep your account safe.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h3.h3 \"Change password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p#pw-last \"Last changed 5 months ago.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Current password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Show\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"New password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Show\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span#pw-strength \"At least 8 characters. Longer is stronge\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Confirm new password\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Show\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label.check \"Sign out of all other sessions after cha\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#pw-save \"Update password\"",
+            "ratio": 6.044635792035811,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3#tfa-label \"Two-factor authentication Off\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.pill \"Off\"",
+            "ratio": 4.746351079128371,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "p#tfa-desc \"Add a second step at sign-in using an au\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Active sessions\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p.hint \"Devices currently signed in to your acco\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Chrome on Windows This device\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.pill \"This device\"",
+            "ratio": 5.139541018218623,
+            "sizePx": 12,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Gothenburg, Sweden · Active now · IP 81.\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Lumio for iPhone\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Gothenburg, Sweden · Last active 38 minu\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Safari on iPad\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Stockholm, Sweden · Last active 2 days a\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Firefox on macOS\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Copenhagen, Denmark · Last active 9 days\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "div.name \"Lumio for Android\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "div.info \"Berlin, Germany · Last active 27 days ag\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button.btn \"Sign out\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#signout-all \"Sign out all other sessions (4)\"",
+            "ratio": 5.49281088010676,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h2#del-h \"Delete account\"",
+            "ratio": 5.49281088010676,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Permanently remove your Lumio account an\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Download your data\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p \"Get a copy of your profile and settings \"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#export \"Download data\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Delete account\"",
+            "ratio": 17.028039946894204,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "p \"Your photos, albums, comments and follow\"",
+            "ratio": 5.553125481883807,
+            "sizePx": 14,
+            "bold": false
+          },
+          {
+            "desc": "button#delete-open \"Delete account…\"",
+            "ratio": 5.49281088010676,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 0
+      },
+      "typography": {
+        "sizes": [
+          12,
+          13,
+          14,
+          15,
+          18,
+          26,
+          32
+        ],
+        "families": [
+          "monospace",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#f-name \"Maya Lindqvist\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "f-name display name",
+          "autocomplete": "name",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 588,
+            "w": 316,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 561,
+            "w": 316,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#f-user \"maya.lindqvist\"",
+          "tag": "input",
+          "type": "text",
+          "hints": "f-user username",
+          "autocomplete": "username",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 146.15625,
+            "y": 673.5,
+            "w": 206.84375,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 646.5,
+            "w": 316,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#f-email \"maya.lindqvist@example.com\"",
+          "tag": "input",
+          "type": "email",
+          "hints": "f-email email",
+          "autocomplete": "email",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 804,
+            "w": 316,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 777,
+            "w": 316,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "textarea#f-bio \"Film & street photographer based in Goth\"",
+          "tag": "textarea",
+          "type": "textarea",
+          "hints": "f-bio bio",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 964.75,
+            "w": 316,
+            "h": 87.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 937.75,
+            "w": 20.484375,
+            "h": 21
+          },
+          "group": 1
+        },
+        {
+          "desc": "input#pw-cur",
+          "tag": "input",
+          "type": "password",
+          "hints": "pw-cur current password",
+          "autocomplete": "current-password",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 2013.25,
+            "w": 316,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 1986.25,
+            "w": 316,
+            "h": 21
+          },
+          "group": 4
+        },
+        {
+          "desc": "input#pw-new",
+          "tag": "input",
+          "type": "password",
+          "hints": "pw-new new password",
+          "autocomplete": "new-password",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 2098.75,
+            "w": 316,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 2071.75,
+            "w": 316,
+            "h": 21
+          },
+          "group": 4
+        },
+        {
+          "desc": "input#pw-conf",
+          "tag": "input",
+          "type": "password",
+          "hints": "pw-conf confirm new password",
+          "autocomplete": "new-password",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 37,
+            "y": 2223.75,
+            "w": 316,
+            "h": 42.5
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 2196.75,
+            "w": 316,
+            "h": 21
+          },
+          "group": 4
+        },
+        {
+          "desc": "input#pw-signout \"on\"",
+          "tag": "input",
+          "type": "checkbox",
+          "hints": "pw-signout sign out of all other sessions after changing",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 41,
+            "y": 2286.25,
+            "w": 13,
+            "h": 13
+          },
+          "labelBox": {
+            "x": 37,
+            "y": 2282.25,
+            "w": 316,
+            "h": 21
+          },
+          "group": 4
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#pw-save \"Update password\"",
+          "x": 37,
+          "y": 2319.25,
+          "w": 152.21875,
+          "h": 42.5
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav.side \"Profile Notifications Security Delete ac\"",
+          "choices": 3
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": [
+      "a \"Security\"",
+      "a.danger-link \"Delete account\"",
+      "svg",
+      "path"
+    ]
+  },
+  "focus": [
+    {
+      "desc": "a \"Profile\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Notifications\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Security\"",
+      "changed": true
+    },
+    {
+      "desc": "a.danger-link \"Delete account\"",
+      "changed": true
+    },
+    {
+      "desc": "button#avatar-pick \"Upload photo\"",
+      "changed": true
+    },
+    {
+      "desc": "input#f-name \"Maya Lindqvist\"",
+      "changed": true
+    },
+    {
+      "desc": "input#f-user \"maya.lindqvist\"",
+      "changed": true
+    },
+    {
+      "desc": "input#f-email \"maya.lindqvist@example.com\"",
+      "changed": true
+    },
+    {
+      "desc": "textarea#f-bio \"Film & street photographer based in Goth\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"New followers by email\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"New followers by push\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Comments by email\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Comments by push\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Likes by email\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Likes by push\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Weekly digest by email\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Weekly digest by push\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Product news by email\"",
+      "changed": true
+    },
+    {
+      "desc": "button.switch \"Product news by push\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Turn off all email\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Turn off all push\"",
+      "changed": true
+    },
+    {
+      "desc": "input#pw-cur",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Show\"",
+      "changed": true
+    },
+    {
+      "desc": "input#pw-new",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Show\"",
+      "changed": true
+    },
+    {
+      "desc": "input#pw-conf",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Show\"",
+      "changed": true
+    },
+    {
+      "desc": "input#pw-signout \"on\"",
+      "changed": true
+    },
+    {
+      "desc": "button#pw-save \"Update password\"",
+      "changed": true
+    },
+    {
+      "desc": "button#tfa-switch \"Two-factor authentication\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Sign out\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Sign out\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Sign out\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Sign out\"",
+      "changed": true
+    },
+    {
+      "desc": "button#signout-all \"Sign out all other sessions (4)\"",
+      "changed": true
+    },
+    {
+      "desc": "button#export \"Download data\"",
+      "changed": true
+    },
+    {
+      "desc": "button#delete-open \"Delete account…\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#avatar-pick \"Upload photo\"",
+      "reacted": false,
+      "ms": null,
+      "kind": null
+    },
+    {
+      "desc": "button.switch \"Likes by email\"",
+      "reacted": true,
+      "ms": 0.2999999523162842,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.switch \"Weekly digest by push\"",
+      "reacted": true,
+      "ms": 0.30000007152557373,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.switch \"Product news by email\"",
+      "reacted": true,
+      "ms": 0.3999999761581421,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.switch \"Product news by push\"",
+      "reacted": true,
+      "ms": 0.20000004768371582,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.btn \"Turn off all email\"",
+      "reacted": true,
+      "ms": 0.5,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.btn \"Turn off all push\"",
+      "reacted": true,
+      "ms": 0.3999999761581421,
+      "kind": "dom"
+    },
+    {
+      "desc": "button.btn \"Show\"",
+      "reacted": true,
+      "ms": 0,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#pw-save \"Update password\"",
+      "reacted": true,
+      "ms": 0.8999999761581421,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#tfa-switch \"Two-factor authentication\"",
+      "reacted": true,
+      "ms": 6,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Sign out\"",
+      "reacted": true,
+      "ms": 0.20000004768371582,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#signout-all \"Sign out all other sessions (4)\"",
+      "reacted": true,
+      "ms": 3.200000047683716,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [
+    {
+      "desc": "button#delete-open \"Delete account…\"",
+      "guarded": true
+    }
+  ],
+  "reducedMotion": []
+}

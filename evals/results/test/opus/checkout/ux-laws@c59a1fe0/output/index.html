@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · Fernwick</title>
+<style>
+:root{
+  --bg:#f6f1e7; --paper:#fffdf8; --ink:#2a2a22; --muted:#5d5a4c; --line:#ddd4c2;
+  --leaf:#2f5d3a; --leaf-dark:#234a2c; --leaf-soft:#e4eddc; --clay:#a4532f; --clay-soft:#f6e3d8;
+  --err:#a3261b; --err-soft:#fbe9e6; --focus:#c9862b;
+  --r:10px; --s1:4px; --s2:8px; --s3:16px; --s4:24px; --s5:32px; --s6:48px;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype",serif;
+  --sans:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans)}
+a{color:var(--leaf);text-decoration:underline;text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 var(--s3)}
+header.site{background:var(--paper);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:var(--s3)}
+.logo{display:flex;align-items:center;gap:var(--s2);font:700 24px/1 var(--serif);color:var(--leaf);text-decoration:none;min-height:44px}
+.secure{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:6px}
+h1{font:700 32px/1.2 var(--serif);margin:var(--s5) 0 var(--s2)}
+h2{font:700 24px/1.25 var(--serif);margin:0 0 var(--s3)}
+h3,.h3{font:600 18px/1.3 var(--sans);margin:0}
+.lead{color:var(--muted);margin:0 0 var(--s4)}
+/* steps */
+ol.steps{list-style:none;display:flex;gap:var(--s2);padding:0;margin:var(--s4) 0 0;counter-reset:st}
+ol.steps li{flex:1;display:flex;align-items:center;gap:var(--s2);font-size:14px;color:var(--muted);padding:var(--s2) 0;border-top:4px solid var(--line);min-width:0}
+ol.steps li .n{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:600;background:var(--paper)}
+ol.steps li.done{border-color:var(--leaf);color:var(--leaf)}
+ol.steps li.done .n{background:var(--leaf);border-color:var(--leaf);color:#fff}
+ol.steps li.current{border-color:var(--clay);color:var(--ink);font-weight:600}
+ol.steps li.current .n{border-color:var(--clay);color:var(--clay)}
+/* layout */
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:var(--s5);align-items:start;margin-bottom:var(--s6)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+aside .panel{position:sticky;top:var(--s3)}
+/* cart */
+ul.items{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line);align-items:start}
+.item:first-child{padding-top:0}
+.thumb{width:72px;height:72px;border-radius:var(--r);background:var(--leaf-soft);display:grid;place-items:center}
+.item .meta{font-size:14px;color:var(--muted);margin:2px 0 var(--s2)}
+.item .price{text-align:right;font-weight:600;white-space:nowrap}
+.item .unit{font-size:14px;color:var(--muted);font-weight:400}
+.qtyrow{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap}
+.qlbl{font-size:14px;font-weight:600;margin-right:calc(var(--s2) - var(--s3))}
+.stepper{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.stepper button{width:44px;height:44px;border:0;background:none;font-size:20px;color:var(--leaf);cursor:pointer;border-radius:var(--r)}
+.stepper button:hover{background:var(--leaf-soft)}
+.stepper button:disabled{color:#8b8878;cursor:not-allowed;background:none}
+.stepper input{width:48px;height:44px;border:0;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font:600 16px var(--sans);color:var(--ink);background:#fff;-moz-appearance:textfield;border-radius:0}
+.stepper input::-webkit-inner-spin-button{-webkit-appearance:none}
+.hint{font-size:14px;color:var(--muted)}
+.note{font-size:14px;color:var(--clay);margin-top:var(--s1)}
+.note:empty{display:none}
+.btn-text{background:none;border:0;color:var(--muted);text-decoration:underline;text-underline-offset:2px;font:inherit;font-size:14px;cursor:pointer;min-height:44px;padding:0 var(--s2)}
+.btn-text:hover{color:var(--err)}
+.undo{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);background:var(--clay-soft);border-radius:var(--r);padding:var(--s2) var(--s3);margin-top:var(--s3);font-size:14px}
+.undo .btn-text{color:var(--clay);font-weight:600}
+.empty{text-align:center;padding:var(--s5) var(--s3)}
+.empty p{color:var(--muted)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s2);min-height:48px;padding:0 var(--s4);border-radius:var(--r);font:600 16px var(--sans);cursor:pointer;border:2px solid var(--leaf);text-decoration:none;transition:background .15s,transform .05s}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--leaf);color:#fff}
+.btn-primary:hover{background:var(--leaf-dark);border-color:var(--leaf-dark)}
+.btn-primary[aria-busy="true"]{opacity:.85;cursor:progress}
+.btn-ghost{background:transparent;color:var(--leaf)}
+.btn-ghost:hover{background:var(--leaf-soft)}
+.actions{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);margin-top:var(--s5);flex-wrap:wrap-reverse}
+.actions .btn-primary{margin-left:auto}
+/* summary */
+.sum-items{list-style:none;margin:0 0 var(--s3);padding:0;font-size:14px}
+.sum-items li{display:flex;justify-content:space-between;gap:var(--s2);padding:var(--s1) 0}
+.sum-items li span:first-child{min-width:0;overflow-wrap:anywhere}
+dl.totals{margin:0;display:grid;grid-template-columns:1fr auto;gap:var(--s2) 0}
+dl.totals dd{padding-left:var(--s3)}
+dl.totals dt{color:var(--muted)} dl.totals dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+dl.totals .total{font:700 20px/1.3 var(--serif);color:var(--ink);border-top:1px solid var(--line);padding-top:var(--s3);margin-top:var(--s2)}
+.free{font-size:14px;color:var(--leaf);margin:var(--s3) 0 0;background:var(--leaf-soft);border-radius:var(--r);padding:var(--s2) var(--s3)}
+.summary-ship{font-size:14px;color:var(--muted);border-top:1px solid var(--line);margin-top:var(--s3);padding-top:var(--s3)}
+.summary-ship strong{color:var(--ink)}
+.summary-ship .btn-text{padding:0;min-height:44px}
+/* forms */
+fieldset{border:0;padding:0;margin:0 0 var(--s5)}
+legend{font:700 20px/1.3 var(--serif);padding:0;margin-bottom:var(--s3)}
+.field{margin-bottom:var(--s4)}
+.field label,.lbl{display:block;font-weight:600;font-size:15px;margin-bottom:var(--s1)}
+.field .hint{display:block;margin:-4px 0 2px;line-height:1.35}
+input.in,select.in{width:100%;height:48px;padding:0 var(--s3);border:1px solid #9c9580;border-radius:var(--r);background:#fff;font:16px var(--sans);color:var(--ink)}
+input.in:hover,select.in:hover{border-color:var(--leaf)}
+input.in[aria-invalid="true"],select.in[aria-invalid="true"]{border:2px solid var(--err);background:var(--err-soft)}
+.err{display:none;color:var(--err);font-size:14px;margin-top:var(--s1);font-weight:600}
+.err:not(:empty){display:flex;gap:6px}
+.err:not(:empty)::before{content:"!";flex:none;width:18px;height:18px;border-radius:50%;background:var(--err);color:#fff;font-size:12px;display:grid;place-items:center;margin-top:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--s5)}
+.options{display:grid;gap:var(--s3)}
+.opt{display:grid;grid-template-columns:24px 1fr auto;gap:var(--s3);align-items:start;border:1px solid var(--line);border-radius:var(--r);padding:var(--s3);cursor:pointer;background:#fff}
+.opt:hover{border-color:var(--leaf)}
+.opt:has(input:checked){border:2px solid var(--leaf);background:var(--leaf-soft);padding:15px}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--leaf)}
+.opt .t{font-weight:600}
+.opt .d{font-size:14px;color:var(--muted)}
+.opt .p{font-weight:600;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--leaf);border:1px solid var(--leaf);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:2px}
+.check{display:flex;gap:var(--s2);align-items:center;min-height:44px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--leaf)}
+.alert{border:2px solid var(--err);background:var(--err-soft);border-radius:var(--r);padding:var(--s3);margin-bottom:var(--s4)}
+.alert h3{color:var(--err);margin-bottom:var(--s1)}
+.alert p{margin:0}
+.testcards{font-size:14px;color:var(--muted);margin-top:var(--s2)}
+code{font-family:Consolas,"Courier New",monospace;font-size:14px;background:var(--bg);padding:1px 4px;border-radius:4px}
+.spin{width:18px;height:18px;border:3px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+/* done */
+.done-hero{text-align:center;padding:var(--s4) 0 var(--s2)}
+.done-hero svg{margin:0 auto}
+.orderno{display:inline-block;font:700 24px/1.2 Consolas,"Courier New",monospace;letter-spacing:1px;background:var(--leaf-soft);color:var(--leaf-dark);border-radius:var(--r);padding:var(--s2) var(--s3);margin:var(--s2) 0}
+.done-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin-top:var(--s4)}
+.done-grid .h3{margin-bottom:var(--s2)}
+.done-grid p{margin:0;overflow-wrap:anywhere}
+.last-order{font-size:14px;color:var(--muted);margin:var(--s2) 0 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{color:var(--muted);font-size:14px;text-align:center;padding:var(--s4) 0 var(--s5)}
+@media (max-width:820px){
+  .grid{grid-template-columns:1fr;gap:var(--s4)}
+  .grid.cart-grid aside{order:-1}
+  aside .panel{position:static}
+  ol.steps li .lab{display:none}
+  ol.steps li.current .lab{display:inline}
+}
+@media (max-width:520px){
+  h1{font-size:28px;margin-top:var(--s4)}
+  .panel{padding:var(--s3)}
+  .item{grid-template-columns:56px minmax(0,1fr)}
+  .thumb{width:56px;height:56px}
+  .item .price{grid-column:2;text-align:left}
+  .qtyrow{row-gap:0}
+  .row2,.done-grid{grid-template-columns:1fr}
+  .actions .btn{width:100%}
+  .secure span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:2s!important}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#" id="home" aria-label="Fernwick, back to cart">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29V13" stroke="#2f5d3a" stroke-width="2.5" stroke-linecap="round"/><path d="M16 15C16 8 21 4 28 4c0 7-5 11-12 11z" fill="#2f5d3a"/><path d="M16 20c0-5-4-8-10-8 0 5 4 8 10 8z" fill="#7a9a5c"/></svg>
+      Fernwick
+    </a>
+    <div class="secure"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="8" rx="2" fill="#5d5a4c"/><path d="M5 7V5a3 3 0 016 0v2" stroke="#5d5a4c" stroke-width="1.6" fill="none"/></svg>Secure checkout<span>&nbsp;· demo, no real payments</span></div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <nav aria-label="Checkout progress"><ol class="steps" id="steps"></ol></nav>
+  <div id="view"></div>
+</main>
+<footer>Fernwick Plant Co. · Free standard shipping on orders over $75 · 30-day happy-plant guarantee</footer>
+<div class="sr" aria-live="polite" id="live"></div>
+
+<script>
+(function(){
+"use strict";
+var TAX = 0.08, FREE_OVER = 75, MAX_QTY = 10;
+var SHIPPING = {
+  standard:{name:"Standard", price:5.95, days:"3–5 business days", min:3, max:5},
+  express:{name:"Express", price:14.95, days:"1–2 business days", min:1, max:2}
+};
+var COUNTRIES = ["United States","Canada","United Kingdom","Ireland","Germany","Netherlands","France","Australia"];
+
+/* thumbnails: one simple drawing per product */
+var ART = {
+  monstera:'<svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 36h20l-3 9H17z" fill="#a4532f"/><path d="M24 36V22" stroke="#234a2c" stroke-width="2"/><path d="M24 24c-10 0-15-7-13-16 7-2 13 2 13 10z" fill="#2f5d3a"/><path d="M24 22c8 0 13-6 11-14-6-1-11 3-11 9z" fill="#4c7a45"/><path d="M15 12l4 4M13 17l5 2" stroke="#e4eddc" stroke-width="1.6"/></svg>',
+  pothos:'<svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 14h24l-3 12H15z" fill="#c9862b"/><path d="M8 10h32" stroke="#7a5a3a" stroke-width="2"/><path d="M16 22c-4 6-4 12 0 18M32 22c4 5 3 12-1 17" stroke="#4c7a45" stroke-width="2" fill="none"/><ellipse cx="14" cy="32" rx="4" ry="3" fill="#7a9a5c"/><ellipse cx="34" cy="31" rx="4" ry="3" fill="#2f5d3a"/><ellipse cx="17" cy="40" rx="3.5" ry="2.5" fill="#2f5d3a"/><ellipse cx="31" cy="39" rx="3.5" ry="2.5" fill="#7a9a5c"/><ellipse cx="24" cy="12" rx="6" ry="4" fill="#4c7a45"/></svg>',
+  snake:'<svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M13 34h22l-2 11H15z" fill="#d8cdb6"/><path d="M20 34c-2-10-1-20 2-28 2 9 2 19 1 28z" fill="#2f5d3a"/><path d="M25 34c0-8 2-16 6-22 0 8-1 16-3 22z" fill="#4c7a45"/><path d="M17 34c-3-6-4-12-3-17 3 5 5 11 5 17z" fill="#7a9a5c"/></svg>',
+  pot:'<svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 16h30l-4 26H13z" fill="#a4532f"/><path d="M7 12h34v6H7z" fill="#bf6a42"/><path d="M14 26h20M15 32h18" stroke="#f6e3d8" stroke-width="1.5"/></svg>'
+};
+var SAMPLE = [
+  {id:"mon-m", name:"Monstera Deliciosa", size:"Medium · 14 cm nursery pot, ~60 cm tall", price:42.00, qty:1, art:"monstera", stock:6},
+  {id:"pot-h", name:"Golden Pothos, hanging", size:"Small · 12 cm basket", price:18.50, qty:2, art:"pothos", stock:10},
+  {id:"snk-s", name:"Snake Plant ‘Laurentii’", size:"Small · 10 cm nursery pot", price:24.00, qty:1, art:"snake", stock:3},
+  {id:"tc-18", name:"Terracotta Pot with Saucer", size:"18 cm diameter · unglazed", price:16.00, qty:1, art:"pot", stock:10}
+];
+function clone(a){return a.map(function(x){var o={};for(var k in x)o[k]=x[k];return o;});}
+
+var state = {
+  step:0, cart:clone(SAMPLE), removed:null, notes:{},
+  ship:{name:"",email:"",street:"",apt:"",city:"",zip:"",country:"United States",method:"standard"},
+  pay:{number:"",exp:"",cvc:"",holder:"",sameName:true},
+  order:null, lastOrder:null, payError:null, attempts:0
+};
+
+var $v = document.getElementById("view");
+function money(n){return "$"+n.toFixed(2);}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function announce(t){var l=document.getElementById("live");l.textContent="";setTimeout(function(){l.textContent=t;},30);}
+
+function totals(cart, method){
+  var sub=0,count=0; cart.forEach(function(i){sub+=i.price*i.qty;count+=i.qty;});
+  var ship = count===0?0:SHIPPING[method].price;
+  var freeStd = method==="standard" && sub>=FREE_OVER;
+  if(freeStd) ship=0;
+  var tax = Math.round(sub*TAX*100)/100;
+  return {sub:sub,ship:ship,tax:tax,total:sub+ship+tax,count:count,freeStd:freeStd};
+}
+function shipLabel(method, sub){
+  if(method==="standard" && sub>=FREE_OVER) return "Free";
+  return money(SHIPPING[method].price);
+}
+
+/* steps bar */
+var STEPS=["Cart","Shipping","Payment","Done"];
+function renderSteps(){
+  document.getElementById("steps").innerHTML = STEPS.map(function(s,i){
+    var cls = i<state.step||state.step===3?"done":(i===state.step?"current":"");
+    var mark = cls==="done"?"✓":(i+1);
+    return '<li class="'+cls+'"'+(i===state.step?' aria-current="step"':'')+'><span class="n" aria-hidden="true">'+mark+'</span><span class="lab">'+s+'</span><span class="sr">'+(cls==="done"?" (completed)":i===state.step?" (current step)":"")+'</span></li>';
+  }).join("");
+}
+
+function summaryHTML(editable){
+  var t = totals(state.cart, state.ship.method);
+  var items = state.cart.map(function(i){return '<li><span>'+esc(i.name)+' × '+i.qty+'</span><span>'+money(i.price*i.qty)+'</span></li>';}).join("");
+  var left = FREE_OVER - t.sub;
+  var freeMsg = t.count===0?"": (state.ship.method==="standard" ? (left>0?'Add '+money(left)+' more for free standard shipping.':'You’ve unlocked free standard shipping.') : '');
+  var shipInfo = "";
+  if(state.step===2){
+    var s=state.ship;
+    shipInfo = '<div class="summary-ship"><strong>Shipping to</strong><br>'+esc(s.name)+'<br>'+esc(s.street)+(s.apt?', '+esc(s.apt):'')+'<br>'+esc(s.zip)+' '+esc(s.city)+', '+esc(s.country)+'<br>'+SHIPPING[s.method].name+' · '+SHIPPING[s.method].days+'<br><button type="button" class="btn-text" data-go="1">Change shipping details</button></div>';
+  }
+  return '<div class="panel" aria-labelledby="sumh"><h2 id="sumh">Order summary</h2>'+
+    (state.step>0?'<ul class="sum-items">'+items+'</ul>':'')+
+    '<dl class="totals" id="totals">'+
+      '<dt>Subtotal ('+t.count+' item'+(t.count===1?'':'s')+')</dt><dd>'+money(t.sub)+'</dd>'+
+      '<dt>Shipping · '+SHIPPING[state.ship.method].name+'</dt><dd>'+(t.count===0?money(0):shipLabel(state.ship.method,t.sub))+'</dd>'+
+      '<dt>Estimated tax (8%)</dt><dd>'+money(t.tax)+'</dd>'+
+      '<dt class="total">Total</dt><dd class="total">'+money(t.total)+'</dd>'+
+    '</dl>'+(freeMsg?'<p class="free">'+freeMsg+'</p>':'')+shipInfo+'</div>';
+}
+
+/* ---------- CART ---------- */
+function renderCart(){
+  var body;
+  if(state.cart.length===0){
+    body = '<div class="panel empty"><svg width="64" height="64" viewBox="0 0 48 48" aria-hidden="true">'+ART.pot.slice(ART.pot.indexOf('>')+1)+
+      '<h2>Your cart is empty</h2><p>Nothing’s potted yet. Bring back the sample plants to keep exploring the checkout.</p>'+
+      (state.removed?'':'')+
+      '<button type="button" class="btn btn-primary" id="refill">Restore sample cart</button></div>';
+  } else {
+    body = '<div class="panel"><ul class="items">'+state.cart.map(function(i){
+      var lim = Math.min(MAX_QTY,i.stock);
+      var hint = i.stock<=MAX_QTY && i.stock<6 ? "Only "+i.stock+" left" : "Max. "+lim+" per order";
+      return '<li class="item" data-id="'+i.id+'"><div class="thumb">'+ART[i.art]+'</div>'+
+        '<div><h2 class="h3">'+esc(i.name)+'</h2><p class="meta">'+esc(i.size)+'</p>'+
+        '<div class="qtyrow"><label class="qlbl" for="q-'+i.id+'">Qty</label><div class="stepper" role="group" aria-label="Quantity of '+esc(i.name)+'">'+
+          '<button type="button" data-act="dec" aria-label="Decrease quantity of '+esc(i.name)+'"'+(i.qty<=1?' disabled':'')+'>−</button>'+
+          '<input id="q-'+i.id+'" type="number" inputmode="numeric" min="1" max="'+lim+'" value="'+i.qty+'" aria-label="Quantity of '+esc(i.name)+'" aria-describedby="h-'+i.id+' n-'+i.id+'">'+
+          '<button type="button" data-act="inc" aria-label="Increase quantity of '+esc(i.name)+'"'+(i.qty>=lim?' disabled':'')+'>+</button>'+
+        '</div><span class="hint" id="h-'+i.id+'">'+hint+'</span>'+
+        '<button type="button" class="btn-text" data-act="remove">Remove<span class="sr"> '+esc(i.name)+'</span></button></div>'+
+        '<div class="note" id="n-'+i.id+'" role="status">'+(state.notes[i.id]||"")+'</div></div>'+
+        '<div class="price">'+money(i.price*i.qty)+'<br><span class="unit">'+money(i.price)+' each</span></div></li>';
+    }).join("")+'</ul>'+
+    undoHTML()+
+    '<div class="actions"><span class="hint">Prices in USD. Tax is estimated until your address is set.</span><button type="button" class="btn btn-primary" id="toShip">Continue to shipping</button></div></div>';
+  }
+  if(state.cart.length===0 && state.removed) body = undoHTML() + body;
+  $v.innerHTML = '<h1>Review your cart</h1><p class="lead">Check sizes and quantities before your plants get packed.</p>'+
+    '<div class="grid cart-grid"><section>'+body+'</section><aside>'+summaryHTML()+'</aside></div>';
+}
+function undoHTML(){
+  if(!state.removed) return "";
+  return '<div class="undo" role="status"><span>Removed <strong>'+esc(state.removed.item.name)+'</strong> from your cart.</span><button type="button" class="btn-text" id="undo">Undo</button></div>';
+}
+function findItem(id){for(var i=0;i<state.cart.length;i++)if(state.cart[i].id===id)return state.cart[i];}
+function setQty(item, q, typed){
+  var lim=Math.min(MAX_QTY,item.stock);
+  delete state.notes[item.id];
+  if(isNaN(q)||q<1){ q=1; if(typed) state.notes[item.id]="Quantity must be at least 1 — set to 1. Use Remove to take it out."; }
+  if(q>lim){ q=lim; state.notes[item.id]= item.stock<MAX_QTY ? "Only "+item.stock+" in stock — quantity set to "+lim+"." : "Max. "+lim+" per order — quantity set to "+lim+"."; }
+  item.qty=q;
+}
+
+/* ---------- SHIPPING ---------- */
+function field(id, label, opts){
+  opts=opts||{};
+  var v = opts.value!=null?opts.value:"";
+  var hint = opts.hint?'<span class="hint" id="'+id+'-hint">'+opts.hint+'</span>':'';
+  var desc = (opts.hint?id+'-hint ':'')+id+'-err';
+  var attrs = opts.attrs||"";
+  return '<div class="field"><label for="'+id+'">'+label+(opts.optional?' <span class="hint">(optional)</span>':'')+'</label>'+hint+
+    '<input class="in" id="'+id+'" name="'+id+'" value="'+esc(v)+'" aria-describedby="'+desc+'" '+(opts.optional?'':'required ')+attrs+'>'+
+    '<div class="err" id="'+id+'-err"></div></div>';
+}
+function renderShipping(){
+  var s=state.ship, t=totals(state.cart,"standard");
+  $v.innerHTML = '<h1>Where should we send them?</h1><p class="lead">We pack every plant in compostable wrap and ship Monday to Wednesday so nothing sits in a depot over the weekend.</p>'+
+  '<div class="grid"><section class="panel"><form id="shipForm" novalidate>'+
+  '<fieldset><legend>Contact</legend>'+
+    field("name","Full name",{value:s.name,attrs:'type="text" autocomplete="name" autocapitalize="words"'})+
+    field("email","Email",{value:s.email,hint:"For your order confirmation and tracking link.",attrs:'type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false"'})+
+  '</fieldset>'+
+  '<fieldset><legend>Address</legend>'+
+    field("street","Street address",{value:s.street,attrs:'type="text" autocomplete="address-line1"'})+
+    field("apt","Apartment, suite, floor",{value:s.apt,optional:true,attrs:'type="text" autocomplete="address-line2"'})+
+    '<div class="row2">'+field("city","City",{value:s.city,attrs:'type="text" autocomplete="address-level2"'})+
+    field("zip","Postal code",{value:s.zip,attrs:'type="text" autocomplete="postal-code" autocapitalize="characters"'})+'</div>'+
+    '<div class="field"><label for="country">Country</label><select class="in" id="country" name="country" autocomplete="country-name" aria-describedby="country-err">'+
+      COUNTRIES.map(function(c){return '<option'+(c===s.country?' selected':'')+'>'+c+'</option>';}).join("")+
+    '</select><div class="err" id="country-err"></div></div>'+
+  '</fieldset>'+
+  '<fieldset><legend>Delivery</legend><div class="options">'+
+    ["standard","express"].map(function(m){
+      var o=SHIPPING[m];
+      var price = m==="standard" ? (t.sub>=FREE_OVER?'<span class="p">Free</span>':'<span class="p">'+money(o.price)+'</span>') : '<span class="p">'+money(o.price)+'</span>';
+      var d = m==="standard" ? o.days+" · arrives "+eta(o)+(t.sub>=FREE_OVER?" · free over $75":"")
+                             : o.days+" · arrives "+eta(o)+" · best for leafy plants in hot weather";
+      return '<label class="opt"><input type="radio" name="method" value="'+m+'"'+(s.method===m?' checked':'')+'><span><span class="t">'+o.name+(m==="standard"?'<span class="tag">Most chosen</span>':'')+'</span><br><span class="d">'+d+'</span></span>'+price+'</label>';
+    }).join("")+
+  '</div></fieldset>'+
+  '<div class="actions" style="margin-top:0"><button type="button" class="btn btn-ghost" data-go="0">Back to cart</button><button type="submit" class="btn btn-primary">Continue to payment</button></div>'+
+  '</form></section><aside>'+summaryHTML()+'</aside></div>';
+}
+function addBiz(d,n){var x=new Date(d);while(n>0){x.setDate(x.getDate()+1);var w=x.getDay();if(w!==0&&w!==6)n--;}return x;}
+function fmtDate(d){return d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});}
+function eta(o){var now=new Date();var a=addBiz(now,o.min),b=addBiz(now,o.max);return o.min===o.max?fmtDate(a):fmtDate(a)+" – "+fmtDate(b);}
+
+var V = {
+  name:function(v){return v.trim().length<2?"Enter your full name, as it should appear on the parcel.":"";},
+  email:function(v){v=v.trim();if(!v)return "Enter your email so we can send your confirmation.";return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)?"":"That email looks incomplete — it should look like name@example.com.";},
+  street:function(v){return v.trim().length<3?"Enter the street and house number.":"";},
+  city:function(v){return v.trim().length<2?"Enter your city or town.":"";},
+  zip:function(v){v=v.trim();if(!v)return "Enter your postal code.";return /^[A-Za-z0-9][A-Za-z0-9 \-]{1,9}$/.test(v)?"":"Postal codes use letters, digits, spaces or dashes only (e.g. 97214 or SW1A 1AA).";},
+  number:function(v){var d=v.replace(/[\s\-]/g,"");if(!d)return "Enter the card number from the front of your card.";if(!/^\d+$/.test(d))return "Card numbers contain digits only. Spaces and dashes are fine.";if(d.length<13||d.length>19)return "That number has "+d.length+" digits — most cards have 16. Check it against your card.";if(!luhn(d))return "That number doesn’t look right. Check for a mistyped digit.";return "";},
+  exp:function(v){var m=v.replace(/\s/g,"").match(/^(\d{1,2})\s*[\/\-]?\s*(\d{2}|\d{4})$/);if(!v.trim())return "Enter the expiry date as MM/YY.";if(!m)return "Use the format MM/YY, e.g. 08/28.";var mo=+m[1],yr=+m[2];if(yr<100)yr+=2000;if(mo<1||mo>12)return "The month must be between 01 and 12.";var now=new Date();if(yr<now.getFullYear()||(yr===now.getFullYear()&&mo<now.getMonth()+1))return "This card has expired. Use a card with a later expiry date.";return "";},
+  cvc:function(v){var d=v.trim();if(!d)return "Enter the 3-digit security code from the back of your card.";return /^\d{3,4}$/.test(d)?"":"The security code is 3 digits (4 on Amex).";},
+  holder:function(v){return v.trim().length<2?"Enter the name exactly as printed on the card.":"";}
+};
+function luhn(d){var s=0,alt=false;for(var i=d.length-1;i>=0;i--){var n=+d[i];if(alt){n*=2;if(n>9)n-=9;}s+=n;alt=!alt;}return s%10===0;}
+function showErr(id,msg){
+  var el=document.getElementById(id), e=document.getElementById(id+"-err");
+  if(!el||!e) return;
+  e.textContent=msg;
+  if(msg) el.setAttribute("aria-invalid","true"); else el.removeAttribute("aria-invalid");
+}
+function validate(ids){
+  var first=null;
+  ids.forEach(function(id){var el=document.getElementById(id);var m=V[id](el.value);showErr(id,m);if(m&&!first)first=el;});
+  return first;
+}
+
+/* ---------- PAYMENT ---------- */
+function renderPayment(){
+  var p=state.pay;
+  if(p.sameName && !p.holder) p.holder=state.ship.name;
+  var t=totals(state.cart,state.ship.method);
+  $v.innerHTML = '<h1>Payment</h1><p class="lead">You’ll be charged <strong>'+money(t.total)+'</strong> when you place the order. This is a demo — no real card is charged.</p>'+
+  '<div class="grid"><section class="panel">'+
+  (state.payError?'<div class="alert" role="alert" tabindex="-1" id="payAlert"><h3>Your bank declined the payment</h3><p>'+state.payError+'</p></div>':'')+
+  '<form id="payForm" novalidate><fieldset><legend>Card details</legend>'+
+    field("number","Card number",{value:p.number,hint:"16 digits on the front of your card. Spaces are fine.",attrs:'type="text" inputmode="numeric" autocomplete="cc-number" maxlength="23" placeholder="4242 4242 4242 4242" spellcheck="false"'})+
+    '<div class="row2">'+field("exp","Expiry date",{value:p.exp,hint:"MM/YY",attrs:'type="text" inputmode="numeric" autocomplete="cc-exp" maxlength="7" placeholder="08/28"'})+
+    field("cvc","Security code (CVC)",{value:p.cvc,hint:"3 digits on the back",attrs:'type="text" inputmode="numeric" autocomplete="cc-csc" maxlength="4" placeholder="123"'})+'</div>'+
+    field("holder","Name on card",{value:p.holder,attrs:'type="text" autocomplete="cc-name" autocapitalize="words"'})+
+    '<p class="testcards">Test cards: <code>4242 4242 4242 4242</code> succeeds, <code>4000 0000 0000 0002</code> is declined. Any future expiry and any 3-digit code.</p>'+
+  '</fieldset>'+
+  '<div class="actions" style="margin-top:0"><button type="button" class="btn btn-ghost" data-go="1">Back to shipping</button><button type="submit" class="btn btn-primary" id="placeBtn">Place order · '+money(t.total)+'</button></div>'+
+  '</form></section><aside>'+summaryHTML()+'</aside></div>';
+}
+function fmtCard(v){var d=v.replace(/\D/g,"").slice(0,19);return d.replace(/(\d{4})(?=\d)/g,"$1 ");}
+function fmtExp(v){var d=v.replace(/\D/g,"").slice(0,4);return d.length>2?d.slice(0,2)+"/"+d.slice(2):d;}
+
+/* ---------- DONE ---------- */
+function renderDone(){
+  var o=state.order, s=o.ship;
+  $v.innerHTML = '<div class="grid" style="margin-top:var(--s5)"><section class="panel">'+
+    '<div class="done-hero"><svg width="72" height="72" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e4eddc"/><path d="M15 25l6 6 12-13" stroke="#2f5d3a" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>'+
+    '<h1 tabindex="-1" id="doneH">Thank you, '+esc(s.name.split(" ")[0])+'! Your plants are on their way.</h1>'+
+    '<p>Order number</p><div class="orderno">'+o.no+'</div>'+
+    '<p class="hint">A confirmation was sent to <strong>'+esc(s.email)+'</strong>. Placed '+o.placed+'.</p></div>'+
+    '<div class="done-grid">'+
+      '<div><h2 class="h3">Delivery</h2><p>'+SHIPPING[s.method].name+' · arrives '+o.eta+'</p></div>'+
+      '<div><h2 class="h3">Shipping to</h2><p>'+esc(s.name)+'<br>'+esc(s.street)+(s.apt?', '+esc(s.apt):'')+'<br>'+esc(s.zip)+' '+esc(s.city)+'<br>'+esc(s.country)+'</p></div>'+
+      '<div><h2 class="h3">Paid with</h2><p>Card ending in '+o.last4+'</p></div>'+
+      '<div><h2 class="h3">Care tip</h2><p>Let new plants settle for a week in bright, indirect light before repotting.</p></div>'+
+    '</div>'+
+    '<div class="actions"><button type="button" class="btn btn-ghost" id="printBtn">Print receipt</button><button type="button" class="btn btn-primary" id="again">Start a new order</button></div>'+
+  '</section><aside><div class="panel"><h2>Order summary</h2><ul class="sum-items">'+
+    o.items.map(function(i){return '<li><span>'+esc(i.name)+' × '+i.qty+'<br><span class="hint">'+esc(i.size)+'</span></span><span>'+money(i.price*i.qty)+'</span></li>';}).join("")+
+    '</ul><dl class="totals"><dt>Subtotal</dt><dd>'+money(o.t.sub)+'</dd><dt>Shipping · '+SHIPPING[s.method].name+'</dt><dd>'+(o.t.ship===0?"Free":money(o.t.ship))+'</dd><dt>Tax (8%)</dt><dd>'+money(o.t.tax)+'</dd><dt class="total">Total paid</dt><dd class="total">'+money(o.t.total)+'</dd></dl></div></aside></div>';
+}
+
+/* ---------- router ---------- */
+function render(focusTop){
+  renderSteps();
+  [renderCart,renderShipping,renderPayment,renderDone][state.step]();
+  if(state.step===0 && state.lastOrder){
+    var p=document.createElement("p");p.className="last-order";
+    p.innerHTML='Your last order <strong>'+state.lastOrder.no+'</strong> ('+money(state.lastOrder.t.total)+') is confirmed. <button type="button" class="btn-text" id="viewLast" style="min-height:24px;padding:0 4px">View confirmation</button>';
+    $v.insertBefore(p,$v.children[2]);
+  }
+  if(focusTop){
+    window.scrollTo(0,0);
+    var h=$v.querySelector("h1"); if(h){h.setAttribute("tabindex","-1");h.focus({preventScroll:true});}
+  }
+}
+function go(step){ saveForms(); state.step=step; render(true); announce("Step "+(step+1)+" of 4: "+STEPS[step]); }
+function saveForms(){
+  var sf=document.getElementById("shipForm");
+  if(sf){["name","email","street","apt","city","zip","country"].forEach(function(k){state.ship[k]=sf.elements[k].value;});var m=sf.querySelector('input[name=method]:checked');if(m)state.ship.method=m.value;}
+  var pf=document.getElementById("payForm");
+  if(pf){["number","exp","cvc","holder"].forEach(function(k){state.pay[k]=pf.elements[k].value;});}
+}
+
+/* ---------- events ---------- */
+document.getElementById("home").addEventListener("click",function(e){e.preventDefault();if(state.step!==0&&state.step!==3)go(0);else if(state.step===3){startOver();}});
+
+$v.addEventListener("click",function(e){
+  var t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.go!=null){go(+t.dataset.go);return;}
+  var li=t.closest(".item");
+  if(li){
+    var it=findItem(li.dataset.id), act=t.dataset.act;
+    if(act==="inc") setQty(it,it.qty+1);
+    if(act==="dec") setQty(it,it.qty-1);
+    if(act==="remove"){
+      var idx=state.cart.indexOf(it); state.cart.splice(idx,1); state.removed={item:it,idx:idx}; delete state.notes[it.id];
+      render(); announce(it.name+" removed. Undo available.");
+      var u=document.getElementById("undo"); if(u)u.focus(); return;
+    }
+    render(); announce("Quantity of "+it.name+": "+it.qty);
+    var again=$v.querySelector('.item[data-id="'+it.id+'"] [data-act="'+act+'"]');
+    if(again&&!again.disabled)again.focus(); else { var inp=$v.querySelector('.item[data-id="'+it.id+'"] input'); if(inp)inp.focus(); }
+    return;
+  }
+  switch(t.id){
+    case "undo": state.cart.splice(Math.min(state.removed.idx,state.cart.length),0,state.removed.item); var nm=state.removed.item.name; state.removed=null; render(); announce(nm+" is back in your cart."); var f=$v.querySelector("#toShip"); if(f)f.focus(); break;
+    case "refill": state.cart=clone(SAMPLE); state.removed=null; render(); announce("Sample cart restored."); break;
+    case "toShip": state.removed=null; go(1); break;
+    case "again": startOver(); break;
+    case "viewLast": state.order=state.lastOrder; state.step=3; render(true); break;
+    case "printBtn": t.textContent="Opening print dialog…"; setTimeout(function(){window.print(); t.textContent="Print receipt";},50); break;
+  }
+});
+function startOver(){
+  state.lastOrder=state.order; state.order=null; state.cart=clone(SAMPLE); state.removed=null; state.payError=null;
+  state.pay={number:"",exp:"",cvc:"",holder:"",sameName:true};
+  state.step=0; render(true); announce("New order started. Your last order "+state.lastOrder.no+" stays confirmed.");
+}
+$v.addEventListener("change",function(e){
+  var t=e.target;
+  if(t.matches(".stepper input")){var it=findItem(t.closest(".item").dataset.id);setQty(it,parseInt(t.value,10),true);render();var inp=$v.querySelector('.item[data-id="'+it.id+'"] input');if(inp)inp.focus();announce("Quantity of "+it.name+": "+it.qty);}
+  if(t.name==="method"){state.ship.method=t.value; var a=$v.querySelector("aside"); a.innerHTML=summaryHTML(); announce(SHIPPING[t.value].name+" delivery selected. Total "+money(totals(state.cart,t.value).total));}
+});
+$v.addEventListener("keydown",function(e){
+  if(e.key==="Enter"&&e.target.matches(".stepper input")){e.preventDefault();e.target.dispatchEvent(new Event("change",{bubbles:true}));}
+});
+$v.addEventListener("focusout",function(e){
+  var t=e.target; if(!t.id||!V[t.id]) return;
+  if(t.id==="number") t.value=fmtCard(t.value);
+  if(t.id==="exp" && /^\d{3,4}$/.test(t.value.trim())) t.value=fmtExp(t.value);
+  if(t.id==="email") t.value=t.value.trim();
+  if(t.value.trim()==="" && !t.hasAttribute("aria-invalid")) return; // don't nag on tab-through
+  showErr(t.id,V[t.id](t.value));
+});
+$v.addEventListener("input",function(e){
+  var t=e.target;
+  if(t.hasAttribute&&t.hasAttribute("aria-invalid")&&V[t.id]&&!V[t.id](t.value)) showErr(t.id,"");
+  if(t.id==="holder") state.pay.sameName=false;
+});
+$v.addEventListener("submit",function(e){
+  e.preventDefault();
+  if(e.target.id==="shipForm"){
+    var bad=validate(["name","email","street","city","zip"]);
+    if(bad){bad.focus();announce("Please fix the highlighted fields.");return;}
+    go(2);
+  }
+  if(e.target.id==="payForm"){
+    var btn=document.getElementById("placeBtn");
+    if(btn.getAttribute("aria-busy")==="true") return;
+    var bad2=validate(["number","exp","cvc","holder"]);
+    if(bad2){bad2.focus();announce("Please fix the highlighted fields.");return;}
+    saveForms();
+    btn.setAttribute("aria-busy","true"); var label=btn.innerHTML;
+    btn.innerHTML='<span class="spin" aria-hidden="true"></span>Placing order…';
+    announce("Placing your order, please wait.");
+    setTimeout(function(){
+      var digits=state.pay.number.replace(/\D/g,"");
+      if(digits==="4000000000000002"){
+        state.payError="Nothing was charged and your details are saved. Try another card, or contact your bank — they sometimes block first-time online purchases.";
+        renderPayment(); var a=document.getElementById("payAlert"); if(a){a.focus();}
+        var n=document.getElementById("number"); n.setAttribute("aria-invalid","true");
+        return;
+      }
+      placeOrder();
+    },1400);
+  }
+});
+function placeOrder(){
+  var t=totals(state.cart,state.ship.method), now=new Date();
+  var no="FW-"+String(now.getFullYear()).slice(2)+String(now.getMonth()+1).padStart(2,"0")+"-"+String(Math.floor(1000+Math.random()*9000));
+  state.order={no:no,items:clone(state.cart),t:t,ship:JSON.parse(JSON.stringify(state.ship)),last4:state.pay.number.replace(/\D/g,"").slice(-4),
+    eta:eta(SHIPPING[state.ship.method]),placed:now.toLocaleString("en-US",{month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"})};
+  state.payError=null; state.step=3; render(true); announce("Order placed. Order number "+no);
+}
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"&&state.step===0&&state.removed){state.removed=null;render();}
+});
+
+render(false);
+})();
+</script>
+</body>
+</html>

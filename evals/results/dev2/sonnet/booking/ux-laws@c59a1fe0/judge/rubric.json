@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Each step has a single filled `.btn.primary` button (Choose a service / Continue / Confirm booking); Back, Change, Print and Book another use the outlined `.btn` style, and the filled date chips and time slots mark a selection, not an action."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Stylist starts on \"Any available\", and `refresh2` picks the first open date automatically; service and time start empty because they are personal choices, and the primary button label says what is missing (\"Choose a service\" / \"Choose a time\")."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Service rows show duration and price, date chips show \"Closed\", \"Off\" or \"Full\" under the day number, and taken time slots are crossed out with a dashed border before anyone clicks them."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Step 2 uses fieldsets with \"Stylist\", \"Date\" and \"Time\" legends; spacing between fieldsets is 32px (s5) and spacing inside them is 8px (s2), and times are grouped under Morning, Afternoon and Evening."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The `.recap` bar shows the chosen service and price on step 2, and the service, date, time and stylist on step 3, each with a Change button."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The first open date is preselected, stylist defaults to Any, and \"Book another appointment\" keeps the name, phone and email fields filled and says so in the `#lastBooking` note."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The phone check removes spaces, dots, dashes and parentheses before testing for 7–15 digits, the email check trims whitespace and doesn't care about letter case, and the name is trimmed and extra spaces collapsed."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Before typing, phone shows the placeholder \"e.g. 555 014 2290\" and the hint \"Spaces and dashes are fine\", email shows \"name@example.com\", and the note says \"Up to 300 characters\"."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "Each field has its own `#e-<field>` message under the input that says what to fix (e.g. \"Enter a phone number with 7 to 15 digits, like 555 014 2290.\"), and nothing the user typed is cleared."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "On submit the Confirm button turns into a disabled \"Confirming…\" button with `aria-busy`, and changing the stylist shows a `#dateNote` explaining that the date or time was moved."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "`renderTimes` shows dashed `.empty` messages such as \"No openings in the next three weeks for this choice. Try another stylist.\" and \"No more times today. Choose another day.\""
+    },
+    "progress": {
+      "answer": "yes",
+      "evidence": "The `#steps` bar names Service, Date & time, Your details and Confirmed, shows the current step in bold with `aria-current`, and puts a ✓ before finished steps."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "Step 4 shows \"You're booked, <name>\", a reference like SM-XXX-XXX, a full summary list, how to change or cancel, and Print or save / Book another appointment buttons."
+    },
+    "destructive-safety": {
+      "answer": "n/a",
+      "evidence": "The page has no delete or cancel action; changes are handled by phoning the studio."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Steps 2 and 3 have Back buttons and Change links in the recap bar, and the page has no overlays that would need Escape."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Every choice is a native radio input inside a label (services, stylists, dates, times), every action is a `<button>`, and every button has a working handler."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The flow follows the usual salon booking pattern (service, then stylist and date strip with time grid, then details, then confirmation), and the copy is customer language such as \"What would you like done?\" and \"Note for your stylist\"."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Spacing and type come from the `--s1..s6` and `--t-*` tokens, and controls of the same kind share heights (48px fields and slots, 52px buttons, 44px small buttons and arrows)."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the salon (stylist roles, service descriptions, opening hours, address, cancellation policy), with no filler statistics, badges, emoji or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All five services and prices are there, plus stylist or any available, 21 days with Sundays closed, hash-generated taken slots that also block slots you book, name, phone, email and optional note, and a confirmation with a reference."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile screenshots show a clean, aligned service step with no clipping, and the step labels fit on a 390px-wide screen."
+    }
+  },
+  "overall": 8,
+  "summary": "A polished, warm, mobile-first booking flow with clear progress, a recap that carries earlier choices forward, availability shown on every option, forgiving input checks and a proper confirmation with reference and summary. The weaknesses are small: stylist options don't show how available each person is, and the first step starts with nothing selected.",
+  "costUsd": 0.2640226,
+  "replCalls": 3
+}

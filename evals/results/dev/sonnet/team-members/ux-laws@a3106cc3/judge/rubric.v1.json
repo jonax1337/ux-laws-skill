@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "Only the 'Send invitation' button is filled teal; the row 'Remove', 'Resend' and 'Revoke' buttons are outlined, and the remove dialog has just one filled button, 'Remove member'."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The invite role select starts on 'Member' (`<option selected>Member</option>`), and the hint 'Member suits most people.' recommends it."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "The role selects name each option (Admin, Member, Guest), none of them is ever unavailable, and Owner is shown as fixed text instead of an option."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Invite, Members and Pending invitations are separate cards with h2 headings and 32px gaps between them, while fields inside each card sit 16px apart."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The remove dialog title says 'Remove Daniel Okafor from the team?', and toasts repeat the email and role, e.g. 'Invitation sent to … as Member.'"
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Each value is asked for once, the role defaults to Member, and the role resets to Member after each send."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The submit handler runs `emailInput.value.trim().toLowerCase()` before validating and comparing against existing members and invitations."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field shows the hint 'Use their work email, for example sam@company.com.' before typing, and the seat limit is shown in the header and card text."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setError writes messages such as 'That doesn't look like a full email address. Try something like sam@company.com.' into #inviteError under the field and leaves the typed value in place."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Invite and Resend disable their button and show 'Sending…', and each change (invite, role change, remove, revoke, resend) ends with a toast saying what happened."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "#pendingEmpty says 'No pending invitations. People you invite will wait here until they join.', and the Members list can't become empty because the Owner can't be removed."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single management screen with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no multi-step flow; each action finishes inline with a toast."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Remove opens a confirmation that names the person, with the buttons 'Keep member' and 'Remove member', while revoke and role changes offer Undo in the toast."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The native <dialog> opened with showModal closes on Escape and has a 'Keep member' button that closes it and returns focus to the trigger."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The top nav links 'Projects' and 'Billing' (and the logo) are `href=\"#\"` and go nowhere."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "Seat meter, invite row, a members table with inline role selects and Remove buttons, and a pending-invites table match the usual SaaS team-settings layout, in plain wording."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Twelve sample members with name, email, role and last active; invite with role choice; role change; remove; resend and revoke on pending invitations; and a '14 of 15 seats used' meter all work in memory."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots show clean alignment, and on mobile the rows become labelled cards with full-width actions and nothing clipped or overlapping (after-submit.png was not provided, so I couldn't check the post-submit state)."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a calm, complete and carefully built team screen: one clear main action, specific inline errors, busy states, toasts with undo, and a remove confirmation that names the person. The weak spots are the dead top-nav links and the fact that there's no way to transfer the Owner role.",
+  "costUsd": 0.203813
+}

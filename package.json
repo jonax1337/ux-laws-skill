@@ -1,0 +1,14 @@
+{
+  "name": "ux-laws-skill",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "description": "UX Laws skill for coding agents, with a browser-based audit and a benchmark.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test evals/"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

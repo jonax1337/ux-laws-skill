@@ -1,0 +1,2083 @@
+{
+  "url": "file:///<repo>/evals/results/dev/opus/product-page/ux-laws@ce61f00c/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 4783
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"FJELL OUTDOOR\"",
+          "x": 84,
+          "y": 12,
+          "w": 220.421875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "a \"Details\"",
+          "x": 737.1875,
+          "y": 12,
+          "w": 68.71875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"Specs\"",
+          "x": 813.90625,
+          "y": 12,
+          "w": 61.9375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a \"Shipping\"",
+          "x": 883.84375,
+          "y": 12,
+          "w": 82.6875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "a \"Reviews\"",
+          "x": 974.53125,
+          "y": 12,
+          "w": 76.25,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button#cartOpen \"Cart 0\"",
+          "x": 1074.78125,
+          "y": 12,
+          "w": 121.21875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "button.thumb \"Front\"",
+          "x": 84,
+          "y": 693.46875,
+          "w": 133.328125,
+          "h": 157.484375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.thumb \"Back\"",
+          "x": 225.328125,
+          "y": 693.46875,
+          "w": 133.328125,
+          "h": 157.484375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.thumb \"Side\"",
+          "x": 366.65625,
+          "y": 693.46875,
+          "w": 133.328125,
+          "h": 157.484375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.thumb \"Detail\"",
+          "x": 507.984375,
+          "y": 693.46875,
+          "w": 133.34375,
+          "h": 157.484375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "a#headRating \"4.5 out of 5 · 8 reviews\"",
+          "x": 781.328125,
+          "y": 214.28125,
+          "w": 148.28125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#c-fjord \"fjord\"",
+          "x": 689.328125,
+          "y": 496.09375,
+          "w": 133.640625,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input#c-moss \"moss\"",
+          "x": 830.96875,
+          "y": 496.09375,
+          "w": 116.34375,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input#c-ember \"ember\"",
+          "x": 955.3125,
+          "y": 496.09375,
+          "w": 117.125,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input#c-slate \"slate\"",
+          "x": 1080.4375,
+          "y": 496.09375,
+          "w": 98.28125,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input#s-S \"S\"",
+          "x": 689.328125,
+          "y": 611.84375,
+          "w": 115.59375,
+          "h": 57.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input#s-M \"M\"",
+          "x": 812.921875,
+          "y": 611.84375,
+          "w": 151.34375,
+          "h": 57.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "input#s-L \"L\"",
+          "x": 972.265625,
+          "y": 611.84375,
+          "w": 187.046875,
+          "h": 57.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button#qtyMinus \"−\"",
+          "x": 690.328125,
+          "y": 787.765625,
+          "w": 48,
+          "h": 50,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "x": 738.328125,
+          "y": 787.765625,
+          "w": 52,
+          "h": 50,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "button#qtyPlus \"+\"",
+          "x": 790.328125,
+          "y": 787.765625,
+          "w": 48,
+          "h": 50,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button#addBtn \"CHOOSE A BACK LENGTH\"",
+          "x": 855.328125,
+          "y": 786.765625,
+          "w": 340.671875,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button \"5 stars 5\"",
+          "x": 84,
+          "y": 2730.296875,
+          "w": 300,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button \"4 stars 2\"",
+          "x": 84,
+          "y": 2778.296875,
+          "w": 300,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button \"3 stars 1\"",
+          "x": 84,
+          "y": 2826.296875,
+          "w": 300,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "button \"2 stars 0\"",
+          "x": 84,
+          "y": 2874.296875,
+          "w": 300,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button \"1 stars 0\"",
+          "x": 84,
+          "y": 2922.296875,
+          "w": 300,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "select#revSort \"Newest first Highest rating Lowest ratin\"",
+          "x": 1056,
+          "y": 2588.546875,
+          "w": 140,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 27
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 101,
+          "y": 4517.78125,
+          "w": 226,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 28
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 385,
+          "y": 4517.78125,
+          "w": 226,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 29
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 669,
+          "y": 4517.78125,
+          "w": 226,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 30
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 953,
+          "y": 4517.78125,
+          "w": 226,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 31
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.logo \"FJELL OUTDOOR\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "a \"Details\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Specs\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Shipping\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Reviews\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "button#cartOpen \"Cart 0\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#cartCount \"0\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.tag \"Fjord Blue · Front view\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Front\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Back\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Side\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Detail\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Fjord Blue\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"All sizes\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Moss\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"Only M, L\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Ember\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"Only S, M\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Slate\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"Only L\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"S\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span#sz-S \"back 40–45 cm\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"M · most popular\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span#sz-M \"back 45–50 cm\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"L\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span#sz-L \"back 50–55 cm · Only 3 left\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.low \"Only 3 left\"",
+            "ratio": 7.80770804193517,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button#qtyMinus \"−\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button#qtyPlus \"+\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button#addBtn \"CHOOSE A BACK LENGTH\"",
+            "ratio": 5.897525369164344,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Ridge 24 Daypack\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Same back system, 24 L, 820 g\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€129.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Tarn Carbon Trekking Poles\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Pair, 105–135 cm, 410 g\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€89.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Skarv Storm Rain Cover\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Fits 30–45 L, high-vis\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€29.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Cairn 1 L Steel Bottle\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Fits the Ridge side pockets\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€24.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p \"Fjell Outdoor · Gear for long days above\"",
+            "ratio": 9.855543616313318,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 143
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          17,
+          20,
+          28,
+          40
+        ],
+        "families": [
+          "bahnschrift",
+          "segoe ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#c-fjord \"fjord\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-fjord fjord blue all sizes",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 689.328125,
+            "y": 496.09375,
+            "w": 133.640625,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#c-moss \"moss\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-moss moss only m, l",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 830.96875,
+            "y": 496.09375,
+            "w": 116.34375,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#c-ember \"ember\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-ember ember only s, m",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 955.3125,
+            "y": 496.09375,
+            "w": 117.125,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#c-slate \"slate\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-slate slate only l",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 1080.4375,
+            "y": 496.09375,
+            "w": 98.28125,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#s-S \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s-s s back 40–45 cm",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 689.328125,
+            "y": 611.84375,
+            "w": 115.59375,
+            "h": 57.390625
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#s-M \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s-m m · most popular back 45–50 cm",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 812.921875,
+            "y": 611.84375,
+            "w": 151.34375,
+            "h": 57.390625
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#s-L \"L\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s-l l back 50–55 cm · only 3 left",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 972.265625,
+            "y": 611.84375,
+            "w": 187.046875,
+            "h": 57.390625
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "qty quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 738.328125,
+            "y": 787.765625,
+            "w": 52,
+            "h": 50
+          },
+          "labelBox": {
+            "x": 689.328125,
+            "y": 757.515625,
+            "w": 150,
+            "h": 23.25
+          },
+          "group": 1
+        },
+        {
+          "desc": "select#revSort \"Newest first Highest rating Lowest ratin\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "revsort sort by",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 1056,
+            "y": 2588.546875,
+            "w": 140,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 994.5625,
+            "y": 2600.546875,
+            "w": 49.328125,
+            "h": 20
+          },
+          "group": 7
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav.sections \"Details Specs Shipping Reviews\"",
+          "choices": 4
+        },
+        {
+          "desc": "nav.crumbs \"Fjell Outdoor Backpacks Trekking 30–45 L\"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 9237
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"FJELL OUTDOOR\"",
+          "x": 16,
+          "y": 3,
+          "w": 212.78125,
+          "h": 62,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#cartOpen \"Cart 0\"",
+          "x": 252.78125,
+          "y": 12,
+          "w": 121.21875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "button.thumb \"Front\"",
+          "x": 16,
+          "y": 494.140625,
+          "w": 83.5,
+          "h": 107.640625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "button.thumb \"Back\"",
+          "x": 107.5,
+          "y": 494.140625,
+          "w": 83.5,
+          "h": 107.640625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "button.thumb \"Side\"",
+          "x": 199,
+          "y": 494.140625,
+          "w": 83.5,
+          "h": 107.640625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "button.thumb \"Detail\"",
+          "x": 290.5,
+          "y": 494.140625,
+          "w": 83.5,
+          "h": 107.640625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "a#headRating \"4.5 out of 5 · 8 reviews\"",
+          "x": 108,
+          "y": 706.109375,
+          "w": 148.28125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "input#c-fjord \"fjord\"",
+          "x": 16,
+          "y": 1014.265625,
+          "w": 133.640625,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "input#c-moss \"moss\"",
+          "x": 157.640625,
+          "y": 1014.265625,
+          "w": 116.34375,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "input#c-ember \"ember\"",
+          "x": 16,
+          "y": 1082.765625,
+          "w": 117.125,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "input#c-slate \"slate\"",
+          "x": 141.125,
+          "y": 1082.765625,
+          "w": 98.28125,
+          "h": 60.5,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input#s-S \"S\"",
+          "x": 16,
+          "y": 1198.515625,
+          "w": 115.59375,
+          "h": 57.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input#s-M \"M\"",
+          "x": 139.59375,
+          "y": 1198.515625,
+          "w": 151.34375,
+          "h": 57.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input#s-L \"L\"",
+          "x": 16,
+          "y": 1263.90625,
+          "w": 187.046875,
+          "h": 57.390625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "button#qtyMinus \"−\"",
+          "x": 17,
+          "y": 1459.96875,
+          "w": 48,
+          "h": 50,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "x": 65,
+          "y": 1459.96875,
+          "w": 52,
+          "h": 50,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "button#qtyPlus \"+\"",
+          "x": 117,
+          "y": 1459.96875,
+          "w": 48,
+          "h": 50,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "button#addBtn \"CHOOSE A BACK LENGTH\"",
+          "x": 16,
+          "y": 1526.96875,
+          "w": 358,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button \"5 stars 5\"",
+          "x": 16,
+          "y": 4835.953125,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button \"4 stars 2\"",
+          "x": 16,
+          "y": 4883.953125,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "button \"3 stars 1\"",
+          "x": 16,
+          "y": 4931.953125,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button \"2 stars 0\"",
+          "x": 16,
+          "y": 4979.953125,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button \"1 stars 0\"",
+          "x": 16,
+          "y": 5027.953125,
+          "w": 358,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "select#revSort \"Newest first Highest rating Lowest ratin\"",
+          "x": 77.4375,
+          "y": 5143.203125,
+          "w": 140,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 33,
+          "y": 7514.84375,
+          "w": 324,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 33,
+          "y": 7993.890625,
+          "w": 324,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 25
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 33,
+          "y": 8472.9375,
+          "w": 324,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 26
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 33,
+          "y": 8951.984375,
+          "w": 324,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 27
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.logo \"FJELL OUTDOOR\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 20,
+            "bold": true
+          },
+          {
+            "desc": "button#cartOpen \"Cart 0\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span#cartCount \"0\"",
+            "ratio": 11.194565224578824,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.tag \"Fjord Blue · Front view\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Front\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Back\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Side\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"Detail\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Fjord Blue\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"All sizes\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Moss\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"Only M, L\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Ember\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"Only S, M\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"Slate\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span.small \"Only L\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"S\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span#sz-S \"back 40–45 cm\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"M · most popular\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span#sz-M \"back 45–50 cm\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.big \"L\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span#sz-L \"back 50–55 cm · Only 3 left\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.low \"Only 3 left\"",
+            "ratio": 7.80770804193517,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "button#qtyMinus \"−\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button#qtyPlus \"+\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 20,
+            "bold": false
+          },
+          {
+            "desc": "button#addBtn \"CHOOSE A BACK LENGTH\"",
+            "ratio": 5.897525369164344,
+            "sizePx": 17,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Ridge 24 Daypack\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Same back system, 24 L, 820 g\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€129.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Tarn Carbon Trekking Poles\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Pair, 105–135 cm, 410 g\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€89.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Skarv Storm Rain Cover\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Fits 30–45 L, high-vis\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€29.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Cairn 1 L Steel Bottle\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 17,
+            "bold": true
+          },
+          {
+            "desc": "span.muted \"Fits the Ridge side pockets\"",
+            "ratio": 7.693209237950865,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span.p \"€24.00\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.780266505084136,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p \"Fjell Outdoor · Gear for long days above\"",
+            "ratio": 9.855543616313318,
+            "sizePx": 13,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 143
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          17,
+          20,
+          28,
+          40
+        ],
+        "families": [
+          "bahnschrift",
+          "segoe ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input#c-fjord \"fjord\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-fjord fjord blue all sizes",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1014.265625,
+            "w": 133.640625,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#c-moss \"moss\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-moss moss only m, l",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 157.640625,
+            "y": 1014.265625,
+            "w": 116.34375,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#c-ember \"ember\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-ember ember only s, m",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1082.765625,
+            "w": 117.125,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#c-slate \"slate\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "colour c-slate slate only l",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 141.125,
+            "y": 1082.765625,
+            "w": 98.28125,
+            "h": 60.5
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#s-S \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s-s s back 40–45 cm",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1198.515625,
+            "w": 115.59375,
+            "h": 57.390625
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#s-M \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s-m m · most popular back 45–50 cm",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 139.59375,
+            "y": 1198.515625,
+            "w": 151.34375,
+            "h": 57.390625
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#s-L \"L\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s-l l back 50–55 cm · only 3 left",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1263.90625,
+            "w": 187.046875,
+            "h": 57.390625
+          },
+          "group": 3
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "qty quantity",
+          "autocomplete": "",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 65,
+            "y": 1459.96875,
+            "w": 52,
+            "h": 50
+          },
+          "labelBox": {
+            "x": 16,
+            "y": 1429.71875,
+            "w": 358,
+            "h": 23.25
+          },
+          "group": 1
+        },
+        {
+          "desc": "select#revSort \"Newest first Highest rating Lowest ratin\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "revsort sort by",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 77.4375,
+            "y": 5143.203125,
+            "w": 140,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 16,
+            "y": 5155.203125,
+            "w": 49.328125,
+            "h": 20
+          },
+          "group": 7
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [],
+      "navigation": [
+        {
+          "desc": "nav.crumbs \"Fjell Outdoor Backpacks Trekking 30–45 L\"",
+          "choices": 0
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": []
+  },
+  "focus": [
+    {
+      "desc": "a.logo \"FJELL OUTDOOR\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Details\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Specs\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Shipping\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Reviews\"",
+      "changed": true
+    },
+    {
+      "desc": "button#cartOpen \"Cart 0\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Front\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Back\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Side\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Detail\"",
+      "changed": true
+    },
+    {
+      "desc": "a#headRating \"4.5 out of 5 · 8 reviews\"",
+      "changed": true
+    },
+    {
+      "desc": "input#c-fjord \"fjord\"",
+      "changed": true
+    },
+    {
+      "desc": "input#s-S \"S\"",
+      "changed": true
+    },
+    {
+      "desc": "button#qtyMinus \"−\"",
+      "changed": true
+    },
+    {
+      "desc": "input#qty \"1\"",
+      "changed": true
+    },
+    {
+      "desc": "button#qtyPlus \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button#addBtn \"CHOOSE A BACK LENGTH\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"5 stars 5\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"4 stars 2\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"3 stars 1\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"2 stars 0\"",
+      "changed": true
+    },
+    {
+      "desc": "button \"1 stars 0\"",
+      "changed": true
+    },
+    {
+      "desc": "select#revSort \"Newest first Highest rating Lowest ratin\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#cartOpen \"Cart 0\"",
+      "reacted": true,
+      "ms": 2.899999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.thumb \"Back\"",
+      "reacted": true,
+      "ms": 1.5,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.thumb \"Side\"",
+      "reacted": true,
+      "ms": 1.399999976158142,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.thumb \"Detail\"",
+      "reacted": true,
+      "ms": 1.3000000715255737,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#qtyMinus \"−\"",
+      "reacted": true,
+      "ms": 0.20000004768371582,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#qtyPlus \"+\"",
+      "reacted": true,
+      "ms": 0.19999992847442627,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#addBtn \"CHOOSE A BACK LENGTH\"",
+      "reacted": true,
+      "ms": 0.8999999761581421,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"5 stars 5\"",
+      "reacted": true,
+      "ms": 2.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"4 stars 2\"",
+      "reacted": true,
+      "ms": 1.8000000715255737,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"3 stars 1\"",
+      "reacted": true,
+      "ms": 1.1999999284744263,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"2 stars 0\"",
+      "reacted": true,
+      "ms": 1.100000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button \"1 stars 0\"",
+      "reacted": true,
+      "ms": 1.4000000953674316,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

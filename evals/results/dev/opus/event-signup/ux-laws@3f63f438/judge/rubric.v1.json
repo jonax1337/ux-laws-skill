@@ -1,0 +1,85 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The only filled, high-emphasis control on the form is the full-width `.btn-primary` \"Register · 249 EUR\" button; Apply, Remove code, Add to calendar, Print ticket and Register another person are outlined or text buttons."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The `state` object preselects the Standard ticket (also tagged \"Most popular\"), T-shirt size M and \"No restrictions\" for food, and the workshops and promo code are marked optional."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket card shows its name, price and description, and each workshop card shows the speaker, seats left (low counts highlighted with `seats-low`) and \"+ 79 EUR\"; the slot header says the two afternoon workshops run at the same time."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Each section is its own `.card` with a numbered h2 (01–04), the T-shirt and food choices are separate fieldsets with legends, and fields are 20px apart inside a card while cards are separated by more space."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The \"Your order\" aside lists the chosen ticket, workshops and discount and updates the total and the submit label as the user goes, and the ticket view repeats the name, role, shirt size, food choice, workshops and payment summary."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice, sensible defaults are set, and \"Register another person\" keeps the ticket type and company while clearing only the personal fields."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`applyPromo` removes whitespace and uppercases the code, `norm()` trims text and strips spaces from emails, and the duplicate-email check compares in lowercase."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The email field has the placeholder \"ada@company.dev\" and a hint below it, the section note says all fields are required, and the promo field shows the code format DEVDAYS20 as a placeholder."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "after-submit.png shows a specific message under each field (e.g. \"Enter your company. Freelancing? Just write 'Freelance'.\"), the typed values are kept, and the first invalid field gets focus."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Applying a code shows \"✓ DEVDAYS20 · 20% off applied\", picking a parallel workshop shows a \"Swapped …\" note, copying shows \"Copied to clipboard\", and submitting sets `aria-busy`, shows a spinner with \"Registering…\" and the `busy` flag blocks a second submit."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "With no workshops, the order list shows \"No workshops added\" and the ticket shows \"None booked, you can add one later while seats last.\""
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-page form with numbered sections rather than a multi-step flow, so there are no steps to track."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`#ticketView` says \"You're in!\" and where the email went, shows the booking code with a copy button, the invoice number and the payment summary, and offers calendar, print and register-another actions."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "\"Remove code\" brings up a \"Code removed\" message with an Undo button; there are no other destructive actions."
+    },
+    "way-out": {
+      "answer": "n/a",
+      "evidence": "The page has no dialogs, drawers or separate steps; it is one form followed by a confirmation view."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Choices use native radios and checkboxes inside labels, actions are `<button>` elements, and every button has a working handler (Apply, Remove, Undo, Copy, .ics download, Print, Register another)."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows a standard checkout: ticket cards, attendee fields and a sticky order summary with a promo field and total beside the submit button, all in plain user-facing wording."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets with the requested prices, the four attendee fields, size, diet, three 79 EUR workshops with the parallel-session rule, DEVDAYS20 at 20% off, a live total and a ticket with a booking code all work in `calc()` and `showTicket()`."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "desktop.png and mobile.png both render cleanly: on mobile the cards stack to one column and the size chips wrap neatly, with no overlap or clipping."
+    }
+  },
+  "overall": 9,
+  "summary": "This is a polished, complete registration page with sensible defaults, a live order summary, specific field-level errors and a confirmation ticket with a booking code, invoice number and useful next actions. Its weak points are small: on mobile the running total only appears at the bottom of the page, and the promo placeholder gives away the real discount code.",
+  "costUsd": 0.3036566
+}

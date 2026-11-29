@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing · Tallybase</title>
+<meta name="description" content="Tallybase pricing: invoicing and expenses for freelancers and small agencies. Starter, Team and Business plans, monthly or yearly.">
+<style>
+:root{
+  --ink:#0d1b2a; --ink-2:#3d4b5c; --ink-3:#5a6676;
+  --line:#dfe3e8; --line-2:#eef1f4; --bg:#ffffff; --bg-2:#f6f7f9;
+  --accent:#0b6b4f; --accent-ink:#ffffff; --accent-soft:#e6f2ed; --accent-hover:#095a43;
+  --danger:#b42318; --danger-soft:#fdecea;
+  --r:10px; --r-lg:16px;
+  --fs-1:13px; --fs-2:15px; --fs-3:17px; --fs-4:22px; --fs-5:32px; --fs-6:44px;
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px; --s-8:72px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;font-family:var(--font);font-size:var(--fs-2);line-height:1.55;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.015em}
+p{margin:0}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s-5)}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid #2f7de1;outline-offset:2px;border-radius:6px}
+
+/* header */
+.top{border-bottom:1px solid var(--line-2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:var(--s-4)}
+.logo{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:var(--fs-3);min-height:44px}
+.logo svg{flex:none}
+.top-note{font-size:var(--fs-1);color:var(--ink-3)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 var(--s-5);border-radius:var(--r);font:inherit;font-weight:600;font-size:var(--fs-2);cursor:pointer;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);transition:background .15s,color .15s,border-color .15s,transform .05s;text-decoration:none}
+.btn:hover{background:var(--bg-2)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.btn-ghost{border-color:transparent;background:transparent;color:var(--ink-2);padding:0 var(--s-3)}
+.btn-ghost:hover{background:var(--bg-2);color:var(--ink)}
+.btn-block{width:100%}
+.btn[aria-busy="true"]{cursor:progress;opacity:.85}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* hero */
+.hero{padding:var(--s-8) 0 var(--s-6);text-align:center}
+.hero h1{font-size:var(--fs-6);max-width:760px;margin:0 auto}
+.hero p{font-size:var(--fs-3);color:var(--ink-2);max-width:600px;margin:var(--s-4) auto 0}
+
+/* billing switch */
+.billing{display:flex;flex-direction:column;align-items:center;gap:var(--s-2);margin-top:var(--s-6)}
+.seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line);gap:4px;margin:0;min-width:0}
+.seg legend{padding:0}
+.seg label{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 var(--s-5);border-radius:9px;font-weight:600;cursor:pointer;color:var(--ink-2);user-select:none}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg label:has(input:checked){background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(13,27,42,.12),0 0 0 1px var(--line)}
+.seg label:has(input:focus-visible){outline:3px solid #2f7de1;outline-offset:2px}
+.save-tag{font-size:var(--fs-1);font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 8px;border-radius:999px}
+.billing-note{font-size:var(--fs-1);color:var(--ink-3);min-height:1.55em}
+
+/* cards */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-5);padding:var(--s-6) 0 var(--s-7);align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s-6) var(--s-5) var(--s-5);background:var(--bg)}
+.plan.featured{border:2px solid var(--accent);box-shadow:0 12px 32px -12px rgba(11,107,79,.28)}
+.badge{position:absolute;top:-13px;left:var(--s-5);background:var(--accent);color:#fff;font-size:var(--fs-1);font-weight:700;padding:3px 12px;border-radius:999px}
+.plan h2{font-size:var(--fs-4)}
+.plan .for{color:var(--ink-2);margin-top:var(--s-1);min-height:3.1em}
+.price{display:flex;align-items:baseline;gap:6px;margin-top:var(--s-5)}
+.price .amt{font-size:var(--fs-6);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.price .per{color:var(--ink-2)}
+.price-sub{font-size:var(--fs-1);color:var(--ink-3);min-height:1.55em;margin-top:2px}
+.price-sub strong{color:var(--accent);font-weight:600}
+.plan .btn{margin-top:var(--s-5)}
+.feats{list-style:none;margin:var(--s-5) 0 0;padding:var(--s-5) 0 0;border-top:1px solid var(--line-2);display:grid;gap:var(--s-3)}
+.feats li{display:flex;gap:10px;align-items:flex-start}
+.feats svg{flex:none;margin-top:3px;color:var(--accent)}
+.fine{text-align:center;color:var(--ink-3);font-size:var(--fs-1);margin-top:calc(-1 * var(--s-5));padding-bottom:var(--s-7)}
+
+/* compare */
+.compare{padding:var(--s-7) 0;border-top:1px solid var(--line-2)}
+.compare h2,.faq h2{font-size:var(--fs-5)}
+.compare .lead{color:var(--ink-2);margin-top:var(--s-2)}
+.table-wrap{margin-top:var(--s-5);overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-lg)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:14px var(--s-4);text-align:left;border-bottom:1px solid var(--line-2);vertical-align:top}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+thead th{font-size:var(--fs-2);background:var(--bg-2);border-bottom:1px solid var(--line)}
+thead th.col-feat{color:var(--ink-3);font-weight:600}
+thead th.hl{color:var(--accent)}
+tbody th{font-weight:500;color:var(--ink)}
+td{color:var(--ink-2);width:22%}
+td.hl,th.hl{background:#f3f9f6}
+tr.group th{font-size:var(--fs-1);text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);background:var(--bg);padding-top:var(--s-5);font-weight:700}
+.yes{color:var(--accent);display:inline-flex}
+.no{color:var(--ink-3)}
+
+/* faq */
+.faq{padding:var(--s-7) 0 var(--s-8);border-top:1px solid var(--line-2)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-5) var(--s-7);margin-top:var(--s-5)}
+.faq h3{font-size:var(--fs-3)}
+.faq p{color:var(--ink-2);margin-top:var(--s-2)}
+
+footer{border-top:1px solid var(--line-2);padding:var(--s-5) 0;color:var(--ink-3);font-size:var(--fs-1)}
+
+/* signup */
+.flow{padding:var(--s-7) 0 var(--s-8)}
+.flow-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:var(--s-7);align-items:start}
+.steps{list-style:none;display:flex;gap:var(--s-5);padding:0;margin:0 0 var(--s-6);font-size:var(--fs-1);color:var(--ink-3);flex-wrap:wrap}
+.steps li{display:flex;align-items:center;gap:8px}
+.steps .dot{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);display:inline-grid;place-items:center;font-weight:700;font-size:12px}
+.steps .done .dot{background:var(--accent);border-color:var(--accent);color:#fff}
+.steps .current{color:var(--ink);font-weight:600}
+.steps .current .dot{border-color:var(--ink);color:var(--ink)}
+.flow h1{font-size:var(--fs-5)}
+.flow .sub{color:var(--ink-2);margin-top:var(--s-2)}
+form{margin-top:var(--s-6);display:grid;gap:var(--s-5)}
+.field{display:grid;gap:6px}
+.field label{font-weight:600}
+.hint{font-size:var(--fs-1);color:var(--ink-3)}
+.input{width:100%;min-height:48px;padding:0 14px;border:1.5px solid #b9c1cb;border-radius:var(--r);font:inherit;font-size:16px;color:var(--ink);background:#fff}
+.input:hover{border-color:#8b96a3}
+.input:focus{outline:none;border-color:#2f7de1;box-shadow:0 0 0 3px rgba(47,125,225,.25)}
+.input[aria-invalid="true"]{border-color:var(--danger)}
+.input[aria-invalid="true"]:focus{box-shadow:0 0 0 3px rgba(180,35,24,.2)}
+.pw{position:relative}
+.pw .input{padding-right:84px}
+.pw button{position:absolute;right:2px;top:50%;transform:translateY(-50%);min-height:44px;min-width:72px;border:0;background:transparent;font:inherit;font-weight:600;color:var(--ink-2);border-radius:8px;cursor:pointer}
+.pw button:hover{background:var(--bg-2)}
+.err{display:none;align-items:flex-start;gap:6px;font-size:var(--fs-1);color:var(--danger);font-weight:600}
+.err.show{display:flex}
+.err svg{flex:none;margin-top:2px}
+.meter{display:flex;gap:4px;margin-top:2px}
+.meter span{flex:1;height:4px;border-radius:2px;background:var(--line)}
+.meter[data-s="1"] span:nth-child(1){background:#c2410c}
+.meter[data-s="2"] span:nth-child(-n+2){background:#a16207}
+.meter[data-s="3"] span{background:var(--accent)}
+.form-alert{display:none;padding:var(--s-3) var(--s-4);border-radius:var(--r);background:var(--danger-soft);color:var(--danger);font-weight:600;font-size:var(--fs-2)}
+.form-alert.show{display:block}
+.terms{font-size:var(--fs-1);color:var(--ink-3)}
+.form-actions{display:flex;flex-direction:column;gap:var(--s-3)}
+.back-row{margin-bottom:var(--s-4);margin-left:calc(-1 * var(--s-3))}
+.change-plan summary{list-style:none;color:var(--accent)}
+.change-plan summary::-webkit-details-marker{display:none}
+.change-plan summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px);margin-left:6px}
+.change-plan[open] summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+
+.summary{border:1px solid var(--line);border-radius:var(--r-lg);padding:var(--s-5);background:var(--bg-2);position:sticky;top:var(--s-5)}
+.summary h2{font-size:var(--fs-3)}
+.sum-plan{display:flex;justify-content:space-between;align-items:baseline;margin-top:var(--s-4);gap:var(--s-3)}
+.sum-plan strong{font-size:var(--fs-4)}
+.sum-price{font-weight:700;font-variant-numeric:tabular-nums;font-size:var(--fs-3)}
+.summary .seg{margin-top:var(--s-4);width:100%;background:#fff}
+.summary .seg label{flex:1;justify-content:center;padding:0 var(--s-3)}
+.sum-lines{margin:var(--s-4) 0 0;padding:var(--s-4) 0 0;border-top:1px solid var(--line);display:grid;gap:var(--s-2);font-size:var(--fs-2)}
+.sum-lines div{display:flex;justify-content:space-between;gap:var(--s-3)}
+.sum-lines dt{color:var(--ink-2)}
+.sum-lines dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.summary .feats{border-top:1px solid var(--line);margin-top:var(--s-4);padding-top:var(--s-4);gap:var(--s-2);font-size:var(--fs-1);color:var(--ink-2)}
+.change-plan{margin-top:var(--s-4)}
+.plan-pick{display:grid;gap:var(--s-2);margin:var(--s-3) 0 0;padding:0;border:0}
+.plan-pick label{display:flex;justify-content:space-between;align-items:center;gap:var(--s-3);min-height:48px;padding:0 var(--s-4);border:1.5px solid var(--line);border-radius:var(--r);background:#fff;cursor:pointer;font-weight:600}
+.plan-pick label:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.plan-pick label:has(input:focus-visible){outline:3px solid #2f7de1;outline-offset:2px}
+.plan-pick input{accent-color:var(--accent);width:18px;height:18px;margin:0 10px 0 0}
+.plan-pick .pp-name{display:flex;align-items:center}
+.plan-pick .pp-price{font-weight:500;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+/* welcome */
+.welcome{max-width:640px;margin:0 auto;padding:var(--s-7) 0 var(--s-8)}
+.check-big{width:56px;height:56px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center}
+.welcome h1{font-size:var(--fs-5);margin-top:var(--s-5)}
+.welcome .sub{color:var(--ink-2);font-size:var(--fs-3);margin-top:var(--s-3)}
+.receipt{margin-top:var(--s-6);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.receipt-head{padding:var(--s-4) var(--s-5);background:var(--bg-2);display:flex;justify-content:space-between;gap:var(--s-3);flex-wrap:wrap;font-size:var(--fs-1);color:var(--ink-3)}
+.receipt-head code{font-family:var(--mono);color:var(--ink);font-size:var(--fs-1)}
+.receipt dl{margin:0;padding:var(--s-2) var(--s-5)}
+.receipt dl div{display:flex;justify-content:space-between;gap:var(--s-4);padding:var(--s-3) 0;border-bottom:1px solid var(--line-2)}
+.receipt dl div:last-child{border-bottom:0}
+.receipt dt{color:var(--ink-2)}
+.receipt dd{margin:0;font-weight:600;text-align:right;overflow-wrap:anywhere}
+.next h2{font-size:var(--fs-3);margin-top:var(--s-6)}
+.next ol{margin:var(--s-3) 0 0;padding-left:1.3em;display:grid;gap:var(--s-2);color:var(--ink-2)}
+.welcome-actions{display:flex;gap:var(--s-3);margin-top:var(--s-6);flex-wrap:wrap}
+
+[hidden]{display:none!important}
+
+@media (max-width:900px){
+  .plans{grid-template-columns:1fr;max-width:480px;margin:0 auto}
+  .plan .for{min-height:0}
+  .flow-inner{grid-template-columns:1fr;gap:var(--s-6)}
+  .summary{position:static;order:-1}
+  .faq-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .wrap{padding:0 var(--s-4)}
+  .hero{padding:var(--s-7) 0 var(--s-5)}
+  .hero h1{font-size:var(--fs-5)}
+  .hero p{font-size:var(--fs-2)}
+  .top-note{display:none}
+  .seg label{padding:0 var(--s-4)}
+  .welcome-actions .btn{width:100%}
+  table{min-width:0}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  tbody tr{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line-2)}
+  tbody tr:last-child{border-bottom:0}
+  tbody th{grid-column:1/-1;border-bottom:0;padding-bottom:4px}
+  tbody td{width:auto;border-bottom:0;padding-top:4px;font-size:var(--fs-1)}
+  tbody td::before{content:attr(data-plan);display:block;font-weight:700;color:var(--ink);font-size:var(--fs-1)}
+  tr.group{display:block}
+  td.hl{background:transparent}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" data-home aria-label="Tallybase home">
+      <svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#0b6b4f"/><path d="M8 9h12M8 14h8M8 19h5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="19.5" cy="19" r="2.2" fill="#9be3c6"/></svg>
+      Tallybase
+    </a>
+    <span class="top-note">14-day free trial on every plan · No card required</span>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= PRICING ================= -->
+<div id="view-pricing">
+  <section class="hero wrap" aria-labelledby="h-pricing">
+    <h1 id="h-pricing">Get paid faster. Pay only for what your studio needs.</h1>
+    <p>Send invoices, chase late payments and log every receipt in one place. Start free for 14 days, then pick monthly or save two months with yearly billing.</p>
+    <div class="billing">
+      <fieldset class="seg" id="billing-main">
+        <legend class="sr">Billing period</legend>
+        <label><input type="radio" name="billing" value="monthly" checked>Monthly</label>
+        <label><input type="radio" name="billing" value="yearly">Yearly <span class="save-tag">2 months free</span></label>
+      </fieldset>
+      <p class="billing-note" id="billing-note" aria-live="polite">Prices in USD, excluding tax. Switch to yearly to save up to $198.</p>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Plans">
+    <div class="plans" id="plans"></div>
+    <p class="fine">All plans include unlimited invoices, Stripe and bank-transfer payments, and data export. Cancel anytime from Settings.</p>
+  </section>
+
+  <section class="compare" aria-labelledby="h-compare">
+    <div class="wrap">
+      <h2 id="h-compare">Compare plans</h2>
+      <p class="lead">The details that usually decide it: how many clients you bill, who else needs access, and how fast you hear back from us.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="h-compare">
+        <table id="compare-table"></table>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="h-faq">
+    <div class="wrap">
+      <h2 id="h-faq">Billing questions</h2>
+      <div class="faq-grid">
+        <div><h3>What counts as an active client?</h3><p>Any client you’ve sent an invoice or quote to in the last 90 days. Archived clients don’t count, and you keep their full history.</p></div>
+        <div><h3>Can I switch plans later?</h3><p>Yes, at any time. Upgrades apply immediately and are prorated; downgrades take effect at the end of your current billing period.</p></div>
+        <div><h3>What happens after the free trial?</h3><p>We’ll email you 3 days before it ends. If you don’t add a payment method, your workspace switches to read-only — nothing is deleted.</p></div>
+        <div><h3>Do you take a cut of my payments?</h3><p>No. You pay standard Stripe processing fees directly to Stripe; Tallybase adds nothing on top. Bank transfers are free.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SIGNUP ================= -->
+<div id="view-signup" hidden>
+  <div class="flow wrap">
+    <div class="flow-inner">
+      <div>
+        <div class="back-row"><button type="button" class="btn btn-ghost" id="back-to-plans">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to plans</button></div>
+        <ol class="steps" aria-label="Signup progress">
+          <li class="done"><span class="dot" aria-hidden="true">✓</span>Choose plan<span class="sr"> (done)</span></li>
+          <li class="current" aria-current="step"><span class="dot" aria-hidden="true">2</span>Create account</li>
+          <li><span class="dot" aria-hidden="true">3</span>Start invoicing</li>
+        </ol>
+        <h1 id="signup-title" tabindex="-1">Create your Tallybase account</h1>
+        <p class="sub">Your 14-day trial starts today. No card needed until it ends.</p>
+
+        <form id="signup-form" novalidate>
+          <div class="form-alert" id="form-alert" role="alert"></div>
+          <div class="field">
+            <label for="f-name">Full name</label>
+            <input class="input" id="f-name" name="name" type="text" autocomplete="name" autocapitalize="words" required aria-describedby="e-name">
+            <p class="err" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input class="input" id="f-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required aria-describedby="h-email e-email">
+            <span class="hint" id="h-email">We’ll send invoices from this address, e.g. maya@northwindstudio.com</span>
+            <p class="err" id="e-email"></p>
+          </div>
+          <div class="field">
+            <label for="f-pass">Password</label>
+            <div class="pw">
+              <input class="input" id="f-pass" name="password" type="password" autocomplete="new-password" required aria-describedby="h-pass pw-strength e-pass">
+              <button type="button" id="toggle-pw" aria-controls="f-pass" aria-pressed="false">Show</button>
+            </div>
+            <span class="hint" id="h-pass">At least 8 characters, with one number or symbol.</span>
+            <div class="meter" id="pw-meter" data-s="0" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="hint" id="pw-strength" aria-live="polite"></span>
+            <p class="err" id="e-pass"></p>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Start free trial</button>
+            <p class="terms">By creating an account you agree to the Tallybase Terms of Service and Privacy Policy. We never share your email.</p>
+          </div>
+        </form>
+      </div>
+
+      <aside class="summary" aria-labelledby="h-summary">
+        <h2 id="h-summary">Your plan</h2>
+        <div class="sum-plan"><strong id="sum-name">Team</strong><span class="sum-price" id="sum-price">$39/mo</span></div>
+        <fieldset class="seg" id="billing-summary">
+          <legend class="sr">Billing period</legend>
+          <label><input type="radio" name="billing2" value="monthly" checked>Monthly</label>
+          <label><input type="radio" name="billing2" value="yearly">Yearly <span class="save-tag">−2 mo</span></label>
+        </fieldset>
+        <dl class="sum-lines">
+          <div><dt>Due today</dt><dd>$0.00</dd></div>
+          <div><dt id="sum-after-label">After trial</dt><dd id="sum-after">$39.00 / month</dd></div>
+          <div><dt>First charge</dt><dd id="sum-date">—</dd></div>
+        </dl>
+        <ul class="feats" id="sum-feats"></ul>
+        <details class="change-plan">
+          <summary class="btn btn-ghost" style="padding:0;min-height:44px">Change plan</summary>
+          <fieldset class="plan-pick" id="plan-pick"><legend class="sr">Plan</legend></fieldset>
+        </details>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- ================= WELCOME ================= -->
+<div id="view-welcome" hidden>
+  <div class="welcome wrap">
+    <div class="check-big" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <ol class="steps" aria-label="Signup progress" style="margin-top:var(--s-5);margin-bottom:0">
+      <li class="done"><span class="dot" aria-hidden="true">✓</span>Choose plan<span class="sr"> (done)</span></li>
+      <li class="done"><span class="dot" aria-hidden="true">✓</span>Create account<span class="sr"> (done)</span></li>
+      <li class="current" aria-current="step"><span class="dot" aria-hidden="true">3</span>Start invoicing</li>
+    </ol>
+    <h1 id="welcome-title" tabindex="-1">Welcome to Tallybase, Maya</h1>
+    <p class="sub" id="welcome-sub">You’re on the Team plan, billed monthly.</p>
+
+    <div class="receipt">
+      <div class="receipt-head"><span>Account created <span id="w-created"></span></span><span>Workspace ID <code id="w-id"></code></span></div>
+      <dl>
+        <div><dt>Plan</dt><dd id="w-plan"></dd></div>
+        <div><dt>Billing period</dt><dd id="w-billing"></dd></div>
+        <div><dt>Price after trial</dt><dd id="w-price"></dd></div>
+        <div><dt>Trial ends</dt><dd id="w-trial"></dd></div>
+        <div><dt>Signed in as</dt><dd id="w-email"></dd></div>
+      </dl>
+    </div>
+
+    <div class="next">
+      <h2>Your first ten minutes</h2>
+      <ol>
+        <li>Add your business details and logo so invoices look like yours.</li>
+        <li>Import clients from a CSV or add your first one by hand.</li>
+        <li>Connect Stripe to accept card payments straight from the invoice.</li>
+        <li id="w-next-team">Invite your teammates — your plan includes <span id="w-seats"></span>.</li>
+      </ol>
+    </div>
+
+    <div class="welcome-actions">
+      <button type="button" class="btn" id="back-pricing">Back to pricing</button>
+    </div>
+    <p class="hint" style="margin-top:var(--s-3)">This is a preview: your account lives only in this browser tab and is cleared when you reload.</p>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">© 2026 Tallybase, Inc. · Prices in USD. Sales tax or VAT may apply based on your location.</div></footer>
+
+<script>
+(() => {
+  const CHECK = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const ERR_ICON = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="currentColor"/><path d="M8 4.5v4.2M8 11v.2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>';
+
+  const PLANS = [
+    { id:'starter', name:'Starter', monthly:12, seats:'1 seat', for:'For solo freelancers sending a handful of invoices a month.',
+      features:['Up to 10 active clients','1 user seat','Unlimited invoices and quotes','Expense tracking with receipt photos','Card and bank-transfer payments','Email support, reply within 2 business days'] },
+    { id:'team', name:'Team', monthly:39, popular:true, seats:'5 seats', for:'For small studios that share clients and bill as a team.',
+      features:['Up to 50 active clients','5 team seats','Recurring invoices and auto-reminders','Time tracking that flows into invoices','Multi-currency billing in 135 currencies','Priority chat and email support, same business day'] },
+    { id:'business', name:'Business', monthly:99, seats:'15 seats', for:'For agencies with several teams, approvals and an accountant.',
+      features:['Unlimited active clients','15 team seats, then $6 per extra seat','Everything in Team, plus approval workflows','Branded client portal on your own domain','QuickBooks and Xero sync','Dedicated account manager and phone support'] },
+  ];
+  const yearlyTotal = p => p.monthly * 10;
+  const money = (n, dec) => '$' + n.toLocaleString('en-US', {minimumFractionDigits:dec?2:0, maximumFractionDigits:2});
+
+  const COMPARE = [
+    { group:'Billing' },
+    { f:'Active clients', v:['10','50','Unlimited'] },
+    { f:'Invoices and quotes', v:['Unlimited','Unlimited','Unlimited'] },
+    { f:'Recurring invoices', v:[false,true,true] },
+    { f:'Automatic payment reminders', v:[false,true,true] },
+    { f:'Multi-currency', v:[false,'135 currencies','135 currencies'] },
+    { group:'Expenses and time' },
+    { f:'Expense tracking and receipt capture', v:[true,true,true] },
+    { f:'Time tracking', v:[false,true,true] },
+    { f:'Accounting sync (QuickBooks, Xero)', v:['CSV export','CSV export','Live sync'] },
+    { group:'Team' },
+    { f:'Team seats', v:['1','5','15 + $6/seat'] },
+    { f:'Roles and approval workflows', v:[false,'Basic roles',true] },
+    { f:'Branded client portal', v:[false,'Logo and colors','Custom domain'] },
+    { group:'Support' },
+    { f:'Support', v:['Email, 2 business days','Chat and email, same day','Phone + account manager'] },
+  ];
+
+  const state = { billing:'monthly', plan:'team', user:null };
+  const existingEmails = new Set(['maya@northwindstudio.com','hello@tallybase.com']); // fake "already registered"
+  const $ = s => document.querySelector(s);
+
+  /* ---------- pricing cards ---------- */
+  function priceFor(p){
+    if (state.billing === 'monthly') return { amt: money(p.monthly), per:'/ month', sub:'Billed monthly' };
+    const y = yearlyTotal(p);
+    return { amt: money(Math.round(y/12*100)/100, y % 12 !== 0), per:'/ month', sub:'<strong>' + money(y) + ' billed yearly</strong> · save ' + money(p.monthly*2) };
+  }
+  function renderPlans(){
+    $('#plans').innerHTML = PLANS.map(p => {
+      const pr = priceFor(p);
+      return '<article class="plan' + (p.popular?' featured':'') + '" aria-labelledby="pn-'+p.id+'">' +
+        (p.popular ? '<span class="badge">Most popular</span>' : '') +
+        '<h2 id="pn-'+p.id+'">'+p.name+'</h2>' +
+        '<p class="for">'+p.for+'</p>' +
+        '<div class="price"><span class="amt">'+pr.amt+'</span><span class="per">'+pr.per+'</span></div>' +
+        '<p class="price-sub">'+pr.sub+'</p>' +
+        '<button type="button" class="btn btn-block '+(p.popular?'btn-primary':'')+'" data-plan="'+p.id+'">Start with '+p.name+'</button>' +
+        '<ul class="feats">' + p.features.map(f => '<li>'+CHECK+'<span>'+f+'</span></li>').join('') + '</ul>' +
+      '</article>';
+    }).join('');
+  }
+  function renderCompare(){
+    const head = '<thead><tr><th scope="col" class="col-feat">Feature</th>' + PLANS.map(p =>
+      '<th scope="col"'+(p.popular?' class="hl"':'')+'>'+p.name+'<br><span style="font-weight:500;color:var(--ink-3);font-size:var(--fs-1)" data-cmp-price="'+p.id+'"></span></th>').join('') + '</tr></thead>';
+    const body = '<tbody>' + COMPARE.map(r => {
+      if (r.group) return '<tr class="group"><th scope="rowgroup" colspan="4">'+r.group+'</th></tr>';
+      return '<tr><th scope="row">'+r.f+'</th>' + r.v.map((v,i) => {
+        const hl = (PLANS[i].popular ? ' class="hl"' : '') + ' data-plan="'+PLANS[i].name+'"';
+        if (v === true) return '<td'+hl+'><span class="yes">'+CHECK+'</span><span class="sr">Included</span></td>';
+        if (v === false) return '<td'+hl+'><span class="no" aria-hidden="true">—</span><span class="sr">Not included</span></td>';
+        return '<td'+hl+'>'+v+'</td>';
+      }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+    $('#compare-table').innerHTML = '<caption class="sr">Feature comparison of Starter, Team and Business plans</caption>' + head + body;
+  }
+  function updateComparePrices(){
+    PLANS.forEach(p => {
+      const el = document.querySelector('[data-cmp-price="'+p.id+'"]');
+      if (el) el.textContent = state.billing === 'monthly' ? money(p.monthly)+' / month' : money(yearlyTotal(p))+' / year';
+    });
+  }
+
+  function setBilling(b){
+    state.billing = b;
+    document.querySelectorAll('input[name="billing"],input[name="billing2"]').forEach(i => { i.checked = i.value === b; });
+    renderPlans(); updateComparePrices(); renderSummary();
+    $('#billing-note').textContent = b === 'yearly'
+      ? 'Yearly prices shown per month. You pay for 10 months and get 12.'
+      : 'Prices in USD, excluding tax. Switch to yearly to save up to $198.';
+  }
+  document.querySelectorAll('input[name="billing"],input[name="billing2"]').forEach(i =>
+    i.addEventListener('change', () => setBilling(i.value)));
+
+  /* ---------- views ---------- */
+  function show(view, focusSel){
+    ['pricing','signup','welcome'].forEach(v => $('#view-'+v).hidden = v !== view);
+    document.title = (view === 'pricing' ? 'Pricing' : view === 'signup' ? 'Create account' : 'Welcome') + ' · Tallybase';
+    window.scrollTo(0,0);
+    if (focusSel) $(focusSel).focus({preventScroll:true});
+  }
+
+  $('#plans').addEventListener('click', e => {
+    const b = e.target.closest('[data-plan]'); if (!b) return;
+    state.plan = b.dataset.plan;
+    renderSummary();
+    show('signup', '#signup-title');
+  });
+  $('#back-to-plans').addEventListener('click', () => { show('pricing'); focusPlanButton(); });
+  function focusPlanButton(){ const b = document.querySelector('[data-plan="'+state.plan+'"]'); if (b) b.focus(); }
+  document.querySelectorAll('[data-home]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); show('pricing'); }));
+
+  /* ---------- summary ---------- */
+  const trialEnd = () => { const d = new Date(); d.setDate(d.getDate()+14); return d; };
+  const fmtDate = d => d.toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric'});
+  function renderPlanPick(){
+    const fs = $('#plan-pick');
+    fs.innerHTML = '<legend class="sr">Plan</legend>' + PLANS.map(p =>
+      '<label><span class="pp-name"><input type="radio" name="planpick" value="'+p.id+'"'+(p.id===state.plan?' checked':'')+'>'+p.name+'</span>' +
+      '<span class="pp-price">'+(state.billing==='monthly'?money(p.monthly)+'/mo':money(yearlyTotal(p))+'/yr')+'</span></label>').join('');
+  }
+  $('#plan-pick').addEventListener('change', e => { if (e.target.name === 'planpick'){ state.plan = e.target.value; renderSummary(); renderPlans(); } });
+  function renderSummary(){
+    const p = PLANS.find(x => x.id === state.plan);
+    $('#sum-name').textContent = p.name;
+    if (state.billing === 'monthly'){
+      $('#sum-price').textContent = money(p.monthly) + '/mo';
+      $('#sum-after').textContent = money(p.monthly, true) + ' / month';
+    } else {
+      $('#sum-price').textContent = money(yearlyTotal(p)) + '/yr';
+      $('#sum-after').textContent = money(yearlyTotal(p), true) + ' / year';
+    }
+    $('#sum-date').textContent = fmtDate(trialEnd());
+    $('#sum-feats').innerHTML = p.features.slice(0,4).map(f => '<li>'+CHECK+'<span>'+f+'</span></li>').join('');
+    renderPlanPick();
+  }
+
+  /* ---------- form ---------- */
+  const form = $('#signup-form');
+  const F = { name: $('#f-name'), email: $('#f-email'), password: $('#f-pass') };
+  const E = { name: $('#e-name'), email: $('#e-email'), password: $('#e-pass') };
+  const touched = {};
+
+  function validate(key){
+    const v = F[key].value;
+    if (key === 'name'){
+      const t = v.trim();
+      if (!t) return 'Enter your full name — it appears on your invoices.';
+      if (t.length < 2) return 'Enter at least 2 characters for your name.';
+    }
+    if (key === 'email'){
+      const t = v.trim().toLowerCase();
+      if (!t) return 'Enter your work email address.';
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(t)) return 'That email looks incomplete. Use the format name@company.com.';
+    }
+    if (key === 'password'){
+      if (!v) return 'Create a password to protect your account.';
+      if (v.length < 8) return 'Use at least 8 characters — you have ' + v.length + ' so far.';
+      if (!/[\d\W_]/.test(v)) return 'Add at least one number or symbol.';
+    }
+    return '';
+  }
+  function setError(key, msg){
+    const el = E[key];
+    if (msg){ el.innerHTML = ERR_ICON + '<span>' + msg + '</span>'; el.classList.add('show'); F[key].setAttribute('aria-invalid','true'); }
+    else { el.innerHTML=''; el.classList.remove('show'); F[key].removeAttribute('aria-invalid'); }
+  }
+  Object.keys(F).forEach(k => {
+    F[k].addEventListener('blur', () => { if (F[k].value !== '') touched[k] = true; if (touched[k]) setError(k, validate(k)); });
+    F[k].addEventListener('input', () => { if (F[k].getAttribute('aria-invalid') === 'true') setError(k, validate(k)); $('#form-alert').classList.remove('show'); });
+  });
+
+  F.password.addEventListener('input', () => {
+    const v = F.password.value; let s = 0;
+    if (v.length >= 8) s++;
+    if (/[\d\W_]/.test(v) && v.length >= 8) s++;
+    if (v.length >= 12 && /[A-Z]/.test(v) && /[a-z]/.test(v)) s++;
+    if (v.length && !s) s = 1;
+    $('#pw-meter').dataset.s = s;
+    $('#pw-strength').textContent = !v ? '' : ['','Weak password','Good password','Strong password'][s];
+  });
+  $('#toggle-pw').addEventListener('click', e => {
+    const showIt = F.password.type === 'password';
+    F.password.type = showIt ? 'text' : 'password';
+    e.currentTarget.textContent = showIt ? 'Hide' : 'Show';
+    e.currentTarget.setAttribute('aria-pressed', String(showIt));
+    e.currentTarget.setAttribute('aria-label', showIt ? 'Hide password' : 'Show password');
+  });
+  $('#toggle-pw').setAttribute('aria-label','Show password');
+
+  let busy = false;
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (busy) return;
+    $('#form-alert').classList.remove('show');
+    let first = null;
+    Object.keys(F).forEach(k => { touched[k] = true; const m = validate(k); setError(k, m); if (m && !first) first = F[k]; });
+    if (first){ first.focus(); return; }
+
+    const btn = $('#submit-btn');
+    busy = true; btn.setAttribute('aria-busy','true');
+    btn.innerHTML = '<span class="spin" aria-hidden="true"></span>Creating your account…';
+    await new Promise(r => setTimeout(r, 1100));
+    busy = false; btn.removeAttribute('aria-busy'); btn.textContent = 'Start free trial';
+
+    const email = F.email.value.trim().toLowerCase();
+    if (existingEmails.has(email)){
+      setError('email', 'An account with ' + email + ' already exists. Use a different email, or sign in from the Tallybase app.');
+      F.email.focus();
+      return;
+    }
+    existingEmails.add(email);
+    const name = F.name.value.trim().replace(/\s+/g,' ');
+    state.user = { name, email, created: new Date(), id: 'tb_' + Math.random().toString(36).slice(2,8) + Math.random().toString(36).slice(2,6) };
+    renderWelcome();
+    show('welcome', '#welcome-title');
+  });
+
+  function renderWelcome(){
+    const p = PLANS.find(x => x.id === state.plan), u = state.user;
+    const first = u.name.split(' ')[0];
+    const period = state.billing === 'monthly' ? 'monthly' : 'yearly';
+    $('#welcome-title').textContent = 'Welcome to Tallybase, ' + first;
+    $('#welcome-sub').textContent = 'You’re on the ' + p.name + ' plan, billed ' + period + '. Your 14-day free trial has started — nothing is due today.';
+    $('#w-plan').textContent = p.name;
+    $('#w-billing').textContent = state.billing === 'monthly' ? 'Monthly' : 'Yearly (2 months free)';
+    $('#w-price').textContent = state.billing === 'monthly' ? money(p.monthly,true)+' / month' : money(yearlyTotal(p),true)+' / year';
+    $('#w-trial').textContent = fmtDate(trialEnd());
+    $('#w-email').textContent = u.email;
+    $('#w-created').textContent = u.created.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+    $('#w-id').textContent = u.id;
+    $('#w-next-team').hidden = p.id === 'starter';
+    $('#w-seats').textContent = p.seats;
+  }
+  $('#back-pricing').addEventListener('click', () => {
+    form.reset(); Object.keys(F).forEach(k => { setError(k,''); touched[k]=false; });
+    $('#pw-meter').dataset.s = 0; $('#pw-strength').textContent = '';
+    show('pricing'); focusPlanButton();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !$('#view-signup').hidden) { show('pricing'); focusPlanButton(); }
+  });
+
+  renderPlans(); renderCompare(); updateComparePrices(); renderSummary();
+})();
+</script>
+</body>
+</html>

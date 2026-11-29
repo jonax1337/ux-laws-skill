@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "no",
+      "evidence": "On desktop, the disabled but still purple-filled 'Save changes' button in the Profile footer and the filled 'Update password' button in Security are both on screen in the same view, so there are two high-emphasis primaries."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Every notification switch starts in a set state from the seed data, and the 'Sign out of all other sessions after changing' checkbox starts checked."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each notification switch sits in a labelled row under an Email or Push column and shows its on/off state, and the 2FA switch has an 'Off'/'On' pill next to it."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Profile, Notifications, Security and Delete account are separate cards with h2 headings, and Security is split into Change password, Two-factor and Active sessions sub-blocks with h3s and dividers."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The delete dialog names @maya.lindqvist and lists '1,284 photos in 23 albums' and other counts, the sign-out-all dialog states how many devices it affects, and the farewell page repeats the username and email."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "The profile is prefilled from seed(), and the only repeated entries are the standard confirm-new-password field and the type-your-username check before deletion."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "profileValues() trims every field, the username input lowercases and strips spaces as you type, the 2FA code drops non-digits, and the delete confirmation trims the typed username."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Username shows '3–30 characters: lowercase letters, numbers, dots and underscores', the avatar shows 'JPG, PNG, WebP or GIF, up to 5 MB', new password shows 'At least 8 characters', and bio shows a characters-left counter."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "setErr() puts messages such as '@alex is already taken. Try another.' or 'That's not your current password.' in the -err span under each field and does not clear what was typed."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "setBusy() changes buttons to 'Saving…', 'Updating…', 'Signing out…' or 'Deleting…' and disables them, and every change ends in a toast, with Undo for notification changes."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "When no other sessions remain, renderSessions() adds 'You're only signed in on this device.' and disables the sign-out-all button, and an avatar with no photo falls back to the user's initials."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "The page is a single settings screen, and its only staged dialog (2FA setup, then backup codes) is a short two-panel confirmation rather than a named multi-step flow."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "renderGoodbye() says 'Your account has been deleted', lists what was removed, names the email that gets the confirmation and when the username is freed, and offers 'Create a new account'."
+    },
+    "destructive-safety": {
+      "answer": "no",
+      "evidence": "The per-row 'Sign out' button on a session signs that device out immediately with no confirmation and no Undo in its toast, unlike the notification toggles."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "Every dialog has Cancel, 'Keep it on' or a closing button and uses native <dialog>, so Escape closes it; the only exception is that Escape is blocked while deletion is running."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Actions are <button>s, the side nav uses anchor links, switches use role=switch with aria-checked, and every visible button has a handler in bind()."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout follows the usual settings pattern: sticky side nav, section cards, an email/push switch grid, a session list with 'This device', and a red danger zone at the bottom."
+    },
+    "consistent-scale": {
+      "answer": "yes",
+      "evidence": "Buttons share the .btn/.btn.sm sizes, inputs share .input, radii come from 8/12px variables, and side-by-side fields in grid2 line up at the top."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to Lumio (a 35mm photographer's bio, photo, album and follower counts, real-looking device and city names), and there are no badges, stats or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Every requested part is present and works in memory: profile fields with avatar swap, five notification types for email and push, change password, 2FA switch, sessions with single and all-other sign-out, and account deletion with an after-deletion screen."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "Both screenshots render cleanly without overlap; the only blemishes are that on mobile the session device names wrap tightly beside the Sign out buttons and the horizontally scrolling section nav cuts off at the screen edge."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, thorough settings screen with realistic data, specific inline validation, busy states, Undo toasts and a well-built deletion flow that ends on a clear farewell page. It loses points for two filled primary buttons showing at once on desktop and for signing out a single session immediately with no confirmation or undo.",
+  "costUsd": 0.38112599999999996,
+  "replCalls": 4
+}

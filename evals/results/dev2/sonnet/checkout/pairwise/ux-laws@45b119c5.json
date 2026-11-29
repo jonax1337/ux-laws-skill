@@ -1,0 +1,28 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@45b119c5",
+      "usability": "B",
+      "visual": "B",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B gives clearer guidance across the flow: labelled quantity steppers with stock limits, undo in place when an item is removed, country-aware postal code and VAT checks, a 'Fill in a test card' shortcut, a delivery recap on the payment step, and clickable steps and browser history to go back. A is a clean, correct and attractive four-step flow, but B's stronger header, richer product art, more polished summary and order-done screen, and more thorough handling of edge cases make it the one to ship.",
+      "costUsd": 0.5081313999999999,
+      "replCalls": 7
+    },
+    {
+      "A": "ux-laws@45b119c5",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A has a clickable labelled stepper, an inline undo when an item is removed, quantity limits with clear messages, a delivery recap and \"Change\" link on the payment step, a test-card fill, and errors with icons, and its mobile layout keeps the step labels and puts the cart before the summary. B's mobile hides the step names and pushes the cart below the summary. Both cover every step and update totals correctly, but A goes further: VAT and postal checks per country, delivery dates, card-brand detection, a print receipt and confirmation before starting a new order, all in a more polished leafy look with richer illustrations.",
+      "costUsd": 0.3870022,
+      "replCalls": 8
+    }
+  ]
+}

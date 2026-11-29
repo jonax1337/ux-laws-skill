@@ -1,0 +1,84 @@
+{
+  "briefId": "booking",
+  "model": "sonnet",
+  "modelIds": [
+    "claude-sonnet-5-5"
+  ],
+  "effort": "medium",
+  "condition": "ux-laws",
+  "skillFingerprint": "c59a1fe0",
+  "startedAt": "2026-11-28T16:56:14.271Z",
+  "wallMs": 359599,
+  "outcome": "success",
+  "isError": false,
+  "exitCode": 0,
+  "costUsd": 0.4299458,
+  "durationMs": 358374,
+  "numTurns": 10,
+  "usage": {
+    "input_tokens": 18,
+    "cache_creation_input_tokens": 41459,
+    "cache_read_input_tokens": 314938,
+    "output_tokens": 23258,
+    "output_tokens_details": {
+      "thinking_tokens": 7055
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 41459,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 917,
+        "cache_read_input_tokens": 47111,
+        "cache_creation_input_tokens": 2064,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2064
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "permissionDenials": 0,
+  "skillsLoaded": [
+    "ux-laws"
+  ],
+  "auditRuns": 11,
+  "codeMode": true,
+  "replCalls": 8,
+  "toolCallCount": 20,
+  "outputFiles": [
+    "audit-s2\\audit.json",
+    "audit-s2\\desktop.png",
+    "audit-s2\\measurements.json",
+    "audit-s2\\mobile.png",
+    "audit-s3\\audit.json",
+    "audit-s3\\desktop.png",
+    "audit-s3\\measurements.json",
+    "audit-s3\\mobile.png",
+    "audit-s3err\\audit.json",
+    "audit-s3err\\desktop.png",
+    "audit-s3err\\measurements.json",
+    "audit-s3err\\mobile.png",
+    "audit-s4\\audit.json",
+    "audit-s4\\desktop.png",
+    "audit-s4\\measurements.json",
+    "audit-s4\\mobile.png",
+    "audit\\audit.json",
+    "audit\\desktop.png",
+    "audit\\measurements.json",
+    "audit\\mobile.png",
+    "index.html"
+  ],
+  "hasDeliverable": true
+}

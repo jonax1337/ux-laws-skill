@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "no",
+      "evidence": "Besides the rust 'Add to cart' button, each related-product card's 'Add' button and the header 'Cart' button are solid black filled buttons, so repeated card actions are not visibly quieter."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "Colour starts on Fjord Blue; size starts empty, which is allowed for a personal choice because the size legend says 'Choose your torso length' before the main action is pressed."
+    },
+    "options-readable": {
+      "answer": "no",
+      "evidence": "The colour swatches are bare circles whose names appear only in title/aria-label (only the selected colour's name shows in the legend), and a swatch is only struck through once a size is chosen or it is sold out in every size."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Colour and size are separate fieldsets with legends, quantity and add-to-cart share the .buy row, and every band (Description, Specs, Shipping & returns, Reviews, Pairs well with) has a section-title heading with more space between sections than inside them."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The legends show the chosen colour and size, the add button shows the line total, and each cart line repeats the variant, e.g. 'Fjord Blue · M/L (38 L)'."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Quantity defaults to 1, colour is preselected, and nothing is asked twice."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "The only typed fields are the quantity inputs; they parseInt the value, fall back to a valid number or clamp to the maximum, and treat 0 in the cart as removal instead of rejecting the input."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Stock limits appear before input ('Only 3 left in Fjord Blue L/XL'), the + button disables at the maximum, and the size guide gives the torso ranges at the size field."
+    },
+    "specific-errors": {
+      "answer": "no",
+      "evidence": "The 'Please choose a size first.' message is written to #formMsg below the Add to cart button, not at the Size fieldset."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Adding the backpack opens the cart drawer and shows 'Added 1 × Ridge 38 (…)'; related adds show a toast and the cart badge animates; removal shows an Undo bar."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The empty cart shows 'Your cart is empty. The trail is waiting.' with Keep shopping, and an empty review filter shows 'No reviews match this filter.' plus a 'Show all' link."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single product page with a mini cart; there is no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "Checkout is a demo toast by design, so the requested scope has no end-of-flow confirmation."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "removeLine() shows 'Removed <name>.' with an Undo button for 8 seconds, including when quantity is decreased to zero."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The cart drawer has a Close button and Keep shopping, and both Escape and a click on the scrim close it."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Swatches and sizes are native radios, actions are buttons, and placeholder nav/breadcrumb links show a demo toast rather than doing nothing."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "Gallery with thumbnails on the left, buy box on the right, a slide-in cart drawer with a free-shipping meter, and a review histogram follow standard shop conventions."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "Font sizes are scattered across many one-off values (.75, .76, .78, .8, .82, .85, .86, .88, .9, .92, .93, .95rem) plus inline-styled text in the review summary."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy is specific to the pack (AirTrail back, J-zip, GR20/Jotunheimen tests, torso ranges), and the extra badges are limited to product facts like the 'Recycled ripstop' tag."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "Four colours, three sizes with sold-out combinations, €189, quantity, a working mini cart with change/remove and subtotal, description, specs, shipping/returns, eight rated reviews and four related products are all present and working."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures show a finished, aligned layout with no overlap, clipping or unstyled elements."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a well-built, specific product page with a full stock model, an undoable mini cart and a clear rugged style. It loses points for unnamed colour swatches, a size error shown far from the size field, loud filled 'Add' buttons on the related cards, and too many slightly different type sizes.",
+  "costUsd": 0.4614484,
+  "replCalls": 6
+}

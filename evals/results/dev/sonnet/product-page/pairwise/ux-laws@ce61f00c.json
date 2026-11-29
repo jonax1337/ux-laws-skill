@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@ce61f00c",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "B",
+      "reason": "B makes the shopper pick a size, offers a torso-measurement guide, shows which sizes are sold out and low stock on each option, confirms each add inline with a View cart link, lets people remove items with undo and runs through a demo checkout, so fewer people will order the wrong size for a fit-dependent pack. A looks a little richer and more rugged with its colour-filled image areas, slab headings and two-column review cards, but because it pre-selects size M and only confirms adds with a toast, B is the safer page to ship.",
+      "costUsd": 0.47890920000000003
+    },
+    {
+      "A": "ux-laws@ce61f00c",
+      "B": "none",
+      "usability": "A",
+      "visual": "B",
+      "completeness": "A",
+      "ship": "A",
+      "reason": "A makes shoppers pick a size on purpose and shows a clear inline error and a 'View cart' link, and its colour cards and size guide say which sizes are sold out. B's mini cart is also solid, but B quietly preselects size M, uses small 32px cart steppers, and its checkout is only a toast. B looks better, with richer placeholder art, a slab-serif type style and a store nav, but A covers the request more fully (size guide, section nav, a real demo checkout, delivery table) and is the safer page to ship.",
+      "costUsd": 0.45916379999999996
+    }
+  ]
+}

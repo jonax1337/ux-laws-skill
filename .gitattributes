@@ -1,0 +1,5 @@
+# The skill fingerprint is a hash over the bytes of the skill, and stored results and fixtures are kept exactly as they
+# were written. Git must not convert their line endings.
+skills/** -text
+evals/results/** -text
+evals/fixtures/** -text

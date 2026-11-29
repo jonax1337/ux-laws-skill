@@ -1,0 +1,93 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The form view has one filled button, `#submit` ('Complete registration'). Apply and the mobile 'Go to checkout' are outlined, and on the confirmation only 'Print or save as PDF' is filled while Copy, Register another and the history 'Show ticket' buttons are outlined or underlined."
+    },
+    "default-choice": {
+      "answer": "no",
+      "evidence": "The Dietary preference chips start with nothing selected even though 'No restrictions' would be a safe default, and the page only reports that a choice is missing after 'Complete registration' is pressed."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Each ticket card shows its name and price, and each workshop card shows '+€79.00', 'N seats left' and a 'Same time as …' clash note before anything is clicked."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "Fields sit in numbered fieldsets (01 Ticket to 05 Promo code), each with a heading and a divider between sections. Related chips and inputs are grouped with tighter spacing, and the team fields have their own `.team-box` container."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The 'Your order' sidebar lists the chosen ticket, workshops with their times, the promo discount and the total as the user goes, and the ticket on the confirmation repeats every choice."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is asked twice. The ticket defaults to Standard, and 'Register another person' keeps the ticket type, workshops and promo code while clearing only the personal fields."
+    },
+    "tolerant-input": {
+      "answer": "yes",
+      "evidence": "`normCode` strips whitespace and uppercases the promo code, and the email is trimmed and lowercased before the duplicate check."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "Email shows the placeholder 'e.g. ada@example.com' and the hint 'Your ticket and invoice are sent here', the allergy field shows 'e.g. peanuts, lactose', and the workshop note explains the one-of-two limit before any choice."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "after-submit.png shows field-specific messages under each field, such as 'Enter your email address so we can send your ticket.' and the T-shirt message offering 'No T-shirt'. Typed values are kept, and the duplicate-email error is placed on the email field."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Submitting sets `aria-busy`, shows a spinner with 'Registering…' and ignores repeat submits. A valid promo shows '✓ DEVDAYS20 applied', a workshop swap shows a 'Swapped: …' notice, and copying shows '✓ Copied …'."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The summary shows 'No workshops added', the ticket shows 'None booked' or '4 teammates to add by 30 April 2027', and the history list stays hidden while empty."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "Registration is a single-page form whose sections are only numbered for orientation, so there is no multi-step flow to track."
+    },
+    "ending": {
+      "answer": "yes",
+      "evidence": "`#done-view` says 'You're registered!', shows the ticket with booking code, QR code and full summary, and offers Print, Copy booking code and Register another person, plus a 'What happens next' list."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "The only removal is the automatic workshop swap, which explains what was removed and says 'Tick it again to switch back'. Earlier tickets stay listed under 'Registered in this session'."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "There are no dialogs or overlays. The size guide is a native `<details>` that collapses, and the confirmation offers clear next actions."
+    },
+    "real-controls": {
+      "answer": "yes",
+      "evidence": "Choices use native radio and checkbox inputs, actions are `<button>` elements, and the error-summary entries are links that focus their field. No control is dead."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "The layout is a standard checkout: form on the left, sticky order summary on the right, and a bottom total bar on mobile. The copy is in the attendee's words, e.g. 'write it the way you'd like to be greeted'."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "The gap between section heading and hint is tight in '01 Ticket' but about 50px in sections 02–05, where the legend sits on the fieldset's top rule, so the same element has two different spacings."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy names real workshops, trainers, rooms, the Kesselhaus venue and the cancellation terms. The 'Popular' badge marks the recommended ticket, and there is no filler, testimonials or emoji."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "All three tickets, name, email, company, job title, T-shirt, diet, three €79 workshops with the clash rule, DEVDAYS20 at 20%, a live total and a ticket with booking code are present and work against the in-memory `db`."
+    },
+    "visual": {
+      "answer": "yes",
+      "evidence": "The desktop and mobile captures render cleanly with no clipping or unstyled leftovers. The overlap on mobile comes only from the fixed bottom bar being captured mid-page."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a carefully built registration flow: live totals, tolerant promo-code handling, a workshop clash rule that can be undone, specific errors at each field and a confirmation with a useful ticket. Its weak points are the diet choice starting empty with no warning until submit, and uneven spacing between section headings and hints.",
+  "costUsd": 0.32672019999999996
+}

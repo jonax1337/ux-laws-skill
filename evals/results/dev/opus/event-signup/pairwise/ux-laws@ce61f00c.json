@@ -1,0 +1,26 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "verdicts": [
+    {
+      "A": "none",
+      "B": "ux-laws@ce61f00c",
+      "usability": "B",
+      "visual": "A",
+      "completeness": "A",
+      "ship": "B",
+      "reason": "B makes the clashing morning workshops a single-choice group with a 'No morning workshop' option, shows the total on the Register button, keeps the promo field inside the order summary and lists what is still missing, so people make fewer mistakes; A also has to make job title mandatory. A looks more like a dev event and covers a little more (teammate emails for the team ticket, an 'Other / allergy' diet field, workshop descriptions), but B's flow is clearer and less error-prone for real users, and its confirmation, invoice and session history are just as complete.",
+      "costUsd": 0.44381079999999995
+    },
+    {
+      "A": "ux-laws@ce61f00c",
+      "B": "none",
+      "usability": "A",
+      "visual": "A",
+      "completeness": "B",
+      "ship": "A",
+      "reason": "A is quicker to fill in with fewer mistakes: the morning workshop clash is a simple radio choice with a 'No morning workshop' option, the submit button shows the running total, a 'Still needed' line lists missing fields, and the empty-submit screenshot shows clear inline errors. B covers a little more (teammate emails, an 'Other / allergy' diet field, seat counts that go down), but it makes job title required, its form cards sit flush against the header with no top spacing, and its promo field is a separate step away from the total, so A is the safer, more polished page to ship.",
+      "costUsd": 0.446459
+    }
+  ]
+}

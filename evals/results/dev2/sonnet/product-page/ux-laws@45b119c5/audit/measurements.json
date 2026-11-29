@@ -1,0 +1,3250 @@
+{
+  "url": "file:///<repo>/evals/results/dev2/sonnet/product-page/ux-laws@45b119c5/output/index.html",
+  "viewports": {
+    "desktop": {
+      "viewport": {
+        "w": 1280,
+        "h": 800
+      },
+      "page": {
+        "w": 1280,
+        "h": 4661
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"FJELL OUTDOOR\"",
+          "x": 76,
+          "y": 0,
+          "w": 239.1875,
+          "h": 56,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#open-cart \"Cart 0\"",
+          "x": 339.1875,
+          "y": 4,
+          "w": 131.65625,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"Description\"",
+          "x": 494.84375,
+          "y": 6,
+          "w": 101.8125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a \"Specs\"",
+          "x": 596.65625,
+          "y": 6,
+          "w": 62.703125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "a \"Shipping & returns\"",
+          "x": 659.359375,
+          "y": 6,
+          "w": 151.921875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "a \"Reviews\"",
+          "x": 811.28125,
+          "y": 6,
+          "w": 78.234375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "a \"Related gear\"",
+          "x": 889.515625,
+          "y": 6,
+          "w": 109.515625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.thumb \"Show Front view\"",
+          "x": 76,
+          "y": 673.703125,
+          "w": 180.5625,
+          "h": 180.5625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.thumb \"Show Back view\"",
+          "x": 268.5625,
+          "y": 673.703125,
+          "w": 180.5625,
+          "h": 180.5625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.thumb \"Show Strap detail view\"",
+          "x": 461.125,
+          "y": 673.703125,
+          "w": 180.5625,
+          "h": 180.5625,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "a#top-rating \"4,1 · 8 reviews\"",
+          "x": 795.703125,
+          "y": 166.640625,
+          "w": 98.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"granite\"",
+          "x": 689.703125,
+          "y": 391.53125,
+          "w": 253.140625,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input \"pine\"",
+          "x": 950.84375,
+          "y": 391.53125,
+          "w": 253.15625,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input \"ember\"",
+          "x": 689.703125,
+          "y": 466.46875,
+          "w": 253.140625,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input \"glacier\"",
+          "x": 950.84375,
+          "y": 466.46875,
+          "w": 253.15625,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input \"S\"",
+          "x": 689.703125,
+          "y": 615,
+          "w": 166.09375,
+          "h": 89.078125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input \"M\"",
+          "x": 863.796875,
+          "y": 615,
+          "w": 166.09375,
+          "h": 89.078125,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "x": 735.703125,
+          "y": 784.71875,
+          "w": 52,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button#qplus \"+\"",
+          "x": 787.703125,
+          "y": 784.71875,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button#add \"Choose a size\"",
+          "x": 845.703125,
+          "y": 778.71875,
+          "w": 358.296875,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "select#sort \"Most recent Highest rated Lowest rated\"",
+          "x": 1060,
+          "y": 2806.609375,
+          "w": 144,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 94,
+          "y": 4463.546875,
+          "w": 234,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 380,
+          "y": 4463.546875,
+          "w": 234,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 666,
+          "y": 4463.546875,
+          "w": 234,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 952,
+          "y": 4463.546875,
+          "w": 234,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.logo \"FJELL OUTDOOR\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span \"Cart\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span#cart-count \"0\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "a \"Description\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Specs\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Shipping & returns\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Reviews\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Related gear\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.cap \"Placeholder illustrations – product phot\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.eyebrow \"TREKKING PACKS · 38 LITRES\"",
+            "ratio": 6.596613281553919,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h1 \"Ridge 38 Backpack\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "a#top-rating \"4,1 · 8 reviews\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.price \"189,00 € incl. VAT\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "small \"incl. VAT\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.lede \"A weatherproof two-day pack with a vente\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "legend \"Colour: Granite Grey\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span#colour-name \"Granite Grey\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Granite Grey\"",
+            "ratio": 16.048475959530094,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.935204539193175,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Pine Green\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Ember Orange\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Glacier Blue\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "legend \"Size – pick by your torso length, measur\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"– pick by your torso length, measured fr\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"S · 36 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"· 36 l\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.fit \"Torso 38–44 cm\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.st \"Only 4 left\"",
+            "ratio": 7.06411609711688,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"M · 38 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"· 38 l\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.fit \"Torso 44–50 cm\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.st \"In stock\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button#qplus \"+\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "button#add \"Choose a size\"",
+            "ratio": 5.456171132922161,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p#qty-hint \"Max. 10 per order\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "li \"Free shipping over 250 €, otherwise 4,90\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "li \"30 days to return it, even after a test \"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "li \"10-year warranty on seams and zippers\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"DESCRIPTION\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p \"The Ridge 38 is built for the trip where\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p \"The AirFrame back panel keeps the load 2\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Top and front panel access, so the tent \"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Two stretch side pockets that take a 1 l\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Hydration sleeve for a 3 l bladder, with\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Removable lid, two ice-axe loops and pol\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Rain cover in a zipped base pocket, in h\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"SPECS\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Volume\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"36 l (S) · 38 l (M) · 40 l (L)\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Weight\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"1.42 kg (size M, without lid 1.30 kg)\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Torso length\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"S 38–44 cm · M 44–50 cm · L 50–56 cm\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Recommended load\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"Up to 14 kg\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Main fabric\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"210D recycled ripstop nylon, PFC-free DW\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Base fabric\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"420D nylon, double-layered\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Frame\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"AirFrame: aluminium stay and tensioned m\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Hip belt\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"Pre-curved, 40 mm foam, two zippered poc\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Dimensions (M)\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"62 × 30 × 24 cm\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Included\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"Rain cover, removable lid, sternum strap\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"SHIPPING & RETURNS\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Shipping\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "th \"Method\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "th \"Delivery\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "th \"Cost\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "td \"Standard\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"3–5 working days\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"4,90 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Express\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"1–2 working days\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"9,90 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Orders over 250 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"3–5 working days\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Free\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p \"Orders placed before 14:00 on a working \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Returns\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "li \"30 days from delivery. Walk around the f\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Unused means clean, with tags and rain c\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Return label is free within Germany and \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Refund to your original payment method w\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"CUSTOMER REVIEWS\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "div#avg \"4,1\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "p#avg-count \"Based on 8 reviews\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"5 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"4\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"4 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"2\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"3 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"1\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"2 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"1\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"0\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Sort reviews\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Dry after three days of rain\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Carried it over Besseggen in horizontal \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Mats K.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Mats K., Bergen · 19 October 2026 Bought\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Finally a pack that fits a short torso\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"I am 1.62 m and size S sits properly on \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Julia H.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Julia H., Munich · 30 September 2026 Bou\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Great pack, pockets could be bigger\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Comfortable up to about 12 kg and easy t\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Tom R.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Tom R., Leeds · 2 September 2026 Bought:\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Perfect for the Kungsleden hut route\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Took it on a 6-day hut-to-hut trip with \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Sofie L.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Sofie L., Aarhus · 14 August 2026 Bought\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Good, but the lid zip snagged\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Carry comfort is excellent and it weighs\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Daniel P.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Daniel P., Vienna · 22 July 2026 Bought:\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Solid build for the price\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Stitching looks like it will last. The r\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Anja W.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Anja W., Zurich · 27 June 2026 Bought: P\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Winter day trips too\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Used it with skis strapped on the side a\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Erik B.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Erik B., Tromsø · 30 May 2026 Bought: Em\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Too long in the back for me\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Probably my fault: I ordered M but measu\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Clara M.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Clara M., Ghent · 8 May 2026 Bought: Pin\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"PAIRS WELL WITH\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Summit Rain Cover 35–45 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Ripstop cover with a cord lock and refle\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,7 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"29,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Fjell Carbon Trek Poles\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Pair, 240 g each, flick-lock, cork grip,\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,8 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"94,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Ridge Hydration Bladder 3 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Fits the Ridge sleeve, wide screw cap, b\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,4 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"34,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Merino Trail Socks, 2 pairs\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Medium cushion, 62 % merino. Handles 3 d\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,9 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"26,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "b \"Fjell Outdoor\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"Fjell Outdoor · Gear for long days outsi\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Demo shop with sample data – nothing is \"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 4
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          16,
+          18,
+          22,
+          30,
+          44
+        ],
+        "families": [
+          "rockwell",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"granite\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color granite grey available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 689.703125,
+            "y": 391.53125,
+            "w": 253.140625,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"pine\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color pine green available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 950.84375,
+            "y": 391.53125,
+            "w": 253.15625,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"ember\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color ember orange available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 689.703125,
+            "y": 466.46875,
+            "w": 253.140625,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"glacier\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color glacier blue available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 950.84375,
+            "y": 466.46875,
+            "w": 253.15625,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s · 36 l torso 38–44 cm only 4 left",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 689.703125,
+            "y": 615,
+            "w": 166.09375,
+            "h": 89.078125
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size m · 38 l torso 44–50 cm in stock",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 863.796875,
+            "y": 615,
+            "w": 166.09375,
+            "h": 89.078125
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "qty quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 735.703125,
+            "y": 784.71875,
+            "w": 52,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 689.703125,
+            "y": 758.578125,
+            "w": 144,
+            "h": 20.140625
+          },
+          "group": -1
+        },
+        {
+          "desc": "select#sort \"Most recent Highest rated Lowest rated\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "sort sort reviews",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 1060,
+            "y": 2806.609375,
+            "w": 144,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 1060,
+            "y": 2777.8125,
+            "w": 144,
+            "h": 24.796875
+          },
+          "group": 6
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#add \"Choose a size\"",
+          "x": 845.703125,
+          "y": 778.71875,
+          "w": 358.296875,
+          "h": 52
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav \"Description Specs Shipping & returns Rev\"",
+          "choices": 5
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    },
+    "mobile": {
+      "viewport": {
+        "w": 390,
+        "h": 844
+      },
+      "page": {
+        "w": 390,
+        "h": 8479
+      },
+      "hasViewportMeta": true,
+      "targets": [
+        {
+          "desc": "a.logo \"FJELL OUTDOOR\"",
+          "x": 16,
+          "y": 0,
+          "w": 239.1875,
+          "h": 56,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 0
+        },
+        {
+          "desc": "button#open-cart \"Cart 0\"",
+          "x": 16,
+          "y": 56,
+          "w": 131.65625,
+          "h": 48,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 1
+        },
+        {
+          "desc": "a \"Description\"",
+          "x": 16,
+          "y": 104,
+          "w": 101.8125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 2
+        },
+        {
+          "desc": "a \"Specs\"",
+          "x": 117.8125,
+          "y": 104,
+          "w": 62.703125,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 3
+        },
+        {
+          "desc": "a \"Shipping & returns\"",
+          "x": 180.515625,
+          "y": 104,
+          "w": 151.921875,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 4
+        },
+        {
+          "desc": "a \"Reviews\"",
+          "x": 16,
+          "y": 148,
+          "w": 78.234375,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 5
+        },
+        {
+          "desc": "a \"Related gear\"",
+          "x": 94.234375,
+          "y": 148,
+          "w": 109.515625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 6
+        },
+        {
+          "desc": "button.thumb \"Show Front view\"",
+          "x": 16,
+          "y": 590,
+          "w": 111.328125,
+          "h": 111.34375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 7
+        },
+        {
+          "desc": "button.thumb \"Show Back view\"",
+          "x": 139.328125,
+          "y": 590,
+          "w": 111.328125,
+          "h": 111.34375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 8
+        },
+        {
+          "desc": "button.thumb \"Show Strap detail view\"",
+          "x": 262.65625,
+          "y": 590,
+          "w": 111.34375,
+          "h": 111.34375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 9
+        },
+        {
+          "desc": "a#top-rating \"4,1 · 8 reviews\"",
+          "x": 122,
+          "y": 826.921875,
+          "w": 98.15625,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 10
+        },
+        {
+          "desc": "input \"granite\"",
+          "x": 16,
+          "y": 1051.8125,
+          "w": 175,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 11
+        },
+        {
+          "desc": "input \"pine\"",
+          "x": 199,
+          "y": 1051.8125,
+          "w": 175,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 12
+        },
+        {
+          "desc": "input \"ember\"",
+          "x": 16,
+          "y": 1126.75,
+          "w": 175,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 13
+        },
+        {
+          "desc": "input \"glacier\"",
+          "x": 199,
+          "y": 1126.75,
+          "w": 175,
+          "h": 66.9375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 14
+        },
+        {
+          "desc": "input \"S\"",
+          "x": 16,
+          "y": 1275.28125,
+          "w": 114,
+          "h": 129.359375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 15
+        },
+        {
+          "desc": "input \"M\"",
+          "x": 138,
+          "y": 1275.28125,
+          "w": 114,
+          "h": 129.359375,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 16
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "x": 62,
+          "y": 1485.28125,
+          "w": 52,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 17
+        },
+        {
+          "desc": "button#qplus \"+\"",
+          "x": 114,
+          "y": 1485.28125,
+          "w": 44,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 18
+        },
+        {
+          "desc": "button#add \"Choose a size\"",
+          "x": 16,
+          "y": 1543.28125,
+          "w": 358,
+          "h": 52,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 19
+        },
+        {
+          "desc": "select#sort \"Most recent Highest rated Lowest rated\"",
+          "x": 16,
+          "y": 4990.15625,
+          "w": 144,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 20
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 34,
+          "y": 7815.015625,
+          "w": 135,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 21
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 221,
+          "y": 7815.015625,
+          "w": 135,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 22
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 34,
+          "y": 8223.09375,
+          "w": 135,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 23
+        },
+        {
+          "desc": "button.btn \"Add to cart\"",
+          "x": 221,
+          "y": 8223.09375,
+          "w": 135,
+          "h": 44,
+          "inline": false,
+          "hitAtLeast": {
+            "24": true,
+            "44": true
+          },
+          "related": [],
+          "index": 24
+        }
+      ],
+      "text": {
+        "samples": [
+          {
+            "desc": "a.logo \"FJELL OUTDOOR\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "span \"Cart\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span#cart-count \"0\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "a \"Description\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Specs\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Shipping & returns\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Reviews\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "a \"Related gear\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p.cap \"Placeholder illustrations – product phot\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.eyebrow \"TREKKING PACKS · 38 LITRES\"",
+            "ratio": 6.596613281553919,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "h1 \"Ridge 38 Backpack\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "a#top-rating \"4,1 · 8 reviews\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p.price \"189,00 € incl. VAT\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 30,
+            "bold": true
+          },
+          {
+            "desc": "small \"incl. VAT\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.lede \"A weatherproof two-day pack with a vente\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "legend \"Colour: Granite Grey\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span#colour-name \"Granite Grey\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Granite Grey\"",
+            "ratio": 16.048475959530094,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.935204539193175,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Pine Green\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Ember Orange\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"Glacier Blue\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"Available\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "legend \"Size – pick by your torso length, measur\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span \"– pick by your torso length, measured fr\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"S · 36 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"· 36 l\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.fit \"Torso 38–44 cm\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.st \"Only 4 left\"",
+            "ratio": 7.06411609711688,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.nm \"M · 38 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "span.st \"· 38 l\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "span.fit \"Torso 44–50 cm\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span.st \"In stock\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label.qlabel \"Quantity\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "button#qplus \"+\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "button#add \"Choose a size\"",
+            "ratio": 5.456171132922161,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p#qty-hint \"Max. 10 per order\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "li \"Free shipping over 250 €, otherwise 4,90\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "li \"30 days to return it, even after a test \"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "li \"10-year warranty on seams and zippers\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"DESCRIPTION\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "p \"The Ridge 38 is built for the trip where\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "p \"The AirFrame back panel keeps the load 2\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Top and front panel access, so the tent \"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Two stretch side pockets that take a 1 l\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Hydration sleeve for a 3 l bladder, with\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Removable lid, two ice-axe loops and pol\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Rain cover in a zipped base pocket, in h\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"SPECS\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "dt \"Volume\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"36 l (S) · 38 l (M) · 40 l (L)\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Weight\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"1.42 kg (size M, without lid 1.30 kg)\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Torso length\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"S 38–44 cm · M 44–50 cm · L 50–56 cm\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Recommended load\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"Up to 14 kg\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Main fabric\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"210D recycled ripstop nylon, PFC-free DW\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Base fabric\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"420D nylon, double-layered\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Frame\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"AirFrame: aluminium stay and tensioned m\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Hip belt\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"Pre-curved, 40 mm foam, two zippered poc\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Dimensions (M)\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"62 × 30 × 24 cm\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "dt \"Included\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "dd \"Rain cover, removable lid, sternum strap\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"SHIPPING & RETURNS\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Shipping\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "th \"Method\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "th \"Delivery\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "th \"Cost\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "td \"Standard\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"3–5 working days\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"4,90 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Express\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"1–2 working days\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"9,90 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Orders over 250 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"3–5 working days\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "td \"Free\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "p \"Orders placed before 14:00 on a working \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Returns\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "li \"30 days from delivery. Walk around the f\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Unused means clean, with tags and rain c\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Return label is free within Germany and \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "li \"Refund to your original payment method w\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"CUSTOMER REVIEWS\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "div#avg \"4,1\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 44,
+            "bold": true
+          },
+          {
+            "desc": "p#avg-count \"Based on 8 reviews\"",
+            "ratio": 6.8490453223901095,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"5 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"4\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"4 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"2\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"3 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"1\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"2 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"1\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"1 stars\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "span \"0\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "label \"Sort reviews\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Dry after three days of rain\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Carried it over Besseggen in horizontal \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Mats K.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Mats K., Bergen · 19 October 2026 Bought\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Finally a pack that fits a short torso\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"I am 1.62 m and size S sits properly on \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Julia H.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Julia H., Munich · 30 September 2026 Bou\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Great pack, pockets could be bigger\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Comfortable up to about 12 kg and easy t\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Tom R.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Tom R., Leeds · 2 September 2026 Bought:\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Perfect for the Kungsleden hut route\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Took it on a 6-day hut-to-hut trip with \"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Sofie L.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Sofie L., Aarhus · 14 August 2026 Bought\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Good, but the lid zip snagged\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Carry comfort is excellent and it weighs\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Daniel P.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Daniel P., Vienna · 22 July 2026 Bought:\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Solid build for the price\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Stitching looks like it will last. The r\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Anja W.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Anja W., Zurich · 27 June 2026 Bought: P\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Winter day trips too\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Used it with skis strapped on the side a\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Erik B.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Erik B., Tromsø · 30 May 2026 Bought: Em\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h3 \"Too long in the back for me\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 18,
+            "bold": true
+          },
+          {
+            "desc": "p \"Probably my fault: I ordered M but measu\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": false
+          },
+          {
+            "desc": "b \"Clara M.\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 13,
+            "bold": true
+          },
+          {
+            "desc": "p.meta \"Clara M., Ghent · 8 May 2026 Bought: Pin\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "h2 \"PAIRS WELL WITH\"",
+            "ratio": 13.851783991101215,
+            "sizePx": 22,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Summit Rain Cover 35–45 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Ripstop cover with a cord lock and refle\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,7 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"29,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Fjell Carbon Trek Poles\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Pair, 240 g each, flick-lock, cork grip,\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,8 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"94,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Ridge Hydration Bladder 3 l\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Fits the Ridge sleeve, wide screw cap, b\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,4 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"34,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "h3 \"Merino Trail Socks, 2 pairs\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "p.bl \"Medium cushion, 62 % merino. Handles 3 d\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.meta \"Rated 4,9 / 5\"",
+            "ratio": 7.416528788092654,
+            "sizePx": 13,
+            "bold": false
+          },
+          {
+            "desc": "p.pr \"26,00 €\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "button.btn \"Add to cart\"",
+            "ratio": 14.99948531521656,
+            "sizePx": 16,
+            "bold": true
+          },
+          {
+            "desc": "b \"Fjell Outdoor\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": true
+          },
+          {
+            "desc": "span \"Fjell Outdoor · Gear for long days outsi\"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          },
+          {
+            "desc": "span \"Demo shop with sample data – nothing is \"",
+            "ratio": 12.81760043636422,
+            "sizePx": 15,
+            "bold": false
+          }
+        ],
+        "unknownBackground": 4
+      },
+      "typography": {
+        "sizes": [
+          13,
+          15,
+          16,
+          18,
+          22,
+          30,
+          44
+        ],
+        "families": [
+          "rockwell",
+          "system-ui"
+        ],
+        "clipped": [],
+        "emojiIcons": []
+      },
+      "fields": [
+        {
+          "desc": "input \"granite\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color granite grey available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1051.8125,
+            "w": 175,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"pine\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color pine green available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 199,
+            "y": 1051.8125,
+            "w": 175,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"ember\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color ember orange available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1126.75,
+            "w": 175,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"glacier\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "color glacier blue available",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 199,
+            "y": 1126.75,
+            "w": 175,
+            "h": 66.9375
+          },
+          "group": 1
+        },
+        {
+          "desc": "input \"S\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size s · 36 l torso 38–44 cm only 4 left",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 16,
+            "y": 1275.28125,
+            "w": 114,
+            "h": 129.359375
+          },
+          "group": 2
+        },
+        {
+          "desc": "input \"M\"",
+          "tag": "input",
+          "type": "radio",
+          "hints": "size m · 38 l torso 44–50 cm in stock",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": null,
+          "labelBox": {
+            "x": 138,
+            "y": 1275.28125,
+            "w": 114,
+            "h": 129.359375
+          },
+          "group": 2
+        },
+        {
+          "desc": "input#qty \"1\"",
+          "tag": "input",
+          "type": "number",
+          "hints": "qty quantity",
+          "autocomplete": "off",
+          "inputmode": "numeric",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 62,
+            "y": 1485.28125,
+            "w": 52,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 16,
+            "y": 1459.140625,
+            "w": 144,
+            "h": 20.140625
+          },
+          "group": -1
+        },
+        {
+          "desc": "select#sort \"Most recent Highest rated Lowest rated\"",
+          "tag": "select",
+          "type": "select-one",
+          "hints": "sort sort reviews",
+          "autocomplete": "",
+          "inputmode": "",
+          "placeholder": "",
+          "hasVisibleLabel": true,
+          "hasAccessibleName": true,
+          "box": {
+            "x": 16,
+            "y": 4990.15625,
+            "w": 144,
+            "h": 44
+          },
+          "labelBox": {
+            "x": 16,
+            "y": 4961.359375,
+            "w": 358,
+            "h": 24.796875
+          },
+          "group": 6
+        }
+      ],
+      "inlineLinks": [],
+      "emphasis": [
+        {
+          "desc": "button#add \"Choose a size\"",
+          "x": 16,
+          "y": 1543.28125,
+          "w": 358,
+          "h": 52
+        }
+      ],
+      "navigation": [
+        {
+          "desc": "nav \"Description Specs Shipping & returns Rev\"",
+          "choices": 5
+        }
+      ],
+      "headings": [
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "pointerOnly": [],
+      "positiveTabindex": 0
+    }
+  },
+  "reflow": {
+    "widthPx": 320,
+    "scrollWidthPx": 320,
+    "overflowing": [
+      "ellipse",
+      "ellipse"
+    ]
+  },
+  "focus": [
+    {
+      "desc": "a.logo \"FJELL OUTDOOR\"",
+      "changed": true
+    },
+    {
+      "desc": "button#open-cart \"Cart 0\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Description\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Specs\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Shipping & returns\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Reviews\"",
+      "changed": true
+    },
+    {
+      "desc": "a \"Related gear\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Show Front view\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Show Back view\"",
+      "changed": true
+    },
+    {
+      "desc": "button.thumb \"Show Strap detail view\"",
+      "changed": true
+    },
+    {
+      "desc": "a#top-rating \"4,1 · 8 reviews\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"granite\"",
+      "changed": true
+    },
+    {
+      "desc": "input \"S\"",
+      "changed": true
+    },
+    {
+      "desc": "input#qty \"1\"",
+      "changed": true
+    },
+    {
+      "desc": "button#qplus \"+\"",
+      "changed": true
+    },
+    {
+      "desc": "button#add \"Choose a size\"",
+      "changed": true
+    },
+    {
+      "desc": "select#sort \"Most recent Highest rated Lowest rated\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "changed": true
+    }
+  ],
+  "feedback": [
+    {
+      "desc": "button#open-cart \"Cart 0\"",
+      "reacted": true,
+      "ms": 2.600000023841858,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.thumb \"Show Back view\"",
+      "reacted": true,
+      "ms": 1.4000000953674316,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.thumb \"Show Strap detail view\"",
+      "reacted": true,
+      "ms": 0.8999999761581421,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button#qplus \"+\"",
+      "reacted": true,
+      "ms": 0.09999990463256836,
+      "kind": "dom"
+    },
+    {
+      "desc": "button#add \"Choose a size\"",
+      "reacted": true,
+      "ms": 1.1999999284744263,
+      "kind": "focusin"
+    },
+    {
+      "desc": "button.btn \"Add to cart\"",
+      "reacted": true,
+      "ms": 11.5,
+      "kind": "focusin"
+    }
+  ],
+  "forms": [],
+  "destructive": [],
+  "reducedMotion": []
+}

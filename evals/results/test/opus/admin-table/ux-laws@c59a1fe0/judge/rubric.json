@@ -1,0 +1,94 @@
+{
+  "judge": "opus",
+  "effort": "high",
+  "items": {
+    "one-primary": {
+      "answer": "yes",
+      "evidence": "The main view has no filled buttons, only outlined `.btn` and `.link` row actions. The detail dialog has a single filled `btn primary` (Mark as shipped), and the confirm dialog has a single filled `btn danger`."
+    },
+    "default-choice": {
+      "answer": "yes",
+      "evidence": "The Payment and Fulfillment selects start on \"All payments\" and \"All fulfillment\", Rows per page starts on 15, and the table opens sorted by Date descending."
+    },
+    "options-readable": {
+      "answer": "yes",
+      "evidence": "Filter options carry plain status names, and row actions that don't apply (Mark shipped on unpaid orders, Refund on unpaid or refunded ones) are left out of that row instead of failing after a click."
+    },
+    "grouping": {
+      "answer": "yes",
+      "evidence": "The filters sit in a toolbar with a bottom border, bulk actions in a tinted bar, and pagination in its own footer row inside the panel. The detail dialog has Items, History, Status, Customer and Ship to headings."
+    },
+    "carried-forward": {
+      "answer": "yes",
+      "evidence": "The refund confirm names the order, amount and customer (\"Refund $234.88 for HC-10410?\"), the detail dialog is titled with the order ID, and the bulk bar shows \"N orders selected\"."
+    },
+    "no-redundant-entry": {
+      "answer": "yes",
+      "evidence": "Nothing is entered twice: the date pickers get min/max limits from each other and from today, and \"Select all N matching orders\" saves selecting page by page."
+    },
+    "tolerant-input": {
+      "answer": "no",
+      "evidence": "`filtered()` trims, lowercases and strips a leading # (bare \"10429\" also matches), but \"HC10429\" or \"hc 10429\" finds nothing, because the query must match \"hc-10429\" or \"10429\" exactly as a substring."
+    },
+    "format-hints": {
+      "answer": "yes",
+      "evidence": "The search placeholder shows example inputs (\"e.g. HC-10432, Maya, @gmail.com\"), and the date fields are native date inputs with an mm/dd/yyyy mask and a max date."
+    },
+    "specific-errors": {
+      "answer": "yes",
+      "evidence": "`dates()` writes \"“From” date is after “to” date. Pick a start date on or before …\" into #dErr right under the range, sets aria-invalid, and keeps the chosen dates."
+    },
+    "action-feedback": {
+      "answer": "yes",
+      "evidence": "Ship, refund, delete, export and the bulk actions each show a toast naming the order or the count, and changed rows flash. Actions taken from the detail dialog re-render its status and history."
+    },
+    "empty-states": {
+      "answer": "yes",
+      "evidence": "The #empty block shows \"No orders match these filters\" with a Clear filters button, or \"No orders yet\" with an explanation when every order has been deleted."
+    },
+    "progress": {
+      "answer": "n/a",
+      "evidence": "This is a single-screen admin table with no multi-step flow."
+    },
+    "ending": {
+      "answer": "n/a",
+      "evidence": "There is no flow that ends on a confirmation; actions finish with toasts on the same screen."
+    },
+    "destructive-safety": {
+      "answer": "yes",
+      "evidence": "Delete (single, bulk and from the dialog) shows an 8-second toast with Undo that puts the orders back. Refund, which cannot be undone, asks for confirmation naming the order, with \"Refund $X\" and \"Keep order\" buttons."
+    },
+    "way-out": {
+      "answer": "yes",
+      "evidence": "The detail dialog has a × button, a Close button and closes on a backdrop click; the confirm dialog has \"Keep order\". Both are native `<dialog>` elements opened with showModal, so Escape closes them."
+    },
+    "real-controls": {
+      "answer": "no",
+      "evidence": "The top nav items Dashboard, Products and Customers are styled like tabs but are inert `<span>`s, and the brand link points to href=\"#\", so these visible navigation items do nothing."
+    },
+    "familiar-patterns": {
+      "answer": "yes",
+      "evidence": "It follows the usual commerce admin layout: a filter toolbar, a checkbox column with a contextual bulk bar, status pills, right-aligned row actions, and numbered pagination with a rows-per-page select."
+    },
+    "consistent-scale": {
+      "answer": "no",
+      "evidence": "On desktop the \"Ordered from/to\" labels and date inputs sit about 6px higher than the Search, Payment and Fulfillment fields next to them, because the extra #dErr row in `.field.dates` pushes them up."
+    },
+    "specific-not-generic": {
+      "answer": "yes",
+      "evidence": "The copy, product names, tracking numbers and header figures (ready to ship, awaiting payment) are specific to Harbor & Co operations, with an SVG anchor mark and no emoji or decorative gradients."
+    },
+    "scope": {
+      "answer": "yes",
+      "evidence": "There are 62 in-memory orders with all the requested columns, search, status and date filters, sortable headers, row View/Mark shipped/Refund/Delete, bulk ship/export CSV/delete, and working pagination."
+    },
+    "visual": {
+      "answer": "no",
+      "evidence": "In desktop.png the date-range fields are visibly out of line with the rest of the filter row. Everything else, including the horizontally scrolling table on mobile, renders cleanly."
+    }
+  },
+  "overall": 8,
+  "summary": "This is a polished, dense and fully working orders admin, with careful details such as undo on delete, a refund confirm that names the order and amount, contextual row actions and real CSV export. The weaknesses are inert-looking top nav items, a slightly misaligned date-range filter, and an order-number search that doesn't accept \"HC10429\" without the dash.",
+  "costUsd": 0.38647739999999997,
+  "replCalls": 4
+}
