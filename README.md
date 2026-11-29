@@ -51,7 +51,7 @@ Eight more checks are advisory, because no source gives them a threshold: filled
 
 ### Held-out benchmark
 
-Five briefs written by a separate agent that never saw the skill (a four-step checkout, a pricing page with signup, account settings with account deletion, an orders table with bulk actions, appointment booking on a phone). Each was built once without the skill and once with it installed, by Claude Sonnet 5.5 and Claude Opus 5.5 at medium effort: 20 runs. The skill (0.4.1) and the instruments were frozen before the first of them. The skill in this repository is 0.5.0, changed afterwards in response to these results; see "After the benchmark" below. Numbers are from [`evals/results/test/summary.md`](evals/results/test/summary.md).
+Five briefs written by a separate agent that never saw the skill (a four-step checkout, a pricing page with signup, account settings with account deletion, an orders table with bulk actions, appointment booking on a phone). Each was built once without the skill and once with it installed, by Claude Sonnet 5.5 and Claude Opus 5.5 at medium effort: 20 runs. The skill (0.4.1) and the instruments were frozen before the first of them. The skill in this repository is 0.5.1: its text was changed afterwards in response to these results (see "After the benchmark" below), and the audit got a fix to how it finds a browser. Numbers are from [`evals/results/test/summary.md`](evals/results/test/summary.md).
 
 | | Sonnet, no skill | Sonnet, skill | Opus, no skill | Opus, skill |
 |---|---|---|---|---|
@@ -98,7 +98,7 @@ How the benchmark works, what is stored and how to reproduce it: [`evals/README.
 
 Copy [`skills/ux-laws`](skills/ux-laws) into your skills folder (`~/.claude/skills/ux-laws` for Claude Code, or `.claude/skills/ux-laws` inside a project). The description makes the agent load it before it designs, builds or reviews an interface; `/ux-laws <path or url>` reviews an existing one.
 
-The audit needs Node 20 or newer and Playwright (`npm install --save-dev playwright && npx playwright install chromium`). Without it the skill still works; the agent then checks its CSS against the table by hand and says that nothing was measured.
+The audit needs Node 20 or newer and Playwright (`npm install --save-dev playwright && npx playwright install chromium`). It looks in the project it is run in, next to the skill and among the global npm packages, and uses the first installation that can start a browser. Without it the skill still works; the agent then checks its CSS against the table by hand and says that nothing was measured.
 
 ## What it does not do
 

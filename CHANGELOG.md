@@ -2,6 +2,11 @@
 
 Each version of the skill was measured on the three `dev` briefs before the next change was made. The numbers below come from [`evals/results/dev`](evals/results/dev); the exact text of every measured version is kept in [`evals/results/skill-versions`](evals/results/skill-versions) under the fingerprint given here. The held-out `test` briefs were not run while the skill changed.
 
+## 0.5.1 (`4f390358`)
+
+- Audit fix: a project with its own Playwright in a version whose browser was never downloaded stopped the audit with "Executable doesn't exist", although another installation next to the skill or among the global npm packages could have run it. The script now tries each installation it finds and uses the first that starts a browser; when none does, it reports the error of the first, which names the command that repairs the project. Found when the skill was installed globally and run in a project with Playwright 1.60 next to a global 1.65.
+- The skill's text is unchanged from 0.5.0, and no run was made with this version: the results in `evals/results/dev2` belong to `45b119c5`.
+
 ## 0.5.0 (`45b119c5`)
 
 Changed after the held-out benchmark, in which the skill's pages lost to Opus without the skill on completeness (7 of 10 verdicts) and on two briefs outright (checkout, booking). The judge's reasons: less domain behavior (no card-brand detection, no formatting while typing, a date strip instead of a month calendar), plainer screens, a postal-code check that accepted anything, a confirmation that claimed an email had been sent.

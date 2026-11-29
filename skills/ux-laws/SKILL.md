@@ -3,7 +3,7 @@ name: ux-laws
 description: "Load before you design, build, restyle or review any user interface: pages, forms, checkouts, dashboards, settings, dialogs, navigation, mobile screens, in any framework, even when the user never mentions UX. It turns the established laws of UX (Fitts, Hick, Miller, Jakob, Tesler, Postel, Doherty, the Gestalt laws, Nielsen's heuristics, the WCAG 2.2 size and contrast floors) into concrete decisions and then measures the rendered result with a bundled browser audit (target sizes, contrast, labels, focus, feedback time, error messages), so the numbers are checked instead of assumed. It covers structure, behavior and the visual discipline that follows from the laws (consistency, hierarchy, no generic filler), not a house style, so it works next to any design skill. Also for /ux-laws [path or url]."
 license: MIT
 metadata:
-  version: "0.5.0"
+  version: "0.5.1"
 ---
 
 # UX Laws for coding agents
