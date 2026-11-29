@@ -23,13 +23,32 @@ const ACCOUNT_EVENTS = new Set(['rate_limit_event']);
 const LS_OWNER_PREFIX = '([-dlrwxsStT]{10}[+.@]?\\s+\\d+\\s+)';
 // Where this repository is checked out, without the trailing separator: stored measurements name pages by full path.
 const REPO_PATH = REPO_ROOT.replace(/[\\/]$/, '');
-// A command that looks into the home directory outside the temp folder, or at the global npm packages, prints what is
-// installed on the machine. Its output is not stored. The patterns match text in which paths are already replaced.
-const HOME_SPELLINGS = '(?:<home>|~|\\$HOME|\\$\\{HOME\\}|%USERPROFILE%|\\$USERPROFILE|\\$env:USERPROFILE)';
-const LOOKS_AT_MACHINE = new RegExp(
-  HOME_SPELLINGS + '[\\\\/]+(?!AppData[\\\\/]+Local[\\\\/]+Temp\\b)|\\$\\(npm root -g\\)|npm (?:ls|list)\\b',
-);
-const LOOKED_AT_FIELDS = ['command', 'code', 'file_path', 'path'];
+// A command that looks at the machine outside the workspace prints what is installed or configured there. Its output is
+// not stored. This is a list of known ways out, not a proof: read transcripts before publishing them.
+// The patterns match text in which paths are already replaced.
+const SEP = String.raw`[\\/]+`;
+const END = String.raw`(?=$|[\s"'\x60;&|)*])`;
+const HOME_VARIABLE = String.raw`(?:<home>|\$\{?HOME\}?|%USERPROFILE%|\$USERPROFILE|\$env:(?:USERPROFILE|HOME))`;
+const TILDE = String.raw`(?<![\w.~/\\-])~`;
+const TEMP_FOLDER = String.raw`(?:(?<![\w<>-])/tmp|\$\{?TE?MP(?:DIR)?\}?|%TE?MP%|\$env:TE?MP)`;
+const LISTING_COMMAND = String.raw`\b(?:ls|dir|cd|find|tree|du|gci|Get-ChildItem)\b[^|;&\n]*\s`;
+const AT_COMMAND_START = String.raw`(?:^|[;&|(]\s*)`;
+const WAYS_OUT = [
+  // the home directory, except a named file or folder in its temp folder
+  '(?:' + HOME_VARIABLE + '|' + TILDE + ')' + SEP + '(?!AppData' + SEP + 'Local' + SEP + 'Temp' + SEP + String.raw`[\w.-])`,
+  HOME_VARIABLE + END,
+  LISTING_COMMAND + TILDE + END,
+  // the temp folder itself, and the folders above the workspace
+  TEMP_FOLDER + String.raw`[\\/]*` + END,
+  String.raw`(?:^|[\s"'=(/\\])\.\.(?:[\\/]+\.\.)*[\\/]*` + END,
+  String.raw`\.\.[\\/]+\.\.`,
+  // what is installed and configured
+  String.raw`\$\(npm root -g\)|\x60npm root -g\x60|\bnpm (?:ls|list|config)\b|\bgit config\b`,
+  AT_COMMAND_START + String.raw`(?:env|printenv|set)\s*(?:$|[;&|>\n])`,
+  AT_COMMAND_START + String.raw`(?:tasklist|systeminfo|whoami|hostname|ipconfig|wmic|net\s+user|reg\s+query|Get-Process|Get-ChildItem\s+Env:|gci\s+env:)\b`,
+];
+const LOOKS_AT_MACHINE = new RegExp(WAYS_OUT.join('|'), 'im');
+const LOOKED_AT_FIELDS = ['command', 'code', 'file_path', 'path', 'pattern'];
 export const MACHINE_OUTPUT_REMOVED = '<output removed: the command looked at the machine outside the workspace>';
 
 /**

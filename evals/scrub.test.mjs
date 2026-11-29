@@ -44,7 +44,11 @@ const toolAnswer = (id, output) => JSON.stringify({
 });
 
 test('the output of a command that looked at the machine outside the workspace is removed', () => {
-  const commands = ['ls <home>/AppData/Roaming/npm/node_modules | head', 'ls ~/AppData/Local/ms-playwright', 'ls $(npm root -g)', 'npm ls -g --depth=0'];
+  const commands = [
+    'ls <home>/AppData/Roaming/npm/node_modules | head', 'ls ~/AppData/Local/ms-playwright', 'ls ~', 'ls $HOME', 'dir %USERPROFILE%',
+    'ls <home>/AppData/Local/Temp', 'ls /tmp', 'ls $TEMP/*', 'ls ..', 'ls "$PWD/.."', 'cat <home>/AppData/Local/Temp/x/../../../notes.txt',
+    'ls $(npm root -g)', 'npm ls -g --depth=0', 'npm config list', 'git config --list', 'cd <workspace> && env', 'whoami',
+  ];
   for (const command of commands) {
     const stored = withoutMachineOutput([toolCall('call-1', command), toolAnswer('call-1', 'some-private-tool\nanother-tool')].join('\n'));
     assert.ok(!stored.includes('some-private-tool'), command);
@@ -54,14 +58,17 @@ test('the output of a command that looked at the machine outside the workspace i
   }
 });
 
-test('a command in the workspace or the temp folder keeps its output, byte for byte', () => {
-  const commands = ['node .claude/skills/ux-laws/scripts/ux-audit.mjs index.html --out /tmp/ux', 'ls <home>/AppData/Local/Temp/ux', 'cd <workspace> && ls'];
+test('a command in the workspace or in a folder of its own under temp keeps its output, byte for byte', () => {
+  const commands = [
+    'node .claude/skills/ux-laws/scripts/ux-audit.mjs index.html --out /tmp/ux', 'ls <home>/AppData/Local/Temp/ux', 'cd <workspace> && ls',
+    "msedge.exe --headless=new --screenshot='<workspace>/../t1.png' 'file:///<workspace>/../t1.html'", 'set -e; node check.mjs',
+    'env CI=1 node check.mjs', 'node -e "console.log(document.querySelectorAll(\'h2 ~ p\').length)"', 'ls $TEMP/uxa2',
+  ];
   for (const command of commands) {
     const transcript = [toolCall('call-1', command), toolAnswer('call-1', 'desktop.png\nmobile.png')].join('\n');
     assert.equal(withoutMachineOutput(transcript), transcript, command);
   }
 });
-
 test('text without machine paths is left alone', () => {
   assert.equal(scrubPaths('{"file":"index.html"}', workspace), '{"file":"index.html"}');
 });
